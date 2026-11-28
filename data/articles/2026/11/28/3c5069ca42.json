@@ -1,0 +1,36 @@
+{
+ "key": "3c5069ca42",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/cuck-simulator-update-gamers-are-using-claude-port-leaked-gta-vi-pc-take-two-nukes-3007-repos",
+ "title": "GTA6刚出主机版，网友就用AI直接扒出PC版？Take-Two气疯连封3000个项目！",
+ "summary": "Rockstar的《GTA 6》刚在主机平台推出，由于迟迟未公布PC版，海外玩家竟直接利用Anthropic的AI编程工具Claude Code，将泄露的Xbox开发版本移植到PC上。虽然Take-Two在GitHub上疯狂封杀相关代码库，但AI的介入让原本需要数年甚至数十月的逆向工程缩短至短短几天，甚至惊动了官方考虑提前推出PC版。",
+ "body": [
+  "Rockstar的重磅大作《Grand Theft Auto VI》（GTA 6）不久前在主机平台发售，首日便狂揽 **38亿美元** 的销售额。但因为官方迟迟没有推出PC版，急不可耐的玩家们索性自己动手——借助AI编程助手，直接将泄露的Xbox版本搬到了PC上。",
+  "## AI成黑客神器，逆向工程加速",
+  "过去，粉丝团队想要逆向破解并移植一款游戏往往需要数月甚至数年时间。但自从黑客泄露了游戏的Xbox开发版本后，玩家们利用Anthropic的AI模型Claude Code（基于Opus 5.5版本），仅仅几天就取得了惊人进展。",
+  "- foxhound项目在RTX 4070 Super显卡上成功实现了1440p分辨率下约30帧的20分钟驾驶画面\n- 另一个开发团队则在私密版本中跑出了稳定的25到30帧，甚至实现了官方还没做出来的局域语音等功能\n- 开发者D Everett Hinton更宣称通过完全重写的CPU/GPU流水线，在帧生成技术的加持下最高能达到180帧",
+  "虽然目前的移植版本还远未完成，不仅需要高端Nvidia显卡，还存在内存泄漏、画面缺失等各种Bug，但AI展现出的代码重构能力已经彻底颠覆了游戏破解的效率。",
+  "## 官方挥舞大棒，封杀令与私有化",
+  "版权方Take-Two自然不会坐视不管。根据GitHub公开的DMCA（数字千年版权法案）通知，由于相关项目涉嫌侵权并要求使用泄露的Xbox文件运行，Take-Two一口气向GitHub施压，直接**核平了3,007个相关代码库（Repositories）**。",
+  "Take-Two此前就曾对《GTA 3》和《罪恶都市》（Vice City）的粉丝重制版提起过诉讼。然而，面对开源平台的封杀，这群技术极客并没有收手，而是迅速将项目转移到了私有平台和本地Linux设备上，甚至有人调侃封杀反而加速了代码的地下化。",
+  "> \"过去因为游戏体量庞大复杂，盗版一直是娱乐产业必须面对但相对可控的问题，但AI直接搞定了代码的复杂性。\" —— Take-Two CEO Strauss Zelnick",
+  "## Anthropic两句话，防君子难防极客",
+  "有趣的是，AI开发商Anthropic其实曾试图阻止这种情况。他们在Claude Code的系统提示词中加入了新规则，明确禁止AI协助重建现有的特定游戏。然而，这两句话不仅误伤了许多正常开发原创游戏的独立开发者，对破解GTA 6的极客却几乎毫无实质性阻碍——毕竟规则只是指令，他们随时可以转用开源的本地大模型。",
+  "随着AI把游戏移植的门槛踩碎，前Rockstar技术总监奥比·韦姆吉（Obbe Vermeij）警告称，这场技术博弈可能会逼迫官方不得不考虑提前发布PC版，看看这头被激怒的熊接下来会怎么反击。"
+ ],
+ "tags": [
+  "GTA 6",
+  "PC移植",
+  "AI编程",
+  "Claude",
+  "Take-Two"
+ ],
+ "original_title": "Cuck Simulator Update: Gamers Are Using Claude To Port Leaked GTA VI To PC As Take-Two Nukes 3,007 Repos",
+ "lang": "en",
+ "published": "2026-11-28T22:50:00+00:00",
+ "created": "2026-11-28T23:40:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

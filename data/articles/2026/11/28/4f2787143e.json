@@ -1,0 +1,26 @@
+{
+ "key": "4f2787143e",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/liberal-nationals-set-to-win-australia-s-victoria-in-labor-rout",
+ "title": "执政12年被彻底清算！澳洲维州工党惨败，中右翼联盟大胜",
+ "summary": "澳大利亚维多利亚州政坛变天，执政长达12年的工党政府在此次选举中遭遇惨败，中右翼的自由党-国家党联盟成功赢得该州控制权。",
+ "body": [
+  "执政长达12年的澳大利亚维多利亚州（Victoria）工党政府终于下台了！在刚刚结束的选举中，由自由党和国家党组成的中右翼联盟以压倒性优势击败工党，成功夺取了维州的控制权，彻底结束了当地不受欢迎的工党统治时代。",
+  "这次选举在澳大利亚政坛引发了不小的震动。此前，由于种种原因，当地的工党政府民怨沸腾，支持率一路走低。最终，忍无可忍的选民们通过选票实现了政权更迭，让中右翼联盟顺利上台执政。",
+  "对于这次大选结果，彭博社指出，执政党长期的低民意是导致其被“清算”的根本原因。随着新政府的上台，维州的政治走向和各项政策预计将迎来重大调整。"
+ ],
+ "tags": [
+  "澳大利亚政治",
+  "维多利亚州",
+  "工党惨败",
+  "海外政坛"
+ ],
+ "original_title": "Australia’s Center-Right Coalition Routs Labor in Victoria",
+ "lang": "en",
+ "published": "2026-11-28T09:07:25+00:00",
+ "created": "2026-11-28T23:39:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

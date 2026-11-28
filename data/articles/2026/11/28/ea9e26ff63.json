@@ -1,0 +1,31 @@
+{
+ "key": "ea9e26ff63",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+ "title": "特朗普家族背书的加密币腰斩，官方甩锅币安",
+ "summary": "由美国总统特朗普家族支持的加密货币公司 World Liberty Financial 的代币 WLFI 在一天内暴跌超 50%，公司官方将原因归咎于加密货币交易所币安（Binance）。",
+ "body": [
+  "特朗普家族撑腰的加密货币项目最近碰上了大麻烦。由美国总统唐纳德·特朗普（Donald Trump）及家人支持的加密公司 World Liberty Financial 旗下的治理代币 WLFI 在一天之内 **暴跌超过 50%**，价格从前一天的 0.037 美元跌至约 0.016 美元。",
+  "## 暴跌罗生门与币安回应",
+  "针对这次跳水，World Liberty 在社交媒体上发文指责，是加密货币交易所币安（Binance）自动结算并关闭了与该资产相关的永续期货合约，才引发了这场暴跌。",
+  "币安随后回应称，他们已经注意到了有关 WLFI 永续期货头寸的报告，目前正在积极审查市场活动和执行数据。币安官网显示，当交易活动异常剧烈且交易量清淡时，该平台有时会选择关闭头寸。",
+  "## 麻烦不断的加密项目",
+  "事实上，这个由特朗普家族持有约 38% 股份的项目自推出以来就官司不断，面临多方质疑：",
+  "- 孙宇晨诉讼：加密投资者、前顾问孙宇晨此前起诉该公司，指控其在代币可交易后阻止其出售。孙宇晨在暴跌后更在社交媒体 X 上开炮，指责这是内部人员违规套现、非法冻结资产，并呼吁监管机构采取行动。\n- 涉嫌违宪官司：一个月前有诉讼指控特朗普和 World Liberty 通过超 20 亿美元的加密交易“腐败牟利”，违反了宪法中关于收受外国资金的限制。白宫和 World Liberty 则回应称指控毫无根据且符合美国法律。\n- 巨额加密收入：尽管投资者损失惨重，但加密业务对特朗普本人来说却极其暴利。特朗普在 2025 年的财务申报中报告了超过 14 亿美元的加密收入，其中近 8 亿美元与 World Liberty 相关。"
+ ],
+ "tags": [
+  "特朗普",
+  "加密货币",
+  "币安",
+  "World Liberty Financial",
+  "金融快讯"
+ ],
+ "original_title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+ "lang": "en",
+ "published": "2026-11-28T21:25:53+00:00",
+ "created": "2026-11-28T23:39:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

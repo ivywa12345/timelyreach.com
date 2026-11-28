@@ -1,0 +1,29 @@
+{
+ "key": "6bb782ef27",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/why-democrats-should-pursue-air-traffic-reform-258a3fd1?mod=rss_opinion",
+ "title": "两党难得有机会合作？美媒建议民主党赶紧抓航空改革",
+ "summary": "华尔街日报评论指出，当前正是美国两党在航空交通改革上取得实质性进展的好时机，这不仅是选民关心的大事，也能成为跨党派合作的突破口。",
+ "body": [
+  "美国民主党目前迎来了推动实质性两党合作的绝佳契机，而切入点正是广大民众日常出行息息相关的航空交通改革。",
+  "## 瞄准选民最关心的事",
+  "长期以来，美国的航空交通系统一直面临效率低下、技术老化等诸多痛点。华尔街日报专栏作家霍尔曼·詹金斯（Holman W. Jenkins, Jr.）撰文指出，当前的种种客观事件为民主党创造了条件，让他们能够做出一件真正能让选民有感、且能促成两党共识的实事。",
+  "## 对日常出行的影响",
+  "对于经常需要国内出差或回国转机的海外华人来说，美国国内航班的准点率和空管效率直接影响到出行体验。如果这次航空改革能够顺利推进，未来有望大幅减少航班延误，缓解机场拥堵，让大家的出行更加顺畅。"
+ ],
+ "tags": [
+  "美国航空",
+  "交通改革",
+  "两党合作",
+  "民主党",
+  "出行指南"
+ ],
+ "original_title": "Why Democrats Should Pursue Air-Traffic Reform",
+ "lang": "en",
+ "published": "2026-11-27T21:48:00+00:00",
+ "created": "2026-11-28T23:39:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

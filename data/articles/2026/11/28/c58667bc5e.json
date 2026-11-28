@@ -1,0 +1,24 @@
+{
+ "key": "c58667bc5e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/still-too-early-to-bet-against-the-u-s-dollar-f6411c71?mod=rss_markets_main",
+ "title": "美元坐了一趟“过山车”！最新经济数据出炉后为啥又跌了？",
+ "summary": "美国最新经济数据公布后，美元汇率在短暂走强后回落，最终转为下跌。",
+ "body": [
+  "近期公布的一系列经济指标一度让美元出现上涨势头，不过这波涨劲并没有持续多久。市场对最新数据的反应相对平淡，导致美元随后调头向下，吐出了之前的涨幅。"
+ ],
+ "tags": [
+  "美元",
+  "汇率",
+  "经济数据",
+  "华尔街日报"
+ ],
+ "original_title": "U.S. Dollar Slips After Muted Reaction to U.S. Data",
+ "lang": "en",
+ "published": "2026-11-25T21:28:00+00:00",
+ "created": "2026-11-28T23:41:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

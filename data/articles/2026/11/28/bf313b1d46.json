@@ -1,0 +1,26 @@
+{
+ "key": "bf313b1d46",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
+ "title": "油价突然大跌！开车族和央行终于能喘口气了？",
+ "summary": "全球燃油市场在短短几周内暂时走出了危机，油价暴跌为司机和中央银行带来了喘息之机。",
+ "body": [
+  "全球燃油市场在短短几周内发生了戏剧性变化，暂时走出了之前的紧张状态，这对于广大司机和各大央行来说无疑是个好消息。",
+  "根据彭博社（Bloomberg）记者亚历克斯·朗利（Alex Longley）的报道，近期全球燃油市场的价格出现了大幅回落，暂时缓解了此前的供应与价格危机。",
+  "油价的下跌不仅直接减轻了普通车主的出行负担，对于一直在抗击通胀的各国中央银行来说，也算是一个积极的信号，有助于减轻整体物价上涨的压力。"
+ ],
+ "tags": [
+  "油价下跌",
+  "通货膨胀",
+  "全球经济",
+  "车主生活"
+ ],
+ "original_title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+ "lang": "en",
+ "published": "2026-11-28T10:00:00+00:00",
+ "created": "2026-11-28T23:40:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

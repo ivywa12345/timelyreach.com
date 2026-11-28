@@ -1,0 +1,25 @@
+{
+ "key": "627b8e0ec1",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-risk-off-sentiment-might-weigh-13bdefa1?mod=rss_markets_main",
+ "title": "欧洲央行新掌门敲定！西班牙人要接盘，欧元微涨",
+ "summary": "随着西班牙官员帕布罗·埃尔南德斯·德科斯确认将出任下一任欧洲央行行长，欧元兑美元汇率出现微幅上涨。",
+ "body": [
+  "欧洲央行的帅位终于有着落了！在确认来自西班牙的帕布罗·埃尔南德斯·德科斯（Pablo Hernandez de Cos）将成为下一任欧洲央行（ECB）行长后，外汇市场反应迅速，欧元兑美元汇率在消息公布后出现了**微幅上涨**。",
+  "作为欧洲经济的核心管理机构，欧洲央行掌门人的更迭一直备受全球投资者关注。此次人事落定不仅牵动着欧洲大陆的经济神经，也直接影响着手里有欧元资产的投资者的钱包和汇率走势。"
+ ],
+ "tags": [
+  "欧洲央行",
+  "欧元",
+  "汇率",
+  "财经新闻"
+ ],
+ "original_title": "Euro Stays Slightly Higher After Europe Picks New ECB Chief",
+ "lang": "en",
+ "published": "2026-11-26T15:12:00+00:00",
+ "created": "2026-11-28T23:41:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

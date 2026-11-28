@@ -1,0 +1,25 @@
+{
+ "key": "347d1fcca6",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+ "title": "以色阿拉伯政党领袖表态：哈马斯就是恐怖组织",
+ "summary": "以色列阿拉伯政党领导人曼苏尔·阿巴斯在电视采访中明确表示，他认为哈马斯是恐怖组织，这一表态正值政坛寻求组建新政府之际。",
+ "body": [
+  "以色列阿拉伯政党“联盟党”（Ra'am）领导人曼苏尔·阿巴斯（Mansour Abbas）近日在接受电视采访时明确表示，他将哈马斯（Hamas）视为一个恐怖组织。",
+  "这一表态发生在以色列政坛变动敏感时期。当时，前参谋长、政界人士加迪·艾森科特（Gadi Eisenkot）正试图组建新政府，并力求让现任总理本杰明·内塔尼亚胡（Benjamin Netanyahu）下台。阿巴斯在这个时间节点的表态，引发了外界对以色列未来政治联盟走向的关注。"
+ ],
+ "tags": [
+  "以色列",
+  "中东局势",
+  "哈马斯",
+  "政坛动态"
+ ],
+ "original_title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+ "lang": "en",
+ "published": "2026-11-28T21:37:26+00:00",
+ "created": "2026-11-28T23:39:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

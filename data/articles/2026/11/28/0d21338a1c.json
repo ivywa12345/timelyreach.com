@@ -1,0 +1,27 @@
+{
+ "key": "0d21338a1c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/australia-orders-lng-exporters-reserve-some-gas-to-plug-shortages-at-home-72d6fe9b?mod=rss_markets_main",
+ "title": "保供降电价！澳大利亚下令：液化天然气出口商必须留出五分之一",
+ "summary": "澳大利亚政府出台新规，要求液化天然气（LNG）出口商将多达五分之一的出口货物留在国内，以缓解国内天然气短缺，帮助本地家庭和企业降低电费。",
+ "body": [
+  "澳大利亚政府最近放大招了！为了帮老百姓和企业少交点电费，官方直接下达硬性规定，要求液化天然气（LNG）出口商必须把多达 **20%** 的出口天然气留在国内，用来填补本土市场的能源缺口。",
+  "## 为什么要留气保供",
+  "作为全球最大的液化天然气出口国之一，澳大利亚本地的居民和企业却一直在承受高昂的能源账单。为了解决国内能源短缺并把飞涨的电费压下来，政府不得不出手干预，强制要求能源巨头们“先顾自家人”，把一部分本打算运往海外的天然气留在本土市场消耗。",
+  "虽然这能帮当地民众稍微喘口气，但也让海外买家和相关企业对供应链的稳定性捏了一把汗。在全球能源供应紧张的当下，此类资源国优先保证国内供应的做法，可能会对国际天然气市场的价格走势产生进一步的影响。"
+ ],
+ "tags": [
+  "澳大利亚",
+  "天然气",
+  "能源价格",
+  "海外快讯"
+ ],
+ "original_title": "Australia Orders LNG Exporters Reserve Some Gas to Plug Shortages at Home",
+ "lang": "en",
+ "published": "2026-11-27T05:14:00+00:00",
+ "created": "2026-11-28T23:39:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

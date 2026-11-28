@@ -1,0 +1,28 @@
+{
+ "key": "abce8d5d61",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/11/28/us-news/nypd-traffic-agent-finds-dead-man-in-brooklyn-shopping-cart/",
+ "title": "大白天吓人！布鲁克林高架桥下，交通协管员在购物车里发现一具男尸",
+ "summary": "纽约市一名交通协管员在布鲁克林南坡的高架桥下执勤时，意外在一个购物车内发现一具藏匿其中的男子遗体。目前警方已介入调查，死因尚待法医解剖确定。",
+ "body": [
+  "周六上午，纽约布鲁克林街头发生了一起令人毛骨悚然的事件：一名纽约市警察局（NYPD）的交通协管员在例行巡逻时，在一个购物车里发现了一名死去的男子。",
+  "这起事件发生在上午10点23分左右，地点位于南坡（South Slope）的第三大道交第19街路口，正处于戈瓦纳斯高速公路（Gowanus Expressway）的高架桥阴影之下。急救人员赶到现场后，当场宣布该男子已经死亡。",
+  "## 案件细节与后续调查",
+  "根据警方消息，死者身份尚未确认，年龄估计在50岁左右，当时他被塞在一个金属购物车里。虽然当晚气温降至40华氏度左右（约摄氏7度），但调查人员表示，目前还不清楚严寒或低体温症是否是导致该男子死亡的原因。",
+  "目前，警方尚未排除他杀可能，纽约市法医办公室将通过尸检来最终确定死因。"
+ ],
+ "tags": [
+  "纽约新闻",
+  "布鲁克林",
+  "治安",
+  "突发事件"
+ ],
+ "original_title": "NYPD traffic agent discovers dead man stuffed in shopping cart under Brooklyn overpass",
+ "lang": "en",
+ "published": "2026-11-28T21:41:31+00:00",
+ "created": "2026-11-28T23:42:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "a0e15b6990",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term",
+ "title": "特朗普又整新活：SEC计划强制改叫人工智能为“超级智能”？",
+ "summary": "美国总统特朗普表示，美国证券交易委员会（SEC）正计划强制使用“超级智能”一词，此举是他重塑人工智能技术品牌努力的一部分。",
+ "body": [
+  "美国总统特朗普（Donald Trump）近日透露，美国证券交易委员会（SEC）正计划出台一项新规，要求在相关领域强制使用“超级智能”（super intelligence）这一术语。这是他持续推动对人工智能（AI）技术进行“重新命名”的最新动作。",
+  "长期以来，特朗普一直试图改变公众对AI技术的传统称呼。此次由SEC出面推动术语规范，意味着行政力量开始介入科技概念的官方定义与合规使用中。",
+  "对于关注科技股和AI产业的海外华人来说，监管机构对术语的定义可能会延伸到未来的合规披露和市场监管中，值得持续关注其对科技投资的风向影响。"
+ ],
+ "tags": [
+  "特朗普",
+  "人工智能",
+  "SEC",
+  "科技监管",
+  "海外华人"
+ ],
+ "original_title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+ "lang": "en",
+ "published": "2026-11-28T20:38:25+00:00",
+ "created": "2026-11-28T23:40:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
