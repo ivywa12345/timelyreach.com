@@ -1,0 +1,25 @@
+{
+ "key": "92d5336a57",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Carrio",
+ "source_url": "https://x.com/carrioresearch/status/2126734089336352984",
+ "title": "阿申布伦纳称英伟达现有形态难以为继",
+ "summary": "利奥波德·阿申布伦纳在167页的投资者信中称，英伟达按当前轨迹以现有形态难以存续数年，AI智能体正侵蚀其护城河。",
+ "body": [
+  "利奥波德·阿申布伦纳（Leopold Aschenbrenner）刚刚为Situational Awareness LP发出一封167页的第三季度投资者信，对英伟达（NVDA）作出了直白的判断：它“按当前RSI轨迹，以现有形态无法存续超过数年”。",
+  "为支持这一判断，该信引用了Anthropic联合创始人汤姆·布朗（Tom Brown）在Anthropic IPO路演中的说法。过去启用一个新芯片平台需要数十名工程师数月时间，但Claude在基本没有人工干预的情况下，3天内就在超威半导体（AMD）硬件上运行起来。",
+  "那才是英伟达（NVDA）面临的真正风险。不是一款竞争芯片在原始规格上略占上风，而是AI智能体编写底层内核、移植软件栈并自动化芯片工程，直到数万名工程师、专有知识产权和CUDA锁定不再能按永久垄断定价。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI",
+  "芯片"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-11-28T17:44:54+00:00",
+ "created": "2026-11-28T18:21:13+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
