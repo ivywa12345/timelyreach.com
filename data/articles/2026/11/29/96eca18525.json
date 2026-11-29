@@ -1,0 +1,25 @@
+{
+ "key": "96eca18525",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-strengthen-amid-risk-on-sentiment-bf00d2c3?mod=rss_markets_main",
+ "title": "新加坡元稳了！坚挺经济基本面撑腰",
+ "summary": "新加坡元兑美元汇率保持稳定，主要得益于当地强劲的经济增长迹象给予支撑。",
+ "body": [
+  "近期外汇市场上，新加坡元兑美元汇率表现稳健，没有出现太大波动。分析认为，这主要是因为当地经济展现出了非常强劲的增长势头，给货币币值提供了坚实的支撑。",
+  "对于在美华人或关注外汇市场的读者来说，强劲的经济基本面通常意味着货币资产的抗风险能力较强。虽然这只是一个常规的市场动态，但也反映出亚太部分地区经济体的韧性。"
+ ],
+ "tags": [
+  "新加坡元",
+  "汇率",
+  "经济增长",
+  "外汇市场"
+ ],
+ "original_title": "Singapore Dollar Steady as Robust Domestic Economic Growth Supports",
+ "lang": "en",
+ "published": "2026-11-24T03:03:00+00:00",
+ "created": "2026-11-29T07:22:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

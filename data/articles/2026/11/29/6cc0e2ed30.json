@@ -1,0 +1,25 @@
+{
+ "key": "6cc0e2ed30",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/spain-kicks-off-a-year-of-eu-elections-with-far-right-advancing",
+ "title": "欧洲大选年拉开帷幕，西班牙选民今天投票",
+ "summary": "西班牙于周日举行地方选举，拉开了今年欧洲多国大选的序幕，极右翼势力的崛起可能将重塑欧盟的政治格局。",
+ "body": [
+  "西班牙选民于周日纷纷前往投票站参加地方选举，这也正式拉开了今年一系列可能重塑整个欧盟政治版图的大选序幕。",
+  "作为欧盟成员国中的重要经济体，西班牙本次选举备受瞩目。外界普遍关注极右翼政党是否能在选举中进一步取得突破，从而对现有的欧洲政治生态产生深远影响。"
+ ],
+ "tags": [
+  "西班牙大选",
+  "欧盟政治",
+  "极右翼崛起",
+  "海外时政"
+ ],
+ "original_title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
+ "lang": "en",
+ "published": "2026-11-29T07:00:00+00:00",
+ "created": "2026-11-29T07:21:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

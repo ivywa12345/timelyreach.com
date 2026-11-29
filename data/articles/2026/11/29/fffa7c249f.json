@@ -1,0 +1,24 @@
+{
+ "key": "fffa7c249f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/dollar-stays-strong-after-nvidia-news-boosts-u-s-tech-stocks-a0c603c2?mod=rss_markets_main",
+ "title": "美元突然回落！WSJ美元指数微跌0.27%",
+ "summary": "WSJ美元指数近日下跌0.27%至98.75，在过去三个交易日中遭遇两次下跌。",
+ "body": [
+  "如果你最近正准备换汇或者关注汇率走势，可能会注意到美元的小幅波动。根据《华尔街日报》的数据，WSJ美元指数近日下跌了 **0.27%**，最终报收于 **98.75**。",
+  "从近期的走势来看，美元的表现可以说是起伏不定。这次的下跌已经是该指数在过去三个交易日里遭遇的第二次下滑，显示出近期市场多空交织的博弈状态。"
+ ],
+ "tags": [
+  "美元汇率",
+  "华尔街日报",
+  "金融市场"
+ ],
+ "original_title": "The WSJ Dollar Index Falls 0.27% to 98.75",
+ "lang": "en",
+ "published": "2026-11-24T23:44:00+00:00",
+ "created": "2026-11-29T07:20:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

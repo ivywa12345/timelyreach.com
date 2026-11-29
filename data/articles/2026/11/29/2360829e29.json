@@ -1,0 +1,29 @@
+{
+ "key": "2360829e29",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+ "title": "币安这是要搞大事？加密货币巨头宣布进军港股！",
+ "summary": "全球最大的加密货币交易所币安（Binance）计划推出港股和ETF交易服务，正式加速向传统金融领域扩张。",
+ "body": [
+  "全球最大的加密货币交易所币安（Binance）近日有了新动作，他们计划为用户提供港股股票以及交易所交易基金（ETF）的交易服务。",
+  "## 传统金融新布局",
+  "作为加密货币行业的领头羊，币安这次将业务触角伸向了传统的股票市场，标志着这家公司正在加速超越单一的数字资产界限，向更广泛的金融服务领域大步迈进。",
+  "## 华人投资新选择",
+  "对于关注海外资产配置的华人朋友来说，加密货币巨头支持港股和ETF交易，意味着未来在平台上管理多元化资产可能会更加方便，不过具体的操作合规性和资金安全仍需大家持续关注。"
+ ],
+ "tags": [
+  "币安",
+  "港股",
+  "ETF",
+  "传统金融",
+  "加密货币"
+ ],
+ "original_title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+ "lang": "en",
+ "published": "2026-11-29T04:10:17+00:00",
+ "created": "2026-11-29T07:23:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

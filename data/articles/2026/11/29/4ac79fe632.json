@@ -1,0 +1,25 @@
+{
+ "key": "4ac79fe632",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+ "title": "韩国股市要放大招？救市基金规模可能直接翻倍！",
+ "summary": "据彭博社报道，随着韩国金融界考虑增加出资并准备与金融监管机构进行会谈，韩国的股市救援基金规模可能会翻倍达到约20万亿韩元（约合150亿美元）。",
+ "body": [
+  "韩国股市最近可能要迎来一笔巨资救市了！根据当地媒体报道，由于金融行业正在考虑增加出资，并准备与金融监管机构（Financial Regulators）展开讨论，韩国现有的股市救援基金（Stock Rescue Fund）规模预计将从目前的水平**大约翻倍至20万亿韩元**（折合约15亿美元）。",
+  "这次潜在的资金加码，意味着韩国金融圈和监管部门正在联手为市场提供更强的缓冲垫。虽然目前各方还在商讨阶段，但随着具体会谈的推进，这笔巨额资金有望很快落地，为动荡的韩国股市注入一剂强心针。"
+ ],
+ "tags": [
+  "韩国股市",
+  "救市基金",
+  "金融监管",
+  "海外财经"
+ ],
+ "original_title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+ "lang": "en",
+ "published": "2026-11-29T06:41:13+00:00",
+ "created": "2026-11-29T07:21:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "73d86fad5a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+ "title": "印度股市又火了，但华尔街交易员心里直犯嘀咕？",
+ "summary": "印度股市近期强势反弹，但期权市场的数据显示，交易员们在表面繁荣下其实充满了戒心。",
+ "body": [
+  "近期，被誉为“全球表现最好股票市场”之一的印度股市正在强势回暖，吸引了大量投资者的目光。然而，彭博社（Bloomberg）的数据显示，在一片欣欣向荣的表象之下，期权市场的交易员们却表现出了明显的谨慎和怀疑态度。",
+  "作为全球增长最快的主要经济体之一，印度股市此前一直受到海外资本的关注。不过，市场情绪的微妙变化表明，面对近期的上涨行情，专业投资者并没有盲目乐观，而是开始通过衍生品工具为潜在的波动做准备。"
+ ],
+ "tags": [
+  "印度股市",
+  "期权市场",
+  "华尔街",
+  "投资风向"
+ ],
+ "original_title": "Options Show Skepticism in World’s Best Stock Market This Month",
+ "lang": "en",
+ "published": "2026-11-29T01:00:00+00:00",
+ "created": "2026-11-29T07:24:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

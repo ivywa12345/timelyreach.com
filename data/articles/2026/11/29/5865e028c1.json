@@ -1,0 +1,26 @@
+{
+ "key": "5865e028c1",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-republican-partys-2028-rubio-question-986376f3?mod=rss_opinion",
+ "title": "2028年共和党大考：马可·鲁比奥该怎么走？",
+ "summary": "华尔街日报撰文分析，马可·鲁比奥在接下来的两年里，核心任务应该是重建保守派运动。",
+ "body": [
+  "近日，《华尔街日报》发表评论文章，探讨了美国共和党在2028年大选前的重要议题，焦点直指政坛老将马可·鲁比奥（Marco Rubio）。",
+  "文章指出，对于鲁比奥而言，未来的关键在于如何利用接下来两年的时间，扎实推进和重建保守派运动的基础，为党内未来发展积蓄力量。",
+  "虽然距离下一次总统大选还有数年时间，但党内外的目光已经开始聚焦于潜在的领军人物身上。鲁比奥在政坛经验丰富，他的下一步走向将对共和党未来的政治版图产生重要影响。"
+ ],
+ "tags": [
+  "美国政治",
+  "共和党",
+  "马可·鲁比奥",
+  "2028大选"
+ ],
+ "original_title": "The Republican Party’s 2028 Rubio Question",
+ "lang": "en",
+ "published": "2026-11-27T16:38:00+00:00",
+ "created": "2026-11-29T07:22:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
