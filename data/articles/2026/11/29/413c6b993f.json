@@ -1,0 +1,29 @@
+{
+ "key": "413c6b993f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/how-drug-lords-transformed-the-amazon-into-an-underworld-crossroads-d6a4dd56?mod=rss_worldnews",
+ "title": "毒枭怎么把神秘亚马逊变成了犯罪走廊？",
+ "summary": "华尔街日报报道称，跨国犯罪集团正在利用亚马逊雨林广袤且缺乏监管的边境地带，将这里变成了从贩毒到非法采金、盗伐的庞大地下经济枢纽。",
+ "body": [
+  "亚马逊雨林现在不仅是地球之肺，快成犯罪分子的“法外天堂”了。根据《华尔街日报》的报道，各类犯罪帮派正利用亚马逊广阔、缺乏有效监管的边境地带，建立起一个疯狂吸金的地下黑市经济圈。",
+  "## 暴利驱使的黑市帝国",
+  "在这片曾经人迹罕至的雨林里，传统的非法活动已经升级换代。犯罪团伙在这里构建了一条龙的黑色产业链，涉及的暴利领域主要包括：\n- 跨国贩运高纯度可卡因\n- 破坏生态的非法采金活动\n- 盗伐并走私珍贵林木",
+  "## 治理面临巨大挑战",
+  "面对日益猖獗的跨国犯罪网络，当地政府在执法上面临着巨大的地理和警力挑战。雨林面积过于庞大，复杂的河流和丛林地貌为犯罪分子提供了天然的庇护所，彻底清剿这些地下势力绝非易事。"
+ ],
+ "tags": [
+  "亚马逊",
+  "犯罪集团",
+  "毒品走廊",
+  "华尔街日报",
+  "非法采金"
+ ],
+ "original_title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
+ "lang": "en",
+ "published": "2026-11-29T10:30:00+00:00",
+ "created": "2026-11-29T16:55:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "6c3831c6e5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+ "title": "美股AI概念股大跌，新兴市场债券却意外成了“避风港”？",
+ "summary": "全球股市近期因AI板块动荡而剧烈震荡，但通常在股市下跌时表现糟糕的新兴市场债券却展现出了罕见的稳定性。",
+ "body": [
+  "最近全球金融市场被AI板块的暴跌搅得天翻地覆，按照常理，每当股市大跌时，新兴市场债券（Emerging-Market Bonds）往往是首当其冲的“重灾区”。但让人意外的是，这一次它们不仅没有跟着跌，反而表现得异常稳健，成了资金眼中的避风港。",
+  "根据彭博社（Bloomberg）记者Marcus Wong的报道，近期全球股市因人工智能（AI）交易热潮降温而遭遇抛售，科技股行情回落。然而，传统上风险较高的新兴市场债券在此次市场动荡中经受住了考验，展现出了极强的抗跌韧性，令不少投资者感到意外。"
+ ],
+ "tags": [
+  "财经",
+  "全球市场",
+  "新兴市场债券",
+  "人工智能"
+ ],
+ "original_title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
+ "lang": "en",
+ "published": "2026-11-29T13:00:00+00:00",
+ "created": "2026-11-29T16:58:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

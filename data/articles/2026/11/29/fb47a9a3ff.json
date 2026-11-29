@@ -1,0 +1,27 @@
+{
+ "key": "fb47a9a3ff",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+ "title": "几十亿砸进AI造药，怎么全被现实打脸了？",
+ "summary": "华尔街日报分析指出，科技行业的成功经验让投资者误以为AI能解决药物研发的所有难题，但生物学的复杂性远超算法想象。",
+ "body": [
+  "最近几年，硅谷和华尔街把大笔资金押注在人工智能（AI）药物研发上，总投资额高达**数十亿美元**。投资者幻想着只要AI模型足够强大，就能像解决其他科技难题一样轻松攻克医学堡垒，但现实却给盲目乐观的人泼了一盆冷水。",
+  "药物研发的实际过程远比代码复杂得多。华尔街日报（The Wall Street Journal）专栏作家大卫·韦纳（David Wainer）指出，科技行业的历史经验确实让人对AI抱有厚望，但生物学本身充满了混乱、不确定性和未知，根本不是靠算力就能轻易摆平的。",
+  "对于关注科技与医疗投资的海外华人来说，这提醒我们在面对高热度的AI概念时仍需保持理智。生物医药研发周期长、风险高，资本狂热终究要接受客观科学规律的检验。"
+ ],
+ "tags": [
+  "AI造药",
+  "华尔街日报",
+  "生物医药",
+  "投资理财",
+  "科技趋势"
+ ],
+ "original_title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+ "lang": "en",
+ "published": "2026-11-29T10:30:00+00:00",
+ "created": "2026-11-29T16:55:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

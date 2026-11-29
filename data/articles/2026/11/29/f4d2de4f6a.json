@@ -1,0 +1,26 @@
+{
+ "key": "f4d2de4f6a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
+ "title": "捷克政坛大地震？总统公开痛骂国防部长“搞破坏”！",
+ "summary": "捷克总统彼得·帕维尔公开批评国防部长雅罗米尔·祖纳的行为具有“破坏性”，损害了国家利益。",
+ "body": [
+  "捷克政坛近日爆出猛料，总统彼得·帕维尔（Petr Pavel）公开炮轰本国国防部长雅罗米尔·祖纳（Jaromir Zuna），直言对方的种种行为简直是在“搞破坏”，对整个国家造成了切实的伤害。",
+  "> “我认为他的行为是‘破坏性’的，并且正在损害这个国家。”——捷克总统彼得·帕维尔（Petr Pavel）",
+  "目前，这场高层之间的公开交锋引发了外界对捷克国防部运作及国内政治稳定的广泛关注。作为掌握实权的总统和军方背景出身的领导人，帕维尔此番言辞激烈的表态非同寻常，也让两位政坛高层的矛盾彻底摆到了台面上。"
+ ],
+ "tags": [
+  "捷克",
+  "政坛动荡",
+  "欧洲新闻",
+  "国防部"
+ ],
+ "original_title": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
+ "lang": "en",
+ "published": "2026-11-29T12:59:06+00:00",
+ "created": "2026-11-29T16:58:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

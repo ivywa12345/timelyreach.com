@@ -1,0 +1,31 @@
+{
+ "key": "1faba7b9f1",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/11/29/us-news/amazon-kindle-censors-ronald-reagan-film-coffee-table-book/",
+ "title": "拍里根电影出画册，亚马逊Kindle居然给封了？",
+ "summary": "出版商爆料称，一本关于2024年里根总统传记电影的幕后剧照画册无端遭到亚马逊Kindle平台封杀，账号被注销且被指控涉嫌违规，引发争议。",
+ "body": [
+  "近日，一本记录2024年美国第40任总统罗纳德·里根（Ronald Reagan）传记电影片场剧照的精美画册，在亚马逊Kindle平台遭遇了封禁，气得出版商公开炮轰其“搞审查”。",
+  "## 莫名其妙被封号",
+  "负责出版该书的“生皮影业”（Rawhide Pictures）表示，他们刚注册了亚马逊Kindle账号准备上架，就突然被踢出平台，并被告知违反了发布准则。然而，亚马逊发给出版商克里斯·卡彭特（Chris Carpenter）的邮件中，只给出了宽泛的条款链接，并未指出具体违反了哪一条。",
+  "> “我们震惊地发现，一本简单的电影片场照片咖啡桌书竟然遭到亚马逊的审查。”电影公关阿尔弗雷德·霍普斯顿（Alfred Hopston）表示，“美国人依赖思想的自由流通，尤其是在图书方面。”",
+  "## 亚马逊态度强硬",
+  "面对出版商的质疑，亚马逊KDP（Kindle Direct Publishing）客服在复查后维持了原判，不仅下架了相关书籍，还永久关闭了他们的账号，并禁止其重新注册新账号。亚马逊方面称，检测到了试图操纵服务的活动或违反内容指南的行为，但没有透露更多细节。",
+  "这本引发风波的画册源于今年上映的电影《里根》（Reagan），该片由丹尼斯·奎德（Dennis Quaid）主演。目前，电影的加长导演剪辑版预计将于12月14日上线流媒体，而亚马逊对此事则没有作进一步回应。"
+ ],
+ "tags": [
+  "亚马逊",
+  "Kindle",
+  "里根",
+  "言论审查",
+  "出版"
+ ],
+ "original_title": "Amazon Kindle ‘censors’ Reagan film coffee table book, publisher claims",
+ "lang": "en",
+ "published": "2026-11-29T16:20:20+00:00",
+ "created": "2026-11-29T16:57:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

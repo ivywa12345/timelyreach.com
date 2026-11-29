@@ -1,0 +1,25 @@
+{
+ "key": "3f450c1793",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+ "title": "谈崩了？内塔尼亚胡与埃森科特联合政府谈判破裂",
+ "summary": "据知情人士透露，以色列总理内塔尼亚胡与前参谋长埃森科特在周日进行了两小时的会谈后，因重大政策分歧，决定暂停关于组建联合政府的谈判。",
+ "body": [
+  "知情人士称，以色列总理本杰明·内塔尼亚胡（Benjamin Netanyahu）与加迪·埃森科特（Gadi Eisenkot）在周日进行了长达两小时的闭门会谈。双方原本旨在探讨组建联合政府的可能性，但由于在关键政策上存在难以弥合的分歧，谈判最终宣告暂停。",
+  "这次会谈的破裂意味着以色列政坛的最新整合尝试遭遇挫折。目前各方仍在密切关注内塔尼亚胡下一步的政治动向，以及执政联盟是否会面临新的变数。"
+ ],
+ "tags": [
+  "以色列政治",
+  "内塔尼亚胡",
+  "联合政府",
+  "中东局势"
+ ],
+ "original_title": "Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps",
+ "lang": "en",
+ "published": "2026-11-29T11:24:45+00:00",
+ "created": "2026-11-29T16:56:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

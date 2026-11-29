@@ -1,0 +1,25 @@
+{
+ "key": "87ad4ec7e1",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/how-ai-can-prevent-more-system-outages-63e2a911?mod=rss_Technology",
+ "title": "大面积断网有救了？专家支招用AI拯救关键基础设施",
+ "summary": "华尔街日报发表评论文章指出，人工智能技术有望通过识别、排序和修复关键基础设施的瓶颈，有效防止大规模系统故障的发生。",
+ "body": [
+  "最近几年大大小小的系统故障让人心惊肉跳，不过科技界现在有了新解法——人工智能（AI）。曾在政府和科技领域任职的布雷特·戈德斯坦（Brett Goldstein）在《华尔街日报》撰文指出，**强大的AI技术不仅能找出关键基础设施里的“卡脖子”环节，还能对它们进行优先级排序并直接修复**，从而把系统崩溃的风险降到最低。",
+  "对于远在海外的华人来说，水、电、交通、网络等关键基础设施的安全直接关系到日常生活和工作。如果AI能够真正落地应用，未来我们在海外生活时，遭遇突发大面积断网、断电或交通瘫痪的糟心事有望大大减少，大家的日常生活能多一层隐形的安全保障。"
+ ],
+ "tags": [
+  "AI",
+  "基础设施",
+  "网络安全",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | How AI Can Prevent More System Outages",
+ "lang": "en",
+ "published": "2026-11-29T16:51:00+00:00",
+ "created": "2026-11-29T16:57:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

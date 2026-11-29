@@ -1,0 +1,28 @@
+{
+ "key": "231eb5d336",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+ "title": "股市到底见底了吗？美联储依然是最大变数",
+ "summary": "MarketWatch分析指出，虽然美股可能正在构筑底部，但只要美联储还在加息，市场反弹往往容易再创新低。",
+ "body": [
+  "最近股市的反弹让人看得心痒痒，但老股民都知道，事情没那么简单。根据财经媒体 MarketWatch 记者 Joseph Adinolfi 的分析，美股可能确实正在构筑底部，但头顶上还悬着美联储（Fed）这把达摩克利斯之剑。",
+  "## 历史上加息周期的规律",
+  "- 过去的历史数据表明，如果市场反弹发生在美联储持续加息的阶段，往往很难一帆风顺。\n- 这种由反弹演变成“**更低低点**”的情况，在紧缩周期中屡见不鲜。",
+  "对于咱们海外华人来说，如果手里有投资或者正准备入市，看紧美联储的货币政策走向依然是重中之重。在利率政策明朗之前，盲目抄底可能会面临不小的回调风险，投资理财还是得稳妥为主。"
+ ],
+ "tags": [
+  "美股",
+  "美联储",
+  "加息",
+  "股市见底",
+  "投资理财"
+ ],
+ "original_title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+ "lang": "en",
+ "published": "2026-11-29T14:00:00+00:00",
+ "created": "2026-11-29T16:56:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

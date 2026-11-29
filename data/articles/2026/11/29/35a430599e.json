@@ -1,0 +1,28 @@
+{
+ "key": "35a430599e",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/why-major-league-baseball-barrels-toward-a-lockout-c6011519?mod=rss_opinion",
+ "title": "大联盟又要关门了？工资帽背后的利益博弈",
+ "summary": "美国职业棒球大联盟（MLB）正朝着劳资停摆的方向发展，核心矛盾在于联盟推行工资帽以提升竞争力的计划，严重损害了高薪球员和经纪人的利益。",
+ "body": [
+  "美国职业棒球大联盟（MLB）目前正一步步走向劳资停摆（Lockout）的边缘，让无数棒球迷揪心。这场风暴的核心，依然是钱的问题。",
+  "## 工资帽成导火索",
+  "长期以来，MLB联盟一直试图引入工资帽制度，宣称这能让各支球队的实力更加均衡，提升整个联赛的竞争力。然而，这一构想遭到了高薪球员以及他们背后经纪人的强烈抵制，因为这直接动了他们的奶酪，限制了顶级球星的吸金能力。",
+  "这场即将到来的劳资冲突不仅关乎球星们的钱包，也牵动着广大球迷的心。如果赛季因此受阻，不仅比赛看不成，周边的餐饮、球票等消费也将受到冲击。"
+ ],
+ "tags": [
+  "MLB",
+  "棒球大联盟",
+  "劳资停摆",
+  "工资帽",
+  "体育商业"
+ ],
+ "original_title": "Why Major League Baseball Barrels Toward a Lockout",
+ "lang": "en",
+ "published": "2026-11-29T16:54:00+00:00",
+ "created": "2026-11-29T16:55:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

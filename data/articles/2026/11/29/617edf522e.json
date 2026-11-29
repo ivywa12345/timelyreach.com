@@ -1,0 +1,26 @@
+{
+ "key": "617edf522e",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/swiss-voters-back-easier-weapons-exports-in-win-for-arms-makers",
+ "title": "瑞士永久中立再松绑！公投通过放宽武器出口",
+ "summary": "瑞士选民在最新公投中支持放宽武器出口限制，这对当地军火商来说是一次重大胜利。军火商此前警告，更广阔的海外市场对于将生产留在瑞士至关重要。",
+ "body": [
+  "瑞士长期以来的永久中立政策迎来了最新调整。在刚刚结束的公投中，瑞士选民投票支持放宽武器出口限制，这也让当地的军火制造商们松了一口气。",
+  "此前，瑞士的武器出口受到严格限制，导致当地军工业面临不小的压力。军火商们不断游说并警告称，只有获得更广阔的海外市场准入，才能维持在瑞士本土的生产线，保障相关产业的生存与发展。"
+ ],
+ "tags": [
+  "瑞士",
+  "公投",
+  "武器出口",
+  "中立政策",
+  "海外市场"
+ ],
+ "original_title": "Swiss Voters Back Easier Arms Exports in Latest Neutrality Shift",
+ "lang": "en",
+ "published": "2026-11-29T11:22:27+00:00",
+ "created": "2026-11-29T16:57:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
