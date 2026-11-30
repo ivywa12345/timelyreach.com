@@ -1,0 +1,27 @@
+{
+ "key": "cc1d9f8b9e",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-ukraine-turkey-move-ahead-with-4-3-billion-defense-bank-in-luxembourg",
+ "title": "加拿大乌克兰等国组建43亿美元防务银行",
+ "summary": "加拿大、乌克兰和土耳其等国正推进在卢森堡设立一家价值43亿美元的防务银行，用于资助防务采购。",
+ "body": [
+  "加拿大、乌克兰、土耳其以及其他几个国家正在卢森堡加紧筹建一家全新的防务银行，总规模达到**43亿美元**，旨在专门为防务采购提供资金支持。",
+  "尽管在吸引德国和法国等欧洲经济大国加入方面进展缓慢，但参与国并没有停下脚步，依然在持续推进这一多边金融项目的落地。",
+  "对于关注国际地缘政治和国防工业动态的海外华人来说，这项由加拿大等国领衔的金融新举措，折射出全球军工产业链与资金链正在发生新的重组。"
+ ],
+ "tags": [
+  "加拿大",
+  "乌克兰",
+  "防务银行",
+  "卢森堡",
+  "国际军工"
+ ],
+ "original_title": "Canada, Ukraine, Turkey Move Ahead With $4.3 Billion Defense Bank in Luxembourg",
+ "lang": "en",
+ "published": "2026-11-30T08:00:00+00:00",
+ "created": "2026-11-30T08:12:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

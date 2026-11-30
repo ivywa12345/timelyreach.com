@@ -1,0 +1,25 @@
+{
+ "key": "75df3a83d9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support",
+ "title": "摩根士丹利放话：中国股市已经见底了！",
+ "summary": "摩根士丹利发布报告称，随着北京采取更有力的救市措施，中国股市可能已经触底，并将迎来近期反弹。",
+ "body": [
+  "华尔街大行又对中国资产表态了！根据彭博社报道，摩根士丹利（Morgan Stanley）最新发布的研究显示，由于北京方面正在更有力地出手托市，中国股市**大概率已经触底**，并有望在近期迎来一波反弹。",
+  "近年来，海外对中国市场的看法一直备受关注。大摩此次发声指出，政策端的持续发力是他们判断市场见底的核心逻辑。对于关注资本市场和海外资产配置的海外华人来说，这或许是一个值得留意的新信号。"
+ ],
+ "tags": [
+  "中国股市",
+  "摩根士丹利",
+  "华尔街",
+  "财经快讯"
+ ],
+ "original_title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
+ "lang": "en",
+ "published": "2026-11-30T07:51:09+00:00",
+ "created": "2026-11-30T08:14:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

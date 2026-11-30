@@ -1,0 +1,26 @@
+{
+ "key": "a1d891918b",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/modi-s-delimitation-push-will-india-expand-parliament-redraw-political-map",
+ "title": "莫迪又要大动作？印度准备扩建国会、重画选区",
+ "summary": "印度总理莫迪重启修宪计划，准备大幅扩建国会、重新划分选区，并保证至少三分之一的议员为女性。",
+ "body": [
+  "印度总理莫迪（Narendra Modi）近日再次推动一项重磅修宪计划，准备对印度的政治版图进行大洗牌，不仅要大幅增加国会规模、重新划分选举选区，还要在法律上确保女性议员的比例。这一举动可能对印度的政治格局产生深远影响。",
+  "这项名为“选区划分（Delimitation）”的计划核心内容包括：\n- 大幅增加印度国会的议席规模\n- 重新划定全国各地的选举选区\n- **确保至少三分之一**的议员为女性",
+  "虽然这项改革旨在提升女性参政并优化代表性，但也引发了关于南北方政治权力和资源分配的激烈讨论。对于关注印度发展及南亚局势的海外观察人士来说，莫迪此举无疑是未来几年印度政坛最值得盯紧的大戏。"
+ ],
+ "tags": [
+  "印度",
+  "莫迪",
+  "国际政治",
+  "国会改革"
+ ],
+ "original_title": "Modi’s Delimitation Push: Will India Expand Parliament, Redraw Political Map?",
+ "lang": "en",
+ "published": "2026-11-30T06:39:27+00:00",
+ "created": "2026-11-30T08:13:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

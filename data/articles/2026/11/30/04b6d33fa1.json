@@ -1,0 +1,26 @@
+{
+ "key": "04b6d33fa1",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo",
+ "title": "渣打银行出手！将操盘6亿美元新兴市场基建大单",
+ "summary": "非洲电力公司（African Power Corporation）即将任命渣打银行（Standard Chartered Plc）作为牵头行，安排一项规模达6亿美元的新兴市场基础设施担保贷款凭证（CLO）。",
+ "body": [
+  "如果你关注国际金融市场，最近有一笔大买卖值得留意。根据彭博社报道，非洲电力公司（African Power Corporation）准备让渣打银行（Standard Chartered Plc）来牵头，操盘一笔高达 **6亿美元** 的担保贷款凭证（CLO）。",
+  "这可不是普通的金融产品。这笔CLO背后的资产非常特殊，全部是由新兴市场的基础设施交易作支撑的。在目前的大环境下，新兴市场的基建融资一向不太容易搞定，这次能凑齐6亿美元的规模，可以说是相当罕见大手笔。",
+  "对于这笔交易的后续进展以及它会如何进一步影响全球资本流向，我们将持续为您关注。"
+ ],
+ "tags": [
+  "渣打银行",
+  "新兴市场",
+  "基建投资",
+  "金融快讯"
+ ],
+ "original_title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
+ "lang": "en",
+ "published": "2026-11-30T06:00:00+00:00",
+ "created": "2026-11-30T08:12:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

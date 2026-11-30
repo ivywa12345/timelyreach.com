@@ -1,0 +1,27 @@
+{
+ "key": "aec1e0352d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns",
+ "title": "全球风险偏好回暖，英国股市迎来反弹",
+ "summary": "彭博社报道称，随着全球市场风险偏好有所回升，英国股市出现上涨。不过，英国知名房企Vistry发出警示，称当地住房市场已经“大幅走弱”。",
+ "body": [
+  "随着全球投资者的风险偏好再度回暖，英国股市在最新交易日中实现上涨，给近期震荡的市场注入了一丝信心。",
+  "## 房市前景引发担忧",
+  "股市虽然表现不错，但实体经济的体感可能没那么乐观。英国住宅建设商Vistry集团（Vistry Group）公开表示，目前的英国住房市场已经“减弱了相当多”，引发了外界对当地房产行业走势的关注。",
+  "此次市场动态主要反映了全球宏观资金流向的变化，而英国本土的地产板块则面临着来自利率和需求放缓的现实压力。"
+ ],
+ "tags": [
+  "英国股市",
+  "全球市场",
+  "房产市场",
+  "财经快讯"
+ ],
+ "original_title": "UK Shares Climb as Global Risk Appetite Returns",
+ "lang": "en",
+ "published": "2026-11-30T07:51:40+00:00",
+ "created": "2026-11-30T08:13:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

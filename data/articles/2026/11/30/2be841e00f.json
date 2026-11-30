@@ -1,0 +1,27 @@
+{
+ "key": "2be841e00f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_worldnews",
+ "title": "西班牙执政党遇冷？保守派靠经济和团结牌翻盘",
+ "summary": "华尔街日报社论指出，西班牙保守派政党在选举中通过打出国家团结和经济改革牌赢得了选民支持，显示出桑切斯（Sánchez）领导的社会主义者正面临信任危机。",
+ "body": [
+  "华尔街日报发表社论称，西班牙保守派政党在近期的政治博弈中通过强调国家团结与经济改革成功斩获民心，而现任首相桑切斯（Sánchez）领导的社会党则遭遇了选民的冷遇。",
+  "## 保守派为何能占上风",
+  "- 抓住了选民对国家统一的关切\n- 提出了切实可行的经济改革方案\n- 有效回应了民众对现状的不满",
+  "这次政坛风向的变化表明，当经济和国家认同成为核心议题时，传统的社会党路线正在失去部分吸引力。对于关注欧洲政经局势的海外读者来说，欧洲各国的右转趋势和经济政策调整，未来也可能对跨国投资和汇率产生潜在影响。"
+ ],
+ "tags": [
+  "西班牙政治",
+  "欧洲政坛",
+  "经济改革",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Spain Rejects the Sánchez Socialists",
+ "lang": "en",
+ "published": "2026-11-29T22:27:00+00:00",
+ "created": "2026-11-30T08:12:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

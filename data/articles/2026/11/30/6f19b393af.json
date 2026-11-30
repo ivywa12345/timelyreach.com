@@ -1,0 +1,27 @@
+{
+ "key": "6f19b393af",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring",
+ "title": "差一点全票通过！这家国内水务巨头延期重组境外债务",
+ "summary": "国内大型污水处理企业中国水环境集团由于未能获得债权人的全方位一致同意，决定将4.1亿美元境外贷款重组的截止日期向后推迟。",
+ "body": [
+  "彭博社（Bloomberg）报道，国内最大的污水处理企业之一——中国水环境集团（China Water Environment Group）因为没能获得债权人的全票通过，不得不将一笔高达 **4.1亿美元** 的境外贷款重组截止日期往后推迟。",
+  "## 差一点就谈拢了",
+  "据了解，中国水环境集团这次需要重组的是总额达4.1亿美元的境外贷款。虽然绝大多数债权人已经点头同意，但由于未能达到全员一致的通过门槛，公司只能选择延长最后期限，以便继续与剩余的债权人进行协商和争取。",
+  "近年来，随着国内房地产行业低迷并波及更广泛的经济领域，不少涉及海外债务的中国企业都面临着不小的资金周转压力，债务重组成了许多企业化解风险的常见手段。"
+ ],
+ "tags": [
+  "中国水环境集团",
+  "债务重组",
+  "境外贷款",
+  "财经新闻"
+ ],
+ "original_title": "China Water Environment Extends Deadline for Loan Restructuring",
+ "lang": "en",
+ "published": "2026-11-30T07:21:33+00:00",
+ "created": "2026-11-30T08:14:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

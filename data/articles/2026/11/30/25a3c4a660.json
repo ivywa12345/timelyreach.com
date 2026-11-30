@@ -1,0 +1,27 @@
+{
+ "key": "25a3c4a660",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/11/30/us-news/7-firefighters-injured-battling-nyc-house-fire/",
+ "title": "史岛民宅大火楼梯突然塌！7名消防员受伤送医",
+ "summary": "周日下午，纽约史坦顿岛一栋民宅发生三级大火，消防员在扑救时内部楼梯突然坍塌，导致7名消防员受伤送医，所幸均无生命危险，也没有平民受伤。",
+ "body": [
+  "周日下午，纽约史坦顿岛（Staten Island）发生了一场惊险的民宅大火，消防员在灭火过程中遭遇楼梯坍塌，造成 **7名消防员受伤** 送医。",
+  "根据纽约市消防局（FDNY）的消息，这起火灾发生在下午3点15分左右，地点位于Port Richmond地区的Post大道974号（974 Post Ave.）。起火的是一栋两层半的木结构建筑，消防员在接警后仅3分钟就赶到了现场，发现房屋后部已经陷入火海，火势随后迅速蔓延到了二楼和阁楼。",
+  "副助理局长蒂姆·基南（Tim Keenan）表示，由于火势顽固，消防部门共出动了60个单位、近190名消防员和急救人员参与救援。在队员们进入建筑内部清理火情时，内部楼梯突然发生坍塌。这场大火花了将近两个小时才被完全控制住。",
+  "当局透露，事件中共有7名消防人员受伤被送往当地医院，其中6人轻伤、1人中度受伤，所幸没有平民在火灾中受伤。目前，起火原因正在由消防调查人员（fire marshals）进一步调查中。"
+ ],
+ "tags": [
+  "纽约突发",
+  "史坦顿岛",
+  "消防员受伤",
+  "房屋火灾"
+ ],
+ "original_title": "7 firefighters injured after stairs collapse while battling Staten Island house fire",
+ "lang": "en",
+ "published": "2026-11-30T05:29:00+00:00",
+ "created": "2026-11-30T08:13:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

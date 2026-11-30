@@ -1,0 +1,29 @@
+{
+ "key": "fcd4d35748",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/personal-tech/digital-hoarding-cybersecurity-risks-e54d9b91?mod=rss_Technology",
+ "title": "删个照片都焦虑？你可能患上“数字囤积症”了！",
+ "summary": "华尔街日报报道指出，舍不得清理旧文件和未读邮件的人不仅容易招惹黑客，还可能面临长期的慢性焦虑。",
+ "body": [
+  "你是不是手机里存了几万张照片舍不得删，邮箱里塞满了几年前的未读邮件，云端空间也早就告急？据《华尔街日报》报道，这种对清理数字文件感到抗拒和焦虑的现象，在心理学上可能是一种“数字囤积症”（Digital Hoarding）。",
+  "## 为什么我们舍不得删文件？",
+  "- 害怕错过重要信息，总觉得“以后说不定有用”\n- 对虚拟资产产生情感寄托，把照片和邮件当成回忆的载体\n- 面对庞大的数据量感到无从下手，干脆选择拖延和逃避",
+  "## 潜在的安全与健康风险",
+  "专家指出，这种习惯带来的不仅仅是手机内存爆满。大量长期无人维护的旧账号和闲置文件，往往会成为黑客攻击的突破口，增加隐私泄露的风险。同时，凌乱的数字环境也会不知不觉地蚕食我们的精力，导致**慢性焦虑**。",
+  "对于经常处理大量工作和生活邮件的海外华人来说，定期给手机和电脑“瘦身”、及时清理无用数据，不仅能降低信息泄露的安全隐患，也能帮自己找回清爽的心情。"
+ ],
+ "tags": [
+  "数字囤积症",
+  "心理健康",
+  "网络安全",
+  "生活方式"
+ ],
+ "original_title": "Does the Thought of Deleting Photos Give You Anxiety? You May Be a Digital Hoarder",
+ "lang": "en",
+ "published": "2026-11-29T17:00:00+00:00",
+ "created": "2026-11-30T08:11:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

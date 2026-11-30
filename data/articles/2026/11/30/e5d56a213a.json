@@ -1,0 +1,32 @@
+{
+ "key": "e5d56a213a",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+ "title": "特朗普家族背书币圈翻车？1.05亿美元池子只剩不到10块",
+ "summary": "特朗普家族支持的加密货币项目World Liberty Financial近日遭遇大跌，其治理代币WLFI周末暴跌超50%，导致相关借贷池流动性枯竭，1.05亿美元的存款中一度仅剩不到10美元可供提取。项目方回应称稳定币储备充足，目前正在进行债务重组。",
+ "body": [
+  "特朗普家族背书的加密货币项目World Liberty Financial近期遭遇滑铁卢，其治理代币WLFI在周末遭遇大跌，盘面缩水超过50%。",
+  "## 存款被锁池中见底",
+  "根据区块链分析公司Bitquery的数据，到周日时，在Dolomite平台的USD1借贷池中，大约1.05亿美元的存款仅剩下**不到10美元**可供用户提取。在此次抛售潮中，该项目的USD1稳定币价格一度跌破1美元锚定线，最低触及94美分，随后才回升至约99.8美分。",
+  "由于池中绝大部分USD1都已经被借给借款人，导致普通存款人无法立即提取资金，必须等待借款人还款或有新存款注入才能取出。Bitquery指出，虽然World Liberty在X平台上发文坚称USD1“完全维持1:1背书且可兑换1美元”，并强调次要市场的价格波动不影响其底层支撑，但链上数据确实显示存款人遭遇了提现困难。",
+  "## 抛售导火索仍是个谜",
+  "目前导致这场抛售的直接原因尚不明确。World Liberty在X平台上表示，币安（Binance）在抛售期间自动关闭了WLFI的永续期货多空头寸。币安则回应称正在积极审查市场活动和执行数据，并将用户保护和市场诚信作为首要任务。另一家加密交易所Gate则发布公告称，其平台上的USD1提现正常，并承诺覆盖部分交易相关损失，但这并不包含被锁在Dolomite平台内部的资金。",
+  "## 债务重组与背景",
+  "面对市场动荡，World Liberty通过出售部分以太坊及质押代币（mETH）来偿还债务，关闭了一个借贷仓位，并下调了WLFI抵押仓位的清算价格，项目方强调在此期间没有出售任何WLFI代币。资料显示，World Liberty有38%的股份由与特朗普及其家族相关的实体持有，此前该项目还面临过涉外利益冲突及前顾问孙宇晨（Justin Sun）提起的诉讼。"
+ ],
+ "tags": [
+  "特朗普",
+  "加密货币",
+  "World Liberty Financial",
+  "稳定币",
+  "金融安全"
+ ],
+ "original_title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+ "lang": "en",
+ "published": "2026-11-30T07:27:33+00:00",
+ "created": "2026-11-30T08:13:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

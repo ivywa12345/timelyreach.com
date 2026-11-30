@@ -1,0 +1,24 @@
+{
+ "key": "2968a85591",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+ "title": "美国人钱包压力山大，但近七成坚信明年会变好？",
+ "summary": "虽然过半美国人感到财务压力巨大，但近7成受访者预计他们的财务状况在2027年会有所好转。",
+ "body": [
+  "虽然目前有超过一半的人对自己的财务状况感到焦虑和不堪重负，但根据MarketWatch的报道，有近 7成（约70%）的美国人预计他们的财务状况在2027年会有所转机。",
+  "对于在美华人来说，面对物价波动和经济压力，保持积极的财务规划和储蓄习惯显得尤为重要。无论大环境如何，做好个人预算和现金流管理永远是应对不确定性的最好方式。"
+ ],
+ "tags": [
+  "美国经济",
+  "个人财务",
+  "理财规划"
+ ],
+ "original_title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+ "lang": "en",
+ "published": "2026-11-30T05:01:00+00:00",
+ "created": "2026-11-30T08:12:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

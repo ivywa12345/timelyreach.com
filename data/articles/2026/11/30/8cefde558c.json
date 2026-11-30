@@ -1,0 +1,33 @@
+{
+ "key": "8cefde558c",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+ "title": "砸几百亿买AI过时最快？大佬直言基础模型是史上贬值最快资产！",
+ "summary": "英伟达投资的日本AI初创公司Sakana AI CEO大卫·哈（David Ha）近日表示，基础模型是人类历史上贬值最快的资产之一，但随着技术进步，从头训练大模型的成本正在大幅下降，引发业界对AI烧钱模式的新思考。",
+ "body": [
+  "虽然科技巨头们正在人工智能领域疯狂砸下数十亿美元，但建立先进AI模型的成本可能没那么贵了。获得英伟达（Nvidia）支持的日本初创公司 Sakana AI 联合创始人兼 CEO 大卫·哈（David Ha）近日在接受采访时直言，基础模型是人类历史上贬值最快的资产之一，而AI技术的进步正让低成本从头训练大模型变得越来越可行。",
+  "## 资本效率与烧钱焦虑",
+  "大卫·哈（David Ha）曾在谷歌（Google）担任研究科学家，并于2023年联合创立了 Sakana AI，该公司在2024年9月获得了英伟达参与的约 2亿美元 的 A轮融资，并在去年完成了 B轮融资。他的这番言论正值投资者对AI开支规模以及投资回报率感到日益担忧之际。",
+  "沙克蒂风险投资公司（Shakti Ventures）创始人凯瓦尔·德赛（Keval Desai）也在采访中批评了风投行业过度关注初创公司融资额和估值的现象，指出很少有人关注公司实际建造了什么以及资金使用效率。",
+  "> \"我坚信基础模型是人类历史上贬值最快的资产之一，但现在我相信，我们已经达到了甚至从头开始训练这些模型也变得可行的阶段。\" —— Sakana AI CEO 大卫·哈（David Ha）",
+  "## 颠覆传统的大模型训练",
+  "过去训练AI模型需要在计算资源和顶尖人才上投入巨资，但大卫·哈（David Ha）表示，技术进步正在拉低这些门槛。Sakana AI 目前正在开发自己的基础模型 Sawara，并计划在2027年推出针对本地部署的较小版本以及稍后的较大版本。",
+  "- 借助AI辅助研究，公司能够开发出更高效的训练算法\n- 用远低于其他前沿实验室的预算来训练 Sawara 大模型\n- 技术的进步让这种研发效率提升了 **10倍甚至100倍**",
+  "对于关注科技股和AI风向的海外华人来说，这场行业变革意味着AI应用落地的成本正在加速缩减。未来不仅是科技巨头，中小企业甚至个人开发者也有机会用更低的成本玩转大模型，这或许会彻底改变海外AI市场的就业和创业格局。"
+ ],
+ "tags": [
+  "Sakana AI",
+  "大卫·哈",
+  "人工智能",
+  "英伟达",
+  "科技投资"
+ ],
+ "original_title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+ "lang": "en",
+ "published": "2026-11-30T07:20:26+00:00",
+ "created": "2026-11-30T08:14:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
