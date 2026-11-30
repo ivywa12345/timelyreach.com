@@ -1,0 +1,26 @@
+{
+ "key": "0721abcc71",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "TimelyReach",
+ "source_url": "https://36kr.com/p/4089344380655237",
+ "title": "国外平台开始给AI低质内容设限",
+ "summary": "Pinterest、TikTok和LinkedIn已推出AI内容控制或识别功能，但主流平台仍缺少专门过滤，搬运后标签丢失让完全屏蔽很难。",
+ "body": [
+  "国外社交平台正在给AI生成的低质内容加控制。Pinterest提供按类别管理AI推荐的选项，TikTok测试AI内容滑杆，LinkedIn在2026年7月加入低质量AI帖子的检测和举报功能。",
+  "与此同时，Instagram、Facebook、YouTube和X仍没有专门针对AI低质内容的过滤器。用户即使想减少这类内容，也只能依赖平台现有的推荐设置、举报或屏蔽工具。",
+  "难点在于内容跨平台搬运后，标签和元数据经常丢失。原平台标注的AI内容被重新上传后，新平台未必能识别来源，过滤规则也就难以完整生效。",
+  "这意味着AI内容治理正在从单个帖子的审核，转向推荐、标签和举报的组合管理。平台能减少一部分低质AI内容，但要做到彻底屏蔽，仍取决于识别能力和跨平台信息保留。"
+ ],
+ "tags": [
+  "AI内容",
+  "社交平台",
+  "内容治理"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-11-29T05:30:00+00:00",
+ "created": "2026-11-30T00:16:42+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
