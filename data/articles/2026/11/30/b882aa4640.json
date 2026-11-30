@@ -1,0 +1,26 @@
+{
+ "key": "b882aa4640",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e?mod=rss_Technology",
+ "title": "美国国会要对AI动手了？黄仁勋即将赴国会山作证",
+ "summary": "美国国会正准备重塑人工智能格局，而英伟达CEO黄仁勋本周也将向国会议员进行闭门通报。",
+ "body": [
+  "美国国会最近正酝酿大动作，可能在不久的将来彻底重塑整个AI行业的生态格局。",
+  "与此同时，芯片巨头英伟达（Nvidia）本周的GTC大会显得相对低调，而其创始人兼CEO黄仁勋（Jensen Huang）正紧锣密鼓地准备前往国会，向议员们进行情况通报。",
+  "这次国会动向与英伟达高层的闭门简报备受瞩目，未来相关政策的出台可能会对高科技产业、海外华人的职业发展以及AI投资环境产生深远影响。"
+ ],
+ "tags": [
+  "人工智能",
+  "美国国会",
+  "英伟达",
+  "黄仁勋"
+ ],
+ "original_title": "How Congress May Soon Reshape the AI Landscape",
+ "lang": "en",
+ "published": "2026-11-30T14:12:00+00:00",
+ "created": "2026-11-30T21:26:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

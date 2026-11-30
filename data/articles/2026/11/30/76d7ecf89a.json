@@ -1,0 +1,26 @@
+{
+ "key": "76d7ecf89a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
+ "title": "LVMH大换血！路易威登换帅能否挽回中国买家？",
+ "summary": "奢侈品巨头LVMH任命达米安·贝尔特朗（Damien Bertrand）为路易威登（Louis Vuitton）新任首席执行官，此举正值该品牌遭遇中国市场需求下滑之际。",
+ "body": [
+  "奢侈品巨头LVMH（LVMH Moët Hennessy Louis Vuitton SE）近日迎来重磅人事调整，正式任命副手达米安·贝尔特朗（Damien Bertrand）担任旗下最大王牌品牌路易威登（Louis Vuitton）的首席执行官（CEO）。",
+  "这次高层换血是该集团更广泛组织架构调整的一部分。近期，由于全球经济环境变化以及中国消费者需求出现**明显放缓**，这家奢侈品旗舰品牌正面临着不小的业绩压力。",
+  "作为LVMH集团的核心支柱，路易威登此次换帅能否通过新管理层的策略调整重新赢回亚洲消费者的青睐，进而稳住集团的财务表现，备受业界关注。"
+ ],
+ "tags": [
+  "LVMH",
+  "路易威登",
+  "奢侈品",
+  "商业动态"
+ ],
+ "original_title": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
+ "lang": "en",
+ "published": "2026-11-30T17:56:04+00:00",
+ "created": "2026-11-30T21:28:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

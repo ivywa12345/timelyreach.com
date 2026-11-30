@@ -1,0 +1,25 @@
+{
+ "key": "3c4949c0ca",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/brookfield-backed-modulaire-s-2028-bondholders-tap-akin-ahead-of-debt-talks",
+ "title": "模块建筑巨头Modulaire要债务重组？持有人赶紧找了法律顾问",
+ "summary": "彭博社消息，在与模块化建筑公司Modulaire Group进行债务谈判前，其一拨持有近期到期债券的债权人已经找了律所Akin Gump担任顾问。",
+ "body": [
+  "如果你关注海外资本市场和基建板块，可能听说过模块化建筑公司Modulaire Group。根据彭博社的报道，这家背靠大财阀的公司最近有了新动向：一帮持有该公司早期到期债券的债权人，已经提前找好了法律顾问机构Akin Gump Strauss Hauer & Feld，准备跟公司坐下来谈债务问题了。",
+  "这次债权人请来的顾问来头不小，Akin Gump是一家在债务重组领域非常知名的律所。这通常意味着，债权人们觉得接下来的债务谈判不会一帆风顺，需要专业人士来帮自己提前盘算、争取权益。目前，这场债务博弈还处于即将开谈的阶段，后续进展值得持续关注。"
+ ],
+ "tags": [
+  "Modulaire Group",
+  "债务重组",
+  "彭博社",
+  "海外财经"
+ ],
+ "original_title": "Brookfield-Backed Modulaire’s 2028 Bondholders Tap Akin Ahead of Debt Talks",
+ "lang": "en",
+ "published": "2026-11-30T20:52:13+00:00",
+ "created": "2026-11-30T21:28:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "a69e1152ea",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-11-30/trump-clips-netanyahu-s-iran-push-at-sensitive-political-moment",
+ "title": "特朗普关键时刻出手，以色列总理这回麻烦大了？",
+ "summary": "特朗普在敏感政治时期限制了以色列总理内塔尼亚胡对伊朗的施压行动，而这位以色列领导人正面临执政生涯可能终结的局面。",
+ "body": [
+  "据彭博社报道，在当前敏感的政治时刻，美国前总统特朗普（Donald Trump）采取行动，限制了以色列总理内塔尼亚胡（Benjamin Netanyahu）针对伊朗的强硬推动。这一动作发生时，这位以色列长期执政的领导人正面临着其记录性的执政生涯可能走向终点的巨大压力。",
+  "这次事件的背景是中东局势持续紧张，而以色列国内的政治局势也变得异常微妙。作为以色列历史上任职时间最长的领导人，内塔尼亚胡目前正面临来自国内外的多重政治考验和执政危机。",
+  "对于远在大洋彼岸的海外华人来说，中东局势的每一次波动都牵动着国际能源市场和地缘政治的神经，进而可能对全球经济和海外华人的生活成本产生潜在影响。"
+ ],
+ "tags": [
+  "特朗普",
+  "内塔尼亚胡",
+  "伊朗",
+  "以色列",
+  "中东局势"
+ ],
+ "original_title": "Trump Clips Netanyahu’s Iran Push at Sensitive Political Moment",
+ "lang": "en",
+ "published": "2026-11-30T21:00:56+00:00",
+ "created": "2026-11-30T21:25:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

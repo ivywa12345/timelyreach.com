@@ -1,0 +1,28 @@
+{
+ "key": "b1b0800364",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+ "title": "美股周一全线大涨！科技股发威，感恩节消费太火爆",
+ "summary": "美国股市周一集体上涨，延续了上周五的涨势。科技股持续走强，加上感恩节假期期间强劲的零售消费数据，极大地提振了投资者的信心。",
+ "body": [
+  "美国股市在周一迎来了开门红，主要股指全面走高。这主要是因为科技股延续了上周五的上涨势头，再加上刚过去的感恩节假期购物季表现惊艳，让投资者对市场前景信心大增。",
+  "根据彭博社（Bloomberg）报道，美股此轮上涨的动力主要来自两大板块：",
+  "- 科技股延续上周的强劲反弹势头，成为大盘上涨的主要推手\n- 感恩节长周末的强劲消费支出打消了市场对经济放缓的担忧，直接提振了投资者的做多情绪",
+  "对于关注美股和个人财富的海外华人来说，节假日消费数据往往是观察美国经济韧性的重要窗口。从目前的数据来看，美国消费者的钱包依然鼓鼓囊囊，零售市场的火爆也给整体经济吃了一颗定心丸。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "感恩节消费",
+  "海外投资",
+  "财经新闻"
+ ],
+ "original_title": "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges",
+ "lang": "en",
+ "published": "2026-11-30T13:10:50+00:00",
+ "created": "2026-11-30T21:26:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

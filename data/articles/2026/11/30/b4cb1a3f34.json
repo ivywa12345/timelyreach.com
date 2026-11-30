@@ -1,0 +1,32 @@
+{
+ "key": "b4cb1a3f34",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/after-musk-says-he-has-heard-few-people-germany-investigates-whether-rsa-2048-has-been-cracked",
+ "title": "网传AI实验室攻破网络安全基石？马斯克一句话让德国联邦机构坐不住了",
+ "summary": "特斯拉CEO马斯克称听闻“AI实验室攻破RSA-2048加密”的传闻后，德国联邦信息安全局（BSI）已介入密集审查。多方专家指出传言或系误读，即将发布的研究真正针对的可能是对抗量子计算机的“后量子密码学”标准，而非当前的网银加密。",
+ "body": [
+  "网银和现代网页安全的基石真的要塌了？马斯克（Elon Musk）在社交媒体上的一句话，直接把网络安全界推向了风口浪尖。德国联邦信息安全局（BSI）周一紧急宣布，正密切关注并深入审查有关“某AI实验室已成功破解 **RSA-2048** 加密”的传闻。",
+  "RSA-2048 作为当前互联网的大多数网银和网页保护伞，其原理是将两个巨大的质数相乘极其容易，但要从乘积这个 **617** 位数反推出原数字，对现今的计算机来说几乎是不可能的任务。这场传闻在上周五由得克萨斯大学计算机科学家斯科特·阿伦森（Scott Aaronson）的一则爆料点燃，他暗示代码破解领域即将迎来重大理论突破。随后，马斯克公开回复称自己也从“几个人那里听说了这件事”。",
+  "## 传闻可能指冠李戴",
+  "- 知名密码学家纳迪姆·科贝西（Nadim Kobeissi）透露，他已经拿到了即将发布的 Anthropic 论文副本，并斩钉截铁地表示“该结果与RSA无关”。",
+  "- 另一位研究员迈克尔·德博诺（Michael Debono）曝光了疑似论文的标题，其研究方向指向用于替代RSA的“后量子密码学”标准。",
+  "- 安全研究员杰克·凯布尔（Jack Cable）分析认为，该研究探讨的是量子计算机攻击新型抗量子算法的数学方法，而非现行的RSA加密。",
+  "> “发表这样的言论简直极其不负责任。如果RSA真的被破解了，那将是近代史上前所未有的重大安全危机。” —— 安全研究员马库斯·哈奇ンス（Marcus Hutchins）",
+  "对于在海外生活的华人来说，这类底层密码学的动向虽然听起来遥远，但直接关系到网银安全、在线支付以及数字资产的长期防护。好消息是，不论是业内专家的澄清、预测市场 Polymarket 上仅有 **3%** 的年底被破解概率，还是科贝西确认比特币和以太坊等主流加密货币不会受到当前结果的影响，都表明大家暂时可以把心放回肚子里。相关AI实验室 Anthropic 尚未正式发布完整论文，本站也将持续关注后续进展。"
+ ],
+ "tags": [
+  "网络安全",
+  "人工智能",
+  "马斯克",
+  "加密货币",
+  "科技新闻"
+ ],
+ "original_title": "After Musk Says He Has \"Heard This From A Few People,\" Germany Investigates Whether RSA-2048 Has Been Cracked",
+ "lang": "en",
+ "published": "2026-11-30T20:45:00+00:00",
+ "created": "2026-11-30T21:25:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

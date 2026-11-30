@@ -1,0 +1,28 @@
+{
+ "key": "72be191bd1",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
+ "title": "把铜运往中国成了最赚钱的买卖？美国铜正疯狂出海",
+ "summary": "由于中国买家愿意出更高价格，国际贸易商正把大量美国的铜装进集装箱，跨越太平洋运往中国。",
+ "body": [
+  "最近国际大宗商品圈里有个最火的买卖，那就是把成吨的铜从美国运到中国去。由于中国买家愿意支付更高的价格，贸易商们正忙着把这种金属装进集装箱，源源不断地运往远方。",
+  "## 跨太平洋的寻租游戏",
+  "根据《华尔街日报》记者 Rebecca Feng 的报道，这股热潮的背后是简单的价格差。简单来说，就是哪里出价高，铜就往哪里流。贸易商们抓住这个商机，通过集装箱海运的方式，将美国的铜大量出口到中国市场，赚取丰厚的利润。",
+  "对于在美华人来说，这类全球供应链的剧烈波动往往折射出不同地区制造业和经济景气的温差。虽然这主要是大宗商品巨头和贸易商之间的游戏，但它也提醒我们，跨国物流和金属价格的起伏随时可能影响到下游制造业的成本，进而传导至我们的日常生活。"
+ ],
+ "tags": [
+  "铜出口",
+  "中美贸易",
+  "华尔街日报",
+  "供应链",
+  "大宗商品"
+ ],
+ "original_title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
+ "lang": "en",
+ "published": "2026-11-30T18:22:00+00:00",
+ "created": "2026-11-30T21:27:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

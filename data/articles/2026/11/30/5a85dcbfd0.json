@@ -1,0 +1,26 @@
+{
+ "key": "5a85dcbfd0",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+ "title": "怪事！啥都在涨，怎么只有它在悄悄变便宜？",
+ "summary": "全球肉价普遍上涨，但猪肉却反其道而行之，价格持续走低，让养殖户和消费者都大感意外。",
+ "body": [
+  "近期海外市场的肉类价格让人直呼吃不消，牛羊肉和禽肉的价格一路飙升，唯独猪肉价格显得格外“亲民”，成了唯一没有涨价的肉类品种。",
+  "究其原因，主要是全球生猪产能过剩以及饲料成本的回落，导致市场上猪肉供应充足。相比之下，牛羊肉由于养殖周期长、成本高，价格依然居高不下。",
+  "对于精打细算的海外华人家庭来说，餐桌上的肉类选择悄悄发生了变化。多吃猪肉不仅能帮家里省下不少买菜钱，也算是在通胀压力下的一点小确幸。"
+ ],
+ "tags": [
+  "通货膨胀",
+  "海外生活",
+  "食品价格",
+  "华人生活"
+ ],
+ "original_title": "Meat is getting more expensive—except pork",
+ "lang": "en",
+ "published": "2026-11-30T19:14:44+00:00",
+ "created": "2026-11-30T21:25:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

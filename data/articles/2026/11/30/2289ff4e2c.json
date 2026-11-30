@@ -1,0 +1,26 @@
+{
+ "key": "2289ff4e2c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
+ "title": "美债又跌了！下周会加息吗？",
+ "summary": "由于美国股市上涨，市场对美联储下周继续加息的预期升温，导致美国国债价格下跌。",
+ "body": [
+  "美国国债在近期出现下跌，背后的主要推手是表现强劲的美国股市。股市的上涨让市场压力山大，交易员们普遍预计美联储（Federal Reserve）在下周的会议上将**至少加息25个基点**。",
+  "这次美债行情波动的主要背景是即将公布的美国就业数据以及即将召开的美联储议息会议。投资者正密切关注这些关键数据，以判断通胀和货币政策的下一步走向。",
+  "对于海外华人来说，美联储持续加息意味着借贷成本继续居高不下，房贷、车贷和信用卡利息短期内很难下降。大家的钱包和日常消费，依然会受到高利率环境的直接影响。"
+ ],
+ "tags": [
+  "美联储",
+  "美债",
+  "加息",
+  "美国经济"
+ ],
+ "original_title": "Treasuries Fall as Traders Anticipate Jobs Data, Fed Meeting",
+ "lang": "en",
+ "published": "2026-11-30T16:01:11+00:00",
+ "created": "2026-11-30T21:25:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

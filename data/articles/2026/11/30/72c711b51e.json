@@ -1,0 +1,26 @@
+{
+ "key": "72c711b51e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a?mod=rss_markets_main",
+ "title": "炒股再也不用等周末了？Robinhood 准备1月推出24小时不打烊交易！",
+ "summary": "知名零佣金券商 Robinhood 计划在明年1月推出股票和 ETF 的周末交易服务，顺应当前各大交易所和券商争夺“全天候交易”市场的热潮。",
+ "body": [
+  "如果你觉得一周五天的交易时间还不够过瘾，那可能很快就能在周末继续买卖了。根据《华尔街日报》报道，知名零佣金在线券商 Robinhood 计划在明年 1 月正式推出股票和 ETF 的周末交易服务。",
+  "这项新业务可以说是各大交易所和券商争夺散户、延长交易时间的最新动作。随着市场对非全天候交易的限制越来越少，投资者未来将拥有更灵活的资金操作空间，随时对突发新闻和市场变化做出反应。",
+  "对咱们海外华人投资者来说，这种打破传统交易时间的做法意味着更大的便利，但也伴随着风险。周末市场流动性通常较低、波动较大，大家在享受“随时随地炒股”的刺激时，千万别忘了管好自己的钱包，注意防范价格剧烈波动的风险。"
+ ],
+ "tags": [
+  "Robinhood",
+  "美股交易",
+  "周末交易",
+  "ETF"
+ ],
+ "original_title": "Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
+ "lang": "en",
+ "published": "2026-11-30T20:35:00+00:00",
+ "created": "2026-11-30T21:26:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "f76aac234b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
+ "title": "华尔街到底在找什么样的神仙公司？",
+ "summary": "华尔街日报专栏文章探讨了投资界追捧的“宽护城河”公司，并提到了黄仁勋将造访华盛顿。",
+ "body": [
+  "在投资界里，拥有强大竞争优势、能把竞争对手挡在门外的企业一直被视为圣杯一般的存在。这类被称为“宽护城河”的公司往往能在激烈的市场竞争中稳坐钓鱼台，为股东带来长期的丰厚回报。",
+  "除了探讨长青企业的投资逻辑外，市场上备受关注的另一个焦点人物也有了新动向——英伟达（Nvidia）CEO黄仁勋即将前往华盛顿，这一行程预计将引发政商两界对科技和AI发展的新一轮关注。"
+ ],
+ "tags": [
+  "投资理财",
+  "华尔街",
+  "美股",
+  "黄仁勋"
+ ],
+ "original_title": "Companies With Wide Moats Are the Holy Grail of Investing",
+ "lang": "en",
+ "published": "2026-11-30T11:29:00+00:00",
+ "created": "2026-11-30T21:28:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

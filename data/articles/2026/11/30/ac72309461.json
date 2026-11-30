@@ -1,0 +1,25 @@
+{
+ "key": "ac72309461",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology",
+ "title": "AI巨头踩急刹车？Anthropic推迟新模型训练",
+ "summary": "Anthropic公司CEO宣布，由于自我改进AI技术的发展速度太快，公司将把下一代模型的训练时间推迟至少六周，并呼吁行业为AI发展设立“限速”。",
+ "body": [
+  "人工智能独角兽 Anthropic 公司的首席执行官 Dario Amodei 近日透露，公司正在将下一代旗舰AI模型的训练计划**推迟至少六周**，引发了科技圈的广泛关注。",
+  "这位CEO公开呼吁，面对飞速发展的自我改进型AI，行业应该考虑设立类似交通规则的“限速”，以确保技术安全可控，避免步子迈太大而带来失控风险。"
+ ],
+ "tags": [
+  "Anthropic",
+  "人工智能",
+  "AI安全",
+  "Dario Amodei"
+ ],
+ "original_title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+ "lang": "en",
+ "published": "2026-11-30T16:06:00+00:00",
+ "created": "2026-11-30T21:25:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

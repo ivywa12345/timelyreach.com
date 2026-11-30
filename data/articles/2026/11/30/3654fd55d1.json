@@ -1,0 +1,26 @@
+{
+ "key": "3654fd55d1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
+ "title": "国际刑事法院动真格了！前总统杜特尔特历史性受审",
+ "summary": "国际刑事法院（ICC）首次将一位前国家元首推上法庭，菲律宾前总统罗德里戈·杜特尔特（Rodrigo Duterte）成为历史第一人。",
+ "body": [
+  "国际刑事法院（ICC）近日迎来了历史性的一刻，菲律宾前总统罗德里戈·杜特尔特（Rodrigo Duterte）正式成为该机构成立以来，**首位站上法庭受审的前国家元首**。",
+  "作为专门用来追究全球最有权势者责任的司法机构，国际刑事法院长期以来备受关注。此次审判杜特尔特，被视为该国际组织在追究领导人责任方面迈出的突破性一步，吸引了全球媒体的目光。",
+  "目前案件正在审理中，各方都在密切关注审判的进展以及后续可能产生的影响。我们将持续为您追踪报道这一国际重大事件。"
+ ],
+ "tags": [
+  "国际刑事法院",
+  "杜特尔特",
+  "菲律宾",
+  "国际新闻"
+ ],
+ "original_title": "U.S.-Sanctioned International Court Puts an Ex-President on Trial for First Time",
+ "lang": "en",
+ "published": "2026-11-30T12:59:00+00:00",
+ "created": "2026-11-30T21:26:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
