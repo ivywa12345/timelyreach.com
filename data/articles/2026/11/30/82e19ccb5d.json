@@ -1,0 +1,27 @@
+{
+ "key": "82e19ccb5d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
+ "title": "量子加密标准翻车了？最新研究泼冷水",
+ "summary": "根据《华尔街日报》报道，人工智能公司 Anthropic 的最新研究表明，被寄予厚望的抗量子加密标准其实并不像想象中那么牢固。此外，近期国际新闻还涉及加沙局势与金融市场的新动向。",
+ "body": [
+  "人工智能研究公司 Anthropic 近期发布了一项引人关注的研究成果，指出当前备受推崇的抗量子加密标准可能存在安全隐患，其坚固程度远低于人们此前的预期。这一发现引发了科技界对未来网络安全防护能力的担忧。",
+  "在加密技术面临挑战的同时，近期还有两则重要的国际与金融动态备受关注：",
+  "- 以色列方面已同意允许美国当选总统特朗普（Donald Trump）的国际部队进入加沙地带\n- 知名互联网券商罗宾汉（Robinhood）计划从 1 月起正式允许用户进行周末交易",
+  "对于海外华人而言，网络安全的每一次技术迭代都可能直接影响到个人隐私、在线资产以及日常使用的各类数字服务。我们将持续关注抗量子加密标准的后续进展及其对科技生活的影响。"
+ ],
+ "tags": [
+  "Anthropic",
+  "量子加密",
+  "网络安全",
+  "科技新闻"
+ ],
+ "original_title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+ "lang": "en",
+ "published": "2026-11-30T22:57:00+00:00",
+ "created": "2026-11-30T23:43:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

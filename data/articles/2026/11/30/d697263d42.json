@@ -1,0 +1,27 @@
+{
+ "key": "d697263d42",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
+ "title": "梦回互联网泡沫？大批投资者正疯狂押注美国房地产股！",
+ "summary": "由于资金涌入债券市场带动抵押贷款利率下降，美国房屋建筑商的股票近期迎来强劲反弹，投资者们正押注历史会再次上演。",
+ "body": [
+  "近期，随着大量资金涌入债券市场，直接给抵押贷款利率踩下了刹车，全美房屋建筑商的股票（home builders' shares）迎来了新一轮的反弹上涨。华尔街的投资者们正盯着当前的经济信号，试图复制当年互联网泡沫破裂时的历史机遇。",
+  "## 历史会重演吗",
+  "回顾当年的互联网泡沫（Dot-Com Crash）时期，股市动荡反而给房地产及相关板块带来了意想不到的发展红利。如今，类似的资产轮动逻辑再次吸引了市场的目光，大家都在看这波因利率下降引发的房市热潮能走多远。",
+  "对于正在关注美国房市的华人朋友来说，贷款利率的变动直接关系到买房成本和钱包厚度。虽然股市表现抢眼，但实际购房需求和房价走向仍需结合个人财务状况理性看待。"
+ ],
+ "tags": [
+  "美国房市",
+  "房屋建筑商",
+  "抵押贷款利率",
+  "美股投资"
+ ],
+ "original_title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
+ "lang": "en",
+ "published": "2026-11-30T10:30:00+00:00",
+ "created": "2026-11-30T23:46:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

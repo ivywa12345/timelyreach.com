@@ -1,0 +1,28 @@
+{
+ "key": "e9b8f47e0f",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_Technology",
+ "title": "移民政策收紧，白领求职管道要被掐断了？",
+ "summary": "华尔街日报报道称，随着移民打击力度加大，白领员工的招聘和引进渠道正面临严重阻塞，同时涉及SpaceX与特斯拉合并传闻及进口商准备应对新规的消息也受到关注。",
+ "body": [
+  "近期有媒体爆出，随着美国收紧移民政策，白领员工的招聘和引进管道正在被进一步掐断，这让不少指望通过技术移民补充人才的企业感到头疼。",
+  "## 商业巨头动态与新规",
+  "除了移民政策的收紧，商业领域也动作不断，根据相关报道，宇航公司SpaceX和电动车巨头特斯拉（Tesla）正在接近合并，同时各路进口商也都在紧锣密鼓地为明年的新合规要求做准备。",
+  "对于在美华人来说，无论是职场发展还是身份规划，政策的风吹草动都可能带来直接影响，后续相关动向值得持续关注。"
+ ],
+ "tags": [
+  "移民政策",
+  "白领就业",
+  "SpaceX",
+  "特斯拉",
+  "在美华人"
+ ],
+ "original_title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
+ "lang": "en",
+ "published": "2026-11-30T12:45:00+00:00",
+ "created": "2026-11-30T23:44:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

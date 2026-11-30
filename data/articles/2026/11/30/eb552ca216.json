@@ -1,0 +1,28 @@
+{
+ "key": "eb552ca216",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+ "title": "西班牙大选敲警钟：只欢迎移民却不让建房，政坛要变天？",
+ "summary": "西班牙首相桑切斯因为移民政策与住房短缺的矛盾在大选中失利，经济学人分析指出，只管接纳移民却不放开住房建设的政策，最终会毒化政治生态。",
+ "body": [
+  "西班牙首相佩德罗·桑切斯（Pedro Sánchez）最近在大选中遭遇滑铁卢，背后的核心原因引发热议：他虽然张开双臂欢迎移民，却没有允许任何人给他们盖房子。",
+  "## 住房危机重创政坛",
+  "这不仅是一个经济问题，更演变成了棘手的政治危机。当大量移民涌入却面临无房可住的困境时，当地居民和新移民的矛盾加剧，住房短缺直接推高了生活成本，让选民对现政府的满腔怒火通过选票宣泄出来。",
+  "## 政策失衡的教训",
+  "这起事件给各国的启示十分深刻：单纯的人口流入政策如果不配套相应的基建和住房供应，必然会引发社会资源的挤兑。对于关注海外政治和经济走势的华人来说，住房政策往往直接牵动着社会的稳定与治安，值得持续关注。"
+ ],
+ "tags": [
+  "西班牙大选",
+  "住房危机",
+  "移民政策",
+  "海外观察"
+ ],
+ "original_title": "Spain’s election shows how bad housing policy poisons politics",
+ "lang": "en",
+ "published": "2026-11-30T21:43:45+00:00",
+ "created": "2026-11-30T23:43:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

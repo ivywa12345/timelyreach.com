@@ -1,0 +1,26 @@
+{
+ "key": "34747658f0",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97?mod=rss_worldnews",
+ "title": "大手笔！沙特一口气砸下1360亿美元搞基建和工业",
+ "summary": "沙特阿拉伯宣布签署总额高达1360亿美元的能源、工业和矿业协议，涵盖产品服务合同及进出口业务。",
+ "body": [
+  "沙特阿拉伯近日官宣了一笔超级大买卖，直接甩出 **1360亿美元** 的巨资，投向能源、工业和矿场开发等多个领域，引发国际市场关注。",
+  "据沙特能源大臣阿卜杜勒阿齐兹·本·萨勒曼亲王（Prince Abdulaziz bin Salman）周一透露，这批新协议不仅包含了实质性的产品与服务约束性合同，还涵盖了大量的出口和转口贸易合作。",
+  "作为全球最大的石油出口国之一，沙特近年来正加速推进经济多元化转型，摆脱对单一石油经济的过度依赖。这笔千亿级大单的落地，不仅将进一步巩固其在全球能源和工业供应链中的地位，也为全球供应链和相关跨国企业带来了巨大的商业合作机会。"
+ ],
+ "tags": [
+  "沙特阿拉伯",
+  "能源投资",
+  "工业发展",
+  "国际财经"
+ ],
+ "original_title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
+ "lang": "en",
+ "published": "2026-11-30T12:25:00+00:00",
+ "created": "2026-11-30T23:44:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "75aaf24fd2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes",
+ "title": "标普道琼斯要动手？大批印尼股票面临被踢出指数的风险",
+ "summary": "标普道琼斯指数公司宣布，将把股权高度集中的印尼股票从其指数中剔除，以配合印尼提高所有权透明度、避免市场遭降级的努力。",
+ "body": [
+  "标普道琼斯指数公司（S&P Dow Jones Indices）近日宣布，由于印尼正加紧努力提高市场所有权透明度并防止潜在的市场降级，他们将把股权高度集中的印尼股票从相关指数中剔除。",
+  "这次调整主要是为了应对印尼资本市场长期存在的股权过于集中问题。通过剔除这些“紧密持股”的股票，印尼希望能够符合国际投资者的监管预期，避免在资本市场评估中遭遇降级的尴尬局面。"
+ ],
+ "tags": [
+  "印尼股市",
+  "标普道琼斯",
+  "股票指数",
+  "海外投资"
+ ],
+ "original_title": "S&P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes",
+ "lang": "en",
+ "published": "2026-11-30T23:19:31+00:00",
+ "created": "2026-11-30T23:45:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "27d9d53587",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/yoav-gallant-comes-to-new-york-12881cc6?mod=rss_lifestyle",
+ "title": "以色列前防长访美遇抗议，背后有啥说道？",
+ "summary": "以色列前国防部长加兰特访问纽约引发抗议活动，引发外界关注。",
+ "body": [
+  "以色列前国防部长约阿夫·加兰特（Yoav Gallant）近日造访纽约，结果引发了一场抗议活动。",
+  "这次访问之所以备受瞩目，是因为加兰特此前在以色列政府中扮演了核心角色，而他的到访也直接触动了海外民众对中东局势的敏感神经，吸引大批示威者走上街头表达立场。"
+ ],
+ "tags": [
+  "以色列",
+  "纽约",
+  "加兰特",
+  "中东局势"
+ ],
+ "original_title": "Opinion | Yoav Gallant Comes to New York",
+ "lang": "en",
+ "published": "2026-11-30T22:19:00+00:00",
+ "created": "2026-11-30T23:44:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

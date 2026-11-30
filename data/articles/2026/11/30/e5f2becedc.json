@@ -1,0 +1,27 @@
+{
+ "key": "e5f2becedc",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
+ "title": "习近平清洗官员震动官场，外人雾里看花",
+ "summary": "上海市委书记落马后的权力真空引发种种传言，习近平近期的反腐清洗行动令中国官员感到不安，也让外界感到困惑。",
+ "body": [
+  "中国最高领导人习近平近期针对高级官员展开了一系列清洗行动，不仅让官场内部感到人人自危，也让外界观察人士大跌眼镜。",
+  "在上海市委书记突然倒台之后，官方罕见的沉默留下了巨大的权力真空，各种政治传言随之在坊间和网络上弥漫开来。",
+  "这场持续的高压整顿对中国政治生态意味着什么，目前各方仍在密切观察之中，其后续走向也牵动着海内外各界的神经。"
+ ],
+ "tags": [
+  "中国政局",
+  "习近平",
+  "反腐清洗",
+  "上海",
+  "官员变动"
+ ],
+ "original_title": "Xi Jinping’s purges unnerve officials and puzzle everyone else",
+ "lang": "en",
+ "published": "2026-11-30T21:40:17+00:00",
+ "created": "2026-11-30T23:45:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "1b2ea33b7a",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews",
+ "title": "美政府突然发出警告：在华美企小心遭到报复！",
+ "summary": "美国政府机构近日对中国商业投资环境发出直言不讳的警告，称在华美企可能面临报复风险。",
+ "body": [
+  "美国相关机构近日向美国企业界发出了一份措辞严厉的警告，直指当前的对华商业投资环境正在恶化，在华经营的美企未来很有可能会面临来自中方的报复风险。",
+  "根据《华尔街日报》(Wall Street Journal) 作者詹姆斯·T·阿雷迪 (James T. Areddy) 的报道，美国各机构评估认为，中国目前的投资气候正在不断恶化，这不仅增加了在华美企的不确定性，也让两国之间的商业纽带面临新的考验。",
+  "对于关注中美经贸关系的海外华人来说，商业环境的紧张往往会波及供应链、跨国就业以及相关行业的投资信心。如果局势进一步升级，可能会对依赖中美两地市场的企业和从业人员产生实质性影响。"
+ ],
+ "tags": [
+  "中美经贸",
+  "美国企业",
+  "投资环境",
+  "华尔街日报"
+ ],
+ "original_title": "Trump Administration Issues Blunt Warning About China Commercial Ties",
+ "lang": "en",
+ "published": "2026-11-30T23:07:00+00:00",
+ "created": "2026-11-30T23:42:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

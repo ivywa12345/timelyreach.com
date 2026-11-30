@@ -1,0 +1,25 @@
+{
+ "key": "c630b47333",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
+ "title": "金正恩坐专列又去中国了！一个月内两度访华",
+ "summary": "朝鲜最高领导人金正恩应中国国家主席习近平邀请，于周一晚间乘专列离开平壤，前往中国进行国事访问。这是他在一个多月内的第二次访华行程。",
+ "body": [
+  "据彭博社报道，朝鲜最高领导人金正恩（Kim Jong Un）在周一（当地时间）晚上已经坐着他的私人专列离开了平壤。应中国国家主席习近平的邀请，他将前往中国进行国事访问。",
+  "值得注意的是，这已经是金正恩在**短短一个多月内**第二次访问中国。目前官方尚未披露此行的具体议程和会谈细节，但频繁的互动引发了国际社会的广泛关注。"
+ ],
+ "tags": [
+  "金正恩",
+  "中国",
+  "朝鲜",
+  "外交"
+ ],
+ "original_title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite",
+ "lang": "en",
+ "published": "2026-11-30T22:55:34+00:00",
+ "created": "2026-11-30T23:43:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "7315abbe56",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/america-wealth-migration-states-taxes-cb28e6f5?mod=rss_opinion",
+ "title": "美国最新税务数据曝光：大家都在往这些州搬！",
+ "summary": "根据美国国税局（IRS）最新公布的数据，蓝州（民主党主导的州）的人口和财富外流趋势仍在持续，民众正成群结队地搬往税负更低、更宜居的红州。",
+ "body": [
+  "美国国税局（IRS）刚刚发布了最新税收数据，再次印证了一个近年来越来越明显的趋势：美国人的“财富大迁徙”根本停不下来，大批居民和资金正头也不回地逃离蓝州。",
+  "## 钱和人究竟去了哪",
+  "- 传统的高税收、蓝州代表如纽约州、加利福尼亚州等，持续面临人口和纳税大户的双双流失\n- 佛罗里达州、德克萨斯州等红州则成了最大赢家，吸引了大量带着资金和资产搬迁的新居民",
+  "对于在美华人来说，这种跨州大迁徙不仅关乎各州的税收政策和生活成本，也直接影响到大家买房置业、子女教育以及未来的资产配置规划。"
+ ],
+ "tags": [
+  "美国税收",
+  "人口流动",
+  "财富迁徙",
+  "IRS数据",
+  "红州蓝州"
+ ],
+ "original_title": "America’s Great Wealth Migration",
+ "lang": "en",
+ "published": "2026-11-30T23:03:00+00:00",
+ "created": "2026-11-30T23:45:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "4ea21be49c",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_worldnews",
+ "title": "伊朗货币贬值太夸张：买1美元得花上百万里亚尔？",
+ "summary": "华尔街日报发表社论，关注伊朗货币里亚尔面临的严重贬值危机，汇率已经跌到需要几百万里亚尔才能兑换1美元的惊人地步。",
+ "body": [
+  "据《华尔街日报》编辑委员会发表的评论文章指出，伊朗的官方货币里亚尔（Rial）近日遭遇严重崩盘，汇率跌到了令人咋舌的地步——现在想要买1美元，竟然需要 **数百万里亚尔**。",
+  "虽然这篇评论文章篇幅简短，但它尖锐地指出了伊朗经济当前面临的严峻现实。超高的通货膨胀和货币贬值，让当地民众的财富严重缩水，日常生活成本急剧飙升。",
+  "对于海外华人来说，这类地缘政治与经济动荡往往牵动着全球能源市场的神经，也可能会对整体经济环境和汇率市场产生微妙的溢出效应，值得我们保持关注。"
+ ],
+ "tags": [
+  "伊朗经济",
+  "货币贬值",
+  "华尔街日报",
+  "汇率危机"
+ ],
+ "original_title": "Opinion | Iran’s Currency Hits the Skids",
+ "lang": "en",
+ "published": "2026-11-30T22:59:00+00:00",
+ "created": "2026-11-30T23:47:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
