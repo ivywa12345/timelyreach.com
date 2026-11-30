@@ -1,0 +1,26 @@
+{
+ "key": "4af20a27e4",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?mod=rss_markets_main",
+ "title": "AI股票看着挺便宜？分析师泼冷水：这可能是个海市蜃楼！",
+ "summary": "华尔街日报报道称，许多投资者对当前的AI股票盈利预测持怀疑态度，认为所谓的“便宜”可能只是假象。",
+ "body": [
+  "最近市场上有一种声音，觉得不少人工智能（AI）概念股的估值看起来挺划算。不过，据《华尔街日报》报道，许多投资者对这些乐观的盈利预测并不买账，他们认为所谓的便宜股票可能只是一个海市蜃楼。",
+  "在这场AI热潮中，市场各方对未来的盈利增长预期分歧很大。乐观者根据预测数据得出股票估值合理的结论，而谨慎的投资者则认为，这些基于未来高增长的预测存在很大水分，实际风险远比表面看起来要高。",
+  "对于关注美股投资的海外华人来说，在配置科技股和AI板块时，不能只看表面上的估值倍数或短期的盈利预测。面对市场的狂热，保持警惕、评估实际风险，才能更好地守住自己的钱包。"
+ ],
+ "tags": [
+  "AI股票",
+  "美股投资",
+  "华尔街日报",
+  "市场分析"
+ ],
+ "original_title": "AI Stocks Look Cheap, But Skeptics Say It’s a Mirage",
+ "lang": "en",
+ "published": "2026-11-30T00:00:00+00:00",
+ "created": "2026-11-30T00:07:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

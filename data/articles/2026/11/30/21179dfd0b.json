@@ -1,0 +1,26 @@
+{
+ "key": "21179dfd0b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_markets_main",
+ "title": "英伟达闪崩是金融风暴前兆？华尔街大佬拉响警报！",
+ "summary": "华尔街日报专栏作家指出，英伟达近期的大跌可能是未来金融麻烦的早期预警，引发市场对AI股票波动的担忧。",
+ "body": [
+  "近期英伟达（Nvidia）的股价遭遇抛售，华尔街日报专栏作家安迪·凯斯勒（Andy Kessler）撰文警告称，这很可能是未来更广泛金融麻烦的一个早期信号，AI概念股的“过山车”行情正让市场神经紧绷。",
+  "作为这轮人工智能热潮的核心风向标，英伟达的股价波动直接牵动着无数投资者的心。分析指出，科技股如果出现持续回调，不仅会打击散户和机构的信心，还可能对整体宏观经济和股市产生连锁反应，特别是对于那些重仓科技板块的海外华人投资者来说，资产配置的风险正在显著增加。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI股票",
+  "美股",
+  "华尔街日报",
+  "金融风险"
+ ],
+ "original_title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
+ "lang": "en",
+ "published": "2026-11-29T20:27:00+00:00",
+ "created": "2026-11-30T00:10:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

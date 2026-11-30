@@ -1,0 +1,25 @@
+{
+ "key": "eb7cc825ef",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=rss_Technology",
+ "title": "AI盛宴要散场？黄仁勋这周又要去国会接受“盘问”了",
+ "summary": "英伟达CEO黄仁勋本周将再度前往华盛顿，面对国会更加严厉的监管审查和质询，这标志着华盛顿对人工智能的蜜月期可能已经结束。",
+ "body": [
+  "华盛顿对人工智能（AI）的蜜月期似乎要画上句号了。本周，英伟达（Nvidia）CEO黄仁勋（Jensen Huang）将再次前往美国首都，但等待他的是国会更加严厉的监管审查和放大镜般的监督。"
+ ],
+ "tags": [
+  "人工智能",
+  "黄仁勋",
+  "英伟达",
+  "美国国会",
+  "科技监管"
+ ],
+ "original_title": "The Week That Will Show Washington’s AI Party Is Over",
+ "lang": "en",
+ "published": "2026-11-29T22:16:00+00:00",
+ "created": "2026-11-30T00:08:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

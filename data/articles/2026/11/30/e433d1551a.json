@@ -1,0 +1,27 @@
+{
+ "key": "e433d1551a",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/reading-the-tea-leaves-in-a-free-taiwan-election-results-china-677abd7f?mod=rss_opinion",
+ "title": "台海局势新动向？执政党新星被盯上了",
+ "summary": "《华尔街日报》发表社论指出，台湾执政党的一位政治新星近期成为了中国共产党的重要目标，引发外界对两岸关系的各种解读。",
+ "body": [
+  "近日，华尔街日报（Wall Street Journal）编辑部发表了一篇题为《在自由台湾看茶叶占卜》的社论，关注到台湾政坛的一项新变化：一位执政党内的政治新星，已经成为了中国共产党（CCP）的显着针对目标。",
+  "## 释放什么信号",
+  "这篇社论虽然篇幅简短，但敏锐地捕捉到了台海政治风向的变化。通过观察特定政治人物受到的外部压力，外界正在试图读懂北京对台政策的下一步走向和战略考量。",
+  "对于远在海外的华人来说，两岸局势的每一点风吹草动都牵动着心弦。虽然这只是一起单一的政治目标锁定事件，但它折射出的地缘政治博弈，未来可能会对两岸经贸、人员往来以及整体安全环境产生深远的影响。"
+ ],
+ "tags": [
+  "台海局势",
+  "华尔街日报",
+  "两岸关系",
+  "政治动态"
+ ],
+ "original_title": "Reading the Tea Leaves in a Free Taiwan",
+ "lang": "en",
+ "published": "2026-11-29T22:28:00+00:00",
+ "created": "2026-11-30T00:08:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

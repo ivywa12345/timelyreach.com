@@ -1,0 +1,29 @@
+{
+ "key": "11fed7578b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/jensen-huang-bails-out-zohran-mamdani-6ea0aa7d?mod=rss_markets_main",
+ "title": "黄仁勋意外“拯救”纽约市财政？这事跟华尔街税收有关系",
+ "summary": "华尔街日报发表评论文章指出，证券行业占了纽约市所得税收入的四分之一左右，而英伟达CEO黄仁勋的惊人财富对地方财政产生了重要影响。",
+ "body": [
+  "最近《华尔街日报》刊登了一篇评论文章，提到了一个让人意想不到的关联：人工智能芯片巨头英伟达（Nvidia）的掌门人黄仁勋（Jensen Huang），竟然在无形中帮纽约市的财政“解了围”。",
+  "## 华尔街税收是顶梁柱",
+  "文章指出，证券行业一直都是纽约市财政的“钱袋子”，大约占了该市所得税总收入的 **四分之一**。",
+  "## 科技巨头与地方财政",
+  "虽然科技巨头和创始人大多身处西海岸或德州等地，但其带动的资本市场繁荣和相关金融活动，依然对以华尔街为核心的纽约金融税务生态产生着深远辐射。对于关注美国经济和地方税收动态的华人来说，大企业和资本市场的每一次震动，最终都可能直接或间接影响到地方公共服务、基础设施乃至居民的切身利益。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "纽约市",
+  "华尔街",
+  "税收",
+  "英伟达"
+ ],
+ "original_title": "Opinion | Jensen Huang Bails Out Zohran Mamdani",
+ "lang": "en",
+ "published": "2026-11-29T20:23:00+00:00",
+ "created": "2026-11-30T00:10:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

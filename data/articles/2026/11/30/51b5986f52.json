@@ -1,0 +1,27 @@
+{
+ "key": "51b5986f52",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
+ "title": "欧洲创业天才，怎么全被美国挖走了？",
+ "summary": "欧洲科技创业者正面临巨大诱惑，越来越多优秀的创始人选择前往美国发展，这对急需培育科技巨头的欧洲大陆来说是一个严峻的挑战。",
+ "body": [
+  "最近几年，大批欧洲本土最优秀的科技创业者正纷纷出走美国，这让欧洲科技界感到阵阵焦虑。",
+  "- 欧洲需要留住本土企业家\n- 欧洲要诞生更多独角兽企业\n- 美国对优秀创业者吸引力巨大",
+  "对于身处海外的华人来说，无论是关注科技投资还是了解全球创业趋势，这种跨大西洋的人才与资本流动都值得持续关注。"
+ ],
+ "tags": [
+  "海外创业",
+  "科技新闻",
+  "经济学人",
+  "欧洲经济",
+  "美国科技"
+ ],
+ "original_title": "America is snatching many of Europe’s best founders",
+ "lang": "en",
+ "published": "2026-11-29T20:53:47+00:00",
+ "created": "2026-11-30T00:08:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

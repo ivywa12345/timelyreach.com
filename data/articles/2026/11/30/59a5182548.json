@@ -1,0 +1,26 @@
+{
+ "key": "59a5182548",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox",
+ "title": "西班牙大选变天！保守派联手极右翼把现任首相赶下台",
+ "summary": "西班牙保守派人民党与极右翼声音党在选举中击败现任首相桑切斯及其领导的社会党，阿尔韦托·努涅斯·费霍将着手组建新政府。",
+ "body": [
+  "西班牙政坛迎来重大变局，现任首相佩德罗·桑切斯（Pedro Sánchez）和他的社会党遭遇惨败，保守派的人民党（People’s Party）与极右翼的声音党（Vox）联手赢得了大选胜利。",
+  "## 新政府将由谁领导",
+  "阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）将负责领导这个全新的西班牙政府。在此次选举中，他所在的人民党与立场强硬的声音党配合默契，给执政党造成了压倒性的击败，成功取得了执政权。"
+ ],
+ "tags": [
+  "西班牙大选",
+  "保守派",
+  "政坛变局",
+  "欧洲政治"
+ ],
+ "original_title": "Spanish Conservatives Win and Look to Govern With Far-Right Vox",
+ "lang": "en",
+ "published": "2026-11-29T23:18:27+00:00",
+ "created": "2026-11-30T00:08:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

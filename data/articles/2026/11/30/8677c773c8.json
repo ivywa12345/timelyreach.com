@@ -1,0 +1,26 @@
+{
+ "key": "8677c773c8",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/venezuelans-sour-on-trumps-post-maduro-strategy-208de8a5?mod=rss_worldnews",
+ "title": "委内瑞拉人对美国撑腰的现状不满了，民调显示大家急需经济救助",
+ "summary": "一项最新民调显示，委内瑞拉民众对美国支持的卡拉卡斯政府日益感到失望，大家迫切渴望获得经济救助并举行选举。",
+ "body": [
+  "华尔街日报（Wall Street Journal）记者 Juan Forero 报道称，一项最新民调显示，随着委内瑞拉人强烈呼吁经济救助和举行选举，当地民众对美国在马杜罗（Nicolas Maduro）下台后支持的加拉加斯政府，不满情绪正在不断上升。",
+  "长期以来，委内瑞拉的政治局势一直备受国际关注。随着民调结果出炉，当地民众对于现状的焦虑感正在加剧，大家最关心的依然是实实在在的经济问题以及未来的政治走向。",
+  "对身在海外的华人来说，南美局势的动荡和经济不稳定性往往会引发区域性的移民潮或供应链波动。虽然这不直接影响在美华人的钱包或身份，但密切关注地缘政治和全球经济走势，有助于我们更好地理解国际市场的整体变化。"
+ ],
+ "tags": [
+  "委内瑞拉",
+  "美国外交",
+  "经济救助",
+  "国际民调"
+ ],
+ "original_title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
+ "lang": "en",
+ "published": "2026-11-29T19:34:00+00:00",
+ "created": "2026-11-30T00:09:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

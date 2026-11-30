@@ -1,0 +1,27 @@
+{
+ "key": "49f04d4048",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
+ "title": "川普家加密项目又砸盘？代币腰斩，稳定币也差点崩",
+ "summary": "川普家族的加密货币项目 World Liberty 遭遇重挫，主打代币暴跌 50%，其稳定币 USD1 也一度跌破 1 美元面值。",
+ "body": [
+  "据《华尔街日报》报道，由美国总统当选人特朗普（Trump）家族背书的加密货币项目 World Liberty 近日遭遇滑铁卢，其代币价格在短时间内暴跌 50%，给这个备受瞩目的政治家族加密风投泼了一盆冷水。",
+  "除了主力代币腰斩外，该项目发行的 USD1 稳定币也在交易中出现异常波动。该稳定币的价格一度短暂跌至 **94美分**，随后才回升并重新与美元恢复挂钩。",
+  "近年来加密货币市场风云变幻，名人背书的项目往往伴随着极高的市场关注度与投机风险。这次暴跌不仅让投资者的资产缩水，也再次引发了外界对政治人物涉足高风险金融衍生品的争议与担忧。"
+ ],
+ "tags": [
+  "川普",
+  "加密货币",
+  "World Liberty",
+  "财经新闻",
+  "海外华人"
+ ],
+ "original_title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
+ "lang": "en",
+ "published": "2026-11-29T17:07:00+00:00",
+ "created": "2026-11-30T00:09:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

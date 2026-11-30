@@ -1,0 +1,26 @@
+{
+ "key": "488ca0b5d1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
+ "title": "西班牙大选变天？保守派胜出或将携手极右翼",
+ "summary": "西班牙人民党在选举中获胜，预计将与极右翼的 Vox 党组建联合政府。",
+ "body": [
+  "西班牙政坛迎来变动，根据最新选举结果，保守派的人民党（Popular Party）预计将与立场强硬的极右翼政党 Vox 党联手，为组建新政府扫清了道路。",
+  "> “我们有责任开启西班牙政治的新时代。”",
+  "这次选举结果不仅将改变西班牙国内的政治格局，也反映出欧洲当前保守势力抬头的大趋势。对于关注欧洲局势的海外华人来说，政权更迭可能会对当地的经济政策、税收以及移民走向产生潜在影响，值得持续关注。"
+ ],
+ "tags": [
+  "西班牙大选",
+  "欧洲政治",
+  "保守派",
+  "海外时事"
+ ],
+ "original_title": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
+ "lang": "en",
+ "published": "2026-11-29T23:53:00+00:00",
+ "created": "2026-11-30T00:07:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

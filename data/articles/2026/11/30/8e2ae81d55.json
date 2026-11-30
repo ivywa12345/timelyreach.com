@@ -1,0 +1,28 @@
+{
+ "key": "8e2ae81d55",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/japan-s-factory-output-unexpectedly-falls-in-october",
+ "title": "日本10月工厂产出意外下滑！半导体和飞机零件成“拖后腿”主力",
+ "summary": "根据彭博社报道，日本10月份的工厂产出出现意外下滑，主要受到半导体相关机械和飞机零部件生产减少的影响。",
+ "body": [
+  "日本经济最近有点让人揪心。根据彭博社的最新报道，日本10月的工厂产出在没有预兆的情况下 **意外出现下滑**，给当地的工业复苏泼了一盆冷水。",
+  "## 哪些行业拖了后腿",
+  "- 半导体相关机械生产减少\n- 飞机零部件制造下降",
+  "这次下跌主要集中在高科技和高端制造领域，尤其是半导体机械和飞机零件的产量双双走低，直接导致了整体工业数据的难看。",
+  "虽然这只是一个月的数据波动，但对于关注全球供应链和日元汇率变动的海外华人来说，日本制造业的疲软也折射出当前全球科技和工业需求的某种不稳定。后续还得看日本官方会出台什么刺激政策来稳住阵脚。"
+ ],
+ "tags": [
+  "日本经济",
+  "工厂产出",
+  "半导体",
+  "海外快讯"
+ ],
+ "original_title": "Japan’s Factory Output Unexpectedly Falls in October",
+ "lang": "en",
+ "published": "2026-11-29T23:59:21+00:00",
+ "created": "2026-11-30T00:08:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

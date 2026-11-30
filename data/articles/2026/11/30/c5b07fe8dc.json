@@ -1,0 +1,27 @@
+{
+ "key": "c5b07fe8dc",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
+ "title": "撑不住了？分析师警告：菲律宾比索恐跌破历史最低点",
+ "summary": "彭博社分析师指出，随着菲律宾经济增长放缓，央行继续加息的空间受限，比索近期可能进一步走软，甚至跌破历史最低纪录。",
+ "body": [
+  "彭博社近日报道称，随着经济增长放缓限制了菲律宾央行的加息空间，曾经靠加息支撑的菲律宾比索正在失去动力，分析师预计该货币在未来几个月内可能会跌破其历史最低点。",
+  "## 经济放缓掣肘央行",
+  "过去一段时间，菲律宾央行通过加息来稳定汇率的政策发挥了一定作用。但最新的市场情况显示，由于国内经济增速放缓，央行继续通过激进加息来支撑汇率的政策空间已经捉襟见肘。",
+  "对于经常需要向国内汇款的海外侨民或关注东南亚经济走势的投资者来说，比索走软意味着汇率波动风险加剧，需要密切关注相关外汇市场的变化。"
+ ],
+ "tags": [
+  "菲律宾比索",
+  "汇率走势",
+  "彭博社",
+  "东南亚经济"
+ ],
+ "original_title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+ "lang": "en",
+ "published": "2026-11-29T23:00:00+00:00",
+ "created": "2026-11-30T00:11:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

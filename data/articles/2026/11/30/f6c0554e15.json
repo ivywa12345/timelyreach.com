@@ -1,0 +1,25 @@
+{
+ "key": "f6c0554e15",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+ "title": "油价要跌了？创下6月以来首次月度下跌！",
+ "summary": "由于中东局势趋稳带动供应恢复，国际油价即将迎来6月以来的首次月度下跌，市场开始担心今年晚些时候可能会出现供过于求的情况。",
+ "body": [
+  "家里车多的朋友注意了，油价可能要松口气了！根据彭博社的报道，由于中东地区的石油供应已经恢复到了接近与伊朗开战前的水平，国际油价正朝着**6月以来的首次月度下跌**滑落。",
+  "这次油价下跌的主要原因，是市场对未来供应过剩的担忧重新浮现。随着中东产油国生产逐步恢复正常，之前的供应紧张局面得到缓和，这也直接反映在了近期的市场走势上。对于咱们平时要开车通勤、关心生活开销的海外华人来说，油价走低无疑能稍微减轻一点通胀带来的钱包压力。"
+ ],
+ "tags": [
+  "油价",
+  "海外生活",
+  "财经新闻",
+  "通胀"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Nov. 30",
+ "lang": "en",
+ "published": "2026-11-29T23:08:36+00:00",
+ "created": "2026-11-30T00:10:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

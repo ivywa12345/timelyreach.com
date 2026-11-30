@@ -1,0 +1,30 @@
+{
+ "key": "b656826a40",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/spain-rejects-the-sanchez-socialists-snap-election-48a80a31?mod=rss_opinion",
+ "title": "西班牙大选变天！桑切斯社会党遭遇惨败",
+ "summary": "西班牙保守派政党在选举中凭借主打国家统一和经济改革的口号赢得支持，击败了现任首相桑切斯所在的社会党。",
+ "body": [
+  "西班牙政坛近日迎来变局，保守派政党在选举中击败了现任首相佩德罗·桑切斯（Pedro Sánchez）领导的社会党，取得了显著进展。",
+  "## 保守派靠什么赢了",
+  "- 主打国家统一议题，凝聚了反对现政府妥协政策的选民",
+  "- 聚焦经济改革，直击民众对高通胀和生活成本上升的不满",
+  "- 成功整合了右翼阵营的力量，实现了对传统左翼执政联盟的逆袭",
+  "此次选举结果反映出当地选民对当前经济状况和政治走向的不满。对于海外华人来说，欧洲主要国家的政治转向往往也会带来税收、经商环境以及移民政策的连锁反应，值得持续关注。"
+ ],
+ "tags": [
+  "西班牙大选",
+  "欧洲政治",
+  "社会党",
+  "保守派",
+  "海外观察"
+ ],
+ "original_title": "Spain Rejects the Sánchez Socialists",
+ "lang": "en",
+ "published": "2026-11-29T22:27:00+00:00",
+ "created": "2026-11-30T00:09:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

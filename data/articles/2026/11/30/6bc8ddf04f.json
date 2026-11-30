@@ -1,0 +1,26 @@
+{
+ "key": "6bc8ddf04f",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_Technology",
+ "title": "马斯克要搞个大动作？传特斯拉和SpaceX年底前合并",
+ "summary": "华尔街日报报道称，特斯拉和SpaceX正接近达成合并协议，这桩有望成为史上最大规模的交易最早可能在今年底前敲定。",
+ "body": [
+  "据《华尔街日报》报道，电动汽车巨头特斯拉（Tesla）和太空探索技术公司 SpaceX 正接近达成一项重磅合并协议，旨在将埃隆·马斯克（Elon Musk）的商业帝国进一步整合。这桩有望成为**史上最大规模**的商业交易，最快可能在今年年底前正式宣布。",
+  "作为近年来备受瞩目的两家科技创新巨头，特斯拉在新能源车和人工智能领域占据行业领先地位，而 SpaceX 则通过猎鹰火箭和星链（Starlink）计划统治了商业航天市场。如果两家公司成功合体，将把地面交通与太空科技深度绑定，形成一个前所未有的庞大商业帝国。"
+ ],
+ "tags": [
+  "特斯拉",
+  "SpaceX",
+  "马斯克",
+  "商业合并",
+  "华尔街日报"
+ ],
+ "original_title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+ "lang": "en",
+ "published": "2026-11-29T21:38:00+00:00",
+ "created": "2026-11-30T00:09:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
