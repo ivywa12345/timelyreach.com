@@ -1,0 +1,24 @@
+{
+ "key": "977766616a",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2127494373550030898",
+ "title": "英伟达在以色列部署逾20万块GPU建AI工厂",
+ "summary": "英伟达在以色列启动大规模AI建设，合作伙伴将在2030年前陆续投运的新AI工厂中部署超过200,000块Blackwell和Rubin GPU。",
+ "body": [
+  "英伟达（NVDA）正在以色列启动大规模AI建设，合作伙伴将在2030年前陆续上线的AI工厂中部署超过200,000块Blackwell和Rubin GPU。",
+  "合作伙伴包括Crusoe、Nebius、Highrise AI和SDS AI，其中SDS AI一家就计划部署100,000块GPU。"
+ ],
+ "tags": [
+  "英伟达",
+  "人工智能",
+  "以色列"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-11-30T20:06:00+00:00",
+ "created": "2026-12-01T03:05:58+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
