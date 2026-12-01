@@ -1,0 +1,28 @@
+{
+ "key": "e986041400",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+ "title": "大盘逐步企稳股指微涨，黄仁勋要给国会议员开闭门会啦！",
+ "summary": "美股期货小幅微涨，市场进入企稳阶段，同时英伟达CEO黄仁勋将向美国国会议员进行闭门简报。",
+ "body": [
+  "美股投资者可以稍微喘口气了，最近市场正在逐步恢复稳定，周三盘前股票期货出现小幅上涨。经历了一阵动荡之后，大盘总算有了回稳的迹象。",
+  "## 科技大佬华盛顿闭门谈话",
+  "在这市场回稳的关键时刻，芯片巨头英伟达（Nvidia）创始人兼首席执行官黄仁勋（Jensen Huang）将前往华盛顿，向美国国会议员们进行闭门简报。至于具体会聊到哪些前沿科技或行业政策，目前外界正密切关注。",
+  "对咱们海外华人来说，无论是投资的美股账户还是身处的科技行业，大盘的波动和政策的风吹草动都直接关系到大家的钱包和职业发展。英伟达作为人工智能浪潮的领头羊，其掌门人与政界高层的闭门交流，很可能释放出未来科技监管或产业扶持的重要信号。"
+ ],
+ "tags": [
+  "美股",
+  "英伟达",
+  "黄仁勋",
+  "财经快讯",
+  "海外华人"
+ ],
+ "original_title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
+ "lang": "en",
+ "published": "2026-12-01T08:46:18+00:00",
+ "created": "2026-12-01T10:51:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

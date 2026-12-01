@@ -1,0 +1,26 @@
+{
+ "key": "ba554ddbd7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
+ "title": "卢比争气了！印度放松国企买汇限制",
+ "summary": "随着印度卢比近期回升，印度政府放宽了对国有炼油厂的货币限制，允许它们从公开市场获取一半的美元需求。",
+ "body": [
+  "随着本国货币汇率回升，印度政府开始松绑对外汇的管控。据彭博社报道，印度已放宽对国有石油炼油厂的货币限制，允许这些企业自行从市场上购买所需的一半美元。",
+  "过去，为了支撑卢比汇率，印度政府对国企购汇实施了较多限制。此次政策调整意味着印度外汇市场的压力有所缓和，对当地宏观经济走向也将产生一定影响。"
+ ],
+ "tags": [
+  "印度",
+  "卢比",
+  "汇率",
+  "石油炼油厂",
+  "外汇市场"
+ ],
+ "original_title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
+ "lang": "en",
+ "published": "2026-12-01T07:53:38+00:00",
+ "created": "2026-12-01T10:52:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

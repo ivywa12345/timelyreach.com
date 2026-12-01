@@ -1,0 +1,27 @@
+{
+ "key": "b9ce737e36",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_worldnews",
+ "title": "中东大单！英伟达将向以色列供应超20万枚AI芯片",
+ "summary": "美国芯片巨头英伟达将向以色列提供超过20万枚先进AI芯片，用于当地的人工智能基础设施建设，这也是美国扩大中东半导体出口的一部分。",
+ "body": [
+  "美国芯片巨头英伟达（Nvidia）将有大动作。随着美国政府放宽对中东地区的先进半导体出口限制，超过 **20万枚** 先进的英伟达AI芯片将正式部署到以色列，用于打造当地的人工智能基础设施。",
+  "这笔超大规模的芯片供应不仅显示了以色列在科技基建上的持续加码，也标志着美国在中东高科技出口政策上的新调整。此前，高端半导体出口一直受到美国严格的监管和审查。",
+  "对于关注全球科技格局的海外华人来说，AI算力的全球流动和地缘政治息息相关，它将直接影响未来全球人工智能技术的发展速度和应用生态。"
+ ],
+ "tags": [
+  "英伟达",
+  "人工智能",
+  "以色列",
+  "芯片出口",
+  "美国科技"
+ ],
+ "original_title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports",
+ "lang": "en",
+ "published": "2026-12-01T10:43:00+00:00",
+ "created": "2026-12-01T10:55:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

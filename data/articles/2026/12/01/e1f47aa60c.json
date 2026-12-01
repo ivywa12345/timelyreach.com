@@ -1,0 +1,25 @@
+{
+ "key": "e1f47aa60c",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews",
+ "title": "霍尔木兹海峡不太平！伊朗连维持航运的拖船都不放过了？",
+ "summary": "根据《华尔街日报》报道，伊朗在霍尔木兹海峡的打击目标正在扩大，除了油轮和货轮，现在连维持航运命脉的拖船也成了袭击对象。",
+ "body": [
+  "平常大家只关注满载石油的大油轮，但最近霍尔木兹海峡的局势又有了新变化。据《华尔街日报》报道，德黑兰方面正在把打击目标从大型货轮和油轮，扩大到那些维持航运运作的基础设施上，其中就包括专门保障海峡畅通的拖船舰队。",
+  "作为全球最重要的能源运输要道之一，霍尔木兹海峡的顺畅直接关系到全球石油供应。过去伊朗的矛头主要对准各类过往商船和油轮，而如今开始对保障船只进出港口和航行安全的拖船下手，意味着这一海域的供应链和物流支撑正在受到更直接的威胁。"
+ ],
+ "tags": [
+  "霍尔木兹海峡",
+  "伊朗局势",
+  "全球航运",
+  "能源安全"
+ ],
+ "original_title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+ "lang": "en",
+ "published": "2026-12-01T01:00:00+00:00",
+ "created": "2026-12-01T10:54:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

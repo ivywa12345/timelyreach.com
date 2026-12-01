@@ -1,0 +1,32 @@
+{
+ "key": "57c73dda2d",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+ "title": "老黄官复原职就放大招！英伟达重磅发布Nemotron 4开源模型",
+ "summary": "英伟达周二发布了包括Nemotron 4在内的全新开源AI模型，巩固其作为开源模型最大企业支持者的地位。刚官复原职的CEO黄仁勋此前力推开源，此次发布也凸显了英伟达在开源AI领域的持续押注。",
+ "body": [
+  "英伟达（Nvidia）在周二正式发布了全新的开源权重人工智能模型，其中包括用于编程和智能体的最新前沿模型Nemotron 4，再次证明了这家芯片巨头对开源路线的长期承诺。",
+  "英伟达生成式AI软件副总裁卡里·布里斯基（Kari Briski）在记者会上表示，开源模型是英伟达的长期承诺，公司也是AI软件分享网站Hugging Face最大的数据和模型贡献者。相比OpenAI和Anthropic等按量收费的闭源模型，开源模型通常成本更低且允许用户免费下载和定制。",
+  "## Nemotron 4 的三大版本",
+  "布里斯基介绍，Nemotron 4将分为三种不同尺寸推出，以适应不同的应用场景：",
+  "- Ultra：体量最大、运行成本最高，擅长高级规划任务\n- Super：专为智能体（Agents）设计，预计将于2027年初首发，准确度足以应付编程和知识工作\n- Lightning：成本最低，最适合高容量和日常例行任务",
+  "此外，英伟达还推出了首个“决策模型”Nemotron Decision，旨在通过把任务分配给最合适的AI模型来让前沿模型运行得更快。布里斯基形容：“决策模型基本上是告诉大语言模型，‘嘿，别想太多’。”",
+  "## 经历风波后黄仁勋回归",
+  "这次发布也正值英伟达CEO黄仁勋（Jensen Huang）经历了一场风波后重返岗位。此前他因绯闻事件一度辞职，但在上周于白宫的协助下重新复出。路透社报道称，白宫之所以出手，是因为将他视为美国开源权重模型的关键保护伞。黄仁勋一直公开捍卫开源模型，并曾呼吁国会和特朗普总统支持美国的开源力量，以对抗来自中国等竞争对手的开源大模型压力。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "Nemotron 4",
+  "人工智能",
+  "开源AI"
+ ],
+ "original_title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+ "lang": "en",
+ "published": "2026-12-01T10:00:01+00:00",
+ "created": "2026-12-01T10:52:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

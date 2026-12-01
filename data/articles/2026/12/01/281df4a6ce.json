@@ -1,0 +1,28 @@
+{
+ "key": "281df4a6ce",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+ "title": "欧元区通胀数据意外走低，汇市债市反应却很平淡？",
+ "summary": "欧元区最新公布的通胀数据低于预期，但政府债券收益率和欧元兑美元汇率非但没有下跌，反而保持坚挺，市场反应相当微妙。",
+ "body": [
+  "近日，欧元区公布了最新的通胀数据。让人意外的是，尽管通胀率表现得比预期还要低，但欧元区政府债券收益率和欧元兑美元汇率不仅没有下滑，反而继续保持在高位，对这份数据表现得异常淡定。",
+  "## 市场反应为何如此平静",
+  "这次的通胀数据虽然低于市场预期，但从金融市场的实际走势来看，投资者似乎并没有急着根据这份短期数据调整手里的资产。截至目前，相关债券和汇率的波动都比较有限，显示出市场整体情绪依然保持着某种微妙的平衡。",
+  "分析人士指出，虽然通胀降温是个好消息，但欧洲央行接下来的货币政策走向依然充满变数，这可能是导致债市和汇市反应不够剧烈的主要原因。在经济前景明朗之前，大家都在观望更多的信号。"
+ ],
+ "tags": [
+  "欧元区",
+  "通胀数据",
+  "欧洲央行",
+  "汇市动态",
+  "海外财经"
+ ],
+ "original_title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
+ "lang": "en",
+ "published": "2026-12-01T10:33:00+00:00",
+ "created": "2026-12-01T10:54:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

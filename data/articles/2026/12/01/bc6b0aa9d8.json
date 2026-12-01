@@ -1,0 +1,29 @@
+{
+ "key": "bc6b0aa9d8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
+ "title": "印度经济太猛了？顶尖经济学家预测本周将暴力加息！",
+ "summary": "由于印度经济增长强劲且通胀压力扩大，顶尖经济学家呼吁该国央行在本周采取超常规的大幅加息举措。",
+ "body": [
+  "印度最近的经济表现可以说是相当强势，增长速度超出了预期。不过，随之而来的也是越来越广泛的通胀压力，这让决策者们坐不住了。",
+  "## 经济火热引来加息呼声",
+  "根据彭博社报道，由于亮眼的GDP数据和持续升温的物价，市场对印度央行在本周进行超常规（outsized）利率上调的呼声越来越高。",
+  "## 应对通胀的非常手段",
+  "顶尖经济学家们认为，面对不断扩大的通货膨胀，常规的调控手段可能已经不够用了，必须通过更猛烈的货币政策来给过热的局势降温。",
+  "对于关注全球新兴市场动态和资产配置的海外华人来说，印度央行本周的利率决议不仅关系到当地经济走向，也将对相关的投资和汇率市场产生不小影响。"
+ ],
+ "tags": [
+  "印度经济",
+  "加息",
+  "通货膨胀",
+  "全球财经"
+ ],
+ "original_title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+ "lang": "en",
+ "published": "2026-12-01T05:59:14+00:00",
+ "created": "2026-12-01T10:53:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

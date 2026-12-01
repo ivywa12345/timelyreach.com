@@ -1,0 +1,27 @@
+{
+ "key": "3e112701e2",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+ "title": "股市掉进“美联储兜底”陷阱？标普500冲7500点可能要悬",
+ "summary": "分析指出，随着美股持续上涨，美联储可能会优先解决通胀问题，标普500指数在冲刺7500点时或将面临阻力。",
+ "body": [
+  "近期美股一路高歌猛进，但市场分析师警告称，投资者可能陷入了“美联储兜底”（Fed put）的心理陷阱，标普500指数在向 **7500点** 迈进的过程中，很可能会遭遇上涨踩刹车的情况。",
+  "MarketWatch专栏作家杰米·奇瑟姆（Jamie Chisholm）指出，虽然市场期盼着央行随时会出手救市，但现实情况是，随着股市不断反弹，美联储（Federal Reserve）反而更有可能把打击通胀放在首要位置，而不是急着降息或放水来护盘。",
+  "对于咱们海外华人来说，如果股市因为通胀顽固和美联储政策转向而出现震荡，大家的投资组合、退休账户以及401(k)难免会跟着上下坐过山车。在追高时还是得留个心眼，做好风险管理，别把鸡蛋全放在同一个篮子里。"
+ ],
+ "tags": [
+  "美股",
+  "美联储",
+  "标普500",
+  "通胀",
+  "华尔街"
+ ],
+ "original_title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+ "lang": "en",
+ "published": "2026-12-01T10:48:00+00:00",
+ "created": "2026-12-01T10:52:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

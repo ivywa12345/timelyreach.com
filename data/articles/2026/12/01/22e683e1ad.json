@@ -1,0 +1,28 @@
+{
+ "key": "22e683e1ad",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/01/us-news/alabama-citys-program-to-help-black-men-enter-workforce-faces-scrutiny-over-discrimination-concerns/",
+ "title": "阿拉巴马州一城市推黑人男性就业项目，因涉嫌歧视遭质疑",
+ "summary": "阿拉巴马州伯明翰市推出了一项旨在帮助黑人男性进入职场的试点项目，为每位参与者投入1,000美元资金，但此举因可能违反联邦反歧视法而引发审查和争议。",
+ "body": [
+  "最近，阿拉巴马州伯明翰市（Birmingham）通过了一项名为“伯明翰黑人男性劳动力加速器”的新试点项目，计划投入总计 **1.5万至2万美元** 的资金，帮助当地失业或寻求就业的男性融入职场。",
+  "这个为期两周的项目由当地非营利组织“丹农项目”（The Dannon Project）运营，主要面向19岁及以上的男性。项目内容包括30小时的培训、数字技能培训、IBM技能认证以及至少三次雇主推荐。伯明翰市长兰德尔·伍德芬（Randall L. Woodfin）表示，该合作旨在打破壁垒、为当地男性的生活和家庭带来改变。",
+  "尽管项目名称带有“黑人男性”，但该市官方的参与资格标准仅写明面向19岁及以上的男性。这一细节引发了外界的强烈反感和质疑。准阿拉巴马州总检察长凯瑟琳·G·罗伯逊（Katherine G. Robertson）公开质疑该项目是否真的对所有人开放，并建议应纳入一些多元化。保守派法律监督组织“司法观察”（Judicial Watch）也表示，如果该市仅根据种族使用纳税人的钱来帮助特定群体，将涉嫌违法。",
+  "近年来，全美多地的涉种族市政项目频频面临法律挑战。就在不久前，司法部民权司也介入了一起针对伊利诺伊州埃文斯顿市（Evanston）种族赔偿计划的诉讼。目前，伯明翰市长办公室尚未就非裔以外的申请人是否真正符合资格做出回应。这类基于种族或身份的扶持项目是否合规，正受到全美法律界和公众的紧密审视。"
+ ],
+ "tags": [
+  "伯明翰",
+  "就业项目",
+  "种族歧视",
+  "法律争议",
+  "阿拉巴马州"
+ ],
+ "original_title": "Alabama city’s program to help black men enter workforce faces scrutiny over discrimination concerns",
+ "lang": "en",
+ "published": "2026-12-01T09:45:47+00:00",
+ "created": "2026-12-01T10:52:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

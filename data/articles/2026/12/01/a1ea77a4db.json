@@ -1,0 +1,26 @@
+{
+ "key": "a1ea77a4db",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer",
+ "title": "美元这波大涨还能撑多久？期权交易员开始心里发慌了",
+ "summary": "期权交易员对美元近期的强势表现出怀疑态度，策略师们也在讨论随着美联储加息预期升温，美元还能涨多高。",
+ "body": [
+  "近期美元表现强劲，但期权交易员们开始对这波涨势能否持续产生怀疑，策略师也在琢磨美元到底还能爬多高（Vassilis Karamanis）。",
+  "随着市场对美联储（Federal Reserve）加息的预期不断升温，美元近期一路走高。不过，这种强势还能持续多久成了市场关注的焦点，交易员们的心态也开始发生微妙变化。",
+  "对于在美华人来说，美元汇率的波动直接关系到大家的钱包、回国换汇成本以及投资理财。如果美元涨势见顶甚至回落，大家的资产配置策略可能也需要随之调整。"
+ ],
+ "tags": [
+  "美元",
+  "美联储",
+  "汇率",
+  "期权交易"
+ ],
+ "original_title": "Options Traders Doubt Dollar’s Rally Will Last Much Longer",
+ "lang": "en",
+ "published": "2026-12-01T09:32:58+00:00",
+ "created": "2026-12-01T10:55:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

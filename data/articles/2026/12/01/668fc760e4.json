@@ -1,0 +1,25 @@
+{
+ "key": "668fc760e4",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+ "title": "记忆芯片暴跌后，华尔街大咖觉得抄底机会来了？",
+ "summary": "今年初风光无限的存储芯片概念股在下半年遭遇重挫，华尔街专业人士认为这或许是投资者重新进场的好时机。",
+ "body": [
+  "今年初，内存和存储芯片公司曾是美股市场上最炙手可热的“当红炸子鸡”。不过，随着下半年迎来一波大规模抛售潮，这些曾经的高飞股价格大幅回落，一些华尔街专业人士开始琢磨：这会不会是一个绝佳的入场时机？",
+  "据彭博社报道，这些存储概念股在今年前半段涨势惊人，但随后的抛售让许多投资者措手不及。不过，正是这种急跌，让部分市场分析人士看到了吸引人的估值洼地，认为在这些股票再次腾飞之前，现在可能是个不错的建仓窗口。"
+ ],
+ "tags": [
+  "美股",
+  "芯片",
+  "投资理财",
+  "华尔街"
+ ],
+ "original_title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+ "lang": "en",
+ "published": "2026-12-01T10:04:02+00:00",
+ "created": "2026-12-01T10:54:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

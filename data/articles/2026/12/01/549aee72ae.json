@@ -1,0 +1,26 @@
+{
+ "key": "549aee72ae",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/russia-launches-daytime-missile-attack-with-kyiv-bridges-at-risk",
+ "title": "罕见白天空袭！俄罗斯导弹大举轰炸乌克兰，基辅桥梁面临威胁",
+ "summary": "俄罗斯周二对乌克兰发动了罕见的白天导弹和无人机空袭，基辅当局发出警报称首都的桥梁受到威胁，当地居民的日常生活再次受到严重干扰。",
+ "body": [
+  "俄罗斯在周二对乌克兰发动了一场罕见的白天导弹和无人机密集空袭，袭击直接指向基辅等地区。由于空袭警报拉响，基辅当局紧急发出警告，称首都的跨河桥梁面临威胁，这让本就紧张的战时日常生活进一步陷入混乱。",
+  "据彭博社报道，这类大规模空袭通常发生在夜间，而此次选择在白天发起，给乌克兰首都的交通和市民出行带来了极大的冲击和恐慌。",
+  "> 俄罗斯对乌克兰发动了罕见的白天导弹和无人机 barrage（弹幕式袭击）。\n> — 彭博社"
+ ],
+ "tags": [
+  "乌克兰局势",
+  "俄罗斯空袭",
+  "基辅",
+  "海外快讯"
+ ],
+ "original_title": "Russia Launches Daytime Missile Attack With Kyiv Bridges at Risk",
+ "lang": "en",
+ "published": "2026-12-01T09:26:50+00:00",
+ "created": "2026-12-01T10:53:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

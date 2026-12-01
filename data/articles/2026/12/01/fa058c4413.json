@@ -1,0 +1,28 @@
+{
+ "key": "fa058c4413",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews",
+ "title": "年轻人怎么成了西班牙右翼主力？这届年轻人到底在想啥",
+ "summary": "西班牙极右翼政党Vox通过吸引对现状失望的年轻选民，成功崛起并差点进入联合政府。",
+ "body": [
+  "西班牙的政坛最近刮起了一阵右翼风，而把这个 nationalist party（民族主义政党Vox）推向联合政府边缘的，竟然是一群对现状深感失望的年轻人。",
+  "## 现状与年轻人态度",
+  "- 年轻一代面临就业难和生活成本上升的压力\n- 传统政党未能解决青年群体的核心诉求\n- 极右翼声音通过社交媒体成功打动了年轻选民",
+  "这次政治风向的变化表明，欧洲年轻一代的政治抉择正在发生微妙转向，求变心切的他们开始将赌注押在更激进的政治力量上。对于海外华人来说，这也提醒我们关注主流政治生态变化对社会稳定和长期政策的潜在影响。"
+ ],
+ "tags": [
+  "西班牙",
+  "欧洲政治",
+  "极右翼",
+  "年轻人",
+  "大选"
+ ],
+ "original_title": "How Spain’s Far-Right Vox Captured Young Voters",
+ "lang": "en",
+ "published": "2026-12-01T01:02:00+00:00",
+ "created": "2026-12-01T10:53:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

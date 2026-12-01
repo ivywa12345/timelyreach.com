@@ -1,0 +1,25 @@
+{
+ "key": "74aa6cd731",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
+ "title": "大手笔！法国环保巨头2.18亿美元收购中国水务公司",
+ "summary": "法国威立雅集团斥资2.18亿美元收购中国恩泽科技多数股权，加速拓展亚洲水处理技术市场。",
+ "body": [
+  "法国环保巨头威立雅集团（Veolia）近日完成了对中国恩泽科技（N-Tech）多数股权的收购，这笔交易的金额高达 **2.18亿美元**。",
+  "根据威立雅集团的规划，这次收购的核心目的在于进一步扩大其在亚洲地区的水处理技术业务，借助中国市场的强大活力提升其在环保科技领域的全球竞争力。"
+ ],
+ "tags": [
+  "威立雅",
+  "恩泽科技",
+  "水务市场",
+  "企业收购"
+ ],
+ "original_title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+ "lang": "en",
+ "published": "2026-12-01T10:25:00+00:00",
+ "created": "2026-12-01T10:55:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
