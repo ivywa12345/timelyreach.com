@@ -1,0 +1,29 @@
+{
+ "key": "947e7fc0b1",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7?mod=rss_markets_main",
+ "title": "纽交所和纳斯达克又杠上了！这次的目标是“代币化股票”",
+ "summary": "纽约证券交易所和纳斯达克两大交易所正在开辟新战场，计划推出代表传统股票的数字代币。",
+ "body": [
+  "华尔街两大巨头纽约证券交易所（NYSE）和纳斯达克（Nasdaq）最近又较上劲了，这次他们把竞争搬到了“代币化股票（Tokenized Stocks）”的新赛道上，双方都在筹划推出让投资者购买代表传统股票的数字代币方案。",
+  "## 华尔街巨头的数字新动作",
+  "长期以来，纽交所和纳斯达克一直是传统股票交易的主导者。随着区块链技术和数字资产的发展，这两家老牌交易所也坐不住了，纷纷开始布局数字代币领域，试图将传统金融与区块链结合起来，抢占未来的市场份额。",
+  "## 对投资者的影响",
+  "对于关注海外资产配置的华人投资者来说，传统交易所入局数字代币意味着未来投资渠道可能会发生变化。不过目前两家交易所还处于计划推出阶段，具体的交易规则和监管政策仍在演变中，投资者在关注创新机会的同时，也需要注意相关的新风险。"
+ ],
+ "tags": [
+  "纽交所",
+  "纳斯达克",
+  "代币化股票",
+  "华尔街",
+  "数字资产"
+ ],
+ "original_title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
+ "lang": "en",
+ "published": "2026-12-02T03:00:00+00:00",
+ "created": "2026-12-02T08:18:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

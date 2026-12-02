@@ -1,0 +1,26 @@
+{
+ "key": "5fe0aa7bbc",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+ "title": "中国股市火了？外媒：北京把这当成了执政成绩单！",
+ "summary": "经济学人分析指出，中国共产党正将股市表现视为衡量其“执政合法性”的重要考验，对股市有着极高的期待。",
+ "body": [
+  "最近大家都在关注中国股市的动向，根据《经济学人》（The Economist）的分析，中国共产党对股市有着很高的期待，甚至将股票价格的涨跌看作是对其“执政合法性”的一次大考。",
+  "长期以来，政府的执政基础很大程度上依赖于经济增长、社会稳定以及不断提高的生活水平。而现在，股市的走势也被赋予了更深层的政治意义，被视为衡量官方经济治理能力的关键指标之一。",
+  "对于海外华人来说，国内经济和资本市场的政策走向不仅关乎亲友的投资钱包，也折射出宏观经济的整体风向。我们将持续关注相关政策对实体经济和市场信心的实际影响。"
+ ],
+ "tags": [
+  "中国股市",
+  "经济学人",
+  "执政合法性",
+  "海外华人"
+ ],
+ "original_title": "China’s communists have too much faith in the stock market",
+ "lang": "en",
+ "published": "2026-12-01T20:29:23+00:00",
+ "created": "2026-12-02T08:17:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "67b0f41e72",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar",
+ "title": "英镑创两年最差表现！对美元正经历2022年来最惨一年",
+ "summary": "由于美国美元持续强势，英国货币英镑正在走向2022年以来表现最糟糕的一年。",
+ "body": [
+  "受强势美元的持续压制，英国货币英镑（Sterling）目前正面临巨大压力，正在走向2022年以来表现最糟糕的一年。",
+  "彭博社（Bloomberg）记者Sam Unsted指出，随着美国经济和美元汇率表现亮眼，非美货币普遍承压，英镑也未能幸免，对美元的汇率跌幅明显，创下了自2022年以来的年度最差表现。"
+ ],
+ "tags": [
+  "英镑",
+  "美元",
+  "汇率",
+  "英国经济",
+  "外汇市场"
+ ],
+ "original_title": "Sterling Under Pressure Against Strong US Dollar",
+ "lang": "en",
+ "published": "2026-12-02T07:38:42+00:00",
+ "created": "2026-12-02T08:20:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

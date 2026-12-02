@@ -1,0 +1,27 @@
+{
+ "key": "060b00bf83",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66?mod=rss_worldnews",
+ "title": "俄国专家出手？外媒爆：俄罗斯正帮伊朗搞洲际导弹",
+ "summary": "华尔街日报报道称，俄罗斯专家正在协助伊朗发展洲际弹道导弹技术，这一合作未来可能将美国和整个欧洲纳入德黑兰的打击范围。",
+ "body": [
+  "据《华尔街日报》(The Wall Street Journal) 报道，有知情人士透露，俄罗斯专家目前正在协助伊朗推进洲际弹道导弹（ICBM）的技术研发。",
+  "这项来自莫斯科的军事与技术援助，意味着伊朗的导弹能力可能迎来关键突破，未来其武器库的射程将极有可能把美国和整个欧洲都覆盖进去，引发西方国家的高度警惕。",
+  "对于身处海外的华人来说，地缘政治的持续紧张不仅牵动着国际局势，也可能对全球能源市场、供应链以及海外安全环境产生深远的影响。"
+ ],
+ "tags": [
+  "俄罗斯",
+  "伊朗",
+  "洲际导弹",
+  "地缘政治",
+  "华尔街日报"
+ ],
+ "original_title": "Russian Experts Are Helping Iran With ICBM Technologies",
+ "lang": "en",
+ "published": "2026-12-02T05:00:00+00:00",
+ "created": "2026-12-02T08:16:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

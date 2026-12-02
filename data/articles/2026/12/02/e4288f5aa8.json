@@ -1,0 +1,26 @@
+{
+ "key": "e4288f5aa8",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=rss_Technology",
+ "title": "AI造的新药到底灵不灵？这家公司CEO决定亲自试药",
+ "summary": "人工智能正在加速药物研发的早期阶段，但要在人体上测试效果，最终还是需要人类志愿者亲自上阵。",
+ "body": [
+  "人工智能（AI）现在不仅能写文章、画画，连治病的药都能设计出来了。最近，一家生物技术公司利用AI开发出了一种全新的止痛药，为了测试效果，该公司的首席执行官（CEO）甚至决定自己上阵当志愿者，亲自尝试这款新药。",
+  "虽然AI技术可以大大加快药物研发的早期进程，把原本需要数年甚至数十年的时间缩短，但在现实中，新药开发最关键的一步依然无法绕过——那就是必须在人体上进行测试，看看它对真人到底有没有用，以及会不会产生副作用。",
+  "对于咱们海外华人家长和上班族来说，这意味着AI虽然正在深刻改变医疗和科技的未来，但在涉及生死健康的医药领域，严谨的临床试验依然是不可或缺的保护伞。"
+ ],
+ "tags": [
+  "人工智能",
+  "生物医药",
+  "创新药物",
+  "科技前沿"
+ ],
+ "original_title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+ "lang": "en",
+ "published": "2026-12-02T01:00:00+00:00",
+ "created": "2026-12-02T08:18:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "e565b1dc7c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_markets_main",
+ "title": "AI造富太猛！这届年轻人手握巨资，华尔街财富管理公司杀疯了",
+ "summary": "AI浪潮创造了大批年轻富豪，他们往往单身且缺乏传统成家标志，财富管理公司正争相为这群“AI新贵”提供服务。",
+ "body": [
+  "这年头靠AI发家的人不仅年轻，而且生活方式也和老一辈富豪很不一样！据《华尔街日报》报道，随着人工智能热潮爆发，大批年轻人迅速积累了巨额财富，引得各大财富管理机构争相抢夺这块大蛋糕。",
+  "这群新晋富豪普遍比较年轻，一个很明显的特点是他们往往单身，手里握着巨额资金却还没有买房、结婚生子等传统成年人的标配。对于传统的理财顾问来说，服务这些思维跳跃、需求年轻化的客户，成了一场全新的挑战。不过，谁能抓住这波AI红利，谁就能在未来几十年稳赚不赔。"
+ ],
+ "tags": [
+  "AI富豪",
+  "财富管理",
+  "华尔街",
+  "理财"
+ ],
+ "original_title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+ "lang": "en",
+ "published": "2026-12-02T02:00:00+00:00",
+ "created": "2026-12-02T08:19:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

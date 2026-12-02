@@ -1,0 +1,24 @@
+{
+ "key": "2c22f9d9b5",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/the-political-odd-couple-poised-to-govern-spain-20daeccf?mod=rss_worldnews",
+ "title": "西班牙大选变天？温和派领袖携手“火爆”盟友组阁",
+ "summary": "西班牙近期大选结果出炉，务实且低调的阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）赢得大选，他极可能与一位风格强硬的政治盟友组建联合政府。",
+ "body": [
+  "西班牙政坛即将迎来一对令人意外的“政治奇特组合”，在最近的大选中，阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）成功胜出，而他很可能会与一位作风犀利、充满火药味的盟友携手执政。",
+  "据《华尔街日报》报道，费霍在竞选期间一直把自己塑造为一个务实、稳健且克制的政治人物，赢得了不少选民的信任。不过，他预计将要合作的联合政府伙伴却是一位不折不扣的“火爆政客”（firebrand），两人的搭档将如何治理国家备受外界关注。"
+ ],
+ "tags": [
+  "西班牙政治",
+  "大选",
+  "欧洲政坛"
+ ],
+ "original_title": "The Political Odd Couple Poised to Govern Spain",
+ "lang": "en",
+ "published": "2026-12-02T03:00:00+00:00",
+ "created": "2026-12-02T08:18:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

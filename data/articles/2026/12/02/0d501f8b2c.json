@@ -1,0 +1,29 @@
+{
+ "key": "0d501f8b2c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
+ "title": "印度股市迎大爆发！软银和BAT盯上这块肥肉",
+ "summary": "印度股市近期持续火热，本周大宗交易和机构股票出售规模接近15亿美元，软银和BAT等巨头纷纷出手。",
+ "body": [
+  "印度股市的这波火热行情一直延续到了12月份，本周的大宗交易和机构股票出售规模**接近15亿美元**，延续了此前因外国资本创纪录买入而引发的股市涨势。",
+  "## 巨头出手引爆市场",
+  "在这波总额约15亿美元的股权交易热潮中，软银集团（Softbank）以及中国互联网巨头BAT（百度、阿里巴巴、腾讯）等知名机构的身影格外引人注目，成为了本轮交易的绝对主角。",
+  "## 海外买盘持续火热",
+  "此次股权交易大爆发的背景，是近期创纪录的外国资金买入行为，直接推动了当地股市的强劲反弹，也让印度资本市场在年末岁初迎来了显著的复苏与回暖。"
+ ],
+ "tags": [
+  "印度股市",
+  "软银",
+  "BAT",
+  "海外投资",
+  "大宗交易"
+ ],
+ "original_title": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
+ "lang": "en",
+ "published": "2026-12-02T07:40:28+00:00",
+ "created": "2026-12-02T08:19:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "be9274c771",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+ "title": "怕AI抢饭碗？这届年轻人已经开始“自救”了",
+ "summary": "面对AI对就业市场的潜在冲击，年轻人正在悄悄改变他们的学习专业和职业规划。",
+ "body": [
+  "在人工智能技术彻底颠覆就业市场之前，现在的年轻人已经坐不住了。为了不让自己的未来饭碗被AI端走，他们正在主动调整自己的学习方向和职业规划，可以说是未雨绸缪。",
+  "## 专业的选择变了",
+  "根据《经济学人》（The Economist）的报道，虽然AI技术还在不断发展，但学生们的敏感度极高。大家不再盲目追赶过去的传统热门专业，而是开始重新评估哪些技能更不容易被机器取代。",
+  "## 为在美华人的启示",
+  "对于重视教育和职业发展的海外华人家庭来说，这个趋势非常值得参考。在规划孩子的高校专业或自身的职业转型时，过分依赖纯机械重复或基础代码编写的领域可能风险增加，而更强调人际沟通、复杂决策和创造力的方向或许是避开AI冲击的好选择。"
+ ],
+ "tags": [
+  "人工智能",
+  "职业规划",
+  "海外求职",
+  "留学生"
+ ],
+ "original_title": "Youngsters are AI-proofing their future careers",
+ "lang": "en",
+ "published": "2026-12-01T19:47:54+00:00",
+ "created": "2026-12-02T08:18:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

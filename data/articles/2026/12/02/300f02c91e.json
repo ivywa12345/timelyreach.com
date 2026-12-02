@@ -1,0 +1,28 @@
+{
+ "key": "300f02c91e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
+ "title": "美国就业数据太火爆，金价跌势稳了？下周加息稳妥起见",
+ "summary": "由于美国公布的就业数据强劲，美元和美债收益率应声上涨，黄金价格维持了此前的跌势，市场对美联储下周加息的预期进一步升温。",
+ "body": [
+  "各位海外朋友注意啦，如果你最近在关注黄金，可能会发现金价暂时稳住了下跌的趋势。根据彭博社（Bloomberg）记者Yihui Xie的报道，这主要是因为美国刚刚出炉的就业数据表现实在太强劲了。",
+  "## 加息预期再度升温",
+  "这波强劲的就业报告直接把美元和美债收益率（Treasury yields）给推高了。市场上的一致预期是，美联储（Federal Reserve）在下周的会议上几乎铁定会进行**加息**。",
+  "对于咱们在海外的华人来说，美联储加息可不是远在天边的新闻。它直接关系到我们存钱的利息、房贷的压力，还有美元汇率的波动。如果美元继续走强，大家平时海淘、回国换汇或者投资理财都要把这根弦绷紧一点了。"
+ ],
+ "tags": [
+  "黄金",
+  "美联储",
+  "加息",
+  "美国经济",
+  "海外理财"
+ ],
+ "original_title": "Gold Holds Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
+ "lang": "en",
+ "published": "2026-12-02T00:06:09+00:00",
+ "created": "2026-12-02T08:17:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

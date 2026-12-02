@@ -1,0 +1,25 @@
+{
+ "key": "cbcaa1ffd1",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+ "title": "美联储重磅新规落地！美国银行转账将更灵活",
+ "summary": "美联储最终敲定了一项新规则，允许美国银行和信用社通过中介机构使用FedNow即时支付系统进行资金转账，此举将为跨境支付等业务带来更多便利。",
+ "body": [
+  "美联储（Federal Reserve）于周二正式敲定了一项新规则，允许美国的银行和信用社（credit unions）在通过FedNow服务（FedNow® Service）进行资金转账时，使用中介机构来完成操作。这项最终规则与今年4月提出的草案保持一致，将在联邦公报（Federal Register）发布30天后正式生效。",
+  "在此之前，通过FedNow系统进行的资金转账只能涉及两家美国银行，限制较多。新规则提供了更多灵活性，将支持私营部门开发更多样化的应用场景。例如，参与机构现在可以利用中介代理行（correspondent banks），来处理跨境汇款中的国际转账环节，大大方便了资金的流转。"
+ ],
+ "tags": [
+  "美联储",
+  "FedNow",
+  "银行转账",
+  "跨境支付"
+ ],
+ "original_title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+ "lang": "en",
+ "published": "2026-12-01T21:00:00+00:00",
+ "created": "2026-12-02T08:18:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,24 @@
+{
+ "key": "df6836a5ad",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/resurgent-modi-tightens-grip-on-power-with-parliament-overhaul",
+ "title": "莫迪大胜！印度政坛变天，总理稳坐钓鱼台？",
+ "summary": "印度总理莫迪在周二的议会斗争中取得决定性胜利，暂时缓解了此前学生和反对派抗议带来的政治压力。",
+ "body": [
+  "印度总理纳伦德拉·莫迪（Narendra Modi）在周二的议会斗争中击败对手，取得了一场决定性的胜利，这也让他终于松了一口气。",
+  "在此之前，莫迪经历了几个月来来自学生和反对派抗议的巨大政治压力，这次胜利无疑给他注入了一剂强心针，进一步巩固了其对权力的掌控。"
+ ],
+ "tags": [
+  "印度",
+  "莫迪",
+  "国际政坛"
+ ],
+ "original_title": "Resurgent Modi Tightens Grip on Power With Parliament Revamp",
+ "lang": "en",
+ "published": "2026-12-01T23:00:00+00:00",
+ "created": "2026-12-02T08:19:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

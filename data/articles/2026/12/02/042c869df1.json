@@ -1,0 +1,29 @@
+{
+ "key": "042c869df1",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/01/are-ai-models-putting-cryptography-at-risk",
+ "title": "AI真能破解密码学吗？别慌，现在的加密系统还挺安全！",
+ "summary": "经济学人探讨了人工智能对现代密码学安全性的潜在威胁，指出虽然有让人担忧的理由，但Anthropic的最新测试结果表明，目前它还无法对现有的安全系统构成实质性威胁。",
+ "body": [
+  "最近大家都在讨论人工智能（AI）到底会不会对密码学构成威胁？根据《经济学人》的报道，虽然确实有让人操心的地方，但AI大厂Anthropic最新的研究结果显示，目前的加密系统还是安全的，并没有受到实质性质的威胁。",
+  "## 密码学面临AI挑战",
+  "随着AI技术的飞速发展，人们开始担忧算法是否有一天能破解保障网络安全、金融交易和个人隐私的加密系统。不过，Anthropic的最新测试给业界吃了一颗定心丸，证明现有的主流安全防线依然牢固。",
+  "> “虽然有理由担忧，但Anthropic的最新结果并不威胁今天的安全系统。”",
+  "对于咱们海外华人来说，网络安全直接关系到网上银行、日常工作和个人隐私。虽然AI在不断进化，但至少在现阶段，大家的数字资产和账号密码还是安全的，不需要过分恐慌。"
+ ],
+ "tags": [
+  "人工智能",
+  "密码学",
+  "网络安全",
+  "科技前沿",
+  "海外生活"
+ ],
+ "original_title": "Are AI models putting cryptography at risk?",
+ "lang": "en",
+ "published": "2026-12-01T19:24:38+00:00",
+ "created": "2026-12-02T08:18:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

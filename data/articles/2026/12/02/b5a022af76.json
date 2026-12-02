@@ -1,0 +1,26 @@
+{
+ "key": "b5a022af76",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+ "title": "美国新芯片禁令重击中国AI？外媒：效果只是暂时的",
+ "summary": "美国针对人工智能芯片出台了新的出口管制措施，预计将对中国AI行业造成沉重打击，但经济学人分析认为这种负面影响将是暂时的。",
+ "body": [
+  "美国近日出台了针对人工智能芯片的全新出口管制政策，这一举措预计将对中国的AI产业发展造成沉重的打击。",
+  "不过，据《经济学人》(The Economist)分析指出，虽然新禁令短期内会带来冲击，但其带来的实际限制效果最终可能只是暂时的。",
+  "对于关注科技行业发展的海外华人来说，中美在芯片和人工智能领域的持续博弈，不仅影响着全球供应链的走向，也可能在未来对相关高科技领域的就业和投资环境产生深远影响。"
+ ],
+ "tags": [
+  "美国芯片禁令",
+  "人工智能",
+  "中美科技战",
+  "经济学人"
+ ],
+ "original_title": "America’s new chip controls will hit China’s AI industry hard",
+ "lang": "en",
+ "published": "2026-12-01T17:56:52+00:00",
+ "created": "2026-12-02T08:20:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

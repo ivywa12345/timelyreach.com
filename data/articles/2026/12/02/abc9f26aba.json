@@ -1,0 +1,27 @@
+{
+ "key": "abc9f26aba",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/donald-trump-nvidia-equity-stakes-47f54e75?mod=rss_opinion",
+ "title": "政府入股私企？华尔街日报直呼：这买卖纳税人可太吃亏了！",
+ "summary": "华尔街日报编辑委员会发文指出，政府持有私营企业的股份对纳税人来说风险极高，并非明智之举。",
+ "body": [
+  "近日，《华尔街日报》（The Wall Street Journal）编辑委员会发表社论指出，政府直接入股私营企业会给纳税人带来巨大的财务风险，这种做法并不可取。",
+  "文章核心观点非常明确：让政府在私企里占有股份，本质上就是拿纳税人的钱去冒险。在自由市场经济中，商业投资的成败本该交给市场和资本去调节，政府一旦深度介入，不仅容易导致资源错配，还可能引发诸多利益冲突和效率低下的问题。",
+  "对于关注美国经济和财政政策的海外华人来说，政府权力的边界和纳税人资金的安全一直是个敏感话题。这类讨论直接关系到宏观经济走向以及未来的财政与税收政策，值得大家持续关注。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "美国经济",
+  "纳税人",
+  "私营企业",
+  "政府干预"
+ ],
+ "original_title": "Trump-Lutnick Enterprises Inc.",
+ "lang": "en",
+ "published": "2026-12-01T22:27:00+00:00",
+ "created": "2026-12-02T08:18:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
