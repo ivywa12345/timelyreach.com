@@ -1,0 +1,25 @@
+{
+ "key": "9acbd62b18",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
+ "title": "非洲最大企业上市第二天，这只明星股票就跌了？",
+ "summary": "非洲最大的本地上市企业丹格特石油炼化及石化公司（Dangote Petroleum Refinery and Petrochemicals FZE）在经历首日大涨后，于第二个交易日出现股价回落。",
+ "body": [
+  "非洲最大的本地上市企业丹格特石油炼化及石化公司（Dangote Petroleum Refinery and Petrochemicals FZE）在经历上市首日的强劲上涨后，于第二个交易日迎来了股价回调。",
+  "彭博社（Bloomberg）记者 Emele Onu 报道指出，这家备受瞩目的巨头公司在创下非洲最大规模本土上市纪录并经历首日狂欢后，市场在第二个交易日趋于冷静，股价出现了下跌。",
+  "对于关注海外新兴市场投资的华人来说，这类巨型企业的股价波动往往折射出当地资本市场的流动性变化。虽然这远在非洲，但全球大宗商品和新兴市场基金的调仓动作，也值得关注海外资产配置的投资者留意。"
+ ],
+ "tags": [
+  "财经",
+  "股市",
+  "非洲"
+ ],
+ "original_title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
+ "lang": "en",
+ "published": "2026-12-02T10:29:04+00:00",
+ "created": "2026-12-02T10:50:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

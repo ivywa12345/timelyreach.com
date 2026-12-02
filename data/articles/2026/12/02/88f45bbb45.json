@@ -1,0 +1,25 @@
+{
+ "key": "88f45bbb45",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-business-mood-slips-to-more-than-two-year-low",
+ "title": "南非商界信心跌至两年多新低，高油价和借贷成本压垮消费",
+ "summary": "受高油价和借贷成本压力影响，南非第四季度商业信心指数跌至两年多以来的最低水平。",
+ "body": [
+  "南非商界现在日子越来越不好过了。根据彭博社（Bloomberg）报道，南非第四季度的商业信心指数跌到了两年多来的最低点，主要是因为企业对未来越来越悲观，而普通消费者也在高油价和高借贷成本的双重打击下喘不过气来。",
+  "这次信心指数下滑的核心原因，在于宏观经济环境持续紧绷。持续居高不下的燃油价格和高昂的借贷成本，不仅让当地企业的经营成本大幅增加，也让消费者的钱包迅速缩水，导致市场需求进一步疲软。"
+ ],
+ "tags": [
+  "南非经济",
+  "商业信心",
+  "通货膨胀",
+  "海外财经"
+ ],
+ "original_title": "South Africa Business Mood Slips to More Than Two-Year Low",
+ "lang": "en",
+ "published": "2026-12-02T10:29:51+00:00",
+ "created": "2026-12-02T10:49:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

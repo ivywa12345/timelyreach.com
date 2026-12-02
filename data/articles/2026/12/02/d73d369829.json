@@ -1,0 +1,25 @@
+{
+ "key": "d73d369829",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer",
+ "title": "两百亿美元金矿巨头联姻要黄？传北方之星正考虑拒绝报价",
+ "summary": "据知情人士透露，澳大利亚北方之星资源公司正考虑拒绝南非金田公司提出的价值280亿美元的提高后收购报价。",
+ "body": [
+  "据彭博社报道，知情人士透露，澳大利亚矿业巨头北方之星资源公司（Northern Star Resources Ltd.）目前正在考虑拒绝南非同行金田公司（Gold Fields Ltd.）提出的最新收购报价。此前，金田公司对这笔价值 **280亿美元** 的潜在交易进行了加价。",
+  "这起备受关注的矿业并购案如果告吹，意味着全球黄金开采行业的超级整合遭遇阻力。目前双方均未对该传闻做出最终官方回应，市场正密切关注事态的进一步发展。"
+ ],
+ "tags": [
+  "黄金",
+  "收购",
+  "财经新闻",
+  "海外投资"
+ ],
+ "original_title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
+ "lang": "en",
+ "published": "2026-12-02T09:42:35+00:00",
+ "created": "2026-12-02T10:52:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "9b6819d443",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/chuck-schumer-senate-democratic-leader-chris-van-hollen-e6d43079?mod=rss_opinion",
+ "title": "参议院领袖舒默保住帅位，接下来会取消冗长辩论规则吗？",
+ "summary": "《华尔街日报》编辑委员会发表评论，分析了查克·舒默（Chuck Schumer）如何保住其领导职务，并探讨了他在即将到来的国会中是否会废除立法冗长辩论（filibuster）规则。",
+ "body": [
+  "美国国会新一届任期将至，查克·舒默（Chuck Schumer）成功保住了自己在参议院的领导职位。外界目前最关心的核心问题是：在新的一年里，他是否会打破传统，彻底废除参议院备受争议的立法冗长辩论规则？",
+  "立法冗长辩论规则长期以来一直是美国参议院通过重大法案的重要门槛，通常需要达到特定票数才能推进立法。如果这一规则被打破，将对未来国会的立法效率和政党博弈产生深远影响。",
+  "对于在美华人而言，国会立法规则的变动直接关系到税收、移民、经济刺激等重大政策的推进速度。参议院领导层的这一动向，将决定未来两党在各项民生和经济议题上能否达成妥协，值得持续关注。"
+ ],
+ "tags": [
+  "美国国会",
+  "查克舒默",
+  "参议院",
+  "美国政治"
+ ],
+ "original_title": "Why Chuck Schumer Kept His Job",
+ "lang": "en",
+ "published": "2026-12-01T22:25:00+00:00",
+ "created": "2026-12-02T10:49:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

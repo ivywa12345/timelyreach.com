@@ -1,0 +1,27 @@
+{
+ "key": "131ca9a12a",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology",
+ "title": "谷歌AI进校园踢到铁板！面临集体诉讼和各方声讨",
+ "summary": "谷歌在学校大力推行AI功能遭遇强烈的阻力，不仅面临一项新的集体诉讼，还招致了学校、政策制定者和员工的广泛反对。",
+ "body": [
+  "谷歌（Google）最近在教育领域推广其AI搜索模式及相关工具的计划可以说是踢到了铁板，面临着来自各方的巨大阻力和声讨。",
+  "## 阻力重重祸不单行",
+  "- 针对“AI模式”（AI Mode）搜索及其他工具，一项新的集体诉讼已经正式发起\n- 校园管理者、政策制定者以及谷歌内部员工对AI进校园的反对声音正在不断加剧",
+  "对于关注科技巨头动向和子女教育的海外华人来说，AI工具在校园的合规性与隐私问题正成为越来越受关注的焦点。"
+ ],
+ "tags": [
+  "谷歌",
+  "人工智能",
+  "集体诉讼",
+  "教育"
+ ],
+ "original_title": "Google’s AI School Push Runs Into Growing Backlash",
+ "lang": "en",
+ "published": "2026-12-01T19:04:00+00:00",
+ "created": "2026-12-02T10:50:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

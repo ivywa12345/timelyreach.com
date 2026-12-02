@@ -1,0 +1,26 @@
+{
+ "key": "37bafbe789",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
+ "title": "纳斯达克期货大跌1%！黄仁勋国会作证后科技股反弹卡壳",
+ "summary": "受英伟达CEO黄仁勋国会作证等因素影响，美股科技股反弹势头受阻，纳斯达克期货大跌1%。",
+ "body": [
+  "周三美股盘前，科技股的反弹势头突然踩了急刹车。在英伟达（NVIDIA）CEO黄仁勋（Jensen Huang）赴国会作证之后，市场情绪受到影响，纳斯达克期货直接下挫 **1%**。",
+  "对于近期盯着科技股走势的投资者来说，这无疑是个让人捏把汗的信号。截至目前，相关机构和市场分析仍在消化这一最新变动对科技板块后续走势的潜在冲击。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "纳斯达克",
+  "英伟达",
+  "黄仁勋"
+ ],
+ "original_title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
+ "lang": "en",
+ "published": "2026-12-02T10:04:20+00:00",
+ "created": "2026-12-02T10:48:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

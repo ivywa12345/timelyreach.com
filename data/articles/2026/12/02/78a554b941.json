@@ -1,0 +1,27 @@
+{
+ "key": "78a554b941",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/turkey-challenges-belgian-degree-of-jailed-erdogan-rival",
+ "title": "埃尔多安劲敌想靠比利时文凭翻盘？土耳其政府出招了！",
+ "summary": "土耳其教育部长表示，身陷囹圄的伊斯坦布尔市长伊马姆奥卢必须获得官方对其新获得的比利时大学学位的正式承认，该学位在土耳其才有效，这可能会使他重新获得竞选总统所需的学术资格的努力变得复杂。",
+ "body": [
+  "土耳其政坛最近又有新动向，被关押的伊斯坦布尔市长埃克雷姆·伊马姆奥卢（Ekrem Imamoglu）想要通过拿下海外学位来获取参选总统资格，却遭到了土耳其官方的直接刁难。",
+  "## 学历认证成新坎",
+  "土耳其教育部长公开表示，伊马姆奥卢最近在比利时一所大学获得的学位，必须通过土耳其官方的正式认可，否则在国内根本不算数。对于这位正试图恢复总统候选人资格的政治人物来说，这一规定无疑给他的政治回归之路泼了一盆冷水，也让他的法律与学历战更加扑朔迷离。"
+ ],
+ "tags": [
+  "土耳其",
+  "伊马姆奥卢",
+  "埃尔多安",
+  "总统大选",
+  "海外学历"
+ ],
+ "original_title": "Turkey Challenges Belgian Degree of Jailed Erdogan Rival",
+ "lang": "en",
+ "published": "2026-12-02T10:23:58+00:00",
+ "created": "2026-12-02T10:49:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

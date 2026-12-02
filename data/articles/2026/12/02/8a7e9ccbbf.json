@@ -1,0 +1,27 @@
+{
+ "key": "8a7e9ccbbf",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+ "title": "手握70万美元，顾问劝我“割肉”避税靠谱吗？",
+ "summary": "一位投资者拥有70万美元的投资账户，其财务顾问建议他卖出共同基金并开始进行“税损收割”（tax-loss harvesting），但他对这一策略的实际效果心存疑虑。",
+ "body": [
+  "有个投资者在理财专栏上求助，说自己手里有一个 **70万美元** 的投资账户，财务顾问最近建议他把共同基金卖掉，转而启动“税损收割”策略来抵扣税款。但他自己读过相关报道，发现这种操作并不总是像听起来那么管用，于是来信询问这到底是不是个好主意。",
+  "所谓“税损收割”，简单来说就是把账面亏损的投资卖掉，以此来冲抵资本利得税，从而达到合法减税的目的。不过，理财专栏作者昆廷·福特雷尔（Quentin Fottrell）指出，这项策略虽然常见，但并不适合所有人，有时候操作不当反而会打乱原有的投资节奏。",
+  "> “我读过报道，这种策略并不总是像听起来那么成功。” —— 投资者本人",
+  "对于咱们海外华人来说，打理投资账户时涉及税务规划确实门道挺多。专家通常建议，在听取顾问意见进行这类能“省钱”但有操作门槛的调整时，最好结合自己当下的整体税阶、长期理财目标以及可能产生的交易成本综合考虑，别为了省一点税反而交了更多手续费或者错过市场反弹。"
+ ],
+ "tags": [
+  "理财规划",
+  "税务策略",
+  "投资顾问",
+  "海外理财"
+ ],
+ "original_title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+ "lang": "en",
+ "published": "2026-12-02T10:15:00+00:00",
+ "created": "2026-12-02T10:49:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "2afa40b0e6",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/02/us-news/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defenses-army-inquiry-says/",
+ "title": "伊朗喷气无人机钻了美军防空漏洞？致科威特6名美军士兵丧生",
+ "summary": "美军调查显示，今年3月造成科威特美军基地6名士兵死亡的袭击是一架伊朗喷气式“见证者”（Shahed）无人机所为，且该无人机成功规避了美军防空系统。多名涉事士兵和阵亡军属批评军方防范不足，目前五角大楼的调查暂未建议对任何人进行纪律处分。",
+ "body": [
+  "根据美国陆军的最新调查，今年3月1日导致科威特舒艾巴港（Port Shuaiba）美军前哨基地遭袭的罪魁祸首是一架**伊朗喷气式“见证者”（Shahed）无人机**，且该无人机成功避开了美军的防空系统，造成6名士兵丧生、数十人受伤。这是该冲突中对美军造成最惨重伤亡的一次打击。",
+  "## 基地防备遭质疑",
+  "这起袭击发生在美以对伊朗战争爆发的次日。遇难及受伤的士兵大多来自驻扎在艾奥瓦州的陆军预备役第103远征后勤司令部（103rd Expeditionary Sustainment Command）。多名驻扎在事发港口的士兵和军官向美联社透露，五角大楼此前对伊朗威胁不够重视，忽视了该港口缺乏针对无人机袭击防御的隐患，且在医疗资源和应急规划上也存在不足。调查则指出，当时港口配备了6名医护人员，属于正常标准的两倍。",
+  "## 军方暂不作处分",
+  "对于外界的质疑，知情官员表示，此次陆军调查的重点是查明袭击的事实和经过，并未建议采取任何纪律处分。不过，在袭击中受伤的史蒂芬·拉姆斯博顿（Stephen Ramsbottom）少校本月已向国会提交了吹哨人投诉，认为军方“自己调查自己”行不通，并呼吁引入外部机构进行彻底独立调查。"
+ ],
+ "tags": [
+  "军事安全",
+  "伊朗",
+  "美军",
+  "科威特",
+  "突发新闻"
+ ],
+ "original_title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+ "lang": "en",
+ "published": "2026-12-02T08:58:17+00:00",
+ "created": "2026-12-02T10:52:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

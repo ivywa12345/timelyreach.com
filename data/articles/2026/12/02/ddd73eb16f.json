@@ -1,0 +1,29 @@
+{
+ "key": "ddd73eb16f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
+ "title": "AI股反弹戛然而止！黄仁勋国会听证会后，美股期货集体下跌",
+ "summary": "由于国会议员批评英伟达（Nvidia）CEO黄仁勋在国会听证会上的表现，此前连续几天的AI股票反弹势头遭遇挫折，导致美股期货下跌。",
+ "body": [
+  "人工智能股票这几天的反弹行情突然熄火了。受国会议员对英伟达（Nvidia Corp.）首席执行官黄仁勋（Jensen Huang）在国会听证会上的行为提出批评影响，美国股市期货应声下跌。",
+  "## 听证会引发市场震动",
+  "这次市场波动直接导火索是黄仁勋近期在国会的作证。 lawmakers（议员们）对他在听证会上的表现和行为表达了不满，这一风波随即波及资本市场，让此前强劲反弹的AI概念股遭遇当头棒喝，美股期货整体走低。",
+  "## 投资者的担忧",
+  "对于关注科技股和AI板块的海外华人投资者来说，监管层对龙头企业的审视正在增加不确定性。市场情绪从前几天的乐观迅速转为谨慎，科技巨头的风吹草动再次牵动着大家的神经。"
+ ],
+ "tags": [
+  "美股",
+  "英伟达",
+  "黄仁勋",
+  "AI股票",
+  "财经新闻"
+ ],
+ "original_title": "US Stocks Drop as Nvidia Falls After Huang Hearing: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-01T22:05:15+00:00",
+ "created": "2026-12-02T10:52:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

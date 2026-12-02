@@ -1,0 +1,27 @@
+{
+ "key": "847fc0fa5e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews",
+ "title": "底气更足了！金正恩高调访问北京",
+ "summary": "朝鲜最高领导人金正恩带着前所未有的筹码抵达北京进行访问，中国国家主席习近平在刚结束与美俄领导人峰会后，以高规格仪式对其表示欢迎。",
+ "body": [
+  "刚刚结束与美国总统特朗普及俄罗斯总统普京的峰会，中国国家主席习近平在北京以隆重的仪式，迎来了到访的朝鲜最高领导人金正恩。",
+  "据《华尔街日报》报道，这次金正恩可以说是带着前所未有的筹码来到北京，双方的会面备受国际社会关注。",
+  "对于关注地缘政治和中美朝关系海外华人来说，东北亚局势的每一次变动，都可能牵动着区域安全和国际关系的敏感神经。"
+ ],
+ "tags": [
+  "金正恩",
+  "习近平",
+  "北京",
+  "朝鲜",
+  "中美关系"
+ ],
+ "original_title": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
+ "lang": "en",
+ "published": "2026-12-01T14:06:00+00:00",
+ "created": "2026-12-02T10:52:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

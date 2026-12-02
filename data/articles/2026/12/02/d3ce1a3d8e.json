@@ -1,0 +1,27 @@
+{
+ "key": "d3ce1a3d8e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=rss_worldnews",
+ "title": "想搞绿色航运怎么这么难？国际组织又双叒叕推迟减排新规了！",
+ "summary": "联合国国际海事组织在一次特别会议上，因各方分歧未能通过旨在实现航运净零排放的框架协议，环保新规再次被推迟。",
+ "body": [
+  "虽然有大约 80 个国家在国际海事组织（International Maritime Organization）的一次特别会议上，强烈希望能通过一项针对船只的**净零排放**框架，但这点支持率显然还不够，这项环保新规最终又双叒叕被延期了。",
+  "近年来，全球航运业面临着越来越大的减排压力，国际社会也试图通过统一的国际规则来限制船舶温室气体排放。然而，由于不同国家在经济成本、技术可行性以及减排时间表上的利益诉求存在巨大分歧，导致相关绿色协议的谈判屡屡受挫，迟迟无法达成最终共识。",
+  "对于关注全球供应链和通胀的海外华人来说，航运业的环保转型成本未来大概率会转嫁到海运费上，进而影响到大家日常购买的进口商品价格。"
+ ],
+ "tags": [
+  "国际海事组织",
+  "绿色航运",
+  "净零排放",
+  "环保新规",
+  "供应链"
+ ],
+ "original_title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
+ "lang": "en",
+ "published": "2026-12-01T20:26:00+00:00",
+ "created": "2026-12-02T10:48:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

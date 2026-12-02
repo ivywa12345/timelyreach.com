@@ -1,0 +1,25 @@
+{
+ "key": "4f06e65adf",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews",
+ "title": "川普放话：土耳其为买F-35，准备放弃俄制导弹系统？",
+ "summary": "美国当选总统川普表示，土耳其愿意放弃俄制S-400导弹系统，以换取购买美国F-35战机的资格，此举有望化解北约盟友之间多年的僵局。",
+ "body": [
+  "美国当选总统唐纳德·川普（Donald Trump）日前透露，北约盟友土耳其为了能够重新购买美国的F-35隐形战机，已经同意放弃其引发争议的俄罗斯制防空导弹系统。这一表态如果落实，有望彻底解决困扰美土两国多年的重大外交与军事分歧。",
+  "这起纠纷的根源在于土耳其此前采购了俄罗斯的S-400防空系统。华盛顿方面认为，俄制系统的雷达可能会收集F-35战机的核心机密数据，进而威胁到整个北约的安全网络。为此，美国不仅将土耳其“踢出”了F-35联合研发项目，还对其实施了多项军事制裁。如果此次双方能达成妥协，不仅能修复美土双边关系，也将重新改写中东及地中海地区的防空与战机力量对比。"
+ ],
+ "tags": [
+  "川普",
+  "土耳其",
+  "F-35",
+  "军事外交"
+ ],
+ "original_title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
+ "lang": "en",
+ "published": "2026-12-01T17:58:00+00:00",
+ "created": "2026-12-02T10:50:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
