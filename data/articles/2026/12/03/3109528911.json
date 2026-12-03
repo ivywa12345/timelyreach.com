@@ -1,0 +1,23 @@
+{
+ "key": "3109528911",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "OpenAI",
+ "source_url": "https://x.com/OpenAI/status/2128275305320399293",
+ "title": "OpenAI与SpaceX达成新协议模型重返Build",
+ "summary": "OpenAI与SpaceX达成新协议，将包括Astra在内的OpenAI模型带回开发者工具Build，双方称取得了重要技术进展。",
+ "body": [
+  "对开发者来说是个好消息：OpenAI与SpaceX的团队经过努力达成了一项新协议，将包括Astra在内的OpenAI模型带回Build（前身为Cursor）。",
+  "双方共同取得了重要的技术进展，这将使我们的模型继续在一款开发者每天使用的工具中提供。"
+ ],
+ "tags": [
+  "OpenAI",
+  "SpaceX"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-02T23:49:08+00:00",
+ "created": "2026-12-03T01:27:54+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

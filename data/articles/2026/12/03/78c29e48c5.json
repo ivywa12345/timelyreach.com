@@ -1,0 +1,23 @@
+{
+ "key": "78c29e48c5",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2128209628328792475",
+ "title": "参议员质疑英伟达改会计口径隐瞒可疑芯片销售",
+ "summary": "参议员沃伦和怀登质疑英伟达是否改变会计口径以隐瞒可疑芯片销售，美国证券交易委员会正在调查其会计做法。",
+ "body": [
+  "突发消息：参议员沃伦（Warren）和怀登（Wyden）正在质疑英伟达是否改变了会计方法，以隐瞒可疑的芯片销售。",
+  "去年，英伟达开始按客户总部所在地而非账单地址报告收入，从而在其明细中抹去了新加坡。美国证券交易委员会（SEC）正在调查其会计做法。"
+ ],
+ "tags": [
+  "英伟达",
+  "芯片销售"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-02T19:28:10+00:00",
+ "created": "2026-12-03T01:27:54+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
