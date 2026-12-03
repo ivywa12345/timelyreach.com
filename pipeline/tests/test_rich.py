@@ -35,3 +35,21 @@ def test_seo_friendly_article_path_keeps_thread_key():
     b = Article(key="k1", board="finance", source_id="x", source_name="x", source_url="", title="做空机构Culper：英伟达", summary="",
                 body=[], created="2026-11-09T02:50:00+00:00")
     assert b.path == "2026/11/09/zuo-kong-ji-gou-culper-ying-wei-da-k1"
+
+
+def test_articles_older_than_page_days_are_not_built(tmp_path):
+    from datetime import datetime, timedelta, timezone
+
+    from timelyreach import build
+    from timelyreach.models import Article
+    from timelyreach.store import Store
+
+    store = Store(tmp_path / "data")
+    old = (datetime.now(timezone.utc) - timedelta(days=build.PAGE_DAYS + 5)).isoformat(timespec="seconds")
+    new = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for key, created in (("oldone", old), ("newone", new)):
+        store.save_article(Article(key=key, board="finance", source_id="s", source_name="S", source_url="https://x/" + key,
+                                   title="t " + key, summary="s", body=["b"], original_title="title " + key, created=created))
+    out = build.build_site(tmp_path / "site", store=store, user_threads=[], stats={})
+    pages = [p.name for p in (out / "t").rglob("*.html")]
+    assert any("newone" in n for n in pages) and not any("oldone" in n for n in pages)

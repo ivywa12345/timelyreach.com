@@ -23,7 +23,7 @@
 
 ## URL 规则
 - 文章公开地址 `/t/YYYY/MM/DD/<英文标题词或拼音>-<key>`（`Article.path`）；`Article.slug`（`日期/key`）只用作存储路径和评论/浏览数的 thread_key，不能改。
-- 旧的 `/t/日期/key` 地址：最新 1900 条在 `_redirects` 里 301（Pages 上限 2000 条），更早的由 404.html 查 `t-map/日期.json` 在浏览器里跳转。不要再给每篇旧文章生成跳转小页面——Cloudflare Pages 每次部署最多 20000 个文件，曾因此部署全部失败。文章页本身增长到约 2 万篇前要处理（只建最近 N 天的页面，或升级套餐）。
+- 旧的 `/t/日期/key` 地址：最新 1900 条在 `_redirects` 里 301（Pages 上限 2000 条），更早的由 404.html 查 `t-map/日期.json` 在浏览器里跳转。不要再给每篇旧文章生成跳转小页面——Cloudflare Pages 每次部署最多 20000 个文件，曾因此部署全部失败。文章页只建最近 180 天（`PAGE_DAYS`），更早的存档仍在 data/ 里但不生成页面（旧网址会 404）。
 
 ## 管线要点
 - `update.py`：inbox → picks → 各来源计划 → 轮询分配 max_new → 简报 → 周报。

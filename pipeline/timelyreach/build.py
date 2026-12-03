@@ -133,6 +133,7 @@ def order_for_board(items: list[Article], stats: dict[str, tuple[int, int]]) -> 
     return hot + sorted((a for a in items if a.key not in hot_keys), key=lambda a: a.created, reverse=True)
 
 
+PAGE_DAYS = 180  # article pages older than this are not built: Cloudflare Pages allows 20,000 files per deploy
 PICK_HOURS = 12  # an owner's pick leads the front page only while it is fresh
 
 
@@ -169,6 +170,8 @@ def build_site(out: Path = OUTPUT_DIR, store: Store | None = None, user_threads:
     site = load_site()
     store = store or Store()
     articles = store.load_articles()
+    cutoff = _days_ago(PAGE_DAYS)
+    articles = [a for a in articles if a.created >= cutoff]  # the data/ archive keeps everything; only the site is trimmed
     if user_threads is None:
         user_threads = load_user_threads()
     if stats is None:
