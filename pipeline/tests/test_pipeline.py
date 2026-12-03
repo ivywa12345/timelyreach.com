@@ -170,7 +170,7 @@ def test_build_site(tmp_path, monkeypatch):
         data = json.loads(block)
         assert data["@type"] in ("NewsArticle", "BreadcrumbList")
     assert f'<link rel="canonical" href="https://www.timelyreach.com/t/{evil.path}">' in page
-    assert (out / f"t/{evil.slug}.html").exists() and "canonical" in (out / f"t/{evil.slug}.html").read_text(encoding="utf-8")  # old URL redirects
+    assert f"/t/{evil.slug} /t/{evil.path} 301" in (out / "_redirects").read_text(encoding="utf-8")  # old URL redirects
 
     assert (out / "index.html").exists() and (out / "f/finance/index.html").exists()
     assert (out / "f/finance/2.html").exists()  # 48 finance articles, 40 per page

@@ -248,22 +248,19 @@ def build_site(out: Path = OUTPUT_DIR, store: Store | None = None, user_threads:
             related=related,
         )
 
-    # Old hash-only URLs (/t/2026/11/09/36a249c778) already in Google's index and in shared links:
-    # the newest ones get a real 301 in _redirects (Pages allows 2000 static rules), the rest a stub
-    # page with a canonical link and an instant redirect.
+    # Old hash-only URLs (/t/2026/11/09/36a249c778) already in Google's index and in shared links.
+    # Cloudflare Pages allows only 20,000 files per deployment, so no per-article stub pages: the newest
+    # get a real 301 in _redirects (2000 static rules max); older ones are looked up by 404.html in a small
+    # per-day map (t-map/YYYY-MM-DD.json) and redirected in the browser.
     moved = [a for a in articles if a.path != a.slug]
     rules = [f"/t/{a.slug} /t/{a.path} 301" for a in moved[:1900]]
     if rules:
         _write(out / "_redirects", "\n".join(rules) + "\n")
-    for a in moved:
-        target = f"{site.base_url}/t/{a.path}"
-        _write(
-            out / f"t/{a.slug}.html",
-            '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
-            f'<link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0;url=/t/{a.path}">'
-            f'<title>{escape(a.title)}</title></head><body><p><a href="/t/{a.path}">{escape(a.title)}</a></p>'
-            f'<script>location.replace("/t/{a.path}"+location.search+location.hash)</script></body></html>',
-        )
+    by_day: dict[str, dict[str, str]] = {}
+    for a in moved[1900:]:
+        by_day.setdefault(a.created[:10], {})[a.key] = a.path
+    for day, mapping in by_day.items():
+        _write(out / f"t-map/{day}.json", json.dumps(mapping, separators=(",", ":")))
 
     # Reader threads (static copies for search engines; comments load live)
     for t in user_threads:

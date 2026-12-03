@@ -6,4 +6,14 @@
   <p>这个帖子可能已经被删除或者地址写错了。</p>
   <p><a class="btn" href="/">回首页</a></p>
 </section>
+<script>
+(function () {
+  var m = /^\/t\/(\d{4})\/(\d\d)\/(\d\d)\/([0-9a-f]{10})\/?$/.exec(location.pathname);
+  if (!m) return;
+  fetch("/t-map/" + m[1] + "-" + m[2] + "-" + m[3] + ".json").then(function (r) { return r.ok ? r.json() : {}; }).then(function (map) {
+    var p = map[m[4]];
+    if (p) location.replace("/t/" + p + location.search + location.hash);
+  }).catch(function () {});
+})();
+</script>
 {% endblock %}
