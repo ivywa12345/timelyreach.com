@@ -1,0 +1,28 @@
+{
+ "key": "8f58df2429",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
+ "title": "从格林斯潘到巴菲特，人类高光时代要过去了吗？",
+ "summary": "华尔街日报专栏探讨了艾伦·格林斯潘和沃伦·巴菲特作为“人类巅峰”的代表意义，并延伸分析了人工智能的收入效应、生产力与利率的关系。",
+ "body": [
+  "近期华尔街日报的一篇专栏文章指出，前美联储主席艾伦·格林斯潘（Alan Greenspan）和投资大师沃伦·巴菲特（Warren Buffett）曾长期被视为人类智慧与能力的巅峰化身。",
+  "## 聚焦经济与科技热点",
+  "- 人工智能对实际收入的影响\n- 生产力水平与利率之间的微妙关联\n- 学术界经济学论文的撤回事件",
+  "对于关注宏观经济和科技发展的海外华人来说，这些讨论不仅关乎金融市场的走向，也将直接影响到未来的投资回报和整体经济环境。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "沃伦巴菲特",
+  "格林斯潘",
+  "人工智能",
+  "宏观经济"
+ ],
+ "original_title": "Greenspan and Buffett Embodied Peak Human",
+ "lang": "en",
+ "published": "2026-12-03T11:13:00+00:00",
+ "created": "2026-12-03T12:58:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

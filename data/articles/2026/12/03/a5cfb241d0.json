@@ -1,0 +1,27 @@
+{
+ "key": "a5cfb241d0",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+ "title": "巴神是怎么封神的？拆解巴菲特的投资密码",
+ "summary": "经济学人分析了沃伦·巴菲特的投资传奇，指出他成功的核心在于精准识别资产价值，且往往能等到市场最终与他的看法达成一致。",
+ "body": [
+  "说起投资界的传奇，大家脑子里第一个蹦出来的肯定都是“股神”沃伦·巴菲特（Warren Buffett）。《经济学人》最近发文，专门剖析了他那让人望尘莫及的投资战绩，看看这位老爷子到底是怎么在资本市场封神的。",
+  "巴菲特的秘诀其实并不神秘，核心就在于他“知道该给什么东西估算价值”。在漫长的投资生涯中，他总是能一眼看出一家公司的真实底细。更有意思的是，往往过了一段时间，整个市场都会回过头来，慢慢同意他的看法。",
+  "> “他知道什么才有价值。通常，市场最终会赞同他的观点。” —— 《经济学人》",
+  "对于在美打拼、想要理财投资的华人来说，巴菲特的这种长期主义和价值投资理念，或许正是对抗市场焦虑的最好武器。不管市场短期内如何跌宕起伏，盯紧资产的内在价值，耐心等待风来，才是稳妥之道。"
+ ],
+ "tags": [
+  "巴菲特",
+  "投资理财",
+  "价值投资",
+  "美股"
+ ],
+ "original_title": "Unpacking Warren Buffett’s remarkable record",
+ "lang": "en",
+ "published": "2026-12-02T22:49:25+00:00",
+ "created": "2026-12-03T12:58:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

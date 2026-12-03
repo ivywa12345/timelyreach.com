@@ -1,0 +1,25 @@
+{
+ "key": "3fd23675c9",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+ "title": "黄仁勋要去国会山了！这次还是全程直播？",
+ "summary": "英伟达CEO黄仁勋即将出席国会山听证会成为市场焦点，同时周四还将迎来大牌软件公司的财报发布及税务亏损收割的相关讨论。",
+ "body": [
+  "华尔街和科技圈这几天都在盯着国会山（Capitol Hill）。人工智能芯片霸主英伟达（Nvidia）掌门人黄仁勋（Jensen Huang）即将前往国会参加听证会，这很可能成为本周四最受瞩目的重头戏，而且这次全程都有摄像机直播。",
+  "除了这场备受关注的国会作证外，周四的市场看点还不少。科技板块正迎来关键节点，其中包括多家大型软件公司的财报密集发布，同时投资者也在密切关注关于税务亏损收割（tax-loss harvesting）的相关问题，这些都可能对美股走势产生影响。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "国会听证会",
+  "美股财报"
+ ],
+ "original_title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+ "lang": "en",
+ "published": "2026-12-03T12:28:00+00:00",
+ "created": "2026-12-03T12:57:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,37 @@
+{
+ "key": "55d89c5f23",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+ "title": "别再忽视量子威胁了！苹果、谷歌、微软等科技巨头发声催企业改加密系统",
+ "summary": "由于人工智能在密码学领域取得重大突破，美国国家安全局（NSA）发出紧急警告。亚马逊、苹果、谷歌、微软等科技巨头周四发表联合声明，呼吁企业尽快升级至抗量子密码标准，以防范未来的安全风险。",
+ "body": [
+  "人工智能在密码学上有了重大突破，美国国家安全局（NSA）坐不住了，连发警告提醒企业必须升级数字系统，防范可能摧毁现有加密体系的AI安全风险。",
+  "## 科技巨头罕见抱团",
+  "亚马逊（Amazon）、Anthropic、苹果（Apple）、Cloudflare、谷歌（Google）、微软（Microsoft）、OpenAI和甲骨文（Oracle）随即发布联合声明，强烈敦促各大组织加快迁移至美国国家标准与技术研究院（NIST）的抗量子密码（PQC）标准。",
+  "- 消息公布后，网络安全与量子计算板块盘前股价集体走高",
+  "-  CrowdStrike、Palo Alto Networks、IBM和IonQ等公司涨幅在 **6%到10%** 之间",
+  "- 其中的Cloudflare盘前股价更是直接跳涨 **10%**",
+  "> 我们强烈支持美国政府发布的指导意见，敦促各组织转向NIST的抗量子密码标准，并尽快加速迁移。——参联声明企业",
+  "## AI解开数学难题敲响警钟",
+  "这次风波的导火索是人工智能公司Anthropic本周一宣布的一项重大发现：其内部的Claude模型竟然成功破解了一个困扰业界数十年的、对抗量子密码至关重要的数学难题。虽然该公司强调目前的发现对当下的计算机系统不构成即时威胁，但这已经敲响了警钟。",
+  "Cloudflare首席执行官马修·普林斯（Matthew Prince）在社交平台X上发文警告称，企业必须紧急将加密系统迁移到抗量子（或者更准确地说是“后AI”）的标准上来。",
+  "> 不要忽视这一点。不要低估它。是的，我们听取了简报。是的，这是一件大事。不，我们还不能向大家透露所有细节。……这不是演习。——Cloudflare CEO Matthew Prince",
+  "谷歌首席执行官桑达尔·皮查伊（Sundar Pichai）也表态称，乐见业界团结一致，共同推动向更强大的加密系统过渡。对于在海外生活和工作的华人来说，数字安全直接关系到个人隐私与资产安全，这场由AI引发的密码学升级，意味着未来各行各业的数字基础设施都将迎来一波安全大换血。"
+ ],
+ "tags": [
+  "科技新闻",
+  "网络安全",
+  "人工智能",
+  "量子计算",
+  "苹果",
+  "谷歌"
+ ],
+ "original_title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+ "lang": "en",
+ "published": "2026-12-03T11:46:16+00:00",
+ "created": "2026-12-03T12:59:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

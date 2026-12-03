@@ -1,0 +1,28 @@
+{
+ "key": "e145f11ef8",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
+ "title": "量子威胁逼近！NSA和科技巨头急发警告：再不加密就来不及了",
+ "summary": "美国国家安全局（NSA）联手各大科技巨头向政府机构和企业发出紧急警告，要求立即采取行动防范加密威胁。这一警报是在多家AI公司私下披露相关风险后做出的。",
+ "body": [
+  "美国国家安全局（NSA）与各大科技巨头近日向政府机构和企业拉响警报，敦促各方立刻采取行动，应对迫在眉睫的加密安全威胁。这一举动并非空穴来风，而是建立在近期多家人工智能（AI）公司私下披露的风险情报基础之上。",
+  "## 威胁迫在眉睫",
+  "随着计算能力的飞速发展，传统的加密手段正面临前所未有的挑战。科技巨头和安全部门罕见地联手发声，凸显出当前数据安全形势的严峻性。如果不能尽快升级防护体系，未来海量的敏感数据和通信隐私可能在强大的新型攻击面前形同虚设。",
+  "对于海外华人而言，网络安全与大家的日常生活、资金安全以及数字隐私息息相关。无论是企业主还是普通上班族，未来在选择软件服务和保护个人资产时，都需要更加关注系统是否具备抗量子或更高级别的安全加密能力。"
+ ],
+ "tags": [
+  "NSA",
+  "网络安全",
+  "加密威胁",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "NSA, Tech Giants Urge Immediate Action Over Encryption Threat",
+ "lang": "en",
+ "published": "2026-12-03T04:09:00+00:00",
+ "created": "2026-12-03T12:56:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

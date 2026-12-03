@@ -1,0 +1,28 @@
+{
+ "key": "9732785f76",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews",
+ "title": "俄罗斯为什么要炸基辅的桥？华尔街日报解析莫斯科新战术",
+ "summary": "华尔街日报最新视频解析了俄罗斯近期针对乌克兰首都基辅桥梁基础设施的打击行动，揭示了莫斯科试图通过切断交通来分裂基辅的战略意图。",
+ "body": [
+  "近日，华尔街日报（The Wall Street Journal）发布了一段分析视频，深入剖析了俄罗斯军队针对乌克兰首都基辅（Kyiv）基础设施发起攻击的背后战略，特别是莫斯科为何频繁将目标对准横跨当地的桥梁。",
+  "## 交通咽喉成攻击目标",
+  "根据华尔街日报（The Wall Street Journal）的拆解报道，俄罗斯通过打击基辅的关键桥梁，核心目的在于切断城市的交通命脉，从而在战略上达到分裂基辅、动摇乌克兰后方防线的效果。",
+  "这类针对城市关键基础设施的打击，不仅直接影响了当地居民的日常出行和物资运输，也让前线与后方的战略物资补给面临严峻考验。"
+ ],
+ "tags": [
+  "俄罗斯",
+  "乌克兰局势",
+  "基辅",
+  "基础设施",
+  "华尔街日报"
+ ],
+ "original_title": "How Russia Is Trying to Split Kyiv by Targeting Its Bridges",
+ "lang": "en",
+ "published": "2026-12-02T18:42:00+00:00",
+ "created": "2026-12-03T13:00:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "4935fb7cd2",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+ "title": "比特币突然跳水！华尔街说是因为AI把加密货币看透了？",
+ "summary": "由于市场担心人工智能技术可能破解加密货币，比特币价格出现大跌，同时科技股反弹暂停，投资者正等待英伟达CEO的证词和关键就业报告。",
+ "body": [
+  "美股周三遭遇回调，科技股的反弹按下暂停键。更让人关注的是，比特币（Bitcoin）盘中突然遭遇重挫，市场恐慌情绪蔓延，原因竟然是投资者担心人工智能（AI）技术可能会破解加密货币的底层安全性。",
+  "目前，华尔街正处于一个敏感的观望期。投资者一方面在等待芯片巨头英伟达（Nvidia）CEO的公开证词，另一方面也在紧盯即将出炉的美国就业报告，这些都将决定美股和整个金融市场接下来的走向。"
+ ],
+ "tags": [
+  "比特币",
+  "人工智能",
+  "美股",
+  "英伟达",
+  "加密货币"
+ ],
+ "original_title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto",
+ "lang": "en",
+ "published": "2026-12-03T10:03:25+00:00",
+ "created": "2026-12-03T12:54:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

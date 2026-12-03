@@ -1,0 +1,25 @@
+{
+ "key": "2d9389e375",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews",
+ "title": "墨西哥神秘王牌特种部队曝光：隐秘突袭只为防老美动手？",
+ "summary": "华尔街日报报道，被称为“蝙蝠”的墨西哥精锐特种部队正秘密执行针对大毒枭的突袭行动，这也是该国应对美国军事干预压力的王牌。",
+ "body": [
+  "被称为“蝙蝠”（The Bats）的墨西哥精锐特种部队近期浮出水面，他们专门执行高风险的隐秘突袭任务，目标直指墨西哥最危险的贩毒集团头目。",
+  "有分析指出，这支精锐力量不仅是墨西哥打击毒品的尖刀，更是该国应对来自美国军事干预威胁的最佳防线。"
+ ],
+ "tags": [
+  "墨西哥",
+  "特种部队",
+  "贩毒集团",
+  "美国军事干预"
+ ],
+ "original_title": "The Elite Soldiers Chasing Mexico’s Most Dangerous Cartel Kingpins",
+ "lang": "en",
+ "published": "2026-12-03T01:00:00+00:00",
+ "created": "2026-12-03T12:58:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

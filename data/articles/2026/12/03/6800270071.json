@@ -1,0 +1,26 @@
+{
+ "key": "6800270071",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+ "title": "比特币大跌引发恐慌！美股遭遇抛售，资金急涌入债市避险",
+ "summary": "由于比特币价格急剧跳水，市场避险情绪升温，交易员纷纷撤出高风险资产，导致股市下跌，资金涌入相对安全的债券市场。",
+ "body": [
+  "各位在海外盯盘的朋友注意了，币圈这一震动，股市立马就撑不住了！根据彭博社报道，由于比特币（Bitcoin）近日遭遇重挫，直接把市场的风险偏好给砸碎了。交易员们正慌忙从各类高风险资产中撤资，导致股市应声下跌，大批资金不得不赶快逃进债券市场避险。",
+  "市场行情一向是牵一发而动全身。这次加密货币的暴跌不仅让币圈玩家捏了一把汗，更直接引发了主流金融市场的连锁反应。大家都在争相寻找安全港湾，美债等避险资产成了资金的临时避难所。",
+  "对于咱们海外华人来说，这种市场的急剧波动往往意味着资产配置需要更加谨慎。如果你的投资组合里包含了不少高风险股票或者加密资产，近期务必密切关注市场风向，防范资产缩水的风险，守好自己的钱包。"
+ ],
+ "tags": [
+  "股市动态",
+  "比特币暴跌",
+  "避险情绪",
+  "海外理财"
+ ],
+ "original_title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-02T22:03:46+00:00",
+ "created": "2026-12-03T12:57:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

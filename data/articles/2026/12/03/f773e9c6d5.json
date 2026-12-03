@@ -1,0 +1,28 @@
+{
+ "key": "f773e9c6d5",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+ "title": "想跟中国“脱钩”有多难？欧洲这回撞南墙了",
+ "summary": "欧盟试图减少对中国的经济依赖，但现实表明，多元化供应链是一件极其艰难的任务。",
+ "body": [
+  "最近欧盟正绞尽脑汁想要减少对中国的经济依赖，把供应链搞得多元化一点，但现实狠狠地泼了一盆冷水——这事儿做起来实在是太难了。",
+  "## 理想很丰满",
+  "长期以来，欧洲国家在贸易上对中国有着深度依赖，从制造业零部件到各种关键原材料，许多产业都离不开中国市场的支撑。为了增强经济安全性，欧盟一直在推动所谓的供应链“去风险化”，试图寻找替代供应商，把鸡蛋放在不同的篮子里。",
+  "## 现实很骨感",
+  "然而，国际贸易网络牵一发而动全身，替代市场的建设并非一朝一夕之功。无论是从成本、基础设施还是产能来看，欧洲企业在短期内很难找到能够完全对标中国的供应链伙伴。结果就是，口号喊得震天响，实际操作中却发现处处受阻，摆脱依赖远比想象中要艰难得多。"
+ ],
+ "tags": [
+  "欧盟",
+  "供应链",
+  "经济依赖",
+  "中欧贸易"
+ ],
+ "original_title": "Diversifying supply chains is hard—just ask Europe",
+ "lang": "en",
+ "published": "2026-12-03T10:19:15+00:00",
+ "created": "2026-12-03T12:57:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

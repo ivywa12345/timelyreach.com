@@ -1,0 +1,27 @@
+{
+ "key": "ce01972226",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
+ "title": "国家财政要破产，居然要靠生娃来救？",
+ "summary": "华尔街日报专栏作家Spencer Jakab指出，面对迫在眉睫的预算危机，生育率或许成为唯一的救命稻草，同时比特币市场也再度遭遇震荡。",
+ "body": [
+  "华尔街日报（Wall Street Journal）专栏作家Spencer Jakab近日撰文指出，一场财政预算危机正在悄然逼近，而让人意想不到的是，解决这场国家级危机的希望竟然落在了“生娃”这件事上。",
+  "长期以来，人口出生率下降和老龄化问题一直是各国经济的隐患。随着适龄劳动力减少和养老金负担加重，财政赤字不断扩大，这让经济学家和政策制定者们头疼不已。",
+  "与此同时，金融市场上也并不平静，备受关注的比特币（Bitcoin）再次遭遇“蓝色忧郁”，行情出现波动，让不少投资者捏了一把汗。",
+  "对于海外华人来说，无论是宏观经济引发的通胀与税收变化，还是加密货币市场的风吹草动，都可能直接影响到大家的投资组合和资产配置。面对不确定的经济环境，捂紧钱包、合理规划财务依然是上策。"
+ ],
+ "tags": [
+  "财政危机",
+  "生育率",
+  "比特币",
+  "经济趋势"
+ ],
+ "original_title": "A Budget Crisis Looms. Babies to the Rescue?",
+ "lang": "en",
+ "published": "2026-12-03T11:38:00+00:00",
+ "created": "2026-12-03T12:56:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

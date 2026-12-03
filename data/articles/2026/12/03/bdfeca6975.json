@@ -1,0 +1,26 @@
+{
+ "key": "bdfeca6975",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/ukraine-civilian-toll-rises-as-russia-increases-strikes-on-kyiv",
+ "title": "基辅突遭猛烈空袭！商场与基建被炸，已致5人丧生",
+ "summary": "俄罗斯周四对乌克兰首都基辅发动了更猛烈的空中打击，击中了一处购物中心和基础设施，造成至少5人死亡。",
+ "body": [
+  "基辅市长表示，俄罗斯周四进一步加大了对乌克兰首都基辅的空袭力度，导致当地局势再度紧张。袭击击中了当地的一处购物中心和一处基础设施，造成至少 **5人** 不幸遇难。",
+  "近期，乌克兰首都基辅频繁成为空中打击的目标。随着战事持续，平民的安全面临着越来越严峻的威胁，基础设施也屡遭破坏，当地居民的生活和城市运转受到了严重影响。",
+  "对于远在海外的华人来说，地缘政治冲突的持续不仅牵动着全球经济与能源市场的神经，也再次提醒大家和平与安全的可贵。"
+ ],
+ "tags": [
+  "乌克兰局势",
+  "基辅空袭",
+  "俄乌冲突",
+  "国际新闻"
+ ],
+ "original_title": "Ukraine Civilian Toll Rises as Russia Increases Kyiv Attacks",
+ "lang": "en",
+ "published": "2026-12-03T09:06:52+00:00",
+ "created": "2026-12-03T12:55:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "97b71fdf07",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
+ "title": "AI把市场吓崩了？连铜价也撑不住开始大跌！",
+ "summary": "由于市场避险情绪升温，股市和比特币双双跳水，此前连涨的铜价也未能幸免，由涨转跌。",
+ "body": [
+  "近期金融市场迎来一波明显的避险浪潮，铜价（Copper）在盘中放弃了之前的涨幅，无奈转为下跌。这场市场动荡不仅让铜价承压，全球股市和比特币（Bitcoin）也出现了集体大跌的行情。",
+  "## 市场为什么突然慌了",
+  "这次全球资产遭遇抛售的背后，主要是因为市场对人工智能（AI）未来可能对数字加密标准造成的冲击产生了越来越多的担忧。这种技术层面的不确定性，迅速点燃了投资者的焦虑情绪，导致资金纷纷逃离风险资产。",
+  "> “由于市场充斥着避险情绪，各类资产都受到了不同程度的冲击。”",
+  "对于关注全球经济和投资理财的海外华人来说，大宗商品如铜价的波动，往往是全球宏观经济冷暖的晴雨表。如果市场避险情绪持续扩散，不仅会影响到相关的投资组合，也可能对整体经济预期带来波动，大家近期在资产配置上需要多留个心眼。"
+ ],
+ "tags": [
+  "铜价",
+  "金融市场",
+  "人工智能",
+  "避险情绪",
+  "比特币"
+ ],
+ "original_title": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+ "lang": "en",
+ "published": "2026-12-03T04:58:12+00:00",
+ "created": "2026-12-03T12:55:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

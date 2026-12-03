@@ -1,0 +1,27 @@
+{
+ "key": "05c3946f45",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+ "title": "11月AI股刚吓出一身冷汗，债券市场怎么还在发抖？",
+ "summary": "11月美股有惊无险地挺过了AI板块的抛售潮，但债券市场却依然压力山大，分析师警告信用市场必须保持稳定。",
+ "body": [
+  "虽然11月资本市场经历了关于人工智能（AI）的一场虚惊，美股目前已经恢复了平静，但债市的神经却依然紧绷，并没有完全缓过劲来。",
+  "市场策略师指出，目前最关键的是信用市场必须保持稳定，否则美联储（Federal Reserve）可能会在年底给市场泼冷水，扮演类似“圣诞怪杰（Grinch）”的角色。",
+  "> “Credit needs to stay calm, otherwise, the Fed becomes the Grinch as it relates to markets.”\n> —— 市场策略师 (Strategist)"
+ ],
+ "tags": [
+  "美股",
+  "债券市场",
+  "美联储",
+  "AI概念股",
+  "财经观察"
+ ],
+ "original_title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+ "lang": "en",
+ "published": "2026-12-03T12:40:00+00:00",
+ "created": "2026-12-03T12:56:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "a534a1a145",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews",
+ "title": "川普政府要查引发空管瘫痪的承包商？",
+ "summary": "川普政府呼吁对导致空中交通中断的幕后承包商进行调查，同时新闻还关注了万斯的人口民粹主义政治路线以及退休后追求极限挑战的“超级婴儿潮一代”。",
+ "body": [
+  "近日据《华尔街日报》报道，川普（Donald Trump）政府已公开呼吁，对此前造成空中交通瘫痪的幕后承包商展开全面调查，以厘清事故责任。",
+  "与此同时，这篇报道还披露了其他几条备受关注的政经与社会动态：",
+  "- 共和党副总统候选人万斯（JD Vance）将经济民粹主义视为解决该党政治困境的良药\n- 一群被称为“超级婴儿潮一代”（super boomers）的老年人正在退休后疯狂追求极限运动与冒险生活",
+  "对于经常往返中美或在美国国内出差的华人来说，航空系统的稳定直接关系到出行安全与效率。此次空管故障引发的调查，或许能促使相关部门整顿外包服务质量，避免未来再次遭遇延误和行程泡汤的尴尬。"
+ ],
+ "tags": [
+  "川普政府",
+  "航空安全",
+  "承包商调查",
+  "美国新闻",
+  "华尔街日报"
+ ],
+ "original_title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
+ "lang": "en",
+ "published": "2026-12-03T10:47:00+00:00",
+ "created": "2026-12-03T12:54:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
