@@ -1,0 +1,26 @@
+{
+ "key": "fc1b4aff31",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/03/donald-trump-has-some-fair-points-about-the-smithsonian",
+ "title": "特朗普批评史密森尼学会，说得有道理吗？",
+ "summary": "特朗普近期对著名的史密森尼学会提出批评，经济学人发文分析认为他虽然指出了某些合理的问题，但其真实意图并非探讨历史，而是试图由自己来定义历史。",
+ "body": [
+  "近日，美国前总统特朗普（Donald Trump）对著名的史密森尼学会（Smithsonian Institution）公开发表批评，引发了各界关注。知名媒体《经济学人》撰文指出，特朗普虽然在批评中抓住了一些客观存在的合理痛点，但他真正的目的似乎是想直接主导历史叙事，而不是进行理性的公共辩论。",
+  "## 历史应当辩论还是由人决定",
+  "文章分析认为，在如何看待和展示国家历史的问题上，特朗普表现出了强烈的掌控欲。他更倾向于直接“规定”历史应该怎么写、怎么讲，而不是容许不同的声音和深度的社会辩论。这种做法虽然能在政治上迎合特定群体，但也引发了关于文化机构独立性和历史客观性的担忧。对于关注美国社会文化走向的海外华人来说，这类围绕主流文化叙事的争论，也常常折射出美国社会在价值观上的持续撕裂。"
+ ],
+ "tags": [
+  "特朗普",
+  "史密森尼学会",
+  "美国历史",
+  "文化争论"
+ ],
+ "original_title": "Donald Trump has some fair points about the Smithsonian",
+ "lang": "en",
+ "published": "2026-12-03T13:57:54+00:00",
+ "created": "2026-12-03T15:10:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

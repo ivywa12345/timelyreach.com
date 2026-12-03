@@ -1,0 +1,27 @@
+{
+ "key": "fa2783979a",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+ "title": "比尔·盖茨眼中的AI未来：这绝对不只是个泡沫！",
+ "summary": "微软联合创始人比尔·盖茨在接受采访时，分享了他对人工智能发展的最新看法，他认为AI并非泡沫，将对未来产生深远影响。",
+ "body": [
+  "近期，微软公司（Microsoft）联合创始人比尔·盖茨（Bill Gates）接受了《经济学人》（The Economist）杂志的专访，畅谈了他对当前大火的人工智能（AI）技术的最新看法和未来预期。",
+  "## AI绝非昙花一现",
+  "针对外界对人工智能是否只是资本炒作出来的泡沫的担忧，比尔·盖茨给出了明确的回应。他认为，AI技术的演进速度和实际应用潜力都极为惊人，它将彻底改变人类的工作和生活方式，其重要性怎么评估都不为过。",
+  "在这场技术浪潮中，各方都在密切关注AI将如何重塑全球产业格局。对于身处海外的华人来说，无论是日常工作效率的提升，还是下一代在职场上的竞争压力，AI都将带来无法忽视的变革。"
+ ],
+ "tags": [
+  "比尔盖茨",
+  "人工智能",
+  "微软",
+  "科技趋势"
+ ],
+ "original_title": "What Bill Gates expects from AI",
+ "lang": "en",
+ "published": "2026-12-03T13:57:54+00:00",
+ "created": "2026-12-03T15:13:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

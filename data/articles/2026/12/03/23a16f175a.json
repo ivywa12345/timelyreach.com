@@ -1,0 +1,34 @@
+{
+ "key": "23a16f175a",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+ "title": "川普媒体公司急需还债，加密货币巨头雪中送炭？",
+ "summary": "Coinbase和Blockchain.com的关联公司向川普旗下媒体公司（Trump Media）总共借出4.5亿美元，帮助其偿还高达近9亿美元的比特币投资相关债务。这两家加密巨头此前曾在美国大选中进行巨额政治捐款，引发了外界对政商关系的关注。",
+ "body": [
+  "加密货币行业两大巨头Coinbase和Blockchain.com的关联公司向美国总统川普（Donald Trump）旗下的媒体公司（Trump Media & Technology Group）**总共借出4.5亿美元**，帮其赶在截止日前偿还了接近9亿美元的债务。这笔资金是通过抵押比特币获得的，用来填补川普媒体此前因押注加密货币而背负的巨额财务窟窿。",
+  "## 政治捐款与商业贷款交织",
+  "Coinbase的子公司出资2.5亿美元，Blockchain.com的关联公司出资2.0亿美元。值得注意的是，这两家公司此前都是政治捐款大户：",
+  "- Coinbase在2026年中期选举周期向候选人捐赠了5780万美元，并迅速与川普核心圈子建立联系，其CEO布莱恩·阿姆斯特朗（Brian Armstrong）曾多次造访白宫。",
+  "- Blockchain.com在2025年川普重返白宫后不久，向其主要的超级政治行动委员会MAGA Inc.捐赠了500万美元。",
+  "- 在贷款敲定前不久，川普政府刚给予Coinbase建立全国信托银行的最终有条件批准。",
+  "> \"这笔安排与我们正常的商业运作完全一致，是我们面向全球合作伙伴和客户的标准超额抵押比特币借贷计划的一部分。\" Blockchain.com发言人表示。",
+  "## 比特币赌局与债务危机",
+  "川普媒体作为“真相社交”（Truth Social）的母公司，此前在2025年筹集了约24亿美元用于大举押注比特币。然而随着比特币价格从高位回落，投资者纷纷要求在11月30日赎回总计约88.35亿美元的债务。川普媒体最终靠着这两笔新贷款以及出售比特币相关证券，才险险过关。",
+  "新贷款也让川普媒体背上了过去没有的定期利息压力：Blockchain.com的贷款年利率高达 **8.15%**，而Coinbase的利率则随着美联储基准利率浮动。如果未来无法按时还款，其质押的比特币将面临风险。对于在美华人而言，加密货币政策的走向与大厂合规监管息息相关，这场政商两界的资金深度绑定，也再次凸显了加密行业在华盛顿日益膨胀的影响力。"
+ ],
+ "tags": [
+  "川普媒体",
+  "Coinbase",
+  "Blockchain.com",
+  "加密货币",
+  "比特币债务"
+ ],
+ "original_title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+ "lang": "en",
+ "published": "2026-12-03T14:23:01+00:00",
+ "created": "2026-12-03T15:11:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

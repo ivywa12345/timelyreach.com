@@ -1,0 +1,27 @@
+{
+ "key": "0b157234f1",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/more-finns-doubt-us-would-help-nato-allies-in-war-survey-shows",
+ "title": "芬兰人对美国没信心？最新民调：近半数觉得打仗时美国不会帮盟友",
+ "summary": "一项最新民调显示，将近一半的芬兰人认为，如果爆发战争，美国不会出手援助欧洲的北约盟友。",
+ "body": [
+  "彭博社（Bloomberg）报道的一项最新调查显示，将近一半的芬兰人对美国是否会在关键时刻拔刀相助存疑，近半数受访者认为美国不会在战争中帮助其欧洲的北约盟友。",
+  "作为北约的新成员国，芬兰民众这一民调结果反映出欧洲国家对美国未来安全承诺的普遍担忧。随着地缘政治局势的持续紧张，盟友之间对于集体防防御的信任度正面临新的考验。",
+  "对于身处海外、关注国际局势的华人来说，美欧同盟关系的微妙变化不仅关乎远在大西洋彼岸的安全格局，也可能对全球经济和地区的整体稳定产生深远影响。"
+ ],
+ "tags": [
+  "芬兰",
+  "美国",
+  "北约",
+  "国际新闻",
+  "民调"
+ ],
+ "original_title": "More Finns Doubt US Would Help NATO Allies in War, Survey Shows",
+ "lang": "en",
+ "published": "2026-12-03T14:22:40+00:00",
+ "created": "2026-12-03T15:11:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

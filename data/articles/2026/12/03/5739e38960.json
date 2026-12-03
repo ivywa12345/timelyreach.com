@@ -1,0 +1,29 @@
+{
+ "key": "5739e38960",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews",
+ "title": "亚洲股市靠科技股续命？涨势虚弱让人心里没底",
+ "summary": "亚洲股市近期受到科技股带动出现反弹，但市场对人工智能交易及高利率前景的担忧依然存在，整体涨势显得十分脆弱。",
+ "body": [
+  "近期亚洲股市迎来了一波反弹，主要动力来自科技股的强劲表现。不过，这种表面上的热闹并没有让投资者完全放心，大家普遍担心这波行情可能不够扎实。",
+  "## 隐忧重重的美好行情",
+  "虽然科技板块把大盘拉了上去，但市场情绪依然相当谨慎。华尔街日报（The Wall Street Journal）指出，这种不稳固的涨势背后，折射出市场对两大核心问题充满焦虑：",
+  "- 人工智能（AI）相关投资的热潮能否持续\n- 利率可能长时间保持在高位的潜在风险",
+  "对于把资产配置在全球市场的海外华人来说，科技股的震荡和利率走势直接牵动着投资钱包。在目前这种“看起来在涨、其实很虚”的市场环境下，盲目追高风险不小，守住本金、关注美联储（Federal Reserve）接下来的利率动向依然是稳妥的选择。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "科技股",
+  "人工智能",
+  "美联储利率",
+  "海外投资"
+ ],
+ "original_title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
+ "lang": "en",
+ "published": "2026-12-03T06:15:00+00:00",
+ "created": "2026-12-03T15:12:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

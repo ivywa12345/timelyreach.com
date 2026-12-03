@@ -1,0 +1,27 @@
+{
+ "key": "c4e90aaca7",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
+ "title": "瑞银想在美国发财？参议院委员会：先把二战“纳粹账户”的事说清楚！",
+ "summary": "美国参议院委员会对瑞士银行巨头瑞银施加压力，要求财政部加强对该行的监管，这给正寻求在美国扩张的瑞银带来了不小的新挑战。",
+ "body": [
+  "美国参议院委员会近日将矛头指向了瑞士银行巨头瑞银集团（UBS），因历史上的纳粹账户问题对其施加了沉重压力，并公开呼吁财政部对其进行更严格的监管。",
+  "## 扩张之梦遇阻",
+  "这波针对瑞银的压力来得十分微妙。目前，这家瑞士银行业巨头正越来越依赖美国市场来寻找未来的业务增长点，但历史遗留问题显然成了他们开拓美国市场的一大绊脚石。"
+ ],
+ "tags": [
+  "瑞银",
+  "美国参议院",
+  "纳粹账户",
+  "银行监管",
+  "华尔街日报"
+ ],
+ "original_title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
+ "lang": "en",
+ "published": "2026-12-03T14:18:00+00:00",
+ "created": "2026-12-03T15:03:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

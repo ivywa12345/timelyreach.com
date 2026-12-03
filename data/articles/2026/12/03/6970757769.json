@@ -1,0 +1,26 @@
+{
+ "key": "6970757769",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/debt-shy-guatemala-urged-to-spend-its-way-to-investment-grade",
+ "title": "死守低债务却难升级？危地马拉被劝“花钱买评级”",
+ "summary": "在全球各国都在拼命控制债务的潮流下，对债务感到恐惧的危地马拉却被经济学家和机构劝说：要想拿到更高的信用评级，你们得学会花钱！",
+ "body": [
+  "在全球政府都在勒紧裤腰带、努力控制飙升债务的时候，中美洲国家危地马拉（Guatemala）却面临着截然不同的劝告：多花点钱吧，这样才能拿到投资级信用评级！",
+  "长期以来，危地马拉对债务有着一种“恐慌”心理，政府开支一直非常保守。然而，这种极度抗拒借债的做法并没有帮他们换来国际评级机构的最高认可，反而被外界指出，基础设施和公共投资的严重不足，成了国家经济再上台阶的绊脚石。",
+  "目前，国际社会和分析人士正在敦促危地马拉改变这种保守的财政思路，通过适度增加政府开支来刺激经济、改善基础设施。只有把经济蛋糕做大、各项指标达标，才有希望在信用评级上实现突破，从而在国际资本市场上获得更低的融资成本。"
+ ],
+ "tags": [
+  "危地马拉",
+  "信用评级",
+  "政府债务",
+  "海外经济"
+ ],
+ "original_title": "Debt-Shy Guatemala Urged to Spend Its Way to Investment Grade",
+ "lang": "en",
+ "published": "2026-12-03T14:42:19+00:00",
+ "created": "2026-12-03T15:10:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

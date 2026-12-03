@@ -1,0 +1,26 @@
+{
+ "key": "070cd2dcd1",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?mod=rss_Technology",
+ "title": "前Palantir牛人创业！这家网络安全新秀狂揽1.4亿",
+ "summary": "由前Palantir员工创立的网络安全初创公司Method成功融资1.4亿美元，估值飙升至14亿美元，专注保护关键基础设施和服务。",
+ "body": [
+  "前Palantir员工出来创业又拿大钱了！主打保护关键基础设施的网络安全初创公司Method（Method）近日宣布，成功在新一轮融资中斩获 **1.4亿美元**，公司的估值也随之飙升到了 **14亿美元** 的独角兽级别。",
+  "这家公司由几位具备深厚网络安全背景的前Palantir员工联手创立。在如今黑客攻击日益猖獗、关键民生和服务系统频频成为勒索目标的背景下，资本对这类硬核安防项目的热情可以说是居高不下。",
+  "对于在海外打拼、从事科技和IT行业的华人来说，网络安全领域的火热不仅意味着更多的职业跳槽和投资机会，也提醒我们在日常生活中要更加警惕日益复杂的网络威胁。"
+ ],
+ "tags": [
+  "网络安全",
+  "初创公司",
+  "融资",
+  "Palantir"
+ ],
+ "original_title": "Cyber Startup Method Raises $140 Million to Secure Critical Services",
+ "lang": "en",
+ "published": "2026-12-03T14:03:00+00:00",
+ "created": "2026-12-03T15:03:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

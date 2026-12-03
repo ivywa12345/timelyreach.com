@@ -1,0 +1,27 @@
+{
+ "key": "f99d16212a",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
+ "title": "全民医保还早？美国医保巨头其实面临更急的麻烦",
+ "summary": "华尔街日报分析指出，比起遥远的全民医保，美国医疗保险公司当前面临的最大风险是来自两党对压缩其利润空间的持续推挤。",
+ "body": [
+  "虽然政客们热议的“全民医保”短期内很难真正落地，但华尔街分析认为，医疗保险公司（Health Insurers）当下正面临一个更现实、也更迫在眉睫的威胁——来自美国国会两党的持续挤压。",
+  "长期以来，投资者一直把“全民医保”当作悬在医疗保险行业头上的达摩克利斯之剑。但据《华尔街日报》专栏作家大卫·威纳（David Wainer）指出，对资本市场而言，眼下更真实的风险其实是华盛顿两党正在稳步推进的一系列政策，目的就是要联手压缩医保公司的利润空间。",
+  "对于在美华人来说，医疗保险费用的涨跌、医保报销政策的变化直接关系到每个家庭的钱包。无论是看病吃药的个人负担，还是公司提供的医疗福利，都可能受到这些政策博弈的影响。在通胀压力下，密切关注医保行业的政策走向，有助于更好地规划家庭医疗预算。"
+ ],
+ "tags": [
+  "医疗保险",
+  "美国医保",
+  "华尔街日报",
+  "在美生活",
+  "医保政策"
+ ],
+ "original_title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+ "lang": "en",
+ "published": "2026-12-03T10:30:00+00:00",
+ "created": "2026-12-03T15:13:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

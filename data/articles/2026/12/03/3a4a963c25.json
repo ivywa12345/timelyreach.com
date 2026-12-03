@@ -1,0 +1,27 @@
+{
+ "key": "3a4a963c25",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/03/us-news/new-alleged-nancy-guthrie-ransom-note-sent-to-tmz-and-writer-makes-impossible-demand/",
+ "title": "纳希·格思里失踪案再现神秘勒索信？写信人漫天要价被媒体和FBI拒绝",
+ "summary": "娱乐媒体TMZ收到一封声称与NBC主持人母亲纳希·格思里失踪案有关的新勒索信，但发信人的要求根本无法满足，TMZ负责人已表态拒绝并会将信息移交联邦调查局（FBI）。",
+ "body": [
+  "近日，美国知名娱乐媒体 TMZ 收到了一封自称掌握NBC早间秀《今日秀》（Today Show）主持人萨凡纳·格思里（Savannah Guthrie）失踪母亲纳希·格思里（Nancy Guthrie）相关重要信息的电子邮件，但发信人却提出了无法实现的勒索要求。",
+  "TMZ 负责人哈维·莱文（Harvey Levin）在一则视频中公开回应了此事，直言发信人的要求是 FBI 绝对不可能答应的，而 TMZ 也绝不会介入其中。莱文呼吁这位神秘发信人主动与他们联系，并承诺收到的任何实质性信息都会立刻转交给 FBI 处理。此前，该案已经收到过多次被判定为虚假的勒索信，甚至有人因此认罪。",
+  "纳希·格思里在亚利桑那州图森市附近的家中失踪时 **84岁**。尽管相关部门展开了大规模的多机构联合搜救，但目前仍未有人因她的失踪而被起诉，案件仍在进一步调查中。"
+ ],
+ "tags": [
+  "纳希·格思里",
+  "失踪案",
+  "TMZ",
+  "FBI",
+  "勒索信"
+ ],
+ "original_title": "New alleged Nancy Guthrie ransom note sent to TMZ — and writer makes impossible demand",
+ "lang": "en",
+ "published": "2026-12-03T14:53:07+00:00",
+ "created": "2026-12-03T15:14:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

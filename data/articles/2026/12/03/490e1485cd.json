@@ -1,0 +1,30 @@
+{
+ "key": "490e1485cd",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+ "title": "数据中心成了新目标？这群人专偷AI急需的高科技设备！",
+ "summary": "除了显卡走私，海外近期出现了一种针对数据中心硬件的新型盗窃犯罪，大量用于支撑AI技术的高科技设备在运输途中被劫掠。",
+ "body": [
+  "最近科技圈除了各种芯片走私的新闻，还盯上了一个利润惊人的新灰色产业——针对数据中心硬件的武装劫掠。",
+  "## 瞄准数据中心硬件",
+  "根据《经济学人》（The Economist）的报道，越来越多的盗窃案开始将目标对准运往数据中心（Data Centres）的高科技设备和套件（kit）。",
+  "- 随着人工智能爆发，数据中心建设需求激增",
+  "- 核心硬件设备价值高昂且极易出手",
+  "- 运输途中的安保漏洞成了犯罪分子下手的绝佳时机",
+  "这类犯罪不仅造成了巨大的经济损失，也打乱了各大科技公司扩容算力的计划。对于关注科技股和海外供应链安全的华人朋友来说，这类产业链末端的治安风险也开始敲响警钟。"
+ ],
+ "tags": [
+  "数据中心",
+  "科技犯罪",
+  "AI硬件",
+  "海外治安"
+ ],
+ "original_title": "The other tech-smuggling scheme",
+ "lang": "en",
+ "published": "2026-12-03T13:57:54+00:00",
+ "created": "2026-12-03T15:14:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

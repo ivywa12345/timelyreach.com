@@ -1,0 +1,28 @@
+{
+ "key": "6e898c5582",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
+ "title": "英伟达和巴神的公司治理，能给大企业董事会带来啥启发？",
+ "summary": "经济学人分析了英伟达与伯克希尔·哈撒韦公司的成功经验，指出公司治理中的结构、任期和责任对保持董事会独立思考能力至关重要。",
+ "body": [
+  "最近《经济学人》发文探讨了企业董事会的治理经，拿市值大涨的芯片巨头英伟达（Nvidia）和股神巴菲特（Warren Buffett）旗下的伯克希尔·哈撒韦（Berkshire Hathaway）做例子，看看怎么才能让董事会保持清醒和独立。文章指出，公司的组织结构、董事任期和责任设计，都是防止董事会变成“橡皮图章”的关键。",
+  "## 独立思考的秘诀在哪",
+  "这两家大公司虽然行业完全不同，但在治理上都有独到之处。伯克希尔·哈撒韦通过精简的结构和独特的企业文化，让董事会能够真正发挥监督作用。而英伟达（Nvidia）则在应对市场剧变时，展现了极强的敏捷度，这与他们的管理架构密不可分。良好的制度能确保董事敢于向管理层说不，而不是盲目顺从。",
+  "对我们海外华人来说，无论是自己创业、在大企业打工，还是投资美股，了解这些巨头的运作逻辑，能帮我们更好地看清商业风向，评估公司的长期价值和抗风险能力。"
+ ],
+ "tags": [
+  "英伟达",
+  "伯克希尔哈撒韦",
+  "公司治理",
+  "美股投资",
+  "经济学人"
+ ],
+ "original_title": "Lessons for boards from Nvidia and Berkshire Hathaway",
+ "lang": "en",
+ "published": "2026-12-03T13:57:54+00:00",
+ "created": "2026-12-03T15:10:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

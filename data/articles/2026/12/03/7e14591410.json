@@ -1,0 +1,22 @@
+{
+ "key": "7e14591410",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
+ "title": "人工智能加密技术的突破引发了人们对比特币末日的担忧",
+ "summary": "加密货币和网络安全领域的知名人士担心，由人工智能驱动的发现可能会削弱数字货币所使用的加密工具。",
+ "body": [
+  "加密货币和网络安全领域的知名人士担心，由人工智能驱动的发现可能会削弱数字货币所使用的加密工具。",
+  "（以上为华尔街日报内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "华尔街日报"
+ ],
+ "original_title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+ "lang": "en",
+ "published": "2026-12-03T13:22:00+00:00",
+ "created": "2026-12-03T15:08:31+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

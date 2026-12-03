@@ -1,0 +1,27 @@
+{
+ "key": "36faf8221e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews",
+ "title": "黎巴嫩真主党支持者与军方爆发冲突，局势剑拔弩张！",
+ "summary": "黎巴嫩真主党支持者因不满涉嫌运输爆炸物的成员被起诉，与黎巴嫩政府军爆发冲突。",
+ "body": [
+  "近来黎巴嫩局势再度紧张，亲伊朗的武装组织真主党（Hezbollah）的支持者们走上街头，抗议司法部门起诉那些被指控运送爆炸物的组织成员，期间抗议活动演变成了与黎巴嫩士兵的暴力冲突。",
+  "## 事件背景与冲突",
+  "这次抗议的导火索是真主党成员面临法律指控，罪名是涉嫌运输爆炸物。长期以来，真主党在黎巴嫩政坛和地方上拥有巨大影响力，此次支持者与国家军队正面冲突，凸显出该国脆弱的安全局势以及政府与民兵组织之间日益加剧的对峙状态。",
+  "目前冲突的具体伤亡人数和后续发展仍在持续关注中，各方都在密切注视局势是否会进一步恶化。"
+ ],
+ "tags": [
+  "黎巴嫩",
+  "真主党",
+  "中东局势",
+  "抗议冲突"
+ ],
+ "original_title": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government",
+ "lang": "en",
+ "published": "2026-12-03T14:58:00+00:00",
+ "created": "2026-12-03T15:02:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

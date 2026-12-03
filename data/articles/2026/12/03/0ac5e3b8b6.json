@@ -1,0 +1,25 @@
+{
+ "key": "0ac5e3b8b6",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+ "title": "股市一波动，大家天天盯着账户看？",
+ "summary": "根据富达（Fidelity）的一项最新调查，今年股市波动剧烈，投资者对资产组合的关注度大幅上升，有24%的人选择每天查看投资情况，这一比例是去年的两倍。",
+ "body": [
+  "今年股市大起大落，华人的微信群和论坛里也三天两头讨论行情。根据富达（Fidelity）最新发布的一项调查显示，面对市场的剧烈波动，今年投资者盯盘盯得比以前勤快多了。其中，有 **24%** 的受访者表示自己会**每天查看投资组合**，这个比例直接达到了去年的两倍之多。",
+  "理财专家提醒，频繁看盘虽然能满足一时的新鲜感或焦虑感，但往往容易让人做出冲动的决定。对于咱们海外华人来说，辛辛苦苦攒下的血汗钱放在股市里，与其每天心惊肉跳地盯着涨跌，不如提前做好资产配置，制定好长期的投资策略，免得被市场的短期波动乱了阵脚。"
+ ],
+ "tags": [
+  "股市波动",
+  "投资理财",
+  "富达调查",
+  "海外华人"
+ ],
+ "original_title": "This is the most common move investors make when the stock markets swing",
+ "lang": "en",
+ "published": "2026-12-03T14:01:00+00:00",
+ "created": "2026-12-03T15:15:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

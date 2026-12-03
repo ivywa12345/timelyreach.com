@@ -1,0 +1,28 @@
+{
+ "key": "97bfca2803",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+ "title": "应届生找工作这么难，真能全怪AI吗？",
+ "summary": "探讨了当前毕业生就业市场遇冷的原因，指出这场“应届生萧条”的罪魁祸首可能并非人们热议的ChatGPT等人工智能，而是远程办公的普及。",
+ "body": [
+  "最近这几年，大学毕业生找工作是越来越难了，很多人把这口锅扣在了人工智能（AI）头上，但《经济学人》杂志指出，这场“应届生萧条”的罪魁祸首可能根本不是 ChatGPT，而是大家早就习惯了的 Zoom。",
+  "## 罪魁祸首可能是 Zoom",
+  "过去公司招新人，往往看中的是年轻人的潜力、态度和一张白纸的可塑性。但自从远程和混合办公模式普及后，老板们发现带实习生和应届生实在太难了。隔着屏幕教新人不仅效率低下，而且成本极高。公司现在更倾向于直接招有经验的老手，导致毕业生们的敲门砖直接被砸碎了。",
+  "## 对在美华人的影响",
+  "对于在美国的华人留学生和职场新人来说，这种转变意味着光靠名校学历和实习经历已经不够用了。在远程办公大行其道的当下，如何向雇主证明自己能“即插即用”、不需要花费团队太多精力去培训，成了能不能拿到 **工作签证** 和 Offer 的关键所在。"
+ ],
+ "tags": [
+  "求职就业",
+  "人工智能",
+  "职场趋势",
+  "留学生"
+ ],
+ "original_title": "Is AI to blame for the graduate recession?",
+ "lang": "en",
+ "published": "2026-12-03T12:15:43+00:00",
+ "created": "2026-12-03T15:03:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

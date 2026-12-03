@@ -1,0 +1,27 @@
+{
+ "key": "635ed6894d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?mod=rss_Technology",
+ "title": "马斯克想把数据中心送上太空？这家初创公司直接把它们扔进太平洋！",
+ "summary": "初创公司Panthalassa成功融资2.5亿美元，计划在太平洋建造由海浪驱动的数据中心，为AI时代寻找新的能源和散热解决方案。",
+ "body": [
+  "人工智能时代耗电惊人，科技大佬们为了寻找数据中心的新去处八仙过海。埃隆·马斯克（Elon Musk）把目光投向了太空，而一家名为Panthalassa的初创公司则反其道而行之，刚刚成功筹集了 **2.5亿美元** 的资金，准备把数据中心直接搬进太平洋里，利用源源不断的海浪来发电和散热。",
+  "## 太平洋里泡机房",
+  "- 传统数据中心面临严重的电力短缺和散热难题\n- Panthalassa计划利用海洋的海浪动力来解决能源问题\n- 该公司目前已成功筹集到2.5亿美元的启动资金",
+  "对于在海外关注科技发展和AI浪潮的华人来说，数据中心耗电过大已经开始推高当地的民用电费。这种将服务器泡在海里借力自然的创新尝试，或许能缓解未来AI用电紧张的问题，甚至间接影响到大家的钱包和科技股的走向。"
+ ],
+ "tags": [
+  "科技创新",
+  "人工智能",
+  "数据中心",
+  "新能源"
+ ],
+ "original_title": "A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
+ "lang": "en",
+ "published": "2026-12-03T14:00:00+00:00",
+ "created": "2026-12-03T15:09:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

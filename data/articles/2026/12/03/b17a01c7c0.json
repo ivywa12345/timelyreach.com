@@ -1,0 +1,35 @@
+{
+ "key": "b17a01c7c0",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+ "title": "人工智能突然威胁网络加密？科技巨头联手急发警告！",
+ "summary": "人工智能在数学领域的快速进展对密码学构成了潜在威胁，近期关于Anthropic的一则泄露消息引发了业界对新一代加密标准安全性的担忧。美国国家安全局（NSA）和各大科技巨头纷纷呼吁加速向后量子密码学过渡，这也为量子计算和网络安全板块带来了新的投资机会。",
+ "body": [
+  "最近，一则关于人工智能公司Anthropic的内部泄露消息让整个科技圈和金融市场捏了一把汗：人工智能在数学上的飞速发展，竟然对被称为“基于格（lattice-based）”的前沿密码学带来了理论上的威胁，未来可能会被具备强大功能的量子计算机攻破。",
+  "虽然目前这种强大的量子计算机还没问世，但专家估计它可能在几年内就会出现。美国国家安全局（NSA）随即发出警告，要求各机构必须优先过渡到被称为“后量子密码学”的新安全标准。苹果（Apple）、谷歌（Google）、微软（Microsoft）、亚马逊（Amazon）、OpenAI、Anthropic、甲骨文（Oracle）和Cloudflare等八大科技巨头更是罕见地发表了联合声明，强调全网升级加密标准的重要性。",
+  "> We are working to support organizations and governments in implementing this change across the internet.\n> OpenAI, Apple, Anthropic, Oracle, Cloudflare, Microsoft, Google and Amazon",
+  "## 市场震动与投资机遇",
+  "这起事件不仅在周四早盘引发了加密货币价格的下跌，也被业内视作量子时代的“消防演习”。不过，危机之中往往藏着机遇。随着量子计算板块在过去几个月经历回调，分析人士认为现在可能是长期布局的好时机。例如，Defiance量子ETF（QTUM）自8月中旬以来下跌了约**20%**，但近期已有回暖迹象。业内专家表示，这提醒了所有人量子计算正在加速走来，并将在生态系统中扮演关键角色。",
+  "## 密码敏捷性成新解法",
+  "面对潜在威胁，网络安全界现在最时髦的词汇是“密码敏捷性（cryptoagility）”，意思是指企业在保护信息和通信时，不能只押宝一种安全协议，而是需要具备多种策略、工作流程和技术，以便在不影响资金转账的前提下灵活切换和更新数字锁钥系统。加密公司QuSecure的CEO兼联合创始人丽贝卡·克劳瑟默（Rebecca Krauthamer）指出，最近AI的突破是一记“警钟”，企业必须以更灵活的方式应对线上安全问题。",
+  "> There is no universe that we can move forward in where we are not operating in a cryptographically agile manner.\n> Rebecca Krauthamer, QuSecure CEO",
+  "## 专家呼吁切勿过度恐慌",
+  "尽管理论上的威胁让人担忧，但多位密码学专家出面灭火，呼吁大家不要传播谣言。加密货币交易所Coinbase的密码学负责人耶胡达·林德尔（Yehuda Lindell）在社交平台X上表示，Anthropic的研究成果虽然改变了我们对某些基于格密码学的理解，但“这需要我们目前根本没有的量子计算机，即便有了，对现行标准也不切实际”。Cloudflare的研究人员也指出，目前的加密数据和互联网连接依然是安全的。",
+  "部分网络安全概念股近期表现亮眼，有效地逆市上涨，其中Cloudflare在过去三个月里上涨了**22%**，Palo Alto Networks上涨了**21%**，CrowdStrike上涨了**15%**。这也再次提醒我们，在AI飞速发展的时代，无论是企业资产安全还是个人隐私防护，网络安全与密码升级都已经刻不容缓。"
+ ],
+ "tags": [
+  "人工智能",
+  "网络安全",
+  "量子计算",
+  "加密货币",
+  "科技股"
+ ],
+ "original_title": "Tech companies give markets a scare about encryption. What investors need to know",
+ "lang": "en",
+ "published": "2026-12-03T14:13:57+00:00",
+ "created": "2026-12-03T15:07:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

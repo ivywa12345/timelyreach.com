@@ -1,0 +1,29 @@
+{
+ "key": "106a4eb368",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+ "title": "市场慌了？标普500下跌，比特币跌至两年新低",
+ "summary": "周四标普500指数下跌，投资者纷纷撤出风险资产。比特币下探至两年来的最低点，英伟达股价也有所回落，市场正密切关注英伟达CEO黄仁勋的最新国会证词。",
+ "body": [
+  "周四美股大盘走势疲软，标普500指数出现下滑，主要原因是交易员们开始主动从风险资产中撤资，避险情绪明显升温。",
+  "## 科技股与加密货币全线承压",
+  "- **比特币跌至两年新低**，加密货币市场遭遇重挫\n- 人工智能巨头英伟达公司（Nvidia Corp.）股价也出现回落",
+  "市场目前的焦点全在英伟达首席执行官黄仁勋（Jensen Huang）即将发表的更多证词上。作为近期风向标的科技股龙头，他的发言势必会牵动整个科技板块甚至大盘的神经。",
+  "对于咱们海外华人来说，近期股市和加密货币波动剧烈，如果手里持有相关科技股或币圈资产，投资时得多留个心眼，注意控制好风险，看紧自己的钱包。"
+ ],
+ "tags": [
+  "美股",
+  "比特币",
+  "英伟达",
+  "黄仁勋",
+  "投资理财"
+ ],
+ "original_title": "S&P 500 Slips With Huang Testimony Ahead, Mounting Crypto Fear",
+ "lang": "en",
+ "published": "2026-12-03T12:47:28+00:00",
+ "created": "2026-12-03T15:14:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
