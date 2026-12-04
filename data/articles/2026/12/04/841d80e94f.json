@@ -1,0 +1,27 @@
+{
+ "key": "841d80e94f",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?mod=rss_opinion",
+ "title": "黄仁勋国会表现遭吐槽：被华尔街日报专栏作家点名批评",
+ "summary": "华尔街日报专栏作家Peggy Noonan撰文吐槽英伟达CEO黄仁勋在国会表现不佳，认为他虽然被视作天才，但在国会听证时的表现却显得一问三不知。",
+ "body": [
+  "近日，《华尔街日报》知名专栏作家Peggy Noonan发表了一篇题为《Jensen Huang Deserves the Hook》的评论文章，把矛头指向了英伟达（Nvidia）CEO黄仁勋（Jensen Huang）。文章认为，这位在科技界被奉为天才的掌门人，在面对国会议员时却似乎并没有展现出应有的专业度。",
+  "在这篇评论中，作者直言不讳地指出，黄仁勋在来到国会接受质询时，表现得对很多关键问题“并不怎么了解”。虽然文章并未披露具体的质询细节，但这一公开批评也引发了外界对科技巨头高管应对监管和国会质询能力的关注。",
+  "对于关注美国科技股和半导体行业的海外华人来说，英伟达作为AI浪潮的核心企业，其高管的一举一动都备受瞩目。华盛顿政界对科技巨头的监管和审视正在收紧，这类国会层面的交锋未来可能会对相关企业的政策环境产生影响，进而牵动投资者的神经。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "英伟达",
+  "华尔街日报",
+  "美国国会",
+  "科技监管"
+ ],
+ "original_title": "Jensen Huang Deserves the Hook",
+ "lang": "en",
+ "published": "2026-12-03T23:23:00+00:00",
+ "created": "2026-12-04T08:24:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "0dbe322a73",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews",
+ "title": "台湾打造无人机“地狱景象”，真能挡住对手吗？",
+ "summary": "华尔街日报报道称，台湾正计划利用海陆空全方位的无人机蜂群战术，在战时形成包围圈以压倒敌人。",
+ "body": [
+  "据《华尔街日报》报道，台湾正在打造一个被称为无人机“地狱景象”（Hellscape）的防御计划，希望借此阻止大陆的进攻。",
+  "## 无人机蜂群战术",
+  "根据规划，战场上将出现密集的无人机攻击网，具体涵盖了以下几个核心部分：\n- 空中无人机进行侦察与打击\n- 水面舰艇无人化参与防御\n- 水下无人载具形成立体封锁",
+  "通过这种海陆空全方位的无人机饱和攻击，台湾希望能够系统性地淹没战场并压倒敌方力量。"
+ ],
+ "tags": [
+  "军事",
+  "无人机",
+  "台海局势",
+  "华尔街日报"
+ ],
+ "original_title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
+ "lang": "en",
+ "published": "2026-12-04T00:00:00+00:00",
+ "created": "2026-12-04T08:27:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

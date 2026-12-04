@@ -1,0 +1,31 @@
+{
+ "key": "9133f34c1b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+ "title": "AI泡沫要破？OpenAI传营收不及预期，欧洲股市应声下跌",
+ "summary": "受OpenAI营收增长放缓消息影响，科技股热度遇冷，带动欧洲股市集体走低，投资者开始重新审视AI板块的持续盈利能力。",
+ "body": [
+  "周二欧洲股市集体收跌，这背后居然是因为AI圈的“当红炸子鸡”OpenAI出状况了。有报道称，OpenAI目前的营收表现没有达到预期目标，这一消息瞬间浇灭了市场对AI概念股的热情，让投资者开始担心这波涨势是不是真的后劲不足。",
+  "## 市场担忧AI热度降温",
+  "这次下跌主要是因为大家对科技股的信心动摇了。作为AI行业的领头羊，OpenAI的动向一直被视为风向标，如果它的吸金能力不及预期，不仅是科技巨头，连带整个相关产业链都会变得很尴尬。",
+  "- 欧洲科技股板块全线承压，领跌大盘。",
+  "- 投资者担忧人工智能投资回报周期过长，后续资本投入可能缩减。",
+  "- 市场情绪从“狂热追涨”转向“谨慎观望”。",
+  "对于在美华人来说，这波波动可能影响到你的养老金账户或投资组合。如果科技巨头的盈利能力受到质疑，之前被AI浪潮推高的股价恐怕会迎来一波回调。建议大家近期盯紧科技股的季度财报，**谨慎配置资产，避免盲目追高**。"
+ ],
+ "tags": [
+  "OpenAI",
+  "欧洲股市",
+  "科技股",
+  "AI投资",
+  "美股"
+ ],
+ "original_title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
+ "lang": "en",
+ "published": "2026-12-04T08:11:02+00:00",
+ "created": "2026-12-04T08:26:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

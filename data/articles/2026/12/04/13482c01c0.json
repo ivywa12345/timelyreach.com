@@ -1,0 +1,27 @@
+{
+ "key": "13482c01c0",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
+ "title": "炒币也不香了？AI正在成为加密货币的新威胁",
+ "summary": "AI技术的飞速发展给加密货币领域带来了新的安全隐患，让本就降温的市场雪上加霜。",
+ "body": [
+  "如果你最近觉得身边的币圈朋友没那么活跃了，那可能不只是因为币价波动。根据《华尔街日报》（The Wall Street Journal）的最新报道，除了市场行情本身不给力之外，人工智能（AI）技术的崛起，正在成为威胁加密货币交易的一大新隐患。",
+  "简单来说，随着AI生成技术和计算能力的提升，黑客在破解加密算法、发起自动化诈骗方面的手段变得更加高效。对于投资者而言，这不仅意味着资产安全的风险在增加，也进一步削弱了比特币（Bitcoin）等加密资产在交易圈内的吸引力。",
+  "目前，不少机构投资者正开始重新审视持有加密货币的风险。对于咱们普通华人投资者来说，这确实是个提醒：在配置资产时，除了要盯着涨跌，背后的技术安全漏洞也成了绕不开的硬伤。毕竟，在AI时代，谁都不想成为被黑客盯上的那颗“韭菜”。"
+ ],
+ "tags": [
+  "加密货币",
+  "人工智能",
+  "投资理财",
+  "网络安全",
+  "比特币"
+ ],
+ "original_title": "AI Is Threatening to Swallow the Crypto Trade",
+ "lang": "en",
+ "published": "2026-12-03T21:55:00+00:00",
+ "created": "2026-12-04T08:26:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

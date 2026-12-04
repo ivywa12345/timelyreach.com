@@ -1,0 +1,27 @@
+{
+ "key": "1296b930d4",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
+ "title": "当AI遇上战争，人类正在玩火？",
+ "summary": "经济学人发文警告，人工智能正加速战争进程，极大地增加了灾难性失误的风险，全世界必须清醒认识到AI与战争结合的严重威胁。",
+ "body": [
+  "近期《经济学人》（The Economist）发表了一篇题为《世界必须警惕AI与战争的风险》（The world must wake up to the risks of AI and war）的文章，直言当一切都因人工智能而加速运转时，人类想要避免灾难性的错误将会变得难上加难。",
+  "## 科技加速带来的危机",
+  "这篇文章指出，AI技术正被迅速引入军事领域，导致战场上的决策和反应速度达到前所未有的量级。然而，战争节奏一旦突破人类的处理极限，由于算法盲区、误判或系统失控而引发连锁灾难的概率也将呈指数级上升。",
+  "对于关注全球局势的海外华人来说，大国之间在AI军事领域的竞争不仅关乎地缘政治稳定，更可能对全球经济、供应链甚至个人的海外资产安全产生深远影响。如何为失控的技术套上缰绳，已经成了全人类亟待解决的紧迫课题。"
+ ],
+ "tags": [
+  "人工智能",
+  "战争风险",
+  "经济学人",
+  "全球安全"
+ ],
+ "original_title": "The world must wake up to the risks of AI and war",
+ "lang": "en",
+ "published": "2026-12-03T10:09:43+00:00",
+ "created": "2026-12-04T08:24:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

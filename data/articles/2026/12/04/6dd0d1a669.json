@@ -1,0 +1,29 @@
+{
+ "key": "6dd0d1a669",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
+ "title": "黄仁勋在国会走下“神坛”？被参议员连环追问",
+ "summary": "英伟达CEO黄仁勋在国会山遭到参议员质询，其一贯以来的掌控全局形象受到挑战，议员们质疑其亲历亲为的管理风格与合规安全证词之间存在矛盾。",
+ "body": [
+  "英伟达（Nvidia）CEO黄仁勋近日在国会山出席听证会时，罕见地遇到了不小的麻烦，他一向备受推崇的“无所不能”的科技领袖形象在参议员们的严厉追问下受到了考验。",
+  "## 风格与证词的矛盾",
+  "在这场听证会上，参议员们直接向黄仁勋发难，焦点集中在他平日里以亲历亲为、事无巨细著称的管理风格，与他在遵守合规和安全性问题上的证词之间，似乎存在着难以自圆其说的矛盾。",
+  "尽管黄仁勋试图解释公司在相关事务上的立场，但议员们显然对这些回答并不完全买账，这场交锋也让外界得以一窥这家芯片巨头在华盛顿面临的监管压力。",
+  "作为近年来风头最劲的AI芯片掌门人，黄仁勋此次在国会受挫提醒着科技界：无论公司市值多高、技术多领先，面对监管机构时都必须给出更加严密的合理解释。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "英伟达",
+  "美国国会",
+  "科技监管",
+  "华尔街日报"
+ ],
+ "original_title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+ "lang": "en",
+ "published": "2026-12-04T02:33:00+00:00",
+ "created": "2026-12-04T08:24:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

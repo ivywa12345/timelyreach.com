@@ -1,0 +1,27 @@
+{
+ "key": "63e3ee0bad",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+ "title": "黄仁勋遭遇灵魂拷问？华尔街这波行情有点意思",
+ "summary": "华尔街日报最新消息指出，英伟达CEO黄仁勋近日面临了一系列棘手问题，同时加密货币市场遭遇重挫，而网络安全板块则逆势上涨。",
+ "body": [
+  "近日，芯片巨头英伟达（NVIDIA）掌门人黄仁勋（Jensen Huang）在公开场合遭遇了不小的挑战，面对了不少来自市场的尖锐提问。虽然具体细节未完全展开，但作为AI浪潮的核心人物，他的每一步动向都牵动着投资者的神经。",
+  "与此同时，金融市场的其他板块也经历了一轮过山车。加密货币遭遇了明显的滑铁卢，多头遭到痛击；而另一边，网络安全概念股则表现抢眼，逆势迎来了一波上涨行情，资金避险和板块轮动的迹象相当明显。",
+  "对于咱们海外华人来说，科技股的波动直接关乎大家的投资账户和退休金。不管是AI概念的分化，还是加密货币和网络安全板块的冰火两重天，都在提醒大家：市场风向变得太快，配置资产时还得谨慎为上。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "英伟达",
+  "加密货币",
+  "网络安全",
+  "美股"
+ ],
+ "original_title": "Jensen Huang Faces Tough Questions",
+ "lang": "en",
+ "published": "2026-12-03T21:28:00+00:00",
+ "created": "2026-12-04T08:27:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

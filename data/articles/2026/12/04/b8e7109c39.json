@@ -1,0 +1,27 @@
+{
+ "key": "b8e7109c39",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+ "title": "OpenAI 赚钱速度慢下来了？年终冲刺业绩未达预期",
+ "summary": "OpenAI 在年终冲刺阶段未能达到预期的收入增长目标，截至11月底，其年化营收约为500亿美元，与两个月前持平。",
+ "body": [
+  "人工智能领域的“当红炸子鸡”OpenAI 最近可能有点焦虑。据《华尔街日报》（The Wall Street Journal）报道，这家公司在冲刺年终业绩时，脚步似乎放慢了，并没有达到公司内部设定的收入增长预期。",
+  "数据显示，OpenAI 在11月底的年化营收指标约为 **500亿美元**。尴尬的是，这个数字和两个月前相比几乎没变。对于一家估值高企、研发支出如流水般烧钱的 AI 巨头来说，营收增长出现“停滞”，无疑给狂热的 AI 行业泼了一盆冷水。",
+  "目前，OpenAI 的收入主要依靠 ChatGPT 的订阅费以及向企业客户出售接口。对于不少在美华人从业者或者关注 AI 股票的投资者来说，这个消息值得关注——毕竟 AI 产业的造血能力直接影响着行业后续的投入力度和招聘节奏。如果收入增速不如预期，未来像算力投资、员工薪资水平等方面的红利是否还能持续，恐怕要打个问号了。"
+ ],
+ "tags": [
+  "OpenAI",
+  "人工智能",
+  "科技新闻",
+  "财务状况",
+  "商业分析"
+ ],
+ "original_title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+ "lang": "en",
+ "published": "2026-12-04T01:58:00+00:00",
+ "created": "2026-12-04T08:26:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

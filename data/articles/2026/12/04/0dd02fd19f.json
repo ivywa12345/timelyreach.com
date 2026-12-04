@@ -1,0 +1,26 @@
+{
+ "key": "0dd02fd19f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
+ "title": "经历魔幻一年后，华尔街大行预言：油价要迎来大跌？",
+ "summary": "麦格理集团预测，经过价格剧烈波动的一年后，全球石油市场将在2027年迎来严重的供过于求，从而拉低油价。",
+ "body": [
+  "经历了一整年“头晕目眩”的价格波动后，华尔街又给油市抛出一个大消息。根据麦格理集团（Macquarie Group Ltd.）的最新预测，全球石油市场在 **2027年** 将迎来一次“健康的过剩”，这意味着未来原油价格可能会被进一步拉低。",
+  "在此之前，由于地缘政治和宏观经济的各种不确定性，预测原油走势变得极其艰难。麦格理集团这次加入了一众机构的行列，成为最新一个发出油市将现“供给过剩（Glut）”警告的预测机构。",
+  "对于在海外生活的华人来说，油价下跌通常意味着直接利好：不管是开车上下班还是周末出游，加油时的钱包压力会明显减轻，整体的物价和物流成本也有望随之降温。"
+ ],
+ "tags": [
+  "油价",
+  "麦格理集团",
+  "能源市场",
+  "海外生活"
+ ],
+ "original_title": "Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists",
+ "lang": "en",
+ "published": "2026-12-04T06:18:31+00:00",
+ "created": "2026-12-04T08:28:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "ec5fd3817b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-04/uk-pound-below-1-30-points-to-unusually-weak-december",
+ "title": "英镑跌破1.30美元，这是要过个冷清的12月？",
+ "summary": "由于英镑对美元汇率跌破1.30关口，市场对英国年末经济表现出了罕见的担忧，同时苏格兰也确认了发行债券的计划。",
+ "body": [
+  "英镑近日对美元汇率跌破了 **1.30美元** 的重要关口，彭博社分析指出，这一不同寻常的疲软走势暗示今年12月的经济表现可能不容乐观。",
+  "与此同时，苏格兰官方也正式确认了发售债券的计划，这也给当地的财政规划带来了新的动向。",
+  "对于关注汇率和英国经济走势的海外华人来说，英镑走弱意味着英镑资产相对贬值，如果近期有留学、旅游或汇款回国等需求，需要密切关注汇率波动对钱包的影响。"
+ ],
+ "tags": [
+  "英镑汇率",
+  "英国经济",
+  "美元",
+  "苏格兰债券"
+ ],
+ "original_title": "UK Pound Below $1.30 Points to Unusually Weak December",
+ "lang": "en",
+ "published": "2026-12-04T07:56:30+00:00",
+ "created": "2026-12-04T08:29:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

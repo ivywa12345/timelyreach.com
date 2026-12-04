@@ -1,0 +1,28 @@
+{
+ "key": "f13b6deab9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
+ "title": "炒股怎么少交冤枉税？这个华尔街的新玩法要火了！",
+ "summary": "一种原本只在机构圈流行的“税务敏感长短仓”策略正在走向大众，规模已逼近2000亿美元，帮助投资者在股市赚钱的同时大幅降低税负。",
+ "body": [
+  "平时炒股最头疼的除了亏钱，就是每年厚厚一叠报税单里的资本利得税了。最近华尔街日报（Wall Street Journal）报道指出，一种名为“税务敏感长短仓”（tax-aware long-short strategy）的投资策略正在从小众走向主流，目前整个行业的管理规模已经膨胀到了 **近2000亿美元**。",
+  "## 什么是税务敏感策略",
+  "简单来说，这种策略的核心目的就是“少交冤枉税”。记者Miriam Gottfried在报道中提到，随着越来越多普通投资者希望在股票市场上获取收益，同时又不想被沉重的税收剥一层皮，这种能够智能实现“税收损失收获”（tax-loss harvesting）并对冲风险的组合策略受到了市场的大力追捧。",
+  "- 帮助投资者在获得市场收益的同时优化税务支出\n- 通过长短仓结合的方式来对冲市场下行风险\n- 过去主要由高净值人群和机构使用，现在正加速向大众投资者普及",
+  "对于咱们海外华人来说，在美国投资理财本就面临复杂的税制，资本利得税往往占了收益的一大块。如果这类税务优化工具未来更加普及和平民化，将能直接帮大家捂紧钱包，让辛辛苦苦赚到的投资收益更多地留在自己手里。"
+ ],
+ "tags": [
+  "美股投资",
+  "避税策略",
+  "个人理财",
+  "华尔街"
+ ],
+ "original_title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
+ "lang": "en",
+ "published": "2026-12-03T21:00:00+00:00",
+ "created": "2026-12-04T08:29:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
