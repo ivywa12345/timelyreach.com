@@ -1,0 +1,25 @@
+{
+ "key": "eb95b69bf2",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main",
+ "title": "赚钱了就大方！这家北美大行一年内两度加息",
+ "summary": "由于季度利润上升且信贷损失准备金减少，蒙特利尔银行（Bank of Montreal）宣布一年内第二次提高股息。",
+ "body": [
+  "手头宽裕的银行又开始给股东发福利了！加拿大蒙特利尔银行（Bank of Montreal）近日宣布提高股息，这也是他们一年内第二次增加分红，底气十足的背后是稳健的资产负债表和不断上升的季度盈利。",
+  "这次分红增加主要是因为该行的盈利表现亮眼，同时坏账准备金（即信贷损失准备金）也有所下降，显示出整体财务状况非常健康，抗风险能力过硬。对于在海外关注金融市场和投资理财的朋友来说，北美大行在经济波动中的稳健表现，往往也释放出市场流动性和银行板块的风向标信号。"
+ ],
+ "tags": [
+  "蒙特利尔银行",
+  "股息调整",
+  "金融财报",
+  "海外投资"
+ ],
+ "original_title": "Bank of Montreal Boosts Dividend After Rise in Quarterly Profit",
+ "lang": "en",
+ "published": "2026-12-02T16:03:00+00:00",
+ "created": "2026-12-04T09:02:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

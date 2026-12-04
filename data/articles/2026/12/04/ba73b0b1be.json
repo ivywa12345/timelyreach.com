@@ -1,0 +1,29 @@
+{
+ "key": "ba73b0b1be",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=rss_worldnews",
+ "title": "黄仁勋国会山“受审”3小时：真能让美国议员们放心吗？",
+ "summary": "英伟达CEO黄仁勋在国会山接受了长达3小时的闭门质询，但他似乎很难说服参议员们相信公司已经足够重视国家安全问题。",
+ "body": [
+  "英伟达（Nvidia）CEO黄仁勋（Jensen Huang）近日在国会山经历了一场硬仗。在长达三个多小时的听证会上，这位芯片巨头的掌门人面临着参议员们的轮番质询，试图打消他们对于公司国家安全合规性的疑虑。",
+  "## 核心交锋与质疑",
+  "作为全球AI浪潮的核心推手，英伟达的每一举动都牵动着华盛顿的神经。在此次听证会中，议员们的核心焦点在于这家公司是否真正把国家安全放在首位。然而，经过长达 **3个多小时** 的密集质询后，黄仁勋在说服立法者方面进展艰难，外界对科技巨头与国家监管之间的博弈依然充满担忧。",
+  "## 对海外华人的影响",
+  "对于关注科技行业和AI发展的海外华人来说，华盛顿对英伟达等头部企业的监管收紧，不仅关乎芯片供应链的稳定性，也可能进一步影响相关的就业市场和技术创新步伐。后续政策走向值得持续关注。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国国会",
+  "国家安全",
+  "芯片产业"
+ ],
+ "original_title": "The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling",
+ "lang": "en",
+ "published": "2026-12-03T19:50:00+00:00",
+ "created": "2026-12-04T09:00:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

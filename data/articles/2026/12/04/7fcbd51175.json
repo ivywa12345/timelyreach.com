@@ -1,0 +1,27 @@
+{
+ "key": "7fcbd51175",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
+ "title": "道明银行业绩大涨，今年第二次宣布加息分红！",
+ "summary": "道明银行（Toronto-Dominion Bank）公布最新季度财报，由于利润上升，该行今年第二次宣布提高股息分红，同时积极推进业务效率提升和人工智能应用。",
+ "body": [
+  "如果你持有加拿大道明银行（Toronto-Dominion Bank）的股票，最近应该能多拿一笔分红了。这家大型加拿大借贷机构近日公布了亮眼的季度财报，由于整体利润实现增长，他们决定今年第二次提高股息分红。",
+  "## 降本增效与AI助力",
+  "道明银行之所以能在本季度交出好成绩，主要是因为该行在大力追求更高的运营效率并积极削减成本。与此同时，他们还把人工智能（Artificial Intelligence）技术引入到日常业务中，进一步推动了业绩的增长。",
+  "对于关注金融股和海外投资的华人来说，银行股的分红向来是稳健收益的重要部分。道明银行作为北美主流金融机构，其持续加息分红的举动，也释放出一定程度的财务稳健信号。"
+ ],
+ "tags": [
+  "道明银行",
+  "金融理财",
+  "分红",
+  "人工智能"
+ ],
+ "original_title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+ "lang": "en",
+ "published": "2026-12-03T18:10:00+00:00",
+ "created": "2026-12-04T08:58:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

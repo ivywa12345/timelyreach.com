@@ -1,0 +1,26 @@
+{
+ "key": "5ea51306b4",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews",
+ "title": "沙特军事基地突发意外！叙利亚海军司令等4人身亡",
+ "summary": "沙特阿拉伯一处军事基地发生一起意外事件，导致叙利亚海军司令及其他3人不幸身亡，正值沙特争取国际支持打击也门胡塞武装之际。",
+ "body": [
+  "据《华尔街日报》记者Summer Said报道，叙利亚海军司令以及另外3人在沙特阿拉伯的一处军事基地内发生的意外事件中丧生。具体的事故细节和原因目前仍在进一步了解中。",
+  "这起悲剧发生的背景正值沙特阿拉伯积极展开外交努力，试图拉拢其他国家支持其打击也门胡塞武装（Houthi rebels）的军事行动。目前，相关各方尚未公布更多事故调查的官方通报。"
+ ],
+ "tags": [
+  "沙特阿拉伯",
+  "叙利亚",
+  "海军司令",
+  "军事基地",
+  "也门胡塞武装"
+ ],
+ "original_title": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base",
+ "lang": "en",
+ "published": "2026-12-03T17:27:00+00:00",
+ "created": "2026-12-04T08:56:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

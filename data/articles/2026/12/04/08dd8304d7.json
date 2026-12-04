@@ -1,0 +1,26 @@
+{
+ "key": "08dd8304d7",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
+ "title": "边开车边充电？新技术让电动车告别续航焦虑！",
+ "summary": "根据《经济学人》报道，多家公司正在测试一项新技术，试图实现汽车在行驶过程中为电池充电，让传统的“充电桩焦虑”成为过去式。",
+ "body": [
+  "电动车车主们最头疼的充电问题可能很快就要迎来颠覆性改变了。最近，一些公司正在测试一种全新的概念，试图让汽车在行驶过程中直接给电池“回血”。",
+  "其实这并不是什么完全横空出世的新点子，而是古老构想的最新升级版。随着电池技术和无线充电技术的进步，让车辆在开动的同时补充能量，正在从科幻小说慢慢走进现实。",
+  "如果这项技术未来能够真正成熟并大规模普及，对于广大华人车主来说，最大的改变就是再也不用为了找充电桩而排队焦虑了，不仅能省下不少时间，还能进一步降低纯电车的使用门槛。"
+ ],
+ "tags": [
+  "电动汽车",
+  "黑科技",
+  "新能源",
+  "海外出行"
+ ],
+ "original_title": "Companies are trialling ways to refill vehicles’ batteries as they drive",
+ "lang": "en",
+ "published": "2026-12-02T18:01:57+00:00",
+ "created": "2026-12-04T09:01:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

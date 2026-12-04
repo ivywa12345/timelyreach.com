@@ -1,0 +1,26 @@
+{
+ "key": "471f9b319b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+ "title": "中东局势这么紧张，怎么油价反而跌了？",
+ "summary": "由于市场预期全球原油供应充足，原油价格延续了周四的跌势，完全盖过了波斯湾冲突升级带来的担忧。",
+ "body": [
+  "近期国际原油市场走势疲软，原油价格在周四下跌的基础上继续下行。虽然波斯湾地区的敌对行动不断升级，按理说应当推高油价，但市场目前的焦点显然不在地缘政治冲突上。",
+  "导致油价下跌的核心原因，是投资者普遍预期未来一段时间内原油供应将会十分充足。这种对“供大于求”的担忧，成功压倒了对中东局势动荡的恐慌情绪，主导了近期的石油市场走向。",
+  "对于海外华人朋友来说，国际油价的回落直接关系到我们的日常生活成本。无论是平时开车出行去加油站加油，还是搭乘飞机出行，或者是通过物流网购商品，**油价下跌**都能在一定程度上帮大家减轻钱包的负担，降低通胀带来的压力。"
+ ],
+ "tags": [
+  "油价",
+  "国际财经",
+  "波斯湾",
+  "能源市场"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 4",
+ "lang": "en",
+ "published": "2026-12-03T23:02:34+00:00",
+ "created": "2026-12-04T09:02:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

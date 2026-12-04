@@ -1,0 +1,27 @@
+{
+ "key": "80dda9ecd8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout",
+ "title": "AI芯片大跌是泡沫破了？投行大佬：年底美股还要涨！",
+ "summary": "杰富瑞金融集团（Jefferies Financial Group Inc.）表示，全球股市在经历11月份的大跌后，有望在年底迎来一波反弹。近期半导体股票的调整只是AI投资周期的暂停，而非终结。",
+ "body": [
+  "经历11月份的一轮大跌之后，全球股市接下来会怎么走？华尔街知名投行杰富瑞金融集团（Jefferies Financial Group Inc.）给出了乐观预测：**年底前股市有望迎来一波强势反弹**。",
+  "近期半导体板块遭遇了明显回调，不少投资者担心人工智能（AI）热潮是不是要凉了。不过，杰富瑞认为这只是一次正常的休整，并不意味着AI投资周期的结束。",
+  "对咱们海外华人来说，年底往往是投资组合盘点和节日消费的重要时间窗口。股市若能如期反弹，对于关注美股和科技板块的投资者而言，或许是一个需要密切关注的市场信号。不过投资有风险，入市需谨慎，大家还是要根据自身的财务状况合理配置资产。"
+ ],
+ "tags": [
+  "美股",
+  "AI芯片",
+  "杰富瑞",
+  "股市反弹",
+  "投资理财"
+ ],
+ "original_title": "Jefferies’ Wood Calls Year-End Stock Rally After AI Chip Rout",
+ "lang": "en",
+ "published": "2026-12-04T08:28:53+00:00",
+ "created": "2026-12-04T09:01:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

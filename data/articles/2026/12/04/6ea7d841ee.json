@@ -1,0 +1,24 @@
+{
+ "key": "6ea7d841ee",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/canadas-carney-reveals-climate-plan-focused-on-clean-energy-incentives-4853cfe3?mod=rss_worldnews",
+ "title": "加拿大总理卡尼放大招？全新气候计划走“激励”路线",
+ "summary": "加拿大总理卡尼（Carney）公布了全新的气候计划，把重点放在清洁能源的激励措施上，这标志着其政策方向与前任有所不同。",
+ "body": [
+  "加拿大总理卡尼（Carney）近日公布了一项全新的气候计划，把核心重点放在了清洁能源的激励措施上。这一举措标志着加拿大在应对气候变化时，政策路线与前任的做法有了明显的不同。"
+ ],
+ "tags": [
+  "加拿大",
+  "气候计划",
+  "清洁能源",
+  "卡尼"
+ ],
+ "original_title": "Canada’s Carney Reveals Climate Plan Focused on Clean-Energy Incentives",
+ "lang": "en",
+ "published": "2026-12-03T17:13:00+00:00",
+ "created": "2026-12-04T09:02:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

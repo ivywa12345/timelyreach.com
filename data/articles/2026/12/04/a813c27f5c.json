@@ -1,0 +1,28 @@
+{
+ "key": "a813c27f5c",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_worldnews",
+ "title": "亚洲股市集体跳水？加密货币崩盘又把AI焦虑勾出来了",
+ "summary": "亚洲股市跟随美股走低，投资者正在消化英伟达CEO黄仁勋在参议院的证词，同时加密货币因安全隐患继续大跌。",
+ "body": [
+  "亚洲股市近期集体走低，主要原因是投资者正在仔细权衡人工智能龙头英伟达（Nvidia）CEO黄仁勋（Jensen Huang）在参议院的最新证词，同时加密货币市场的持续暴跌也再次引发了市场对科技股和AI板块的担忧。",
+  "## 市场双重承压",
+  "- 投资者密切关注英伟达CEO黄仁勋在参议院的证词，评估AI行业未来的监管与发展走向\n- 加密货币市场因安全隐患继续大幅下滑，进一步打击了投资者的风险偏好",
+  "对于关注全球资本市场的海外华人来说，近期科技股与币圈的波动显示出市场对高风险资产的敏感度依然极高，相关板块的震荡可能会直接传导至投资组合中的科技基金与美股资产。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "英伟达",
+  "加密货币",
+  "AI",
+  "华尔街"
+ ],
+ "original_title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+ "lang": "en",
+ "published": "2026-12-04T06:30:00+00:00",
+ "created": "2026-12-04T08:58:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

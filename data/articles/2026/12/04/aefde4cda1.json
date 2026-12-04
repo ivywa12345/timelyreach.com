@@ -1,0 +1,26 @@
+{
+ "key": "aefde4cda1",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/st-dominic-v-makin-maine-religious-liberty-school-choice-e8f06881?mod=rss_opinion",
+ "title": "最高法院判了还没用？缅因州被批仍在搞宗教歧视",
+ "summary": "缅因州因无视美国最高法院关于宗教学校和学费补贴的裁决，遭到《华尔街日报》编辑委员会的发文批评。",
+ "body": [
+  "美国《华尔街日报》(The Wall Street Journal)编辑委员会近日发文指出，缅因州在性别与学校相关议题上，持续忽视美国最高法院的明确裁决，引发了外界对宗教歧视的担忧。",
+  "事件的核心在于该州的一项学费补贴政策。此前，美国最高法院已经就同类案件作出裁决，要求地方政府在向私立学校提供学费补贴时，不能把宗教学校排除在外。但据评论指出，缅因州官方至今仍在变相执行原有的歧视性做法，拒绝公平对待宗教学校。",
+  "对于关心教育公平和宗教自由的在美华人家庭来说，这类州政府与联邦最高法院的博弈值得持续关注。它不仅关乎纳税人的权利，也直接影响到家长在选择私立学校和宗教学校时能否获得平等的政策支持。"
+ ],
+ "tags": [
+  "缅因州",
+  "最高法院",
+  "宗教自由",
+  "教育政策"
+ ],
+ "original_title": "In Maine, Anti-Religious Bigotry Persists",
+ "lang": "en",
+ "published": "2026-12-03T22:48:00+00:00",
+ "created": "2026-12-04T08:58:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "0dcb58a10d",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
+ "title": "今年美股你跟上了吗？快来测测你的钱包今年经历了啥！",
+ "summary": "华尔街日报推出2026年股市知识测试，回顾今年万亿市值公司崛起与科技股动荡的行情。",
+ "body": [
+  "2026年的美股市场可谓跌宕起伏，万亿市值的科技巨头和科技股的剧烈波动成为了今年市场的最大特色。你今年对股市的关注度到底够不够？《华尔街日报》最近推出了一份趣味股市测试题，带大家盘点今年的风云变幻。",
+  "根据《华尔街日报》记者西蒙·康斯戴尔（Simon Constable）的介绍，今年的市场不仅见证了巨无霸企业的狂飙突进，也充满了各种让人心跳加速的板块轮动。对于平时习惯了看盘的海外华人来说，这也是一个检验自己投资直觉的好机会。",
+  "对咱们在美华人来说，今年的股市行情直接关系到 401(k) 退休账户和日常投资收益。不管是科技股的起伏还是大盘的走向，多了解市场动向总能让咱们的钱包在面对波动时更有底气。"
+ ],
+ "tags": [
+  "美股",
+  "华尔街日报",
+  "投资理财",
+  "科技股",
+  "2026股市"
+ ],
+ "original_title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+ "lang": "en",
+ "published": "2026-12-03T19:00:00+00:00",
+ "created": "2026-12-04T08:56:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

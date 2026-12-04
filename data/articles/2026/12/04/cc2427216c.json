@@ -1,0 +1,25 @@
+{
+ "key": "cc2427216c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
+ "title": "加拿大皇家银行利润上涨，大手笔宣布提高股息！",
+ "summary": "加拿大皇家银行（Royal Bank of Canada）公布最新财季业绩，受益于强劲的资本水平和不断增长的盈利，该行宣布提高股息，加入了几家加拿大其他大银行提高股息派发的行列。",
+ "body": [
+  "加拿大皇家银行（Royal Bank of Canada）近日公布了最新财季成绩单，由于资本实力雄厚且盈利持续攀升，该行决定为股东们派发更多福利，上调了股息水平。",
+  "在此之前，加拿大其他几家大型银行也采取了相似的动作，纷纷在近期提高了股息派发。这显示出加拿大银行业整体的财务状况依然相当健康，资本储备充足。"
+ ],
+ "tags": [
+  "加拿大皇家银行",
+  "财报",
+  "股息",
+  "海外财经"
+ ],
+ "original_title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
+ "lang": "en",
+ "published": "2026-12-03T12:47:00+00:00",
+ "created": "2026-12-04T09:01:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

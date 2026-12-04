@@ -1,0 +1,31 @@
+{
+ "key": "83c985db59",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+ "title": "靠盗版影视捞金1300万美元！越南盗版团伙头目被判入狱10年",
+ "summary": "越南法院近日对一家大型流媒体盗版网络的头目判处10年监禁。该团伙通过盗播影视剧并在网站投放广告，在多年间非法牟取了近1300万美元的加密货币。",
+ "body": [
+  "越南法院近日重判了一起特大跨国网络盗版案，团伙头目Nguyen Dinh Minh Khoa因侵犯著作权和洗钱罪被判处 **10年有期徒刑**。 prosecutors（检察机关）指出，该团伙通过盗版影视、动漫作品并在网站上疯狂挂广告，狂卷了近1300万美元的加密货币。",
+  "## 盗版帝国如何敛财",
+  "这起案件波及面极广，涉案的盗版网站包括 HiAnime、SFlix 和 MyFlixerz，曾被反盗版联盟 ACE 标记为非法。检察机关表示，从2019年中期到2026年3月，这伙人非法复制了大约 3.35万部影视作品 供网民免费观看。仅通过在线广告平台 Propeller Ads，他们就收到了 **1285万美元** 的泰达币（USDT）。",
+  "为了掩盖巨额赃款的来源，该团伙用这些黑心钱大肆购买房产和豪车。据越南媒体报道，头目Khoa曾买下保时捷帕纳梅拉（Porsche Panamera）、路虎揽胜创世加长版（Land Rover Autobiography）以及奔驰大G63（Mercedes G63）等豪华座驾。除了头目被判10年外，还有多名同案犯分别被判处7个多月到8年半不等的刑期。",
+  "> “打击 HiAnime 运营商的判决，标志着全球打击数字盗版斗争的又一个重要里程碑。” —— 电影协会（MPA）主席兼 ACE 主席 Charles Rivkin",
+  "## 严打网络盗版升级",
+  "这起案件由电影协会（MPA）移交给越南当局，并于今年7月正式提起公诉。虽然辩护律师以被告曾主动关停网站为由请求从轻处罚，但法院认定这些网站的下线只是为了掩盖违法活动，因此驳回了请求。近年来越南正加大对网络盗版的打击力度，此前当局还查处了 Xoi Lac TV 体育直播和网络赌博网络，抓捕了数十名嫌疑人。"
+ ],
+ "tags": [
+  "盗版网站",
+  "加密货币",
+  "越南",
+  "洗钱",
+  "影视版权"
+ ],
+ "original_title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+ "lang": "en",
+ "published": "2026-12-04T06:19:31+00:00",
+ "created": "2026-12-04T08:57:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "86b12f73bb",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/russian-spy-sanctioned-by-uk-is-back-living-and-working-in-japan",
+ "title": "被英国制裁的俄间谍，怎么又回日本了？",
+ "summary": "曾被媒体曝出在东京以卧底身份搜寻导弹零部件的俄罗斯军事间谍马克西姆·菲利琴科夫（Maksim Filchenkov），在今年夏天短暂离开后，目前已返回日本生活和工作。",
+ "body": [
+  "今年 7 月，有媒体曝光俄军间谍马克西姆·菲利琴科夫（Maksim Filchenkov）在日本东京从事秘密活动，以搜寻导弹零部件。消息曝光后，他迅速于今年夏天离开了日本。",
+  "不过，根据彭博社的最新报道，这位遭到英国制裁的俄罗斯间谍目前已经回到了日本，并恢复了在当地的生活与工作。"
+ ],
+ "tags": [
+  "日本",
+  "俄罗斯",
+  "间谍",
+  "国际新闻"
+ ],
+ "original_title": "Russian Spy Sanctioned by UK Is Back Living and Working in Japan",
+ "lang": "en",
+ "published": "2026-12-04T08:30:17+00:00",
+ "created": "2026-12-04T08:57:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

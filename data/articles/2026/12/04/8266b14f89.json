@@ -1,0 +1,27 @@
+{
+ "key": "8266b14f89",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/how-companies-can-manage-encryption-instability-16b9cd05?mod=rss_Technology",
+ "title": "大厂如何应对加密技术不稳定？还有这些最新科技圈动态！",
+ "summary": "华尔街日报报道了企业如何应对加密技术的不稳定性，同时科技公司Method Security成功融资1.4亿美元，英伟达CEO黄仁勋也再度造访美国国会山。",
+ "body": [
+  "最近科技圈又有哪些新鲜事？《华尔街日报》关注到了企业数据安全的新挑战，探讨了公司该如何应对加密技术的不稳定状况，同时还有初创企业融资和芯片大佬的最新动向。",
+  "## 科技圈最新动态",
+  "- Method Security成功完成 **1.4亿美元** 的融资\n- 英伟达（NVIDIA）CEO黄仁勋（Jensen Huang）再度造访美国国会山",
+  "对于咱们海外华人来说，无论是企业面临的网络安全风险，还是AI巨头的政策动向，都可能在无形中影响到科技股的走势以及整个行业的技术变革。大家日常在做资产配置或关注科技职场时，不妨多留意这些底层技术和政策风向的变化。"
+ ],
+ "tags": [
+  "科技资讯",
+  "网络安全",
+  "融资动态",
+  "黄仁勋"
+ ],
+ "original_title": "How Companies Can Manage Encryption Instability",
+ "lang": "en",
+ "published": "2026-12-03T15:00:00+00:00",
+ "created": "2026-12-04T08:58:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
