@@ -1,0 +1,27 @@
+{
+ "key": "b1ae5b194c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409?mod=rss_Technology",
+ "title": "造AI程序员的公司估值飙到30亿！OpenAI增长放缓吓坏投资者",
+ "summary": "AI初创公司Cognition最新融资高达30亿美元，反映出市场对智能技术的狂热追捧。与此同时，OpenAI的增长放缓也让不少投资者捏了一把汗。",
+ "body": [
+  "人工智能领域又迎来大动作！根据《华尔街日报》报道，专注于开发AI软件工程师的初创公司Cognition最新获得了高达 **30亿美元** 的融资，这充分说明了当前市场对AI智能技术的巨大需求。不过，行业的另一边却传出了隐忧，领头羊OpenAI的增长放缓已经开始让投资者感到不安。",
+  "这次引发关注的Cognition公司此前推出了号称全球首个AI软件工程师的Devin，在科技圈和投资界引起了不小的轰动。资本对这家公司的持续押注，直接体现了市场对“自动化智能”的疯狂追捧。但与此同时，作为行业风向标的OpenAI近期出现了增长瓶颈，这也让那些把钱砸进AI赛道的投资者们开始重新评估风险。",
+  "对于咱们海外华人来说，AI圈的风吹草动其实跟咱的饭碗息息相关。无论是从事软件开发还是其他白领工作，AI工具的进化和资本风向的转变，都直接影响着就业市场的竞争激烈程度。看来，大家还得随时准备好提升技能，应对职场的新变化。"
+ ],
+ "tags": [
+  "Cognition",
+  "OpenAI",
+  "人工智能",
+  "科技融资",
+  "海外就业"
+ ],
+ "original_title": "Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’",
+ "lang": "en",
+ "published": "2026-12-04T15:02:00+00:00",
+ "created": "2026-12-04T19:28:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

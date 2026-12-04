@@ -1,0 +1,26 @@
+{
+ "key": "8ad06b79a2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse",
+ "title": "卡尔·伊坎债券持有人坐不住了！急寻法律顾问应对债务危机",
+ "summary": "知情人士透露，部分卡尔·伊坎企业（Icahn Enterprises LP）的债券持有人已经抱团，并聘请了律所 Davis Polk & Wardwell 来评估应对债务危机的各项选择。",
+ "body": [
+  "华尔街知名投资人卡尔·伊坎（Carl Icahn）旗下的投资公司近日麻烦不断。知情人士透露，由于卡尔·伊坎企业（Icahn Enterprises LP）的债务进一步陷入困境，部分债券持有人已经联合起来，并聘请了知名律所戴维斯·波尔克律师事务所（Davis Polk & Wardwell）来研究应对方案。",
+  "这次债券持有人“抱团”并寻求外部专业顾问的介入，凸显出市场对该公司债务违约风险的担忧正在加剧。目前，相关债券的价格正在进一步下跌，持有人希望通过法律和财务顾问来评估接下来的各种可能选择，以最大程度保护自身的权益。",
+  "对于在美华人投资者和关注美国金融市场的读者来说，这类大型老牌投资机构的债务动向往往会引发连锁反应，甚至波及相关的信用市场和投资产品。我们将持续关注事态的最新进展。"
+ ],
+ "tags": [
+  "卡尔·伊坎",
+  "债券危机",
+  "华尔街",
+  "债务重组"
+ ],
+ "original_title": "Icahn Bondholders Tap Advisers to Huddle Amid Debt Collapse",
+ "lang": "en",
+ "published": "2026-12-04T14:07:21+00:00",
+ "created": "2026-12-04T19:31:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

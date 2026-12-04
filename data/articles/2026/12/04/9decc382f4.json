@@ -1,0 +1,25 @@
+{
+ "key": "9decc382f4",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+ "title": "比特币跌破5万美元！加密货币安全惹担忧",
+ "summary": "由于市场对数字资产底层密码学安全的担忧日益加剧，比特币价格跌破5万美元，创下自2024年1月以来的最低水平。",
+ "body": [
+  "加密货币市场近日遭遇重挫，龙头老大比特币的价格跌至 **50,000美元** 以下，这也是该资产自2024年1月以来首次跌到这个水平。",
+  "这次下跌的主要导火索，是市场对支撑数字资产的密码学安全性产生了越来越多的担忧，引发了投资者的恐慌情绪。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "金融市场",
+  "华尔街日报"
+ ],
+ "original_title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+ "lang": "en",
+ "published": "2026-12-04T18:52:00+00:00",
+ "created": "2026-12-04T19:31:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

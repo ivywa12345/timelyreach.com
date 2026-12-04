@@ -1,0 +1,30 @@
+{
+ "key": "21596a0985",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+ "title": "AI泡沫要破了？美股周五全线跳水，英伟达成重灾区",
+ "summary": "周五美股表现惨淡，科技巨头遭集体抛售，英伟达股价大幅下挫，市场对人工智能前景的信心开始动摇。",
+ "body": [
+  "美股这周收了个苦涩的尾巴，周五科技股领跌大盘，原因很简单：大家开始质疑AI这一波热潮是不是涨过头了。",
+  "## 科技大厂集体“翻车”",
+  "这次下跌的震源中心正是AI宠儿英伟达（Nvidia），作为AI芯片的绝对霸主，它的股价大幅下滑，直接带崩了纳斯达克等科技板块。不仅是英伟达，其他科技巨头也没能独善其身，投资者在面对居高不下的估值时，变得越来越谨慎。",
+  "## 市场担忧什么？",
+  "- 市场担心AI投入巨大但盈利落地太慢\n- 投资者开始担心科技股的估值是否已经处于泡沫边缘\n- 对未来经济走势的不确定性也加剧了抛售情绪",
+  "对于咱们在美华人来说，如果你的退休金账户（401k）或个人投资里配置了大量的科技股权重，最近这几天的震荡确实需要盯紧一点。虽然AI技术是趋势，但市场情绪一旦转向，短期的波动还是挺考验心态的。建议大家检查一下资产配置，别把鸡蛋全放在AI这一个篮子里。"
+ ],
+ "tags": [
+  "美股",
+  "英伟达",
+  "AI",
+  "科技股",
+  "投资理财"
+ ],
+ "original_title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
+ "lang": "en",
+ "published": "2026-12-04T12:26:06+00:00",
+ "created": "2026-12-04T19:33:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

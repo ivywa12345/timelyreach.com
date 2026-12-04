@@ -1,0 +1,26 @@
+{
+ "key": "1b60af1abc",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?mod=rss_worldnews",
+ "title": "华尔街日报专栏作家犀利发问：被奉为天才的黄仁勋，在国会怎么一问三不知？",
+ "summary": "《华尔街日报》专栏作家Peggy Noonan发表评论，质疑被视为科技天才的英伟达CEO黄仁勋在国会表现平平，对许多问题似乎并不了解。",
+ "body": [
+  "近日，《华尔街日报》知名专栏作家Peggy Noonan针对英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）在国会的表现发表了犀利评论，引发外界关注。",
+  "这位作家在文章中直言不讳地指出，外界一直把黄仁勋奉为科技天才，但当他站在国会接受质询时，表现出来的却似乎是对很多事情并不了解，引发了外界对他真实应对能力的质疑。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "英伟达",
+  "华尔街日报",
+  "国会听证",
+  "科技大佬"
+ ],
+ "original_title": "Opinion | Jensen Huang Deserves the Hook",
+ "lang": "en",
+ "published": "2026-12-03T23:23:00+00:00",
+ "created": "2026-12-04T19:32:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

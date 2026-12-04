@@ -1,0 +1,25 @@
+{
+ "key": "d4c1cc9f22",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-case-for-pass-fail-grades-in-medical-school-9b579492?mod=rss_opinion",
+ "title": "医学院该取消分数改“及格制”吗？外媒热议：分数真能代表好医生吗",
+ "summary": "华尔街日报探讨了医学院采用“及格/不及格”（Pass/Fail）评分区制的合理性，指出传统的打分测试并不总是评估学生真实水平的最佳方式。",
+ "body": [
+  "最近，《华尔街日报》刊文探讨了一个在医学教育界颇受争议的话题：医学院到底该不该把传统的打分制改成“及格/不及格”（Pass/Fail）制？文章指出，死记硬背的分数并不一定能真实反映一个医学生的综合实力。",
+  "长期以来，医学教育一直伴随着高强度的考试压力和残酷的绩点竞争。但支持改革的人认为，医学是一门实践科学，不仅需要死记硬背的理论考试，更需要同理心、动手能力和临床判断力。单纯用分数高低来给未来的医生分级，可能无法筛选出真正优秀的临床医务工作者。对于关注子女教育和职业发展的海外华人家庭来说，如何评价和培养医疗人才，正成为一个值得深思的教育风向标。"
+ ],
+ "tags": [
+  "医学院",
+  "教育改革",
+  "海外华人家长",
+  "医学教育"
+ ],
+ "original_title": "The Case for Pass/Fail Grades in Medical School",
+ "lang": "en",
+ "published": "2026-12-04T16:19:00+00:00",
+ "created": "2026-12-04T19:28:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

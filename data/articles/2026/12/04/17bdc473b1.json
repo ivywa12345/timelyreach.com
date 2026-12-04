@@ -1,0 +1,27 @@
+{
+ "key": "17bdc473b1",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution",
+ "title": "胡德堡枪击案凶手死刑获批，本周六面临行刑",
+ "summary": "美国最高法院驳回了胡德堡军事基地枪击案凶手的缓刑请求，扫清了其将于本周六被行刑的障碍。",
+ "body": [
+  "据彭博社（Bloomberg）报道，美国最高法院（US Supreme Court）于近日正式驳回了胡德堡军事基地（Fort Hood）枪击案凶手旨在推迟死刑的请求。这意味着，这起轰动全美的重大案件的死刑判决已经扫清最后障碍，定于本周六正式执行。",
+  "这名死刑犯将通过**行刑队**（firing squad）的方式接受死刑。虽然案件具体细节在本次简短的法律交锋中未过多展开，但这标志着该案的司法程序已进入最后阶段。",
+  "> 美国最高法院驳回了凶手要求延迟死刑的请求。",
+  "对于关注美国社会治安和司法进展的海外华人来说，这类重大刑事案件的最终判决再次引发了人们对美国司法效率和死刑执行方式的关注。"
+ ],
+ "tags": [
+  "美国最高法院",
+  "死刑",
+  "军事基地枪击案",
+  "行刑队"
+ ],
+ "original_title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+ "lang": "en",
+ "published": "2026-12-04T19:20:12+00:00",
+ "created": "2026-12-04T19:29:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

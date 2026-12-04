@@ -1,0 +1,27 @@
+{
+ "key": "7a4176b49a",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/like-the-walking-dead-life-after-irans-bloody-crackdown-7f76b7b7?mod=rss_worldnews",
+ "title": "伊朗血腥镇压之后：异见者犹如“行尸走肉”",
+ "summary": "华尔街日报报道称，今年早些时候伊朗对抗议活动的严厉镇压，让当地政权反对者陷入了一片混乱和心碎之中。",
+ "body": [
+  "今年早些时候，伊朗政府对抗议活动进行了血腥镇压，让当地的反对派力量陷入了极度混乱与绝望之中。有知情者形容，目前的社会氛围就像是“行尸走肉”一样压抑。",
+  "## 镇压后的创伤",
+  "根据《华尔街日报》记者 Jared Malsin 的报道，这场严厉的打击行动不仅平息了街头的抗议，更对反对伊朗现政权的群体造成了深重的心理和组织创伤，许多人至今惊魂未定，难以组织起有效的抵抗或发声。",
+  "对于关注中东局势的海外华人来说，这类极权国家的动荡与严厉维稳不仅常常引发国际油价和地缘政治的波动，也再次凸显了身处法治与自由社会的不易。"
+ ],
+ "tags": [
+  "伊朗",
+  "抗议活动",
+  "血腥镇压",
+  "中东局势"
+ ],
+ "original_title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
+ "lang": "en",
+ "published": "2026-12-04T17:26:00+00:00",
+ "created": "2026-12-04T19:28:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

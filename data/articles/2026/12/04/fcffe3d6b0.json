@@ -1,0 +1,25 @@
+{
+ "key": "fcffe3d6b0",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/canadas-broken-healthcare-system-isnt-worth-envying-c3e9aefd?mod=rss_worldnews",
+ "title": "排个肠镜要等10个月？华尔街日报：别再羡慕加拿大的医疗了！",
+ "summary": "《华尔街日报》发表评论文章，吐槽加拿大医疗系统存在严重问题，连做个简单的肠镜检查都要等上10个月，并指出所谓的“免费医疗”背后是漫长的等待和低效。",
+ "body": [
+  "最近，《华尔街日报》(Wall Street Journal)刊登了一篇吐槽加拿大医疗系统的文章，作者用亲身经历告诉大家：号称福利好的加拿大医疗，其实一点也不值得羡慕。",
+  "作者在文章中直言不讳地抱怨，自己仅仅想预约一个简单的结肠镜检查（colonoscopy），竟然足足花了**10个月**的时间才排上。这也再次引发了外界对加拿大公立医疗系统长期存在的效率低下和资源短缺问题的讨论。"
+ ],
+ "tags": [
+  "加拿大医疗",
+  "海外生活",
+  "华尔街日报",
+  "医疗体制"
+ ],
+ "original_title": "Opinion | Canada’s Broken Healthcare System Isn’t Worth Envying",
+ "lang": "en",
+ "published": "2026-12-04T16:18:00+00:00",
+ "created": "2026-12-04T19:31:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

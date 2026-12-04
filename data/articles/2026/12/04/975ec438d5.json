@@ -1,0 +1,25 @@
+{
+ "key": "975ec438d5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
+ "title": "扛不住了！又一农业巨头宣布退出糖类交易",
+ "summary": "美国农业巨头邦吉环球公司（Bunge Global SA）因长期面临价格低迷和需求疲软，决定逐步关闭其糖类贸易业务。",
+ "body": [
+  "美国农业巨头邦吉环球公司（Bunge Global SA）近日宣布，由于该大宗商品长期拖累公司业绩，他们决定逐步结束糖类贸易业务。",
+  "近年来，全球糖类市场一直处于价格低迷、需求疲软的状态，这让邦吉环球公司（Bunge Global SA）的盈利能力受到压制。经过评估，这家传统农业巨头最终选择剥离这一表现不佳的业务，将精力和资金收缩至更具优势的核心板块。"
+ ],
+ "tags": [
+  "邦吉",
+  "大宗商品",
+  "糖市行情",
+  "商业动态"
+ ],
+ "original_title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
+ "lang": "en",
+ "published": "2026-12-04T19:14:02+00:00",
+ "created": "2026-12-04T19:29:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "fb86534a96",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-i-needed-to-be-more-careful-huang-tells-senators-83018867?mod=rss_Technology",
+ "title": "英伟达CEO黄仁勋承认“太大意了”，美政府拟封杀中国车至2042年",
+ "summary": "英伟达CEO黄仁勋在参议院听证会上反思过往；同时，美国拟对中国产汽车实施长期限制，并对AI引发的加密货币安全风险表示担忧。",
+ "body": [
+  "近日，芯片巨头英伟达（NVIDIA）CEO黄仁勋（Jensen Huang）在出席参议院听证会时，罕见地公开谈论起自己的反思。这位科技大佬坦言，回望过去的发展历程，他意识到自己“需要更加谨慎（I needed to be more careful）”。虽然他并未详述具体事件，但这一表态在华尔街引发了不少猜测。",
+  "## 汽车禁令与科技隐忧",
+  "除了商业大佬的反思，拜登政府的贸易政策也出现了新动作。据华尔街日报报道，美国政府正计划通过新规，将中国制造的联网汽车挡在国门之外。这项政策的杀伤力极强，相关限制措施预计将持续至2042年。这意味着未来近20年内，中国车企想要直接进入美国市场将变得异常困难。",
+  "此外，AI技术的飞速突破也带来了意想不到的“副作用”。随着人工智能算力的暴涨，不少专家开始担心AI可能破解现有的加密算法，进而引发“比特币末日”。如果底层安全技术被AI攻破，现有的数字货币体系可能面临前所未有的生存危机。",
+  "对于在美华人来说，这几件事折射出的宏观背景不容忽视：不仅是科技巨头的监管压力增加，汽车市场的壁垒也将影响消费者的购车选择。更重要的是，在AI安全领域，我们也要警惕因技术进步而带来的个人资产安全隐患。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "中国汽车",
+  "美国监管",
+  "AI风险"
+ ],
+ "original_title": "The Morning Risk Report: ‘I Needed to Be More Careful,’ Huang Tells Senators",
+ "lang": "en",
+ "published": "2026-12-04T12:48:00+00:00",
+ "created": "2026-12-04T19:30:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
