@@ -1,0 +1,23 @@
+{
+ "key": "8fa652baac",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2128582872818930034",
+ "title": "特朗普签署法案数据中心须自付电网成本",
+ "summary": "特朗普签署《两党美国可负担与就业法案》，将大型项目审查从四年多缩短至约两年，并要求数据中心自付电网成本。",
+ "body": [
+  "突发消息：特朗普已签署《两党美国可负担与就业法案》（Bipartisan American Affordability and Jobs Act），这是美国一代人以来对环境许可制度的最大一次改写。",
+  "该法案将大型项目的审查时间从四年多缩短至约两年，限制诉讼，并要求数据中心自行承担电网成本。"
+ ],
+ "tags": [
+  "数据中心",
+  "环境许可"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-03T20:11:18+00:00",
+ "created": "2026-12-04T02:25:38+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
