@@ -1,0 +1,29 @@
+{
+ "key": "4ae6dc846d",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
+ "title": "为什么蛋壳从里面敲开很容易，从外面却很难？科学终于给出了答案",
+ "summary": "科学家破解了蛋壳的物理奥秘，解释了为什么小鸡能轻松啄破蛋壳，而鸡蛋本身却能承受相当大的外部压力。",
+ "body": [
+  "你有没有想过，为什么鸡蛋虽然看着脆弱，但从外面捏碎它并不容易，可小鸡从里面轻轻一啄，蛋壳就裂开了？这个问题困扰了科学家很久，最近终于有了明确的科学解释。",
+  "## 蛋壳的“双标”设计",
+  "研究发现，这全靠蛋壳独特的微观结构。蛋壳并不是铁板一块，它在受到外部挤压和内部撞击时，表现出了截然不同的物理性质。当压力从外向内作用时，蛋壳的结构能有效分散力量；而从内向外作用时，力会被集中在一点，从而导致结构崩溃。",
+  "简单来说，这种精巧的构造让蛋壳变成了一种“各向异性”的材料。这一发现不仅解开了生物学上的谜题，未来还可能被应用在工程学上，帮助人类设计出更耐用、更轻便的建筑或包装材料。",
+  "对于咱们华人朋友来说，这不仅仅是个冷知识。下次在厨房处理鸡蛋时，如果你想干脆利落地敲开蛋壳，或许可以利用这个原理，在蛋壳侧面找准位置轻轻一磕，而不是直接蛮力去掰。"
+ ],
+ "tags": [
+  "科学",
+  "科普",
+  "鸡蛋",
+  "生活技巧",
+  "生物物理"
+ ],
+ "original_title": "What makes eggshells easier to break from the inside than the outside?",
+ "lang": "en",
+ "published": "2026-12-02T17:15:04+00:00",
+ "created": "2026-12-04T19:09:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

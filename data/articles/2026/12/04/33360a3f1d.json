@@ -1,0 +1,27 @@
+{
+ "key": "33360a3f1d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=rss_Technology",
+ "title": "英伟达CEO黄仁勋国会受挫，科技巨头好日子到头了？",
+ "summary": "英伟达CEO黄仁勋在参议院听证会上兜售的愿景遭到现实挑战，这释放出科技行业即将迎来清算期的新信号。",
+ "body": [
+  "长期以来，芯片巨头英伟达（Nvidia）的CEO黄仁勋（Jensen Huang）总是能凭着对未来的宏伟构想说服所有人，但在最近的一场参议院听证会上，他描绘的“现实版本”却没能过关。",
+  "这表明美国政界对科技巨头的态度正在发生微妙变化。过去靠着画饼和技术狂热就能轻松过关的日子可能一去不复返了，科技行业正面临着更严格的审视和即将到来的全面清算。",
+  "对于关注科技股走势和AI浪潮的海外华人来说，监管层对巨头们态度的收紧，意味着未来的科技投资和市场风向可能会出现更多变数。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国国会",
+  "科技监管",
+  "华尔街日报"
+ ],
+ "original_title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
+ "lang": "en",
+ "published": "2026-12-04T18:43:00+00:00",
+ "created": "2026-12-04T19:03:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

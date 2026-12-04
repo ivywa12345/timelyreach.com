@@ -1,0 +1,27 @@
+{
+ "key": "f080e9c758",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+ "title": "美股最准风向标失效了？到底发生了什么",
+ "summary": "MarketWatch专栏作家探讨了股市最著名的预测指标为何失灵，并指出当前美股估值可能没有想象的那么高，但投资者仍需警惕潜在风险。",
+ "body": [
+  "股市里最知名的预测指标最近居然不灵了？据MarketWatch专栏作家布雷特·阿伦兹（Brett Arends）分析，这背后的情况可能并没有表面上那么简单。",
+  "## 估值真的那么高吗",
+  "长期以来，华尔街一直依靠某些传统指标来判断美股是否被高估。但根据最新的市场表现来看，这些大名鼎鼎的预测工具似乎出现了偏差。市场可能并没有我们想象的那么过热，这让不少盯着盘面准备逃顶的投资者大跌眼镜。",
+  "不过，这并不意味着全是好消息。虽然估值谜团让大家松了一口气，但复杂的宏观经济环境依然充满变数，随时可能给手里的投资组合带来波动。对于关心钱袋子的海外华人来说，盲目乐观或过度恐慌都不是上策，看紧资产配置才是关键。"
+ ],
+ "tags": [
+  "美股",
+  "股市预测",
+  "投资理财",
+  "华尔街"
+ ],
+ "original_title": "Why has the stock market’s most famous predictor failed?",
+ "lang": "en",
+ "published": "2026-12-04T18:35:00+00:00",
+ "created": "2026-12-04T19:05:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

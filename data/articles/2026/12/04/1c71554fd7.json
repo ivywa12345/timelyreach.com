@@ -1,0 +1,28 @@
+{
+ "key": "1c71554fd7",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+ "title": "号称能抢热门IPO？这家券商被指控搞了40亿美元大骗局",
+ "summary": "美国证券交易委员会（SEC）对券商 Freedom Holding 提起诉讼，指控其伪造持有热门 IPO 股票的记录，涉案金额高达 40 亿美元。",
+ "body": [
+  "如果你一直以为只要有钱，就能通过某些券商提前锁定像 Airbnb 这样热门公司的 IPO 原始股，那这则消息可能会让你惊出一身冷汗。美国证券交易委员会（SEC）最近向法院提起诉讼，直指知名券商 Freedom Holding 存在大规模欺诈行为。",
+  "这家由哈萨克斯坦商人 Timur Turlov 掌管的券商，对外宣称能够为客户提供进入顶级 IPO 的渠道，但监管机构查明，这些所谓的“热门持仓”其实大多是凭空捏造出来的。SEC 明确指出，Freedom Holding 在处理 Airbnb 等大公司的 IPO 认购时，根本没有真正拿到那么多份额，而是通过虚假账目来忽悠客户。",
+  "这起案件涉及的虚报规模相当惊人，据监管部门估算，其相关虚假资产申报金额高达 **40 亿美元**。目前，针对该券商的调查还在深入，这种涉及跨境金融欺诈的操作，往往伴随着复杂的合规隐患。",
+  "对于咱们在海外打拼的华人来说，这件事再次敲响了警钟：在选择投资平台时，一定要避开那些吹嘘有“特殊渠道”或“内幕份额”的机构。**切记，凡是承诺你能轻易买到抢手 IPO 额度的，大部分都是为了割韭菜而编织的诱饵**，务必通过正规大型券商渠道操作，保护好自己的钱包。"
+ ],
+ "tags": [
+  "美国金融",
+  "投资理财",
+  "IPO骗局",
+  "SEC",
+  "Freedom Holding"
+ ],
+ "original_title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+ "lang": "en",
+ "published": "2026-12-04T18:58:00+00:00",
+ "created": "2026-12-04T19:06:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

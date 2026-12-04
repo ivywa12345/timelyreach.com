@@ -1,0 +1,28 @@
+{
+ "key": "396105dad9",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
+ "title": "黄仁勋国会作证完，美国议员反而更焦虑了？",
+ "summary": "英伟达CEO黄仁勋近日前往国会作证，试图打消议员们对公司的疑虑，不料却引发了更多关于垄断与市场主导地位的新问题。",
+ "body": [
+  "英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）最近去国会山走了一趟，本想跟议员们把话说清楚，结果不仅没能消除大家的顾虑，反而抛出了一堆更棘手的新问题，让美国政坛对这家AI芯片巨头的担忧有增无减。",
+  "## 巨头面临的新审视",
+  "作为全球人工智能浪潮背后的“卖铲人”，英伟达近年来风头一时无两，市值一路飙升。然而，伴随巨额利润而来的，是监管机构和立法者对科技巨头垄断市场的戒心。黄仁勋这次主动或被动地站上听证席，原本希望展现配合的态度，解释公司的商业模式并非垄断，但各方对AI芯片供应链集中在少数企业的担忧并未因此减少。",
+  "这场听证会折射出美国政商界目前的微妙关系：一方面离不开英伟达提供的算力来维持美国在AI领域的全球领先地位，另一方面又害怕这种超级垄断最终会反噬市场竞争。对于关注科技股走势和AI行业发展的海外华人来说，这种政策风向的变化可能会直接影响到相关产业链的投资回报与就业机会。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国国会",
+  "人工智能",
+  "科技监管"
+ ],
+ "original_title": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
+ "lang": "en",
+ "published": "2026-12-03T18:44:40+00:00",
+ "created": "2026-12-04T19:03:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "0264d7676f",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/john-bolton-gets-six-months-for-mishandling-classified-material",
+ "title": "川普前国家安全顾问博尔顿因私藏机密文件被判入狱6个月",
+ "summary": "特朗普政府时期的前国家安全顾问约翰·博尔顿因非法保留机密信息认罪，被判处6个月监禁。",
+ "body": [
+  "特朗普政府时期的前国家安全顾问约翰·博尔顿（John Bolton）近日迎来了法律制裁，他因承认非法保留机密信息，被法院判处了 **6个月** 的监禁。",
+  "据彭博社记者萨布里纳·威尔默（Sabrina Willmer）报道，博尔顿此次惹上麻烦的核心原因，是违反规定私自留存了涉及国家安全的机密文件。面对“非法保留机密信息”这一项指控，他最终选择认罪，并吞下了入狱半年的苦果。",
+  "近年来，美国高级官员因处理机密文件不当而翻车的案例并不少见，这也再次给所有接触敏感信息的政府人员敲响了警钟。无论职位多高，违反保密法规都将面临严厉的法律惩处。"
+ ],
+ "tags": [
+  "约翰博尔顿",
+  "机密文件",
+  "美国政治",
+  "法律制裁"
+ ],
+ "original_title": "Bolton Gets Six Months for Mishandling Classified Material",
+ "lang": "en",
+ "published": "2026-12-04T18:31:41+00:00",
+ "created": "2026-12-04T19:04:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

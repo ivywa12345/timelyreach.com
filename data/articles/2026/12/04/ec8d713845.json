@@ -1,0 +1,26 @@
+{
+ "key": "ec8d713845",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f?mod=rss_worldnews",
+ "title": "哈瓦那上空突现低空飞机，这是在演哪出？",
+ "summary": "一架小型飞机违规闯入古巴领空并飞越首都哈瓦那，甚至在国会大厦上空散发传单，引发古巴空军紧急出动战机应对。",
+ "body": [
+  "就在近日，古巴首都哈瓦那上空上演了惊险一幕。一架小型飞机完全无视领空禁令，低空飞过了哈瓦那市中心的国会大厦（Capitol building）。为了应对这一突发状况，古巴军方立刻紧急起飞了一架战斗机进行拦截。",
+  "据悉，这架小型飞机在飞越过程中还撒下了呼吁“自由”的传单。虽然目前尚不清楚该飞机的具体起飞地点及机组人员身份，但此次事件无疑在当地引发了不小的骚动。",
+  "由于古巴对领空管控极其严格，这类“不请自来”的飞行器极为罕见。对于身在海外的华人来说，此类涉及地缘政治的突发新闻不仅是茶余饭后的谈资，也反映了相关地区的政局波动。我们将持续关注是否有进一步的调查结果公布。"
+ ],
+ "tags": [
+  "古巴",
+  "哈瓦那",
+  "空域安全",
+  "国际新闻"
+ ],
+ "original_title": "Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets Calling for Freedom",
+ "lang": "en",
+ "published": "2026-12-04T18:12:00+00:00",
+ "created": "2026-12-04T19:09:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "650dbf73f1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c?mod=rss_worldnews",
+ "title": "拉加德将掌舵世界经济论坛！",
+ "summary": "世界经济论坛（WEF）最新宣布，即将卸任的欧洲央行（ECB）行长克里斯蒂娜·拉加德（Christine Lagarde）将出任下一任主席。",
+ "body": [
+  "日前，世界经济论坛（World Economic Forum）正式宣布，选择即将卸任的欧洲央行（European Central Bank）行长克里斯蒂娜·拉加德（Christine Lagarde）担任下一任主席。",
+  "在此之前，外界曾猜测这位即将离任的欧洲央行掌门人可能会重返法国政坛，但这一最新任命打破了持续数月的猜测。"
+ ],
+ "tags": [
+  "世界经济论坛",
+  "拉加德",
+  "欧洲央行",
+  "国际财经"
+ ],
+ "original_title": "World Economic Forum Selects Christine Lagarde as Next Chair",
+ "lang": "en",
+ "published": "2026-12-04T18:45:00+00:00",
+ "created": "2026-12-04T19:02:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

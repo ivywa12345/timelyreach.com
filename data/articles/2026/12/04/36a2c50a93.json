@@ -1,0 +1,27 @@
+{
+ "key": "36a2c50a93",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
+ "title": "AI股票大跌连累铜价？刚刚国际铜市发生回调！",
+ "summary": "由于科技股遭遇抛售以及美国就业数据疲软，国际铜价在连续四天上涨后首次出现回落，不过中国市场实体供应紧俏的信号暂时被掩盖。",
+ "body": [
+  "受科技股抛售潮和意外疲软的美国就业数据双重打击，国际铜价近日结束了“四连涨”的势头，投资者情绪明显受到压制。",
+  "## 市场情绪急转直下",
+  "虽然此前市场一直有中国实体铜供应紧俏的迹象，但宏观层面的利空消息显然更受关注。近期科技股的集体下挫，加上美国公布的就业数据表现不佳，直接引发了金融市场的抛售情绪，进而拖累了铜等大宗商品的表现。"
+ ],
+ "tags": [
+  "铜价",
+  "财经",
+  "美股",
+  "AI",
+  "海外快讯"
+ ],
+ "original_title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
+ "lang": "en",
+ "published": "2026-12-04T03:38:41+00:00",
+ "created": "2026-12-04T19:07:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

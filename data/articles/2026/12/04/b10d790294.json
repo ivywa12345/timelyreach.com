@@ -1,0 +1,27 @@
+{
+ "key": "b10d790294",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+ "title": "美债收益率大跌！别急，这次真不是因为就业报告不好看",
+ "summary": "尽管周五美债收益率出现下跌，但市场专家指出，这背后的逻辑并不是因为就业数据难看，而是股市近期的抛售潮正在变相替美联储“加息”。",
+ "body": [
+  "周五美债收益率出现集体下行，很多投资者第一反应是：是不是因为那份差强人意的就业报告吓坏了市场？但华尔街的资深操盘手们给出了不同的看法，认为事情没那么简单。",
+  "市场近期经历了一轮剧烈的抛售，这种股市的动荡其实在客观上起到了“紧缩”作用。有投资组合经理直言：“是市场的下跌在替美联储收紧金融环境，而不是疲软的非农就业数据。”",
+  "简单来说，现在的市场逻辑是：大家对于美联储是否会继续强力加息变得更加谨慎。对于咱们在美的华人来说，美债收益率的波动直接影响着房贷利率和各类理财产品的回报。如果股市震荡能起到抑制通胀的作用，美联储或许在未来政策制定上会有更多空间，这对于大家的钱包和资产配置来说，是一个值得密切关注的信号。"
+ ],
+ "tags": [
+  "美债",
+  "美联储",
+  "股市",
+  "金融市场",
+  "投资理财"
+ ],
+ "original_title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+ "lang": "en",
+ "published": "2026-12-04T18:33:00+00:00",
+ "created": "2026-12-04T19:08:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

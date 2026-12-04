@@ -1,0 +1,22 @@
+{
+ "key": "2bb854606e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
+ "title": "俄罗斯核研究设施发生爆炸，造成五人死亡",
+ "summary": "俄罗斯当局表示，大火已被控制，这起致命事故不会造成进一步的危险。",
+ "body": [
+  "俄罗斯当局表示，大火已被控制，这起致命事故不会造成进一步的危险。",
+  "（以上为华尔街日报内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "华尔街日报"
+ ],
+ "original_title": "Explosion at Russian Nuclear-Research Facility Kills Five",
+ "lang": "en",
+ "published": "2026-12-04T17:43:00+00:00",
+ "created": "2026-12-04T19:12:52+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

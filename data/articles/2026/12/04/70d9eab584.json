@@ -1,0 +1,28 @@
+{
+ "key": "70d9eab584",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2?mod=rss_Technology",
+ "title": "把数据中心搬到海里？波浪能浮标要来改变AI时代了",
+ "summary": "华尔街日报报道了一项将数据中心搬到海洋中的创新构想，利用波浪能浮标为海上数据中心提供动力，同时涉及AI药物研发、特斯拉Cybercab量产及美军现代化升级等科技动态。",
+ "body": [
+  "人工智能（AI）爆火之后，耗电量巨大的数据中心成了大户。最近华尔街日报（Wall Street Journal）的一篇报道带来了一个脑洞大开的新构想：利用波浪能浮标，把数据中心直接搬到海里去！",
+  "这篇由安妮·斯蒂尔（Anne Steele）撰写的报道指出，除了海上数据中心的创新测试外，目前的科技前沿还在关注以下几个大动作：",
+  "- 测试一款由AI设计的新型止痛药\n- 特斯拉（Tesla）正全力推进无人驾驶汽车Cybercab的大规模量产\n- 美国陆军（U.S. Army）正在持续推进其现代化升级计划",
+  "对于关注科技趋势的海外华人来说，AI带来的能源消耗一直是大家讨论的热点。如果海上数据中心和波浪能技术能够成熟，或许能有效缓解陆地电网的压力，甚至对未来的科技投资和能源格局产生深远影响。"
+ ],
+ "tags": [
+  "科技前沿",
+  "数据中心",
+  "人工智能",
+  "特斯拉",
+  "海外热点"
+ ],
+ "original_title": "Wave-Powered Buoys Aim to Move Data Centers Out to Sea",
+ "lang": "en",
+ "published": "2026-12-04T16:55:00+00:00",
+ "created": "2026-12-04T19:07:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
