@@ -1,0 +1,30 @@
+{
+ "key": "0276865558",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+ "title": "英伟达CEO国会受挫连累股价！科技股这回又跌惨了",
+ "summary": "受英伟达CEO黄仁勋在国会遭遇挫折以及OpenAI营收未达内部目标的报道影响，科技股领跌美国股市。",
+ "body": [
+  "美股科技板块近日再度集体走低，其中人工智能芯片龙头英伟达 (Nvidia) 的股价表现低迷，直接拖累了整个大盘。这次科技股回调的导火索，主要跟英伟达和人工智能巨头 OpenAI 的最新动态有关。",
+  "## 科技巨头遭遇双重打击",
+  "这次股市震荡主要源于两个关键消息：",
+  "- 英伟达首席执行官黄仁勋 (Jensen Huang) 近期在国会山 (Capitol Hill) 的行程并不顺利，引发市场担忧\n- 根据《华尔街日报》的报道，人工智能新星 OpenAI 目前的营收表现落后于其内部设定的目标",
+  "> “科技股正面临近期少有的双重压力。”",
+  "对于关注美股和科技投资的海外华人来说，AI板块的高波动性近期已经让不少人的投资账户经历了大起大落。如果您的投资组合里重仓了科技股，近期可能需要密切关注相关监管动向以及人工智能企业的实际盈利落地情况，做好风险防范。"
+ ],
+ "tags": [
+  "美股",
+  "英伟达",
+  "科技股",
+  "OpenAI",
+  "海外投资"
+ ],
+ "original_title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+ "lang": "en",
+ "published": "2026-12-04T19:41:00+00:00",
+ "created": "2026-12-05T21:56:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

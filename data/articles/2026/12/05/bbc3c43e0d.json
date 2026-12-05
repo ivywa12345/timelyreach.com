@@ -1,0 +1,27 @@
+{
+ "key": "bbc3c43e0d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology",
+ "title": "AI巨头集体慌了？OpenAI和Anthropic紧急升级加密技术",
+ "summary": "人工智能实验室Anthropic和OpenAI在发现互联网加密潜在漏洞后，正加速转向新的加密标准，并与美国官员进行协调。",
+ "body": [
+  "最近，AI行业两大巨头Anthropic和OpenAI正在手忙脚乱地搞一件大事——升级加密研究和标准。事情的起因是，这两家顶尖的人工智能实验室在进行研究时，**意外发现了互联网加密技术中存在潜在漏洞**。",
+  "为了防止这些漏洞被不法分子利用，保障整个网络安全，这两家公司目前正在采取紧急行动。他们不仅在加速转向新的加密标准，还在第一时间与美国政府官员展开了紧密协调，共同应对可能带来的风险。",
+  "虽然具体的漏洞细节尚未完全公开，但这一动向再次提醒我们，AI技术的发展不仅在改变生产力，也在不断触及网络安全的最底层防线。对于关注前沿科技的海外华人来说，AI巨头们的安全动作往往预示着未来网络监管和数字安全标准的重大调整。"
+ ],
+ "tags": [
+  "人工智能",
+  "OpenAI",
+  "Anthropic",
+  "网络安全",
+  "加密技术"
+ ],
+ "original_title": "Anthropic and OpenAI Lock Down Cryptographic Research After Fresh Findings",
+ "lang": "en",
+ "published": "2026-12-05T21:28:00+00:00",
+ "created": "2026-12-05T21:53:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

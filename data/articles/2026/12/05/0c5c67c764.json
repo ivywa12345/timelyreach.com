@@ -1,0 +1,25 @@
+{
+ "key": "0c5c67c764",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+ "title": "意大利女总理放大招！掏27亿欧元补贴能源，提前布局2027大选",
+ "summary": "意大利总理梅洛尼宣布推出25亿欧元（约合27亿美元）的能源补贴计划，为2027年连任竞选拉开序幕。",
+ "body": [
+  "意大利政坛又要热闹起来了！现任总理焦尔吉娅·梅洛尼（Giorgia Meloni）近日宣布了一项价值 **25亿欧元**（约合27亿美元）的全新能源补贴计划，预计将在未来几周内正式获批。随着意大利选民将在2027年走向投票箱，外界普遍认为，此举标志着她正式开启了连任竞选的序幕。",
+  "作为应对高昂生活成本的一环，这项能源援助旨在减轻普通家庭和企业的负担。虽然距离下届大选还有一段时间，但梅洛尼所在的政府已经开始提前布局，通过发放实打实的民生福利来巩固选民基础，为2027年的投票提前蓄力。"
+ ],
+ "tags": [
+  "意大利",
+  "梅洛尼",
+  "能源补贴",
+  "海外政经"
+ ],
+ "original_title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+ "lang": "en",
+ "published": "2026-12-05T20:22:24+00:00",
+ "created": "2026-12-05T21:54:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "6080e2d99c",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/machado-leads-venezuela-caravan-to-press-for-new-elections",
+ "title": "委内瑞拉大选有戏？反对派领袖领军向现政权叫板！",
+ "summary": "委内瑞拉反对派领袖玛丽亚·科里娜·马查多周六在西部平原率领数千名支持者游行，持续向代理领导人德尔西·罗德里格斯施压，要求举行新选举。",
+ "body": [
+  "委内瑞拉政坛风云再起，反对派领袖玛丽亚·科里娜·马查多（María Corina Machado）周六亲自上阵，在国家西部平原率领数千名支持者浩浩荡荡地展开车队游行，全力为总统竞选造势，并向代理领导人德尔西·罗德里格斯（Delcy Rodríguez）施压，坚决要求举行新的选举。",
+  "这次大规模集会发生在委内瑞拉政权交替与政治博弈的敏感时期。马查多通过车队游行的方式凝聚民意，展现了反对派在基层持续高涨的政治热情，同时也直接向现政权发起公开挑战，逼迫其兑现民主选举的承诺。"
+ ],
+ "tags": [
+  "委内瑞拉",
+  "大选",
+  "反对派",
+  "国际新闻"
+ ],
+ "original_title": "Machado Leads Venezuela Caravan to Press for New Elections",
+ "lang": "en",
+ "published": "2026-12-05T14:24:59+00:00",
+ "created": "2026-12-05T21:54:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

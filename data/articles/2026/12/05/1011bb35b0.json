@@ -1,0 +1,32 @@
+{
+ "key": "1011bb35b0",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+ "title": "黄仁勋国会闭门听证会实录曝光：“不记得”近140次，直面芯片走私与私人关系质询",
+ "summary": "Nvidia CEO黄仁勋本周向国会两院委员会进行闭门作证的253页长篇听证会记录于周五公开。记录显示他在质询中频繁回答“不记得”与“不知道”，内容涉及对新加坡客户Megaspeed的芯片销售禁令细节、个人绯闻以及AI芯片被走私至中国等敏感问题。",
+ "body": [
+  "本周，芯片巨头英伟达（Nvidia）CEO黄仁勋（Jensen Huang）出席了众议院外交事务委员会及美国共产党问题特别委员会的闭门听证会。根据周五公开的253页听证会记录显示，黄仁勋在面对议员质询时，表现得对诸多关键细节“毫无印象”。",
+  "## 闭门质询频繁失忆",
+  "根据听证会记录，在长达数小时的严厉盘问中，黄仁勋说**“我不记得”近140次**，说**“我不知道”超过120次**。议员们主要围绕英伟达AI芯片是否违背美国出口管制流入中国、他对新加坡客户Megaspeed及该公司高管Alice Huang（据报道为疑似中国情报资产）的私人关系展开了密集追问。",
+  "关于Megaspeed是否在规避出口管制以及英伟达何时将其列入“禁售名单”，黄仁勋表示自己并不知情，并称“没人问过我”。尽管他承认现在已经知道存在“芯片走私和走私行为”，但他强调英伟达一直遵守出口管制法律，且公司合规团队此前的调查未发现Megaspeed参与走私的证据。",
+  "## 涉及敏感私人与地缘问题",
+  "听证会还涉及黄仁勋与Alice Huang的私人交往。黄仁勋承认两人曾有过交往，并在2026年5月随特朗普总统访问北京期间，在酒店与其短暂会面，但否认谈及美国政府官员。当被追问具体发生过几次关系时，他回答大约“三到四次”。",
+  "> “Eventually, we put them on a no-sell list. I don't remember — I don't recall knowing what the reason was.” —— 黄仁勋（Jensen Huang）",
+  "此外，议员们还就阿里巴巴、中国利用Nvidia GPU训练面部识别软件等问题进行质询，黄仁勋多次以“我不知道”回应。媒体审阅的文件还显示，曾有英伟达AI芯片被用于训练伊朗所有的中国卫星AI，并针对中东的美军基地，这给身为美籍华裔企业领袖的黄仁勋带来了更为严峻的合规与地缘政治审视。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "Nvidia",
+  "国会听证会",
+  "芯片出口管制",
+  "海外华人"
+ ],
+ "original_title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+ "lang": "en",
+ "published": "2026-12-05T13:52:30+00:00",
+ "created": "2026-12-05T21:55:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

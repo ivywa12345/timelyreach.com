@@ -1,0 +1,25 @@
+{
+ "key": "1f798bff7c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+ "title": "今年亏惨了！知名对冲基金Arini暴跌35%",
+ "summary": "据知情人士透露，知名对冲基金Arini Capital Management旗下主力基金在11月继续遭遇亏损，今年以来的累计跌幅已扩大至35%。",
+ "body": [
+  "根据彭博社获得的知情人士消息，由Hamish Narang创立的对冲基金公司 Arini Capital Management 近期日子不好过。继11月份再度录得亏损后，其旗下的主要对冲基金在今年前11个月里，**累计跌幅已经高达35%**。",
+  "作为一家在市场上受到关注的资产管理机构，Arini Capital Management 的这次业绩滑坡引发了投资圈的关注。不过，截至目前，该基金的具体亏损细节以及各方对后续市场的看法尚未完全披露，知情人士也未透露更多关于资产赎回或策略调整的信息。"
+ ],
+ "tags": [
+  "财经新闻",
+  "对冲基金",
+  "投资理财",
+  "美股市场"
+ ],
+ "original_title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+ "lang": "en",
+ "published": "2026-12-05T14:14:24+00:00",
+ "created": "2026-12-05T21:57:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

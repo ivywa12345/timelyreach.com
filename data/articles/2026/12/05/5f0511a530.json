@@ -1,0 +1,25 @@
+{
+ "key": "5f0511a530",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+ "title": "沉睡十多年的比特币突然全动了！12亿美元转走砸盘加密圈？",
+ "summary": "根据彭博社报道，一批历史极为悠久的比特币近日突然转移，总价值高达12亿美元，在人工智慧威胁等多重压力下，再次引发市场对加密货币长期安全性的担忧。",
+ "body": [
+  "沉睡已久的远古比特币钱包突然有了大动作！根据彭博社（Bloomberg）报道，一批诞生于极早期的比特币近日发生了大规模转移，总价值高达 **12亿美元**。这笔巨额资金的异动立刻在加密货币市场掀起波澜，让本就因人工智能（AI）威胁而备受打击的市场神经再次紧绷。",
+  "这批被转走的比特币属于市场上最古老的存货之一。它们的突然苏醒，不仅让持币者和投资者感到不安，也重新引发了外界对区块链网络及加密货币长期安全性的担忧。市场担心，这些远古巨鲸的抛售动作可能会对本就脆弱的行情造成进一步的砸盘压力。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "区块链安全",
+  "金融市场"
+ ],
+ "original_title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+ "lang": "en",
+ "published": "2026-12-05T16:00:06+00:00",
+ "created": "2026-12-05T21:56:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

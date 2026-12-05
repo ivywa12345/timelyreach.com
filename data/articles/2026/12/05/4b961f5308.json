@@ -1,0 +1,29 @@
+{
+ "key": "4b961f5308",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+ "title": "中东惊魂！美军F-16战机坠毁，竟是“自己人”打下来的？",
+ "summary": "美军一架F-16战机在伊朗附近坠落，美国国防部目前正在调查这起事故是否为“友军火力”误击所致，同时伊朗方面声称捞起了救援美国飞行员的无人艇。",
+ "body": [
+  "美国军方目前正在对一起敏感的军事事故展开调查，重点是核实近期在伊朗附近坠毁的一架美军F-16战机，究竟是不是被自己人给误击落的。",
+  "> “我们正在对这起事件的所有可能性进行全面调查。”——美国军方相关人员",
+  "与此同时，这场事故还牵扯出了美伊之间的暗中较量。根据伊朗方面的说法，他们已经成功打捞并回收了事发时用于搜救那名美国飞行员的无人艇。",
+  "对于在海外和中东地区生活、工作的华人来说，局势的复杂多变提醒大家随时关注地缘政治风险，尤其是中东擦枪走火引发的油价波动和安全隐患。",
+  "军事动态",
+  "- 坠毁机型为美军主力战机F-16\n- 事发地点位于伊朗附近敏感空域\n- 美军正在紧急核查是否属于友军误击\n- 伊朗声称已扣押搜救美国飞行员的无人艇"
+ ],
+ "tags": [
+  "美军战机坠毁",
+  "友军火力",
+  "伊朗局势",
+  "海外华人安全"
+ ],
+ "original_title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
+ "lang": "en",
+ "published": "2026-12-05T21:35:00+00:00",
+ "created": "2026-12-05T21:53:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

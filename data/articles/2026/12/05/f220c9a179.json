@@ -1,0 +1,27 @@
+{
+ "key": "f220c9a179",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+ "title": "AI烧钱大战要歇口气了？科技巨头终于准备少借点钱！",
+ "summary": "为了搞人工智能疯狂烧钱的科技巨头们，可能终于要放慢在公司债券市场上疯狂借钱的脚步了，这让美国债券投资者松了一口气。",
+ "body": [
+  "过去一段时间，为了在人工智能（AI）浪潮中抢占先机，科技巨头们疯狂涌入美国公司债券市场大举借债。不过根据彭博社报道，这种“借钱如流水”的势头可能终于要缓一缓了。",
+  "## 债券投资者松口气",
+  "对于一直头疼科技公司天量发债需求的美国债券投资者来说，科技巨头借债速度的放缓无疑提供了一个喘息的机会。",
+  "此前，为了支撑庞大的AI基建和研发开支，这些科技巨头频频在资本市场亮相，给债券市场带来了不小的供给压力。"
+ ],
+ "tags": [
+  "科技巨头",
+  "美债市场",
+  "人工智能",
+  "华尔街"
+ ],
+ "original_title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+ "lang": "en",
+ "published": "2026-12-05T20:00:00+00:00",
+ "created": "2026-12-05T21:55:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

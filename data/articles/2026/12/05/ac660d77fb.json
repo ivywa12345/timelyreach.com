@@ -1,0 +1,29 @@
+{
+ "key": "ac660d77fb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+ "title": "AI泡沫要破了？美股大跌，连黄仁勋国会发言也没用！",
+ "summary": "由于OpenAI发出营收增长警告，且英伟达CEO黄仁勋在参议院的证词未能说服市场，美国股市遭遇显著下跌，加剧了外界对人工智能热潮的信任危机。",
+ "body": [
+  "美股这回是真的有点慌了！最新消息显示，由于OpenAI对营收增长前景发出警告，再加上人工智能（AI）芯片龙头英伟达（Nvidia）首席执行官黄仁勋在参议院的听证会表现未能打消市场疑虑，投资者对AI狂热的信心遭遇了新一轮打击，导致美国股市出现大幅下滑。",
+  "## AI概念股集体承压",
+  "这场信任危机的主要导火索集中在行业内最受瞩目的两家巨头身上：",
+  "- OpenAI传出营收增长警告，让市场开始重新评估大模型变现的速度\n- 英伟达CEO黄仁勋（Jensen Huang）在参议院的证词未能说服议员和投资者\n- 投资者对AI板块长达数月的狂热情绪开始降温，导致**美股全线大跌**",
+  "这次市场震动提醒了大家，AI虽然是未来趋势，但高估值背后也伴随着高风险。对于咱们普通人尤其是身处海外、关注科技股投资的华人来说，接下来的资产配置可能得更加小心谨慎了，捂紧钱包看清风向才是上策。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "英伟达",
+  "OpenAI",
+  "黄仁勋"
+ ],
+ "original_title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+ "lang": "en",
+ "published": "2026-12-04T21:52:00+00:00",
+ "created": "2026-12-05T21:55:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

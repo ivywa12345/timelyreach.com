@@ -1,0 +1,27 @@
+{
+ "key": "5d38c7928d",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/mangione-seeks-25-years-in-prison-for-healthcare-ceo-killing",
+ "title": "枪杀联合健康CEO案：辩护律师要求判刑25年",
+ "summary": "谋杀联合健康集团高管Brian Thompson的嫌疑人Luigi Mangione的律师请求联邦法官判处其25年监禁，理由是其饱受背部伤痛折磨。",
+ "body": [
+  "备受关注的美国联合健康集团（UnitedHealth Group Inc.）高管枪击案有了最新进展。嫌疑人Luigi Mangione的辩护律师近日请求联邦法官，对这起枪杀该公司高管布赖恩·汤普森（Brian Thompson）的案件判处 **25年监禁**。",
+  "## 辩护理由与案件背景",
+  "辩护律师在法庭文件中表示，这一极端行为的背后，是当事人长期遭受背部伤病带来的剧烈身体和心理痛苦。这起案件此前引发了全美对医疗保险行业以及高管薪酬的广泛讨论。",
+  "目前该案仍在司法审理过程中，联邦法官将对控辩双方的量刑建议进行评估并作出最终裁决。"
+ ],
+ "tags": [
+  "美国新闻",
+  "联合健康",
+  "社会治安",
+  "法律案件"
+ ],
+ "original_title": "Mangione Seeks 25 Years in Prison for Healthcare CEO Killing",
+ "lang": "en",
+ "published": "2026-12-05T13:56:18+00:00",
+ "created": "2026-12-05T21:55:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
