@@ -1,0 +1,26 @@
+{
+ "key": "511119ec11",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870?mod=rss_Technology",
+ "title": "文坛还在装睡？作家疾呼：再不拥抱AI就彻底晚了！",
+ "summary": "一位将科技融入小说创作的作家撰文指出，文学界目前对人工智能（AI）普遍存在否认态度，他呼吁同行必须拥抱机器，否则将被时代抛弃。",
+ "body": [
+  "文学界正在集体否认人工智能（AI）的冲击，一位擅长在小说中融入科技元素的作家近日发文警告同行，必须学会拥抱机器，否则就会被时代抛弃。",
+  "对于靠文字吃饭的海外华人创作者和文学爱好者来说，AI的崛起不仅是技术变革，更直接关系到未来文化内容的生产方式。如果盲目抗拒，很可能在激烈的竞争中失去话语权。"
+ ],
+ "tags": [
+  "AI",
+  "文学界",
+  "人工智能",
+  "科技发展",
+  "海外写作"
+ ],
+ "original_title": "The Literary World Is in Denial About AI",
+ "lang": "en",
+ "published": "2026-12-05T01:00:00+00:00",
+ "created": "2026-12-05T02:29:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

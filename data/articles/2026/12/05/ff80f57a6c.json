@@ -1,0 +1,29 @@
+{
+ "key": "ff80f57a6c",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/isnt-this-news-3de2d489?mod=rss_opinion",
+ "title": "美国通过了双党派基建法案，主流电视台却集体装看不见？",
+ "summary": "华尔街日报专栏文章指出，美国主流电视网络忽视了一项旨在推动美国基础设施建设的重要两党法案。",
+ "body": [
+  "最近美国媒体界有个挺让人纳闷的现象：一项实打实为了让美国大兴土木、两党好不容易达成一致的法案出台后，主流电视网竟然集体选择当“睁眼瞎”，几乎没怎么报道。",
+  "## 两党联手想干大事",
+  "华尔街日报（Wall Street Journal）专栏作家詹姆斯·弗里マン（James Freeman）撰文指出，这项旨在“让美国动起来建设”的双党派法案（bipartisan law to let America build）意义重大，本该是各大新闻频道的头条常客。然而，各大电视网（Networks）却对这个能促进全国基建的好消息视而不见，报道少得可怜。",
+  "## 媒体为何集体失声",
+  "对于主流媒体这种“集体冷处理”的态度，外界感到十分费解。按理说，这种跨党派合作解决实际问题的立法应该备受关注，但现实却是各大媒体宁愿把时间留给其他争吵不休的政治口水战，也不愿意给这个实干的基建法案一个镜头。",
+  "> \"这不是新闻吗？\" —— 詹姆斯·弗里マン（James Freeman）"
+ ],
+ "tags": [
+  "美国新闻",
+  "基建法案",
+  "主流媒体",
+  "两党合作"
+ ],
+ "original_title": "Isn’t This News?",
+ "lang": "en",
+ "published": "2026-12-04T22:57:00+00:00",
+ "created": "2026-12-05T02:26:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

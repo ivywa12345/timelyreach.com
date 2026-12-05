@@ -1,0 +1,25 @@
+{
+ "key": "edd7eee61e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
+ "title": "匈牙利经济迎来好消息，评级展望被惠誉上调",
+ "summary": "惠誉评级将匈牙利的主权债务评级展望从负面调至稳定，主要得益于总理欧尔班（应为彼得·马扎尔，依据原文Peter Magyar）计划削减预算赤字并最终采用欧元。",
+ "body": [
+  "近日，国际评级机构惠誉（Fitch Ratings）将匈牙利的主权债务评级展望从负面调整为稳定，这标志着该国的信用评级迎来了全面好转。",
+  "惠誉做出这一决定的主要原因，是总理彼得·马扎尔（Peter Magyar）提出了一系列提振经济的新计划。这些举措旨在切实削减国家的预算赤字，并为该国在未来最终采用欧元奠定基础，从而大大改善了这一东欧欧盟成员国的发展前景。"
+ ],
+ "tags": [
+  "匈牙利",
+  "惠誉评级",
+  "欧盟经济",
+  "欧元"
+ ],
+ "original_title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+ "lang": "en",
+ "published": "2026-12-04T22:15:57+00:00",
+ "created": "2026-12-05T02:29:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

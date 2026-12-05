@@ -1,0 +1,26 @@
+{
+ "key": "fb5ad4b08d",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772?mod=rss_opinion",
+ "title": "国会要对关税动手了？专家建议夺回贸易主导权",
+ "summary": "华尔街日报发表评论文章指出，美国国会应当重新掌握贸易监督权，同时继续维护总统已经取得成功的贸易协议。",
+ "body": [
+  "近日，华尔街日报（The Wall Street Journal）刊发了评论文章，作者赖利·沃尔特斯（Riley Walters）提出，美国国会应当重新收回贸易监督权，并在这一过程中继续维护总统此前达成的成功贸易协议。",
+  "长期以来，美国总统在贸易和关税政策上拥有相当大的主导权。作者认为，立法机构有必要在未来的贸易政策中发挥更积极的作用，重新确立国会在监督关税和贸易协定方面的宪法职责。",
+  "对于关注中美贸易、海外供应链以及日常消费品价格的在美华人来说，关税政策的任何风吹草动都直接关系到大家的钱包和生意。后续国会与白宫是否会在关税权限上展开博弈，值得我们持续关注。"
+ ],
+ "tags": [
+  "关税政策",
+  "美国国会",
+  "贸易协议",
+  "华尔街日报"
+ ],
+ "original_title": "Congress Can Make a Deal on Tariffs",
+ "lang": "en",
+ "published": "2026-12-04T22:49:00+00:00",
+ "created": "2026-12-05T02:29:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

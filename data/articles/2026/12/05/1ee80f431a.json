@@ -1,0 +1,26 @@
+{
+ "key": "1ee80f431a",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts",
+ "title": "黄仁勋自曝：川普政府里我最熟的是这位！",
+ "summary": "英伟达CEO黄仁勋向国会议员透露，美国商务部长霍华德·卢特尼克是他在川普政府中除了总统之外的主要联系人，这可能给卢特尼克带来解释是否协助向中国出售芯片的压力。",
+ "body": [
+  "英伟达公司（Nvidia Corp.）首席执行官黄仁勋（Jensen Huang）近日向国会议员透露，在川普政府中，除了总统本人之外，商务部长霍华德·卢特尼克（Howard Lutnick）是他最主要的联系人。这一说法曝光后，可能让卢特尼克面临更大的政治压力，外界正密切关注他是否明知故犯地协助将关键微芯片销售给中国。",
+  "这项最新进展涉及美国政府高层与科技巨头的互动，尤其是对华芯片出口管制这一敏感话题。作为全球AI芯片霸主，英伟达的动向一直备受华盛顿关注，而黄仁勋与白宫关键官员的紧密联系也成为了国会审查的焦点。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "川普政府",
+  "芯片出口",
+  "中美科技战"
+ ],
+ "original_title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
+ "lang": "en",
+ "published": "2026-12-05T01:48:28+00:00",
+ "created": "2026-12-05T02:29:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

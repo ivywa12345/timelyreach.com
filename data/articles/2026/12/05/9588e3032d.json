@@ -1,0 +1,27 @@
+{
+ "key": "9588e3032d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+ "title": "黄仁勋麻烦大了？英伟达突然推迟财报，自查内部控制漏洞！",
+ "summary": "英伟达（Nvidia）宣布推迟提交备受关注的季度财报，原因是其内部控制存在“重大缺陷”，这让陷入风波的CEO黄仁勋面临更大的危机。",
+ "body": [
+  "据彭博社报道，芯片巨头英伟达公司（Nvidia Corp.）近日宣布，由于对公司内部控制中的“重大缺陷”感到担忧，决定推迟提交本该备受期待的季度财报。这一举动让深陷风波的首席执行官黄仁勋（Jensen Huang）面临的危机进一步升级，引发市场高度关注。",
+  "## 内部控制出问题",
+  "这次推迟提交季度报告（SEC Report），直接将英伟达的内部治理问题暴露在聚光灯下。根据相关信息，公司在自查中发现了“重大缺陷”（material weaknesses），这也为身处风口浪尖的黄仁勋（Jensen Huang）增添了新的麻烦，让外界对这家全球顶尖芯片巨头的运营合规性产生诸多猜测。",
+  "对于关注科技股和海外资产配置的华人朋友来说，英伟达作为美股市场的领头羊，其财务合规与高管动向直接牵动着投资者的钱包。虽然目前尚未披露具体会产生怎样的财务影响，但这类重大内控问题往往会在短期内引发股价波动，建议持有相关股票的投资者密切留意后续的官方财报披露进度。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美股财报",
+  "内部控制"
+ ],
+ "original_title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+ "lang": "en",
+ "published": "2026-12-04T21:54:49+00:00",
+ "created": "2026-12-05T02:26:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

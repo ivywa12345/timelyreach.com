@@ -1,0 +1,27 @@
+{
+ "key": "f7ad78ac5b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+ "title": "美股也要24小时连轴转了？散户狂欢背后暗藏什么风险",
+ "summary": "受亚洲和美国散户以及全天候加密货币市场的推动，华尔街正将美股交易时间延长至每天23小时，但批评人士警告流动性不足可能加剧市场波动。",
+ "body": [
+  "美股离全天候交易又近了一步！在散户热潮和加密货币市场的带动下，华尔街各大交易所正准备将交易时间延长至每天 **23小时**。",
+  "这背后的主要推手是亚洲和美国本土的小投资者（散户投资者），他们对全天候交易的需求越来越强烈。此外，全年无休、24小时运作的加密货币市场也对传统股市形成了倒逼之势，促使传统金融机构不得不考虑打破常规营业时间。",
+  "然而，这种激进的变革并非没有代价。许多业内批评人士指出，在夜间等非传统交易时段，市场往往缺乏足够的买家和卖家。这种流动性不足的状况很可能会引发更大的市场波动，稍有风吹草动就会导致股价剧烈震荡，对参与夜盘的投资者来说潜藏着不小的风险。"
+ ],
+ "tags": [
+  "美股",
+  "华尔街",
+  "散户",
+  "金融市场",
+  "投资风险"
+ ],
+ "original_title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+ "lang": "en",
+ "published": "2026-12-04T21:56:22+00:00",
+ "created": "2026-12-05T02:30:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

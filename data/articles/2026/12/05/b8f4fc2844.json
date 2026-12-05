@@ -1,0 +1,27 @@
+{
+ "key": "b8f4fc2844",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+ "title": "英伟达突发！财报因内部控制缺陷延期",
+ "summary": "人工智能芯片巨头英伟达因高管关系报告存在缺陷，宣布延迟发布季度财报，且过去的审计报告已不可信。",
+ "body": [
+  "AI芯片霸主英伟达（Nvidia）近日突然宣布将延迟发布季度财报，原因是公司在内部控制方面存在实质性缺陷。",
+  "根据华尔街日报记者 Robbie Whelan 的报道，此次推迟的主要原因是英伟达在报告高管个人关系时出现了失误。公司承认，由于这些财务报告和内部管理的漏洞，以往发布的过去审计报告已经不能再被信赖。",
+  "对于关注美股和半导体板块的投资者来说，这类内部控制缺陷和财报延期可能会引发市场对公司合规性和治理透明度的担忧，建议大家密切关注后续的审计进展以及官方对财务影响的进一步说明。"
+ ],
+ "tags": [
+  "英伟达",
+  "美股",
+  "财报延期",
+  "人工智能",
+  "华尔街日报"
+ ],
+ "original_title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+ "lang": "en",
+ "published": "2026-12-05T01:19:00+00:00",
+ "created": "2026-12-05T02:30:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "d1b8d46dd6",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
+ "title": "对美国议员连说260次“不知道”，黄仁勋这场闭门会到底聊了啥？",
+ "summary": "英伟达CEO黄仁勋在周二与美国国会众议员的长达数小时的闭门会议中，面对质询表现得十分谨慎，对关键企业客户等问题频繁回答“不知道”或“记不清”。",
+ "body": [
+  "英伟达公司（Nvidia Corp.）首席执行官黄仁勋（Jensen Huang）周二参加了美国国会众议员的一场漫长闭门会议。根据会议记录显示，黄仁勋在会上表现得一问三不知，对关键企业客户的情况声称缺乏了解，在面对议员们的密集追问时，**连续260次**回答了“我不知道”或“我记不清了”。",
+  "这次闭门会议持续时间极长，议员们显然抛出了一系列涉及公司核心业务和敏感合作的犀利问题。然而，这位科技巨头掌门人的频频“失忆”和谨慎回应，成为了整场会议的焦点，也引发了外界对这场高规格会谈内容的大量猜测和关注。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "英伟达",
+  "美国国会",
+  "科技新闻"
+ ],
+ "original_title": "Nvidia’s Huang Vague on Megaspeed and Affairs, Transcript Shows",
+ "lang": "en",
+ "published": "2026-12-05T00:18:43+00:00",
+ "created": "2026-12-05T02:26:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

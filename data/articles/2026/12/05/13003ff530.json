@@ -1,0 +1,28 @@
+{
+ "key": "13003ff530",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+ "title": "比特币这回暴跌，特朗普公司的2.07亿贷款要爆仓？",
+ "summary": "由于本周比特币价格大跌，特朗普的社交媒体公司此前借入的一笔2亿美元贷款引发关注，其质押的加密货币可能已经触及清算线。",
+ "body": [
+  "据彭博社报道，随着本周比特币价格经历了一波大跌，美国总统唐纳德·特朗普（Donald Trump）旗下社交媒体公司的财务状况引发了外界担忧。该公司此前曾借过一笔 **2亿美元** 的贷款，而这次暴跌可能已经让这笔借款跨过了警戒线，使得债权人有权将作为抵押品的加密货币进行清算。",
+  "## 危机背后的借贷细节",
+  "这次陷入焦点的是特朗普媒体与技术集团（Trump Media & Technology Group）。根据彭博社的计算，这笔高达2亿美元（约合200 million美元）的贷款在设立时，质押了加密货币作为担保。然而，加密市场的剧烈波动总是伴随着巨大的财务风险，一旦质押物的价值跌破特定阈值，借款人就会面临资产被强制平仓的风险。",
+  "## 对投资者的警示",
+  "对于关注加密货币和相关概念股的海外华人投资者来说，这类新闻再次敲响了警钟：数字资产的波动性极高，即使是政治人物关联的大型企业，也无法完全避开市场大跌带来的连锁反应。后续债权人会如何处理这笔质押资产，将直接影响市场的进一步走向。"
+ ],
+ "tags": [
+  "比特币",
+  "特朗普",
+  "加密货币",
+  "财经新闻"
+ ],
+ "original_title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+ "lang": "en",
+ "published": "2026-12-04T21:53:34+00:00",
+ "created": "2026-12-05T02:32:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

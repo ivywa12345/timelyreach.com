@@ -1,0 +1,25 @@
+{
+ "key": "5c685d9e53",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+ "title": "美联储最新批准：南方第一银行将吞并南卡同行",
+ "summary": "美联储于周五正式宣布，批准总部位于北卡罗来纳州的First Bancorp与First Carolina Bancshares Corporation的合并申请。",
+ "body": [
+  "美联储在周五（12月4日）下午发布公告，正式批准了来自北卡罗来纳州南部松镇（Southern Pines）的First Bancorp的合并申请。这家公司将与南卡罗来纳州佛罗伦萨（Florence）的First Carolina Bancshares Corporation进行合并，从而间接收购旗下的卡罗来纳银行与信托公司（Carolina Bank & Trust）。",
+  "与此同时，美联储还批准了First Bancorp旗下的第一银行（First Bank）与卡罗来纳银行与信托公司的直接合并计划，并允许其在原卡罗来纳银行与信托公司的各个网点设立并继续运营分支机构。"
+ ],
+ "tags": [
+  "美联储",
+  "银行合并",
+  "First Bancorp",
+  "财经快讯"
+ ],
+ "original_title": "Federal Reserve Board announces approval of application by First Bancorp",
+ "lang": "en",
+ "published": "2026-12-04T21:30:00+00:00",
+ "created": "2026-12-05T02:28:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "ee3dc42abc",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+ "title": "华尔街的AI狂热要熄火？英伟达们最近为啥有点虚",
+ "summary": "受国会议员的严厉质询以及OpenAI增长放缓的担忧影响，英伟达等人工智能概念股近日遭遇重挫，华尔街的AI热潮似乎开始显现疲态。",
+ "body": [
+  "最近炒AI概念的朋友们可能注意到了，芯片巨头英伟达（Nvidia）和其他人工智能板块的股票最近集体遭遇了滑铁卢，股价出现明显下跌。",
+  "## 虚火上升的背后",
+  "这次股价集体回调并不是空穴来风，主要有两个导火索：一是美国国会议员对科技巨头展开了新一轮的严厉质询和审视，让资本市场感受到了政策监管的压力；二是市场传出了关于OpenAI业务增速放缓的担忧，直接引发了投资者的恐慌情绪，让人开始怀疑这波AI热潮是不是有点“虚火过旺”。",
+  "## 对我们的影响",
+  "对于咱们海外华人来说，科技股的震荡直接关乎到大家的投资账户和退休金。如果AI板块真的进入冷静期，相关的科技大厂招聘和薪酬福利可能也会受到波及。手里捏着不少科技股的朋友，最近看盘时可能得系好安全带，做好资产配置的心理准备了。"
+ ],
+ "tags": [
+  "人工智能",
+  "英伟达",
+  "美股",
+  "华尔街",
+  "OpenAI"
+ ],
+ "original_title": "Wall Street’s AI Revival Is Running on Fumes",
+ "lang": "en",
+ "published": "2026-12-04T22:18:00+00:00",
+ "created": "2026-12-05T02:32:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
