@@ -1,0 +1,23 @@
+{
+ "key": "8cde17635e",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2128997324198441452",
+ "title": "据报特朗普媒体遭追加保证金付2500万",
+ "summary": "据路透社报道，特朗普媒体据报收到加密借贷机构Blockchain.com的追加保证金通知，并支付2500万美元以满足要求。",
+ "body": [
+  "突发消息：据路透社报道，特朗普媒体（Trump Media，DJT）据报收到加密借贷机构Blockchain.com的追加保证金通知，并已支付2500万美元以满足该通知。",
+  "这发生在其以比特币抵押借入4.5亿美元数日之后。"
+ ],
+ "tags": [
+  "特朗普媒体",
+  "比特币"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-04T23:38:11+00:00",
+ "created": "2026-12-05T02:54:42+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "601332cb0b",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "香港01",
+ "source_url": "https://www.wenxuecity.com/news/2026/12/03/126854699.html",
+ "title": "AWS发布开放权重模型与AI安全服务",
+ "summary": "AWS在re:Invent 2026大会发布开放权重模型Amazon Ergo及AI治理与安全服务，并宣布OpenAI安全模型登陆Amazon Bedrock。",
+ "body": [
+  "在美国拉斯维加斯举行的AWS re:Invent 2026大会上，AWS行政总裁Matt Garman表示，AI已经不再只是聊天，而是可以自主上网查找资料、处理文件、改机票、送外卖甚至帮助企业应对黑客的“AI Agent”（人工智能代理）；他透露现时公共互联网上大部分流量已经由AI Agent驱动。",
+  "AWS在大会上发布全新AI模型Amazon Ergo，每处理一百万字输入只需1美元，并采用“开放权重”形式，任何人都可以免费下载并安装在自己的电脑或公司服务器上使用、按需要再训练。AWS还预告新一代自研芯片Trainium4将于2027年下半年投产。",
+  "针对AI做错事的担忧，AWS推出服务AWS Greenlight，用“自动推理”技术以数学方式证明AI不会超越企业订下的规矩，达美航空正用其管理自动改机票的AI。网络安全方面，AWS推出Continuum以AI对抗AI，自动扫描系统漏洞、判断危险程度并实时拦截攻击；Garman披露，Amazon内部测试发现新电脑漏洞公开后黑客平均90秒内已尝试攻击。",
+  "OpenAI行政总裁Sam Altman在大会上宣布，其最新网络安全模型GPT-6 Cyber即日起在Amazon Bedrock平台开放，今后OpenAI所有安全模型都会与Amazon Bedrock同步推出，并提供高达2500万美元额度资助企业试用。"
+ ],
+ "tags": [
+  "AWS",
+  "AI",
+  "亚马逊"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-04T01:09:34+00:00",
+ "created": "2026-12-05T02:54:42+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

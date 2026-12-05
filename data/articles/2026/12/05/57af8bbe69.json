@@ -1,0 +1,25 @@
+{
+ "key": "57af8bbe69",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "中央社",
+ "source_url": "https://www.wenxuecity.com/news/2026/12/01/126852385.html",
+ "title": "AWS推出首款开源权重模型Ergo，参数达1.1兆",
+ "summary": "亚马逊网络服务发表首款开源权重模型Amazon Ergo，总参数量达1.1兆个，并同步推出新一代推理专用芯片系统Trainium3SR。",
+ "body": [
+  "亚马逊网络服务（AWS）在re:Invent 2026年度大会发表亚马逊首款开源权重模型Amazon Ergo，专为程序设计与复杂工作任务打造，并同步推出新一代推理专用芯片系统Trainium3SR。AWS表示，许多企业客户一直期待来自美国云端大厂的第一方开源权重模型。",
+  "AWS称，Amazon Ergo总参数量达1.1兆个，采免费授权机制，允许企业自由下载、微调并部署在自有硬件或云端环境中，能自主执行多步骤的程序开发、研究分析与法务文件审查等复杂任务。",
+  "为让模型反应更快、成本更低，AWS同步发表限量预览的Trainium3SR芯片系统，将高速记忆体直接配置在运算核心旁，专攻AI模型生成答案的推理阶段。AWS实测显示，Amazon Ergo搭配Trainium3SR系统后，词元输出速度可达每秒2200个，较标准速度大增约5.5倍。"
+ ],
+ "tags": [
+  "亚马逊",
+  "AI模型",
+  "AWS"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-02T02:38:22+00:00",
+ "created": "2026-12-05T02:54:42+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
