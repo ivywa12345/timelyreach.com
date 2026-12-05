@@ -1,0 +1,26 @@
+{
+ "key": "ceb24ad5c4",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/news-quiz-for-dec-5-2026-59fd50c0?mod=rss_worldnews",
+ "title": "华尔街日报本周新闻测试来啦！你关注时事了吗？",
+ "summary": "华尔街日报推出了最新的每周新闻测试，邀请读者检验自己对近期热点事件的了解程度。",
+ "body": [
+  "如果你平时喜欢刷新闻、关心天下大事，不妨来挑战一下华尔街日报（Wall Street Journal）最新推出的每周新闻测试（News Quiz）。",
+  "这项测试旨在帮助读者回顾和检验过去一周里发生的国内外重大事件与热点话题，看看大家对全球时事的掌握到底有多深。",
+  "有兴趣的小伙伴可以通过华尔街日报的官方网站参与答题，测试一下自己是不是真正的时事通。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "新闻测试",
+  "时事热点",
+  "海外生活"
+ ],
+ "original_title": "News Quiz for Dec. 5, 2026",
+ "lang": "en",
+ "published": "2026-12-05T11:00:00+00:00",
+ "created": "2026-12-05T13:19:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

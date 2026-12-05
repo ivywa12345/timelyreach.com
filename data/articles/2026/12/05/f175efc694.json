@@ -1,0 +1,25 @@
+{
+ "key": "f175efc694",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main",
+ "title": "上有老下有小，夹心层到底有多难？",
+ "summary": "华尔街日报关注了上有老下有小的“夹心层”人群所面临的沉重负担，探讨了照顾双亲与抚养子女的双重压力。",
+ "body": [
+  "在当今社会，许多人不仅要抚养自己的孩子，还要照顾年迈的双亲，这种“夹心层”的生活状态正在带来巨大的压力和挑战。华尔街日报（The Wall Street Journal）专栏作家 Cristina Lourosa-Ricardo 在最新文章中探讨了这种双重照顾责任带来的沉重代价。",
+  "除了关注家庭照顾者的压力，该期的热门话题还涉及职场上的智能眼镜应用、现代晚宴的社交新形式，以及从与股神沃伦·巴菲特（Warren Buffett）的对话中汲取的宝贵经验等。"
+ ],
+ "tags": [
+  "夹心层",
+  "家庭照顾",
+  "职场生活",
+  "华尔街日报"
+ ],
+ "original_title": "The Toll of Caring for Both Your Parents and Children",
+ "lang": "en",
+ "published": "2026-12-05T13:05:00+00:00",
+ "created": "2026-12-05T13:20:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

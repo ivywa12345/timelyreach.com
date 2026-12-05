@@ -1,0 +1,25 @@
+{
+ "key": "bb45f26921",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
+ "title": "霍尔木兹海峡出事了！特朗普：一架F-16战机坠毁，飞行员已获救",
+ "summary": "一架美国F-16战机在霍尔木兹海峡附近坠毁，美国总统特朗普已证实飞行员成功获救。",
+ "body": [
+  "美国总统唐纳德·特朗普（Donald Trump）对外证实，一架美军 F-16 战斗机在霍尔木兹海峡（Strait of Hormuz）附近不幸坠毁，好在关键时刻飞行员成功逃生并已经被救起，目前情况平安。",
+  "这起突发事故发生在高度敏感的中东战略要地霍尔木兹海峡附近。作为全球石油运输的咽喉要道，该地区历来是军事活动频繁的海空交汇点。目前官方尚未公布事故的具体原因，相关部门正在对这起坠机事件展开进一步调查。"
+ ],
+ "tags": [
+  "军事新闻",
+  "美国空军",
+  "霍尔木兹海峡",
+  "特朗普"
+ ],
+ "original_title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
+ "lang": "en",
+ "published": "2026-12-04T23:44:29+00:00",
+ "created": "2026-12-05T13:18:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

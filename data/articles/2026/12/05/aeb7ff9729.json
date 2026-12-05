@@ -1,0 +1,27 @@
+{
+ "key": "aeb7ff9729",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
+ "title": "巴基斯坦金矿遭恐怖袭击！加拿大公司运营，多名外国人被绑",
+ "summary": "巴基斯坦俾路支省一处由加拿大巴里克黄金公司运营的金铜矿遭武装分子袭击，造成人员伤亡并有多名外国人被绑架，分离主义组织已宣称负责。",
+ "body": [
+  "巴基斯坦西部的俾路支省（Balochistan）近日发生一起武装袭击事件。当地一处由加拿大巴里克黄金公司（Barrick Gold）运营的金铜矿遭到分离主义武装分子袭击，造成人员死伤，并有包括外国人在内的多人被劫持为人质。",
+  "## 频繁遇袭的矿业项目",
+  "发生袭击的是该地区一处重要的金铜矿设施。该项目由加拿大企业巴里克黄金公司（Barrick）负责运营。近年来，俾路支省的分离主义势力频频对当地的安全部队以及外资基础设施发动袭击，试图破坏外资在该地区的资源开发。",
+  "目前，当地安全部门已经展开搜救和应对行动，事件的详细伤亡人数以及被绑架外国人的具体国籍仍在进一步核实中。"
+ ],
+ "tags": [
+  "巴基斯坦",
+  "海外安全",
+  "恐怖袭击",
+  "矿产资源"
+ ],
+ "original_title": "Militants Take Hostages Including Foreigners in Attack on Mine in Pakistan",
+ "lang": "en",
+ "published": "2026-12-05T12:43:00+00:00",
+ "created": "2026-12-05T13:17:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

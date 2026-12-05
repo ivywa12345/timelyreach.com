@@ -1,0 +1,25 @@
+{
+ "key": "0bb5c88730",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+ "title": "菲律宾央行放风：本月可能再度加息！",
+ "summary": "菲律宾央行行长 Eli Remolona 表示，货币当局可能会在本月晚些时候的会议上进一步提高基准利率，具体加息幅度将取决于对近期经济数据的评估。",
+ "body": [
+  "菲律宾央行（Bangko Sentral ng Pilipinas）行长埃利·雷莫洛纳（Eli Remolona）近日透露，由于需要应对经济数据变化，货币当局可能会在**本月晚些时候**的会议上再度出手，进一步提高基准利率。",
+  "作为东南亚重要的经济体之一，菲律宾央行的货币政策走向一直备受市场关注。雷莫洛纳指出，最终的加息幅度并没有完全定死，而是要看他们对最新经济数据的综合评估结果来决定。"
+ ],
+ "tags": [
+  "菲律宾央行",
+  "加息",
+  "利率",
+  "东南亚经济"
+ ],
+ "original_title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+ "lang": "en",
+ "published": "2026-12-05T09:45:02+00:00",
+ "created": "2026-12-05T13:20:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

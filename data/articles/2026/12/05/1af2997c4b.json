@@ -1,0 +1,28 @@
+{
+ "key": "1af2997c4b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+ "title": "冲进欧洲股市刚想吃肉，怎么转眼就被割了韭菜？",
+ "summary": "全球基金经理在2026年初原本看好欧洲股市，却因伊朗战争爆发、油价飙升而迅速撤资，并将资金转向美国AI板块。",
+ "body": [
+  "今年初，全球的基金经理们本来对欧洲股市抱有极大期望，盘算着要大赚一笔。谁曾想，伊朗战争（Iran war）突发，油价一路狂飙，市场情绪几乎在一夜之间来了个180度大转弯。",
+  "## 资金大逃亡",
+  "眼看着能源价格暴涨可能彻底掐断欧洲本就脆弱的经济复苏，投资者们坐不住了。他们急忙从欧洲地区的基金中抽离了 **数十亿美元** 的资金，生怕跑慢一步就被套牢。",
+  "## 转投美国AI热潮",
+  "从欧洲撤出来的这笔钱并没有闲着，大部队转头就扑进了美国正火热的AI板块（AI trade）。这也再次印证了资本的残酷，哪里有热钱、哪里安全就往哪里跑，欧洲股市这波算是被狠狠“闪了一下腰”。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "油价飙升",
+  "美股AI",
+  "全球投资"
+ ],
+ "original_title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+ "lang": "en",
+ "published": "2026-12-05T09:00:00+00:00",
+ "created": "2026-12-05T13:21:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "d193d4d566",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?mod=rss_Technology",
+ "title": "最强AI藏起来？DeepSeek坦言：网络攻击风险太高",
+ "summary": "中国AI公司DeepSeek表示，出于网络攻击、生物化学风险以及失控等安全考虑，其最先进的AI模型未来可能不会采用开源权重形式发布。",
+ "body": [
+  "中国人工智能公司 DeepSeek 近日透露，出于网络攻击、生物安全以及失控风险的考量，他们未来可能不会向外界公开发布其最强大的 AI 模型。",
+  "## 顾虑重重 安全第一",
+  "根据《华尔街日报》（Wall Street Journal）记者 Elias Schisgall 的报道，DeepSeek 评估了多方面的潜在威胁。这些风险主要包括：",
+  "- 网络攻击与恶意利用\n- 化学或生物安全风险\n- 有害的操纵行为\n- 人工智能失控的可能性",
+  "作为近年来在全球范围内备受关注的中国 AI 新星，DeepSeek 此前凭借高性价比的模型赢得了大量关注。如果其最先进的模型最终选择不开源，将对全球开源 AI 社区的生态产生不小的影响，也引发了外界对前沿人工智能安全边界的新一轮讨论。"
+ ],
+ "tags": [
+  "DeepSeek",
+  "人工智能",
+  "开源模型",
+  "网络安全"
+ ],
+ "original_title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+ "lang": "en",
+ "published": "2026-12-03T17:24:00+00:00",
+ "created": "2026-12-05T13:19:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

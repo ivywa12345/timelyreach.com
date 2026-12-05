@@ -1,0 +1,25 @@
+{
+ "key": "b98f791439",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+ "title": "英国电网过冬稳了吗？能源大臣私下追问实情",
+ "summary": "彭博社报道称，在英国电网运营商宣布今冬电力供应安全无虞后，该国能源大臣私下向其索要相关证据，反映出保障英国电力供应变得愈发困难且成本高昂。",
+ "body": [
+  "上个月底，英国电网运营商刚拍胸脯保证今冬电力供应“稳了”，结果转头就被能源大臣私下“灵魂拷问”：证据呢？这幕后折射出的现实是，现在想让英国家家户户亮起灯来，不仅越来越难，代价也是 **越来越贵**。",
+  "作为长期关注海外能源动态的编辑，这件事其实给咱们海外华人敲了个警钟——不管是国内还是海外，能源供应一旦吃紧，电费账单往往就是第一个“受伤”的。对于精打细算过日子的海外家庭来说，能源成本上涨直接关乎咱们的钱包。后续如果有进一步的电价调整或限电传闻，大家在做家庭预算时可得提前把这笔开销盘算进去了。"
+ ],
+ "tags": [
+  "英国能源",
+  "电力供应",
+  "海外生活",
+  "通货膨胀"
+ ],
+ "original_title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+ "lang": "en",
+ "published": "2026-12-05T10:59:54+00:00",
+ "created": "2026-12-05T13:18:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

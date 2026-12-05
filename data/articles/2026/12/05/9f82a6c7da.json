@@ -1,0 +1,27 @@
+{
+ "key": "9f82a6c7da",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+ "title": "英伟达栽了？没按时交财报还承认内部控制有“重大缺陷”！",
+ "summary": "英伟达（Nvidia）未能按时向美国证监会（SEC）提交关键财务报告，并承认其内部控制存在“重大缺陷”，引发市场关注。",
+ "body": [
+  "芯片巨头英伟达（Nvidia）近日掉链子了，不仅没有在规定期限内向美国证监会（SEC）提交关键财报，还自曝其内部控制存在**“重大缺陷”（Material Weakness）**。",
+  "根据《华尔街日报》记者 Will Flannigan 的报道，这家目前在资本市场风头正劲的科技巨头此次延期备受市场关注。虽然具体的影响和细节还有待公司进一步披露，但“内控缺陷”这样的字眼出现在英伟达这样体量的公司身上，难免会让投资者捏一把汗。",
+  "对于咱们关注美股和科技圈的海外华人来说，大公司的合规问题往往会直接波及股价震荡。接下来还得盯紧英伟达官方的后续说明，看看这事儿会不会对咱们的投资组合造成实质性影响。"
+ ],
+ "tags": [
+  "英伟达",
+  "Nvidia",
+  "美股",
+  "财经新闻",
+  "内部控制"
+ ],
+ "original_title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+ "lang": "en",
+ "published": "2026-12-04T22:27:00+00:00",
+ "created": "2026-12-05T13:21:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "00b6b653b8",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
+ "title": "美国银行CEO位置不稳？投资者私下开始犯嘀咕了！",
+ "summary": "根据华尔街日报报道，美国银行（Bank of America）的一些投资者最近私下里开始质疑该行首席执行官（CEO）的未来走向。",
+ "body": [
+  "近日有知情人士透露，美国银行（Bank of America）的部分投资者开始在私下场合讨论该行首席执行官（CEO）的前途问题，引发了市场对这家华尔街巨头高层稳定性的关注。",
+  "目前关于这一讨论的具体细节和高管本人的回应尚未完全披露，但这反映出在当前的经济环境下，大行投资者对管理层的业绩和战略表现出了更高的警惕性。",
+  "对于在美国的华人朋友来说，传统华尔街大行的动向往往会直接影响到宏观经济、股市表现以及相关金融行业的就业与投资回报。我们会持续关注事件的后续进展。"
+ ],
+ "tags": [
+  "美国银行",
+  "华尔街",
+  "CEO",
+  "投资者"
+ ],
+ "original_title": "Bank of America Investors Privately Question CEO’s Future",
+ "lang": "en",
+ "published": "2026-12-05T11:56:00+00:00",
+ "created": "2026-12-05T13:18:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

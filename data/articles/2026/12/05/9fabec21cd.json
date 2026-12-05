@@ -1,0 +1,26 @@
+{
+ "key": "9fabec21cd",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+ "title": "川普又双叒换将！现任驻联大代表华尔兹将出任白宫发言人",
+ "summary": "美国总统唐纳德·特朗普（Donald Trump）周五宣布，现任美国常驻联合国代表迈克尔·华尔兹（Michael Waltz）将于明年1月1日起接任白宫新闻秘书。",
+ "body": [
+  "美国总统唐纳德·特朗普（Donald Trump）于周五深夜宣布重磅人事调整，现任美国常驻联合国代表迈克尔·华尔兹（Michael Waltz）将卸任现职，并于明年1月1日正式接任白宫新闻秘书这一核心职位。",
+  "> \"迈克尔·华尔兹，我们杰出的美国常驻联合国代表，将成为白宫新闻秘书——这是世界上任何地方最具声望的职位之一。\"",
+  "现年51岁的华尔兹背景复杂，曾是一名退役陆军国民警卫队军官和绿贝雷帽老兵，也是首位当选联邦众议员的绿贝雷帽成员。他在川普第二任期之初曾担任国家安全顾问，但在2025年3月因卷入通过Signal软件泄露美军计划的风波，于同年5月卸任，随后被提名出任驻联合国代表。在联合国任职期间，他主导了该机构的大规模改革与裁减。白宫发言人职位此前经历多次更迭，卡罗琳·莱维特（Karoline Leavitt）离职后，接任者频繁变动，此次任命被视为川普为其行政团队核心喉舌寻找又一位重量级人选。"
+ ],
+ "tags": [
+  "美国政治",
+  "川普",
+  "白宫新闻秘书",
+  "迈克尔·华尔兹"
+ ],
+ "original_title": "Trump names Michael Waltz as White House press secretary",
+ "lang": "en",
+ "published": "2026-12-05T12:01:15+00:00",
+ "created": "2026-12-05T13:18:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "902560b676",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607?mod=rss_Technology",
+ "title": "AI黑客太嚣张！外卖巨头DoorDash中招，大量用户数据外泄",
+ "summary": "知名外卖平台DoorDash遭遇利用人工智能工具发起的网络攻击，导致部分用户信息被黑客获取。",
+ "body": [
+  "外卖平台 DoorDash 近日证实，黑客利用人工智能（AI）技术发动网络攻击，成功获取了部分用户的个人信息，这也是最新一家遭到AI辅助网络攻击的企业。",
+  "## AI成黑客帮凶",
+  "根据 DoorDash 的说法，此次安全漏洞是由外部攻击者借助 AI 工具实现的。随着黑客越来越熟练地将人工智能应用到网络攻击中，企业面临的信息安全威胁正在升级。",
+  "## 在美华人要注意",
+  "对于习惯点外卖的海外华人来说，这类数据泄露意味着我们的账户安全、绑定邮箱甚至消费记录都可能面临风险。建议大家近期密切关注账户动态，定期修改密码，并开启双重认证，保护好自己的个人隐私和钱包安全。"
+ ],
+ "tags": [
+  "DoorDash",
+  "网络安全",
+  "人工智能",
+  "海外生活",
+  "数据泄露"
+ ],
+ "original_title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+ "lang": "en",
+ "published": "2026-12-04T12:49:00+00:00",
+ "created": "2026-12-05T13:18:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

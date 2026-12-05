@@ -1,0 +1,27 @@
+{
+ "key": "55d741a9b9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+ "title": "中东局势又紧张？印度油轮在阿联酋港口附近遭袭",
+ "summary": "一艘悬挂印度国旗、载有原油的油轮在阿联酋富查伊拉港附近遭不明飞行物袭击，所幸船员全部安全，但这再次引发了外界对该地区商业航运安全的担忧。",
+ "body": [
+  "最近在中东跑船可真让人捏把汗。根据彭博社报道，一艘载有原油、悬挂印度国旗的油轮（Indian-Flagged Tanker）在阿联酋富查伊拉港（Fujairah port）附近遭遇了不明飞行物袭击。好在船上人员吉人天相，目前确认所有船员全部安全。",
+  "这起袭击事件发生后，立刻让国际航运界紧绷了神经。富查伊拉港是中东地区非常关键的石油枢纽和加油站，这次油轮遇袭再次引发了外界对该地区商业航运安全的强烈担忧，让人不得不捏着一把汗。",
+  "对于在海外谋生、尤其是从事全球贸易和物流行业的华人来说，中东地区的局势动荡往往会直接牵动能源市场的神经。油价波动可能会进一步影响到大家的日常生活成本和出行钱包，后续情况依然值得我们持续关注。"
+ ],
+ "tags": [
+  "中东局势",
+  "油轮遭袭",
+  "阿联酋",
+  "海外安全",
+  "国际航运"
+ ],
+ "original_title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+ "lang": "en",
+ "published": "2026-12-05T10:35:45+00:00",
+ "created": "2026-12-05T13:19:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "97f8566c6b",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+ "title": "多赚1美元，多掏1000刀！美国退休族当心这个“医保陷阱”",
+ "summary": "许多美国退休人员在假期收到通知时，才惊觉自己踩中了红白蓝医保（Medicare）的收入附加费门槛（IRMAA），多赚一美元可能导致上千美元的额外支出。",
+ "body": [
+  "对于美国的退休族来说，每年假期前后收到的一纸通知常常让人心情复杂——因为很多人直到收到信才发现，自己不小心踩中了红白蓝医保（Medicare）的收入相关每月调整金额（IRMAA）门槛，导致保费大幅上涨。",
+  "## 什么是IRMAA陷阱",
+  "简单来说，IRMAA是针对高收入联邦医疗保险（Medicare）受益人征收的一项附加费。这项政策最让人头疼的地方在于它的“一刀切”特性：只要你的收入超过规定的门槛，哪怕仅仅只超了1美元，你也可能面临高达 **1000美元** 甚至更多的额外医保费用支出。",
+  "## 如何避免保费暴涨",
+  "- 提前规划退休账户的取款金额，避免某一年收入突然暴增\n- 留意联邦医疗保险（Medicare）设定的各项收入阶梯门槛\n- 如果收入确因生活变故（如退休、丧偶等）减少，可向社安局申请重新评估",
+  "对于精打细算的海外华人退休族来说，在做年终税务规划和退休金提取时，一定要格外注意这个隐藏的“医保门槛”，免得因为多拿了一点收入，反而让自己的钱包大出血。"
+ ],
+ "tags": [
+  "美国退休",
+  "Medicare",
+  "医保",
+  "IRMAA",
+  "海外华人"
+ ],
+ "original_title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+ "lang": "en",
+ "published": "2026-12-05T13:08:00+00:00",
+ "created": "2026-12-05T13:21:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "f8e0adabf1",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+ "title": "OpenAI业绩没达标？科技股全线拉胯！",
+ "summary": "OpenAI最新财务目标未达预期，引发市场对AI热潮的担忧，叠加英伟达股价暴跌、加密货币及股市整体回调，科技圈迎来动荡一天。",
+ "body": [
+  "最近科技圈的坏消息真是一个接一个。根据《华尔街日报》的报道，人工智能巨头 OpenAI 的业绩表现未能达到预期目标，这也让外界开始重新审视这股狂热的 AI 浪潮到底还能烧多久。",
+  "## 科技金融全线跳水",
+  "除了 OpenAI 业绩受挫的消息外，当天的资本市场也遭遇了一场“大风暴”：",
+  "- 芯片巨头英伟达（Nvidia）股价遭遇暴跌\n- 加密货币市场跌势持续，不见回暖\n- 整体股市大盘同样出现下挫回调",
+  "对于咱们海外华人来说，无论是投资的美股、英伟达等科技股，还是加密货币资产，最近几天可能都经历了不小的震荡。钱包缩水的同时，大家也得重新掂量一下高风险资产的配置了。"
+ ],
+ "tags": [
+  "OpenAI",
+  "英伟达",
+  "美股",
+  "加密货币",
+  "海外理财"
+ ],
+ "original_title": "OpenAI Misses Targets",
+ "lang": "en",
+ "published": "2026-12-04T21:24:00+00:00",
+ "created": "2026-12-05T13:19:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
