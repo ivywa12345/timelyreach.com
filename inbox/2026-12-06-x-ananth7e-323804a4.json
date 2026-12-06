@@ -1,0 +1,23 @@
+{
+  "title": "OpenAI与Anthropic确认发现加密数学弱点",
+  "summary": "OpenAI和Anthropic在联合声明中确认发现某些互联网加密的数学弱点；Axios报道称实验室已告知NSA，政府要求暂停。",
+  "body": [
+    "两天前，当传闻称OpenAI已告诉美国情报机构其可以攻破加密时，所有人都说这是胡说八道。",
+    "但今天，OpenAI和Anthropic在联合声明中确认，其研究人员在保护互联网的某些加密中发现了数学弱点。",
+    "Axios报道称，这些实验室告诉美国国家安全局（NSA），凭借足够的算力，他们有可能攻破它，政府要求他们暂停。"
+  ],
+  "images": [
+    "https://pbs.twimg.com/media/HY3xXmDawAA16-L.png",
+    "https://pbs.twimg.com/media/HY3xYEvbAAE4v8G.png"
+  ],
+  "source_name": "Ananth",
+  "source_url": "https://x.com/Ananth7e/status/2129625966431608980",
+  "board": "finance",
+  "tags": [
+    "OpenAI",
+    "Anthropic",
+    "加密",
+    "NSA"
+  ],
+  "created": "2026-12-06T17:16:11Z"
+}
