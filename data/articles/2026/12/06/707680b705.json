@@ -1,0 +1,26 @@
+{
+ "key": "707680b705",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/warren-buffet-made-an-investor-of-me-67d2cfde?mod=rss_markets_main",
+ "title": "巴菲特凭啥让我变成了股民？",
+ "summary": "华尔街日报专栏作家分享了自己受巴菲特启发走上投资之路的经历，体会到他对工作发自内心的热爱。",
+ "body": [
+  "说起股神沃伦·巴菲特（Warren Buffett），很多人首先想到的是他的巨额财富，但真正打动无数投资者的，往往是他对事业的那份纯粹热爱。",
+  "专栏作家阿比克·巴塔查里亚（Abheek Bhattacharya）在《华尔街日报》（The Wall Street Journal）撰文回忆，巴菲特曾说过，他热爱工作到恨不得每天“跳着踢踏舞去上班”（tap dance to work）的程度。",
+  "这种将工作视为最大乐趣的态度，不仅改变了作者的职业轨迹，也让他在潜移默化中成为了一名坚定的长期投资者。"
+ ],
+ "tags": [
+  "巴菲特",
+  "投资心得",
+  "华尔街日报",
+  "理财故事"
+ ],
+ "original_title": "Opinion | Warren Buffett Made an Investor of Me",
+ "lang": "en",
+ "published": "2026-12-02T22:16:00+00:00",
+ "created": "2026-12-06T03:17:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

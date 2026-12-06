@@ -1,0 +1,26 @@
+{
+ "key": "6d5de23941",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/lifestyle/careers/veteran-workers-are-the-winners-in-americas-ai-economy-5c961698?mod=rss_lifestyle",
+ "title": "美国AI时代大反转：应届生直呼太难，老手反而成了香饽饽？",
+ "summary": "根据《华尔街日报》报道，在当前冷却的美国劳动力市场中，拥有丰富经验的资深员工意外迎来了职业春风，高级职位招聘岗位在过去一年里激增了18%，这也拉大了资深职场人和应届毕业生之间的差距。",
+ "body": [
+  "最近美国职场风向变了，AI浪潮下最吃香的竟然不是初出茅庐的年轻人，而是身经百战的职场老兵。",
+  "过去一年里，美国高级职位的招聘岗位大幅逆势上涨了 **18%**，不仅给冷却中的美国劳动力市场注入了一剂强心针，也让资深老手和应届毕业生之间的就业鸿沟越拉越大。",
+  "对于在美华人来说，如果正在考虑职业转型或求职，这一趋势或许意味着深耕特定领域的专业经验和资历在当下比以往任何时候都更有价值。"
+ ],
+ "tags": [
+  "美国职场",
+  "AI经济",
+  "求职招聘",
+  "海外华人"
+ ],
+ "original_title": "Veteran Workers Are the Winners in America’s AI Economy",
+ "lang": "en",
+ "published": "2026-12-06T02:00:00+00:00",
+ "created": "2026-12-06T03:14:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

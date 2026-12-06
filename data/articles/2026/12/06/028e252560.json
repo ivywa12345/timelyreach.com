@@ -1,0 +1,27 @@
+{
+ "key": "028e252560",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main",
+ "title": "退休后最难的财务决定：到底要不要卖掉大房子？",
+ "summary": "华尔街日报探讨了退休人员面临的艰难抉择：在维护房产的高昂成本与割舍旧居的情感痛苦之间，究竟该如何平衡。",
+ "body": [
+  "对于很多退休族来说，手里最大的资产往往不是股票投资组合，而是住了几十年的房子。最近两户退休家庭的故事引发了热议，他们正在艰难权衡维护爱巢的高昂开销，与不得不离开这所房子的情感煎熬。",
+  "## 现实与情感的两难",
+  "随着年龄增长，房屋维护费用、房产税和日常保养让人吃不消，但要彻底告别充满回忆的熟悉社区，对于老人们来说也是一次巨大的心理打击。许多退休族常常在“继续烧钱维持现状”和“忍痛卖房搬家”之间反复纠结，这成了他们晚年最头疼的一道坎。",
+  "对于在海外打拼和生活的华人来说，房子往往不仅是投资，更承载着多年奋斗的记忆和家庭归属感。随着退休年龄的到来，如何盘活房产净值、降低生活开销，同时照顾好自己的晚年情感需求，是一笔需要提前规划的重要账目。"
+ ],
+ "tags": [
+  "退休规划",
+  "海外养老",
+  "房产决策",
+  "财务管理"
+ ],
+ "original_title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+ "lang": "en",
+ "published": "2026-12-06T01:00:00+00:00",
+ "created": "2026-12-06T03:14:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

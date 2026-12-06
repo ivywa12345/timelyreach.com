@@ -1,0 +1,27 @@
+{
+ "key": "4907804e80",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/mi6-head-warns-russia-plans-to-ramp-up-disinformation-in-europe",
+ "title": "军情六处负责人警告：俄罗斯明年将在欧洲掀起虚假信息狂潮！",
+ "summary": "英国军情六处（MI6）负责人警告称，随着欧洲多国即将举行重要选举，俄罗斯计划在明年扩大其在欧洲大陆的虚假信息宣传活动。",
+ "body": [
+  "英国秘密情报局（MI6）负责人近日发出警告，俄罗斯正计划在明年欧洲多国举行重要选举期间，进一步扩大在整个欧洲的虚假信息宣传战。",
+  "这一动向引发了欧洲安全部门的高度关注。随着多个欧洲国家迎来关键选举节点，虚假信息和舆论操纵可能成为影响选举结果的重要隐患。目前情报机构正密切监控相关局势，以防范潜在的政治干预和网络舆论战。",
+  "虽然该预警主要针对欧洲大陆，但在海外生活和关注国际局势的华人也需要保持警惕。在复杂的国际地缘政治背景下，网络上的各类信息真假难辨，我们在日常浏览新闻和社交媒体时，应当多加甄别，避免被不实言论误导。"
+ ],
+ "tags": [
+  "英国军情六处",
+  "俄罗斯",
+  "虚假信息",
+  "欧洲选举",
+  "国际安全"
+ ],
+ "original_title": "MI6 Head Warns Russia Plans to Ramp Up Disinformation in Europe",
+ "lang": "en",
+ "published": "2026-12-06T00:01:00+00:00",
+ "created": "2026-12-06T03:16:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

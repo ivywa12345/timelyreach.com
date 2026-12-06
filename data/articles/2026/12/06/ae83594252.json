@@ -1,0 +1,25 @@
+{
+ "key": "ae83594252",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_worldnews",
+ "title": "震惊全美！17年前制造胡德堡枪击案的主犯，终于被军事行刑队正法",
+ "summary": "17年前在美国德州胡德堡基地制造震惊全国的枪击惨案、导致13人死亡的前陆军少校尼达尔·哈桑已被军事行刑队执行死刑。",
+ "body": [
+  "17年前在美国德州胡德堡基地（Fort Hood）制造震惊全国的枪击惨案、导致13人身亡的前陆军少校尼达尔·哈桑（Nidal Hasan），近日终于被军事行刑队执行死刑。",
+  "这起惨剧发生在17年前，当时尼达尔·哈桑少校在德克萨斯州的军事基地开枪射击，残忍杀害了 **13人**。经过漫长的司法审判，这起案件近日有了最终结果，凶手在军事监狱中被行刑队正法。对于关注美国军方治安以及受害者家属来说，这场旷日持久的正义总算迟迟到来。"
+ ],
+ "tags": [
+  "胡德堡枪击案",
+  "军事审判",
+  "美国社会",
+  "死刑"
+ ],
+ "original_title": "Fort Hood Shooter Executed by Military Firing Squad",
+ "lang": "en",
+ "published": "2026-12-05T21:05:00+00:00",
+ "created": "2026-12-06T03:17:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

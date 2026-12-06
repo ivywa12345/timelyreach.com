@@ -1,0 +1,26 @@
+{
+ "key": "81bc83cc61",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+ "title": "CIA局长放狠话：伊朗今年将彻底失去石油收入",
+ "summary": "美国中情局局长约翰·拉特克利夫周六表示，在经历47年后，伊朗今年底将首次面临没有任何石油收入的绝境，美国希望借此施压其满足美方要求。",
+ "body": [
+  "美国中央情报局（CIA）局长约翰·拉特克利夫（John Ratcliffe）周六放出重磅消息，称伊朗今年底将彻底失去所有的石油收入。这将是该国47年来首次遭遇这一情况，而美国政府正盘算着通过不断加码的经济压力，逼迫伊朗领导层向美国的要求妥协。",
+  "这对于长期依靠能源出口支撑经济的伊朗来说，无疑是极其严峻的考验。随着石油美元的断流，伊朗国内的财政和民生压力预计将在未来几个月内急剧飙升，中东地缘政治局势也可能因此迎来新的变数。"
+ ],
+ "tags": [
+  "伊朗",
+  "美国CIA",
+  "石油收入",
+  "中东局势",
+  "经济制裁"
+ ],
+ "original_title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+ "lang": "en",
+ "published": "2026-12-06T00:13:07+00:00",
+ "created": "2026-12-06T03:16:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

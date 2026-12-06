@@ -1,0 +1,28 @@
+{
+ "key": "3772763aa6",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+ "title": "炒AI栽了跟头？中国顶尖基金经理开始分散投资",
+ "summary": "经历了一年AI概念的起伏之后，中国表现最好的基金经理们正在调整策略，将资金分散到更多领域，不过他们依然相信AI未来能造就新的赢家。",
+ "body": [
+  "经历了一整年人工智能（AI）热潮的大起大落后，中国一些表现顶尖的基金经理们终于开始转变思路，不再把鸡蛋放在同一个篮子里，而是选择分散投资。",
+  "## 经历痛苦反转",
+  "彭博社（Bloomberg News）报道指出，在经历了令人头疼的行情反转后，这些顶尖基金经理在保持对AI板块长期信心的同时，已经开始把目光投向其他领域，寻找新的投资机会。",
+  "## 依然看好未来",
+  "虽然投资策略变得更为谨慎和多元，但这些行业佼佼者并没有彻底放弃AI技术，依然坚信这个赛道未来能够诞生出新的商业赢家。"
+ ],
+ "tags": [
+  "基金经理",
+  "人工智能",
+  "投资策略",
+  "中国股市"
+ ],
+ "original_title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+ "lang": "en",
+ "published": "2026-12-06T00:00:00+00:00",
+ "created": "2026-12-06T03:17:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

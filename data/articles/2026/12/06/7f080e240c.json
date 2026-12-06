@@ -1,0 +1,27 @@
+{
+ "key": "7f080e240c",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/in-poland-the-ukraine-war-feels-closer-than-ever-before-d4e379d6?mod=rss_worldnews",
+ "title": "俄乌冲突外溢，波兰感觉战争从未这么近！",
+ "summary": "近年来，无人机袭击和领空入侵事件频发，让波兰民众真切感受到了乌克兰战火正在蔓延至战场之外。",
+ "body": [
+  "最近在波兰，许多人都有一个强烈的直觉：俄乌冲突感觉比以往任何时候都要近。频繁发生的无人机袭击和领空入侵事件，正在让这场冲突的影响彻底超出传统战场的范围。",
+  "## 战火波及周边邻国",
+  "根据《华尔街日报》(The Wall Street Journal) 的报道，随着战事持续，波兰等前线国家不断受到波及。零星的无人机越境和军事入侵，让原本以为身处安全地带的邻国居民，也开始直面战争带来的现实威胁和紧张局势。",
+  "对于在海外关注地缘政治的华人朋友来说，欧洲安全局势的持续恶化不仅影响全球供应链和能源价格，也再次敲响了地区冲突随时可能扩大的警钟。"
+ ],
+ "tags": [
+  "波兰",
+  "俄乌冲突",
+  "无人机袭击",
+  "欧洲安全"
+ ],
+ "original_title": "In Poland, the Ukraine War Feels Closer Than Ever Before",
+ "lang": "en",
+ "published": "2026-12-06T03:00:00+00:00",
+ "created": "2026-12-06T03:14:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
