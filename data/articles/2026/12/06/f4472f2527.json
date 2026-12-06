@@ -1,0 +1,25 @@
+{
+ "key": "f4472f2527",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+ "title": "斯洛文尼亚人拒绝给富人减税！总理核心计划遭惨败",
+ "summary": "斯洛文尼亚选民在投票中否决了一项旨在为富裕阶层减轻税收和社保负担的计划，这对总理亚内兹·日扬萨（Janez Jansa）的核心执政议程造成了沉重打击。",
+ "body": [
+  "斯洛文尼亚近日举行了一场备受关注的投票，结果出炉：当地民众明确拒绝了一项旨在让该国富裕公民少缴税款和社保缴费的计划。",
+  "这项减税计划是总理亚内兹·日扬萨（Janez Jansa）政府的核心执政议程之一，原本希望通过减轻高收入群体的负担来刺激经济，但最终未能获得民众的支持，这对现政府来说无疑是一个重大挫折。"
+ ],
+ "tags": [
+  "斯洛文尼亚",
+  "税收政策",
+  "海外新闻",
+  "热点"
+ ],
+ "original_title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+ "lang": "en",
+ "published": "2026-12-06T19:26:14+00:00",
+ "created": "2026-12-06T21:51:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

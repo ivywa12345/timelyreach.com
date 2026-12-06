@@ -1,0 +1,27 @@
+{
+ "key": "2c66165cb2",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
+ "title": "巴菲特的“裸捐”模式，现在还行得通吗？",
+ "summary": "随着超级富豪的财富不断膨胀，贫富差距日益扩大，巴菲特开创的亿万富翁慈善捐赠模式正面临前所未有的公众审视与考验。",
+ "body": [
+  "巴菲特（Warren Buffett）当年为亿万富翁们树立了慈善捐赠的黄金标准，然而，随着超级富豪们的财富像滚雪球一样越来越大，这种传统的捐赠模式正面临着来自公众的巨大审视和现实挑战。",
+  "## 财富暴增与审视",
+  "近年来，全球极富阶层的资产规模急剧膨胀，社会上的贫富差距也随之拉大。这种悬殊的财富对比让公众对富豪们的财富来源和处理方式产生了更多的疑问和讨论，也让传统富豪们的慈善承诺开始受到时代的测试。"
+ ],
+ "tags": [
+  "巴菲特",
+  "亿万富翁",
+  "慈善",
+  "贫富差距",
+  "华尔街日报"
+ ],
+ "original_title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
+ "lang": "en",
+ "published": "2026-12-06T16:00:00+00:00",
+ "created": "2026-12-06T21:50:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

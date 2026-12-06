@@ -1,0 +1,27 @@
+{
+ "key": "647dce8046",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+ "title": "嘴上说日子难过，美国人怎么还这么能买？",
+ "summary": "根据《经济学人》报道，美国消费者一方面抱怨生活成本高、今不如昔，另一方面却依然在大手大脚地花钱，消费表现与焦虑情绪形成鲜明反差。",
+ "body": [
+  "最近美国人的心态让人有点看不懂：嘴上天天抱怨生活成本太高、日子不如以前，但掏钱包的时候却一点都不含糊，花起钱来完全是另一幅模样。",
+  "## 焦虑与消费的矛盾",
+  "按照常理推断，当民众普遍怀念过去更好的生活标准、对经济感到焦虑时，消费应该会趋于保守。然而，实际数据和消费者的选择却大相径庭，市场上的购买力依然相当强劲，这种“口是心非”的现象让经济观察人士感到意外。",
+  "对于在美华人来说，这种宏观经济情绪与个体实际消费的反差非常值得关注。一方面高通胀压力让日常生活开销增加，另一方面整体经济的韧性又支撑了持续的消费需求，这也直接影响着大家的日常钱包厚度和商业投资判断。"
+ ],
+ "tags": [
+  "美国经济",
+  "消费心理",
+  "通货膨胀",
+  "海外生活"
+ ],
+ "original_title": "Americans, anxious about costs, are spending as if they aren’t",
+ "lang": "en",
+ "published": "2026-12-06T15:02:31+00:00",
+ "created": "2026-12-06T21:51:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

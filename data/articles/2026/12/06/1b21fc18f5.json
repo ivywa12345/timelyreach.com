@@ -1,0 +1,25 @@
+{
+ "key": "1b21fc18f5",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/a-race-to-the-bottom-at-the-u-n-a8e47163?mod=rss_opinion",
+ "title": "联合国秘书长换届：这又是一场“烂苹果里挑甜的”游戏？",
+ "summary": "华尔街日报社论指出，下一任联合国秘书长的竞争过程正如人们预料的那样乏味且令人失望。",
+ "body": [
+  "联合国（U.N.）即将迎来新一轮秘书长的争夺战，但根据《华尔街日报》编辑委员会的最新评论，这场备受瞩目的竞赛表现得毫无惊喜，甚至让人大跌眼镜，堪称一场“向下竞次”的官僚游戏。",
+  "作为全球最重要的国际组织之一，秘书长本应肩负维护世界和平与推动公正的重任。然而，由于大国博弈和复杂的内部政治机制，候选人的选拔往往流于形式，无法选出真正有魄力和远见的领导者，最终的结果也总是让人感到乏味和失望。"
+ ],
+ "tags": [
+  "联合国",
+  "秘书长",
+  "国际政治",
+  "华尔街日报"
+ ],
+ "original_title": "A Race to the Bottom at the U.N.",
+ "lang": "en",
+ "published": "2026-12-06T21:22:00+00:00",
+ "created": "2026-12-06T21:51:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "c1a6376c89",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+ "title": "美股现在头大：AI还能不能行？降息还有没有戏？",
+ "summary": "美股近期面临两大难题：市场对人工智能（AI）的怀疑情绪加剧，以及美联储对未来利率走向的艰难抉择。AI在市场和经济中的巨大影响力，正直接牵动着就业市场、通胀和利率的敏感神经。",
+ "body": [
+  "最近美股市场可以说是压力山大，投资者的神经被两件大事紧紧揪住：一个是大家对人工智能（AI）到底能不能赚到钱开始犯嘀咕，另一个就是美联储（Federal Reserve）接下来到底降不降息让人摸不着头脑。",
+  "作为这波大盘上涨的绝对顶梁柱，AI在整个经济和金融市场里的分量已经举足轻重。它不仅关乎科技巨头们的财报好看不好看，更直接影响着就业市场的招聘热度、通胀的走势，以及数百万人的钱包和房贷利率。对于身在海外、关心资产配置的华人来说，这两大不确定性很可能会直接波及大家的投资组合和工作饭碗。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "美联储",
+  "降息",
+  "海外投资"
+ ],
+ "original_title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+ "lang": "en",
+ "published": "2026-12-06T14:00:00+00:00",
+ "created": "2026-12-06T21:53:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "5a7ec89fd1",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+ "title": "现在的美股到底贵不贵？传统指标全都失效了！",
+ "summary": "美股企业盈利节节攀升，但这也让传统的市场估值指标彻底失效，投资者现在很难判断股票到底是便宜还是贵。",
+ "body": [
+  "最近的美股市场让不少投资者直摇头：企业赚的钱越来越多，但传统的估值指标却全都被搞乱了，让人根本看不懂现在股市到底是泡沫还是合理。",
+  "## 指标为何失灵",
+  "在过去，华尔街有一套约定俗成的尺子来衡量股票贵不贵，但随着企业盈利暴涨，这些老方法似乎都不灵了。飙升的盈利把常规的测量工具全盘打乱，让市场估值变成了一笔糊涂账。",
+  "面对看不懂的盘面，在海外投资的华人朋友可得捏把汗了。如果传统的估值锚定失效，意味着市场波动可能会加大。不管是看好科技股还是稳健资产，这时候盲目跟风或者全凭老经验抄底风险都不小，管住手、看紧钱包才是上策。"
+ ],
+ "tags": [
+  "美股",
+  "股市投资",
+  "经济学人",
+  "资产配置"
+ ],
+ "original_title": "The stock market has become impossible to value",
+ "lang": "en",
+ "published": "2026-12-06T18:19:02+00:00",
+ "created": "2026-12-06T21:51:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

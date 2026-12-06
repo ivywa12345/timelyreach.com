@@ -1,0 +1,29 @@
+{
+ "key": "d620e976ae",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/markets/walls-shaking-night-new-jersey-residents-sue-microsoft-after-ai-data-center-runs-62-gas",
+ "title": "AI发电机吵得全家失眠！新泽西居民怒告微软",
+ "summary": "新泽西州三名房主将微软、Nebius及开发商DataOne告上法庭，指控其300兆瓦的AI数据中心日夜运行62台燃气发电机，产生的噪音和震动严重影响居民生活。这不仅引发了全美对AI数据中心噪音污染的诉讼浪潮，也让科技巨头面临越来越大的法律和监管压力。",
+ "body": [
+  "新泽西州文兰市（Vineland）的三名当地居民近日向联邦法院提起集体诉讼，将科技巨头微软（Microsoft）、荷兰云服务商Nebius以及开发商DataOne告上法庭。起因是一个庞大的AI数据中心日夜不停地运行大量燃气发电机，发出的刺耳尖叫和低频轰鸣声让附近居民苦不堪言，不仅墙壁和床铺都在震动，甚至连孩子都无法入睡。",
+  "这个300兆瓦的AI园区建在一个前公共高尔夫球场上，由DataOne为Nebius开发，而Nebius则通过价值约17亿美元的大单将算力出售给微软。微软虽然不直接拥有或运营该场地，但它买下了这里产出的所有算力——如今其中自然也包括了这让人崩溃的噪音。诉讼文件显示，该基地的发电机数量从2025年10月的16台激增至2026年6月的62台。此前，新泽西州监管机构曾因该项目无证运行发电机开出了107万美元的罚单，这也是该州对数据中心开出的最高罚单。",
+  "## 选便宜的还是安静的",
+  "这场纠纷的核心在于成本与环保的博弈。开发商DataOne为了省钱，选择了相对廉价且噪音巨大的燃气发电机，而原本更安静的燃料电池虽然噪音评级极高且部署迅速，但价格昂贵得多。这种“重速度、轻民生”的做法最终引发了反噬。不仅仅在新泽西，全美各地的AI数据中心周边都开始出现类似的噪音诉讼，甚至连马斯克的xAI在密西西比州的项目也遭遇了类似的居民投诉，直言被噪音折磨得无法离开家门。",
+  "对于在美华人来说，随着AI基建的狂飙突进，数据中心选址离居民区越来越近。这不仅可能导致周边房产价值缩水、电费飙升，还带来了长期的环境与健康隐患。这场诉讼表明，大厂如果为了赶进度而忽视社区影响，终将付出高昂的法律和金钱代价。"
+ ],
+ "tags": [
+  "AI数据中心",
+  "微软",
+  "诉讼",
+  "噪声污染",
+  "海外生活"
+ ],
+ "original_title": "Walls Shaking At Night: New Jersey Residents Sue Microsoft After AI Data Center Runs 62 Gas Generators Around The Clock",
+ "lang": "en",
+ "published": "2026-12-06T19:00:00+00:00",
+ "created": "2026-12-06T21:54:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

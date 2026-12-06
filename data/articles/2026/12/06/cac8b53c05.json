@@ -1,0 +1,28 @@
+{
+ "key": "cac8b53c05",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+ "title": "听劝还是听AI的？华尔街几十年的老理儿被大模型带火了！",
+ "summary": "长期以来，金融专家和先锋领航等机构一直建议散户投资低成本指数基金，如今这一传统理财建议正通过AI聊天机器人向更多普通投资者普及。",
+ "body": [
+  "长久以来，各大财经专家、理财大师以及先锋领航（Vanguard）等巨头一直在向散户灌输同一个理财建议：把钱投进费率便宜的指数基金里。而现在，这个传统智慧有了新的推手——AI聊天机器人。",
+  "## AI成散户新顾问",
+  "过去需要向专业理财顾问咨询或者自己翻阅大量资料才能得到的投资建议，现在用户只要动动手指问问AI就能轻松获取。各类AI聊天机器人在面对投资咨询时，往往也会给出将资金投入低成本指数基金（如Vanguard的VTI等）的标准答案。",
+  "对于平时工作繁忙、对复杂金融产品不了解的海外华人来说，AI的普及无疑降低了获取基础理财知识的门槛。不过，在享受科技便利的同时，投资者也需要保持独立思考，避免盲目跟风，根据自身的风险承受能力来做最终的财务决策。"
+ ],
+ "tags": [
+  "AI理财",
+  "指数基金",
+  "散户投资",
+  "Vanguard",
+  "海外理财"
+ ],
+ "original_title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
+ "lang": "en",
+ "published": "2026-12-06T14:30:00+00:00",
+ "created": "2026-12-06T21:54:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

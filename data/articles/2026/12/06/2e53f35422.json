@@ -1,0 +1,25 @@
+{
+ "key": "2e53f35422",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
+ "title": "今年股市还能再冲一把吗？美股基金目前已涨7%",
+ "summary": "随着年底临近，股票基金今年以来已上涨7%，但能否实现连续第四年实现两位数年收益率目前仍存悬念。",
+ "body": [
+  "随着年底的临近，今年美股表现依然受到关注，目前股票基金的年内涨幅已经达到了 **7%**。不过，想要实现连续第四年获得两位数年收益率的愿望，目前来看还存在不少变数。",
+  "回顾历史，股市总是充满戏剧性。这也让人不禁回想起30年前，当时美联储前主席格林斯潘（Alan Greenspan）曾发表了著名的“非理性繁荣”（irrational exuberance）言论，引发了市场的广泛讨论与深思。"
+ ],
+ "tags": [
+  "美股",
+  "股票基金",
+  "华尔街日报",
+  "投资理财"
+ ],
+ "original_title": "Stock Funds Are Up 7% as the Year Nears End",
+ "lang": "en",
+ "published": "2026-12-06T15:00:00+00:00",
+ "created": "2026-12-06T21:52:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

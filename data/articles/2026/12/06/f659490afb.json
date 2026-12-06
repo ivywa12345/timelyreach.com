@@ -1,0 +1,26 @@
+{
+ "key": "f659490afb",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+ "title": "美股以后要全天候交易了？散户深夜也能炒股",
+ "summary": "根据MarketWatch报道，美股市场正迎来重大变化，目前部分散户已经可以体验长达23小时的夜间交易，美股全天候交易时代正在加速走来。",
+ "body": [
+  "如果你以为美股收盘了就只能干瞪眼，那可能要落伍了。据财经媒体MarketWatch报道，现在的股市已经越来越像全天候运转的便利店，散户在夜间进行交易已经悄然成为现实，交易时长甚至达到了惊人的 **23小时**。",
+  "长期以来，盘后交易和夜间交易往往是机构投资者和专业大户的专属领地，普通散户很难参与。但随着近年来券商和交易平台的不断创新，夜间交易的神秘面纱正被一层层揭开，越来越多的个人投资者也开始在深夜下单。",
+  "对咱们海外华人来说，时差本来就是个大问题。美股全天候交易的普及，意味着大家不需要再为了盯着开盘熬夜到凌晨，随时随地都能根据最新消息调整自己的投资组合，让理财变得更加灵活。"
+ ],
+ "tags": [
+  "美股",
+  "夜间交易",
+  "投资理财",
+  "散户"
+ ],
+ "original_title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+ "lang": "en",
+ "published": "2026-12-06T17:32:00+00:00",
+ "created": "2026-12-06T21:52:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

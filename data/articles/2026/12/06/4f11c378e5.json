@@ -1,0 +1,24 @@
+{
+ "key": "4f11c378e5",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+ "title": "中国石油巨头经历过山车一年，好日子还能持续吗？",
+ "summary": "中国石油巨头中国石油和中国石化在经历动荡的一年后业绩亮眼，但未来能否保持高增长引发关注。",
+ "body": [
+  "中国石油巨头中国石油（PetroChina）和中国石化（Sinopec）在刚刚过去的一年里经历了过山车般的行情，目前正处于业绩的高光时刻，但市场也在盘算这样的好日子到底还能持续多久。"
+ ],
+ "tags": [
+  "中国石油",
+  "中国石化",
+  "能源市场",
+  "海外华人"
+ ],
+ "original_title": "China’s mighty oil majors have had a rollercoaster year",
+ "lang": "en",
+ "published": "2026-12-06T18:17:17+00:00",
+ "created": "2026-12-06T21:52:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

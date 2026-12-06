@@ -1,0 +1,26 @@
+{
+ "key": "7581ec5efe",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?mod=rss_Technology",
+ "title": "老美那边嫌数据中心烦，拉丁美洲却笑脸相迎？",
+ "summary": "拉丁美洲正迎来一波数据中心投资热潮，成为全球该行业发展的新前沿，与部分地区对数据中心的反对态度形成鲜明对比。",
+ "body": [
+  "华尔街日报（The Wall Street Journal）记者Samantha Pearson报道，一波大规模的投资浪潮正在席卷拉丁美洲，让这里迅速成为全球数据中心建设的新前沿。",
+  "在美国和其他一些地区，由于耗电量巨大和噪音等问题，居民和地方政府对数据中心项目的建设常常持抵触甚至反对态度。然而，拉美国家对这类基础设施表现出极大的热情，张开双臂迎接这股科技投资。",
+  "这波投资不仅改变了当地的面貌，也为拉美地区的数字经济发展按下了快进键，吸引了全球科技资本的目光。"
+ ],
+ "tags": [
+  "拉丁美洲",
+  "数据中心",
+  "海外投资",
+  "科技前沿"
+ ],
+ "original_title": "Eager Latin America Is a World Away From the Data-Center Backlash",
+ "lang": "en",
+ "published": "2026-12-06T18:00:00+00:00",
+ "created": "2026-12-06T21:51:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

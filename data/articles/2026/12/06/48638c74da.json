@@ -1,0 +1,31 @@
+{
+ "key": "48638c74da",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+ "title": "英伟达没违法？司法部说黄仁勋目前清白，但调查还在继续",
+ "summary": "美国司法部官员表示，目前没有证据表明英伟达或其CEO黄仁勋违反美国法律，但有关芯片出口和转运的调查仍在进行中。英伟达目前积极配合，并新设立了首席合规官职位。",
+ "body": [
+  "近日，美国司法部官员托德·布兰奇（Todd Blanche）公开表示，目前**没有证据表明英伟达（Nvidia）及其联合创始人兼CEO黄仁勋（Jensen Huang）触犯了美国法律**，不过针对该芯片巨头出口业务的调查仍在继续。",
+  "联邦执法部门目前正在调查，是否有人将包含英伟达芯片的受限制服务器违规转移至中国。布兰奇在接受哥伦比亚广播公司（CBS News）采访时指出，英伟达至今一直是一家“优秀的企业公民”，司法部也没有任何证据表明黄仁勋或任何员工犯了罪。",
+  "> \"Nvidia up to this point today is a good corporate citizen,\" 司法部官员 托德·布兰奇",
+  "## 调查与合规新动向",
+  "布兰奇透露，司法部正在对多起可能违反出口法律的企业进行多项调查，英伟达在其中表现得非常配合。就在不久前，英伟达刚刚宣布设立了首席合规官（Chief Compliance Officer）的新职位，并评估了台湾地区受控产品的出货情况。",
+  "在此之前，黄仁勋刚刚经历了国会闭门质询和参议院银行委员会的公开听证会。除了芯片出口问题外，议员们还对其私生活以及与新加坡云服务商前高管爱丽丝·黄（Alice Huang）的关系进行了盘问。此前有媒体报道称爱丽丝·黄涉嫌为中国情报人员，但布兰奇强调，外界不应该盲目接受这种“间谍假设”。",
+  "对于在美华人来说，英伟达作为科技行业的风向标，其出口合规与中美科技战的走向息息相关。这不仅牵动着相关产业链员工的饭碗，也影响着整个科技板块的股市表现与投资者的钱包。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国司法部",
+  "芯片出口",
+  "科技新闻"
+ ],
+ "original_title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+ "lang": "en",
+ "published": "2026-12-06T20:23:06+00:00",
+ "created": "2026-12-06T21:53:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

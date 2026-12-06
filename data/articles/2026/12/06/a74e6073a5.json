@@ -1,0 +1,27 @@
+{
+ "key": "a74e6073a5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
+ "title": "激进加息要歇菜？澳大利亚央行准备按暂停键了",
+ "summary": "澳大利亚中央银行预计将暂停其激进的加息周期，在抗击通货膨胀的同时，密切关注不断恶化的经济背景。",
+ "body": [
+  "如果你一直在关注全球经济，可能听说过澳大利亚的加息猛药。不过，根据彭博社的报道，澳大利亚中央银行（Reserve Bank of Australia）目前正准备“喘口气”，暂停这一发达国家中最激进的政策紧缩行动。",
+  "## 为什么要按下暂停键",
+  "这次调整背后的主要原因，是澳大利亚在持续抗击通货膨胀的同时，必须对不断恶化的经济背景保持警惕。虽然物价上涨压力依然存在，但经济下行的风险让央行不得不重新评估当前的货币政策，寻找抑制通胀与保护经济增长之间的平衡点。",
+  "作为全球主要经济体之一，澳大利亚的利率走向往往会牵动许多海外投资者的神经，特别是对于关注全球资产配置和汇率变动的人来说，这一政策转向释放出了经济风向变化的强烈信号。"
+ ],
+ "tags": [
+  "澳大利亚",
+  "央行加息",
+  "通货膨胀",
+  "全球经济"
+ ],
+ "original_title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+ "lang": "en",
+ "published": "2026-12-06T20:00:00+00:00",
+ "created": "2026-12-06T21:52:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "933ed1a052",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/mexico-protesters-demand-overhaul-of-scandal-hit-election-body",
+ "title": "墨西哥爆发万人大游行！抗议者急求改革选举机构",
+ "summary": "墨西哥主要城市于周日爆发大规模游行，数千名抗议者走上街头，要求建立独立的选举管理机构，为明年的大选做准备。",
+ "body": [
+  "周日，墨西哥各大城市迎来了一场声势浩大的游行，数千名抗议者走上街头，强烈要求对备受争议的选举机构进行彻底改革，确保选举的独立性。",
+  "## 游行背后的选战争夺",
+  "这场抗议活动由反对派团体在背后推动，其核心诉求是建立一个真正独立、不受政治干预的选举权威机构。随着明年大选的日益临近，各方政治势力都在为争取选民信任和积蓄政治势头展开激烈博弈。",
+  "对于关注拉美局势的海外华人来说，墨西哥作为美国的重要邻国和贸易伙伴，其政局稳定与否直接关系到区域经济的发展和供应链的变化。"
+ ],
+ "tags": [
+  "墨西哥",
+  "大选",
+  "游行抗议",
+  "海外速递"
+ ],
+ "original_title": "Mexico Protesters Demand Overhaul of Scandal-Hit Election Body",
+ "lang": "en",
+ "published": "2026-12-06T21:03:52+00:00",
+ "created": "2026-12-06T21:52:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

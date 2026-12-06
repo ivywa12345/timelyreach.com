@@ -1,0 +1,27 @@
+{
+ "key": "0d8ba2f177",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
+ "title": "中情局局长泼冷水：别指望普京现在会求和！",
+ "summary": "美国中情局局长在里根国防论坛上表示，尽管特朗普抱有期望，但普京目前并不想要和平。此外他还谈到了伊朗和英伟达相关话题。",
+ "body": [
+  "美国中央情报局（CIA）局长在近期的公开活动中泼了一盆冷水，直言尽管外界特别是特朗普团队对乌克兰和平抱有期望，但俄罗斯总统普京眼下根本没有停战的意思。",
+  "在加州举行的里根国防论坛（Reagan Defense Forum）上，这位中情局负责人不仅谈到了俄乌局势的僵局，还顺带提及了中东的伊朗局势以及近期备受关注的英伟达（Nvidia）相关风波。",
+  "对于时刻关注国际局势和地缘政治的海外华人来说，俄乌冲突的持续不仅牵动着全球能源和通胀神经，美国政府在外交和科技安全上的最新动向，也可能间接影响到大家的投资和日常生活。"
+ ],
+ "tags": [
+  "中情局",
+  "俄乌冲突",
+  "普京",
+  "特朗普",
+  "英伟达"
+ ],
+ "original_title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+ "lang": "en",
+ "published": "2026-12-06T20:13:00+00:00",
+ "created": "2026-12-06T21:52:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

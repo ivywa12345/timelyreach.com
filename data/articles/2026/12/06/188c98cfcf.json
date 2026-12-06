@@ -1,0 +1,26 @@
+{
+ "key": "188c98cfcf",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
+ "title": "华尔街大鳄开始未雨绸缪：对冲基金提前押注2027年AI市场大乱",
+ "summary": "虽然11月的选举风波后股市波动有所减弱，但部分对冲基金投资者已经开始布局，押注2027年及以后的更剧烈市场动荡，重点关注人工智能领域的长期期权交易。",
+ "body": [
+  "尽管11月大选后的市场动荡已经过去，股市波动有所平息，但部分华尔街投资者已经开始把目光投向更远的未来，提前为2027年及以后的AI市场风浪做准备。",
+  "根据彭博社（Bloomberg）记者Christian Dass的报道，有迹象表明，一些对冲基金正在构建针对人工智能（AI）板块的更长期期权押注。这说明虽然眼下市场看似风平浪静，但专业投资者对未来的科技股走势并不完全放心，正在防范可能到来的更大颠簸。",
+  "对于关注美股和科技股的海外华人来说，大资金的动向往往透露出深层担忧。虽然AI热潮目前仍在继续，但机构投资者已经开始为中远期的不确定性买保险，这也提醒我们在进行个人资产配置时，对高增长科技板块需要保持理性的风险意识。"
+ ],
+ "tags": [
+  "对冲基金",
+  "人工智能",
+  "美股投资",
+  "市场动荡"
+ ],
+ "original_title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+ "lang": "en",
+ "published": "2026-12-06T15:00:00+00:00",
+ "created": "2026-12-06T21:53:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
