@@ -1,0 +1,28 @@
+{
+ "key": "1c1fd4b288",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe?mod=rss_Technology",
+ "title": "苹果新智能屏体验：本想做测评，结果掉进设置大坑",
+ "summary": "华尔街日报科技记者体验了苹果售价 299 美元的全新显示屏 HomeView，发现这款设备虽然适合深度绑定苹果生态的用户，但安装过程却异常繁琐，甚至需要向 AI 聊天机器人求助。",
+ "body": [
+  "最近，华尔街日报（Wall Street Journal）科技记者妮可·阮（Nicole Nguyen）上手体验了苹果（Apple）全新推出的智能显示屏 HomeView，售价为 **299 美元**。本想写篇测评，结果却经历了一场智能家居的“折腾之旅”。",
+  "## 苹果生态的“入场券”",
+  "这款新设备主打智能家居控制，如果你的家里已经完全被苹果生态包围，它用起来确实还不错。不过，记者在实际操作中发现，即便是苹果的老用户，要想顺利完成设备的初始设置，也得费一番功夫，甚至还得去请教 AI 聊天机器人来支招。",
+  "> “我本想好好做个测评，结果却掉进了智能家居的地狱。” —— 妮可·阮（Nicole Nguyen）",
+  "对于咱们海外华人来说，买智能家居设备图的就是个省心。如果这类新品连基础的安装调试都这么让人头大，不仅考验动手能力，还容易让人血压飙升。下手前还是多看看真实体验，免得买回来给自己找麻烦。"
+ ],
+ "tags": [
+  "苹果",
+  "智能家居",
+  "科技测评",
+  "海外生活"
+ ],
+ "original_title": "I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.",
+ "lang": "en",
+ "published": "2026-12-06T12:00:00+00:00",
+ "created": "2026-12-06T13:25:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

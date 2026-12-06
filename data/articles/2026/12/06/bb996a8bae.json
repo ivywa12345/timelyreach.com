@@ -1,0 +1,27 @@
+{
+ "key": "bb996a8bae",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+ "title": "黄仁勋的婚外情，怎么成了英伟达的财务噩梦？",
+ "summary": "华尔街日报报道指出，英伟达CEO黄仁勋的婚外情引发了投资者对公司历史财务数据真实性的担忧，大家都在盯着审计机构是否还为其背书。",
+ "body": [
+  "最近，科技圈大佬、英伟达（Nvidia）CEO黄仁勋（Jensen Huang）的一桩婚外情八卦，竟然在华尔街演变成了一场不小的财务风波。",
+  "这事儿的核心可不是八卦本身，而是投资者开始操心：这家芯片巨头的历史财务数据到底还能不能信？大家现在都急着要个说法，希望审计机构能站出来打包票，证明以前的账目没问题、依然坚挺。",
+  "对咱们普通投资者和海外华人来说，盯着科技股的同时还得关注这种大厂的合规风吹草动。毕竟牵扯到高管个人操守时，最怕的就是拔出萝卜带出泥，直接影响到公司的合规底线和钱包安全。目前市场正在密切观望英伟达的下一步回应。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "华尔街",
+  "财经新闻",
+  "海外华人"
+ ],
+ "original_title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+ "lang": "en",
+ "published": "2026-12-06T10:30:00+00:00",
+ "created": "2026-12-06T13:29:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

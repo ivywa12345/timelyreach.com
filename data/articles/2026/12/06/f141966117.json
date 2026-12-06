@@ -1,0 +1,29 @@
+{
+ "key": "f141966117",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/ai-will-make-medical-bills-even-higher-c573d9fa?mod=rss_Technology",
+ "title": "AI能帮看病，但为什么反而会让你的医疗账单更高？",
+ "summary": "华尔街日报专栏作家David Goldhill撰文指出，虽然人工智能理论上有望降低医疗成本，但在缺乏市场竞争的情况下，医疗机构更有可能利用AI来最大化患者的医疗费用，从而推高账单。",
+ "body": [
+  "人工智能（AI）本该是医疗行业的救星，能帮我们省下大笔看病钱，但现实可能恰恰相反——在没有充分竞争的医疗市场里，AI很可能会成为医院和诊所疯狂收钱的新工具。",
+  "## 医疗机构的真正动机",
+  "华尔街日报（Wall Street Journal）专栏作家大卫·戈德希尔（David Goldhill）在文章中指出，AI技术虽然在提升诊断效率上潜力巨大，但医疗机构引进AI的动力往往不是为了给患者省钱，而是为了压榨出更多利润。当医疗服务缺乏真正的市场竞争时，医院更有可能利用AI系统来增加患者的医疗项目，从而把账单推得更高。",
+  "## 对在美华人的影响",
+  "对于生活在美国的华人来说，医疗费用一直是沉重的负担。这项分析提醒我们，未来去看病时，如果医院大面积引入AI辅助诊断或管理系统，我们不仅要警惕误诊或隐私问题，更要盯紧自己的钱包，防范医疗机构借科技之名变相增加不必要的检查和治疗，导致 **医疗账单失控**。"
+ ],
+ "tags": [
+  "美国医疗",
+  "人工智能",
+  "医疗账单",
+  "海外生活",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | AI Will Make Medical Bills Even Higher",
+ "lang": "en",
+ "published": "2026-12-03T17:26:00+00:00",
+ "created": "2026-12-06T13:27:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

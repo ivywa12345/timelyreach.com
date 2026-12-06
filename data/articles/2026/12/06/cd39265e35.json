@@ -1,0 +1,25 @@
+{
+ "key": "cd39265e35",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+ "title": "英国开发商股价暴跌，做空机构一周狂赚1.92亿英镑！",
+ "summary": "由于英国房地产业面临多重警告和市场担忧，建筑商股价上周遭遇重挫，做空机构趁机大赚一笔。",
+ "body": [
+  "上周英国地产板块迎来了一波惨烈的下跌，由于多家开发商接连发出业绩预警，加上市场对整个英国住房市场（UK housing market）的担忧情绪不断升温，板块整体遭遇重挫。这也让盯上它们的做空机构（Short sellers）赚得盆满钵满，仅一周时间就净赚了**1.92亿英镑**。",
+  "根据彭博社（Bloomberg）报道，这次做空大赚发生在开发商频频发布负面消息的背景下。随着英国房市前景不明朗，投资者对相关板块的信心明显不足，抛售潮直接导致股价大跌，给做空者提供了绝佳的获利机会。"
+ ],
+ "tags": [
+  "英国房市",
+  "做空机构",
+  "股市动态",
+  "财经新闻"
+ ],
+ "original_title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+ "lang": "en",
+ "published": "2026-12-06T09:50:53+00:00",
+ "created": "2026-12-06T13:28:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

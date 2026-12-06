@@ -1,0 +1,29 @@
+{
+ "key": "7f22b44c23",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
+ "title": "华尔街日报：股市最爱的“晴雨表”失灵了？科技股可能依然贵的离谱",
+ "summary": "华尔街日报专栏作家James Mackintosh指出，在科技股领域，未来一年的盈利预期对股价的影响微乎其微，其失效程度堪比2000年互联网泡沫时期。",
+ "body": [
+  "如果你最近一直在盯着华尔街的各种盈利预测来决定买卖股票，可能要小心了。华尔街日报（Wall Street Journal）专栏作家James Mackintosh撰文指出，股市最常用的“晴雨表”——未来一年的企业盈利预期，目前可能已经完全失灵了。",
+  "## 科技股背离传统规律",
+  "对于现在的科技股而言，未来一年的盈利对股价的指导意义，竟然是自2000年以来最弱的一次。传统金融分析看重的盈利指标在当前的科技浪潮面前显得有些力不从心，市场的定价逻辑正在发生深刻变化。",
+  "## 对华人的投资启示",
+  "对于关注美股的海外华人来说，这意味着传统的看盘指标和估值方法可能不再安全。在科技股估值居高不下的背景下，盲目依据短期盈利预期入市，可能会面临较大的市场波动风险。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "华尔街日报",
+  "股市分析",
+  "投资理财"
+ ],
+ "original_title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
+ "lang": "en",
+ "published": "2026-12-06T10:30:00+00:00",
+ "created": "2026-12-06T13:27:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

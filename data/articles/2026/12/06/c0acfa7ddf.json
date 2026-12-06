@@ -1,0 +1,25 @@
+{
+ "key": "c0acfa7ddf",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/senator-chuck-schumer-won-t-seek-re-election-in-2028-nyt-says",
+ "title": "震撼！美国参议院老将舒默宣布：2028年不再寻求连任",
+ "summary": "美国参议院资深议员查克·舒默的办公室表示，他将于周日宣布不会在2028年寻求连任纽约州参议员席位。",
+ "body": [
+  "美国政坛迎来一个大新闻！据彭博社报道，在向《纽约时报》透露这一决定后，美国参议院老将查克·舒默（Chuck Schumer）的办公室宣布，他已经决定在2028年任期结束后，不再寻求连任纽约州的参议员席位。",
+  "作为国会山最有权势的民主党人之一，舒默长期把持着纽约州的联邦参议员宝座。这次他主动放弃2028年的连任竞选，不仅标志着美国政坛一个时代即将落幕，也势必会在纽约州和华盛顿引发新一轮的权力争夺战。"
+ ],
+ "tags": [
+  "美国政坛",
+  "查克·舒默",
+  "参议院",
+  "纽约州"
+ ],
+ "original_title": "Schumer to Announce He Won’t Seek Senate Re-Election in 2028",
+ "lang": "en",
+ "published": "2026-12-06T10:18:47+00:00",
+ "created": "2026-12-06T13:27:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

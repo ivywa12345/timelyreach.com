@@ -1,0 +1,30 @@
+{
+ "key": "c58326e855",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
+ "title": "英伟达紧盯国家安全，AI大佬喊话立规矩",
+ "summary": "英伟达正扩大合规计划以应对国家安全和出口管制；同时AI行业迎来新呼吁，铜交易也出现反转。",
+ "body": [
+  "最近科技圈和市场都有不少新鲜事，英伟达（Nvidia）正在悄悄升级自家的合规大招，而AI巨头们对于技术的未来也开始有了新的担忧。",
+  "## 英伟达加码合规筛查",
+  "芯片巨头英伟达（Nvidia）正在扩大其国家安全和出口管制合规项目，以应对日益复杂的国际监管环境，确保相关技术和产品的流向符合规定。",
+  "## AI需要踩刹车吗",
+  "除了芯片合规，人工智能的安全监管也成了热门话题。Anthropic 首席执行官阿莫代伊（Amodei）公开呼吁，应该对具备自我提升能力的 AI 设置“限速”，以防技术发展失去控制。",
+  "## 铜出口出现大反转",
+  "在国际贸易方面，交易员们的风向也变了。在经历了一系列变化后，市场行情出现 U 转向，目前正有大量的铜从美国运往中国。对于关注全球供应链和经济走向的朋友来说，这些动向都值得持续留意。"
+ ],
+ "tags": [
+  "英伟达",
+  "人工智能",
+  "出口管制",
+  "华尔街日报"
+ ],
+ "original_title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+ "lang": "en",
+ "published": "2026-12-01T12:29:00+00:00",
+ "created": "2026-12-06T13:27:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

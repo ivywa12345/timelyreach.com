@@ -1,0 +1,29 @@
+{
+ "key": "0726f17e1b",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+ "title": "明年美股盈利要创纪录？华尔街的嘴，骗人的鬼",
+ "summary": "分析师预测明年标普500指数盈利将创新高，但历史经验表明他们往往高估了增长。同时，Adobe和博通本周将公布财报。",
+ "body": [
+  "华尔街分析师们又开始乐观了，预测明年标普500指数（S&P 500）的整体盈利将创下历史新高。不过，根据历史经验来看，这帮专家的预测往往水分不小，习惯性地高估实际增长幅度。",
+  "MarketWatch专栏作家Emily Bary指出，本周科技圈迎来财报密集的日子，市场目光正聚焦在几家大厂的表现上。",
+  "本周重要财报看点：",
+  "- 软件巨头 Adobe（Adobe）将公布最新财报\n- 半导体巨头博通（Broadcom）将发布业绩报告\n- 投资者正密切关注科技板块能否撑起高企的盈利预期",
+  "对于关心美股走势和401(k)养老金账户的海外华人来说，虽然分析师天天喊着“牛市长存”，但股市预期和现实之间总有差距。在科技股高位震荡的当下，看紧自己的钱袋子，别盲目全盘接收华尔街画的大饼才是上策。"
+ ],
+ "tags": [
+  "美股",
+  "标普500",
+  "财报",
+  "华尔街",
+  "投资理财"
+ ],
+ "original_title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+ "lang": "en",
+ "published": "2026-12-06T12:00:00+00:00",
+ "created": "2026-12-06T13:28:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

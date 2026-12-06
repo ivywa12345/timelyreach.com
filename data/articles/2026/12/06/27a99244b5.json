@@ -1,0 +1,26 @@
+{
+ "key": "27a99244b5",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/is-new-yorks-government-wasteful-all-signs-point-to-yes-e4e92672?mod=rss_opinion",
+ "title": "纽约市政府到底有多浪费？连打铁匠都在吃财政饭！",
+ "summary": "《华尔街日报》专栏文章指出，纽约市政府存在严重的财政浪费现象，甚至连铁匠都被纳入了城市编制中。",
+ "body": [
+  "近日有媒体曝光了一个让人哭笑不得的现象：纽约市政府的庞大财政支出里，竟然养着一个吃财政饭的打铁匠（blacksmith），引发了外界对市政部门行政效率和资金使用的强烈吐槽。",
+  "长期以来，纽约市的财政状况和行政开支一直备受关注。这次被曝光的“编内铁匠”事件，再次把市政预算的合理性推到了风口浪尖，让纳税人不禁质疑自己的钱到底花在了什么地方。",
+  "对于在海外打拼、精打细算的华人来说，这类新闻往往关系到切身的税收负担。地方政府如果不能把钱花在刀刃上，最终买单的还是广大纳税人的钱包。"
+ ],
+ "tags": [
+  "纽约",
+  "财政浪费",
+  "市政预算",
+  "海外华人"
+ ],
+ "original_title": "Is New York’s Government Wasteful? All Signs Point to Yes",
+ "lang": "en",
+ "published": "2026-12-04T19:38:00+00:00",
+ "created": "2026-12-06T13:25:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

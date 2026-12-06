@@ -1,0 +1,29 @@
+{
+ "key": "fe9399a01e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/nvidia-china-us-relationship-ec968e6b?mod=rss_worldnews",
+ "title": "黄仁勋国会受审？美国对华强硬派这回彻底坐不住了！",
+ "summary": "英伟达CEO黄仁勋近日出席国会听证会，释放出两党议员企图将国家安全重新置于中美关系核心的强烈信号，这也给特朗普此前的对华缓和策略带来了不小考验。",
+ "body": [
+  "英伟达（Nvidia）CEO黄仁勋（Jensen Huang）最近的一场国会听证会，成了华盛顿政坛的焦点。这场听证会释放出一个明确信号：美国两党议员正强烈要求把国家安全重新拉回中美关系的最核心位置，这也直接考验着特朗普（Trump）之前的对华缓和政策。",
+  "## 强硬派再度抬头",
+  "华尔街日报（Wall Street Journal）指出，黄仁勋的这次亮相让美国国会里的“对华鹰派”受到了极大的鼓舞。长期以来，科技巨头与中国市场的深厚联系一直是两边博弈的焦点，而这次听证会表明，立法者们正试图在国家安全和商业利益之间重新划定红线，对科技企业的监管可能只紧不松。",
+  "## 考验特朗普的缓和牌",
+  "这也给特朗普目前的对华路线带来了不小的变数。一方面是商界对中国市场的依赖和对供应链稳定的诉求，另一方面是国会两党对国家安全步步紧逼的政治压力，未来科技巨头们夹在中间的日子恐怕会越来越不好过。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "中美关系",
+  "美国国会",
+  "国家安全"
+ ],
+ "original_title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
+ "lang": "en",
+ "published": "2026-12-05T01:00:00+00:00",
+ "created": "2026-12-06T13:25:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

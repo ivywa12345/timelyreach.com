@@ -1,0 +1,29 @@
+{
+ "key": "9f49662669",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+ "title": "美国AI时代：为什么经验丰富的老员工反而更吃香？",
+ "summary": "根据《华尔街日报》报道，在美国的AI经济大潮中，经验丰富的老员工正在赢得竞争，而这也是该报主编Emma Tucker盘点的热门话题之一。",
+ "body": [
+  "近期职场风向标显示，在美国的AI经济浪潮中，那些手握丰富经验的老员工并没有被淘汰，反而成为了各大企业争抢的香饽饽，在职场竞争中稳操胜券。",
+  "## 职场老兵更吃香",
+  "根据《华尔街日报》（The Wall Street Journal）记者Emma Tucker的报道，虽然人工智能正在重塑各行各业，但企业在实际应用AI时发现，丰富的行业经验和专业判断力依然是不可替代的核心资产。",
+  "## 盘点其他热点",
+  "- 大学橄榄球特招中出现了虚假奖学金邀约，给体育招生蒙上了阴影\n- 有一对新人甚至完全让AI来帮他们筹划整场婚礼",
+  "对于身处海外的华人来说，这场AI变革提醒我们：与其盲目焦虑被新技术取代，不如将自身的专业积累与AI工具深度结合，这才是立足职场的长久之道。"
+ ],
+ "tags": [
+  "职场发展",
+  "人工智能",
+  "华尔街日报",
+  "海外华人"
+ ],
+ "original_title": "Experienced Workers Are Winning in America’s AI Economy",
+ "lang": "en",
+ "published": "2026-12-06T11:52:00+00:00",
+ "created": "2026-12-06T13:25:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

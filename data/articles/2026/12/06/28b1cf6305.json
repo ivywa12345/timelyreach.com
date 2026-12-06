@@ -1,0 +1,25 @@
+{
+ "key": "28b1cf6305",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
+ "title": "美股准备开通24小时全天交易，但华尔街老油条们却打算“躺平”？",
+ "summary": "美股市场本周末迈出通往全天候交易的重要一步，但许多交易员并不急于参与，计划维持传统的交易时间。",
+ "body": [
+  "美股市场在本周末迎来了一项重大变革，正朝着 24 小时全天候运营迈出关键的一大步。不过，面对这种全新的交易模式，华尔街的许多交易员并没有表现得像想象中那么积极，反而打算保持观望，按部就班地等到早上再进行操作。",
+  "华尔街日报 (Wall Street Journal) 作者 Vicky Ge Huang 指出，虽然交易所和相关基础设施正在积极推动夜间和全天候交易的发展，但市场参与者的实际反应却相当谨慎，多数人选择“慢慢来”，并不急于在深夜频频出手。"
+ ],
+ "tags": [
+  "美股",
+  "全天候交易",
+  "华尔街",
+  "金融市场"
+ ],
+ "original_title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
+ "lang": "en",
+ "published": "2026-12-06T10:30:00+00:00",
+ "created": "2026-12-06T13:28:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

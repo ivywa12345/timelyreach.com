@@ -1,0 +1,25 @@
+{
+ "key": "235b546bfb",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/romanian-energy-minister-quits-unexpectedly-for-personal-reasons",
+ "title": "上任不到两月！罗马尼亚能源部长突然辞职",
+ "summary": "罗马尼亚新任能源部长在履新不到两个月后意外宣布辞职，给该国刚组建不久的少数派政府带来打击。",
+ "body": [
+  "上任还不到两个月，罗马尼亚能源部长就突然挂印去了。这位部长是在今年 10 月罗马尼亚历经数月政治僵局后，才加入总理卢卡·尼古列斯库（Luca Niculescu）的少数派政府的，此次突然辞职无疑给新政府增添了变数。",
+  "罗马尼亚近年来在能源转型和地区能源安全上面临不少压力，此次能源主官的突然离职，也引发了外界对该国后续政策稳定性的关注。"
+ ],
+ "tags": [
+  "罗马尼亚",
+  "能源部长",
+  "人事变动",
+  "欧洲政坛"
+ ],
+ "original_title": "Romania’s Energy Minister Quits Just Weeks Into New Post",
+ "lang": "en",
+ "published": "2026-12-06T10:01:23+00:00",
+ "created": "2026-12-06T13:26:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

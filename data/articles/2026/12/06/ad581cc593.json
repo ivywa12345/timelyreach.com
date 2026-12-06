@@ -1,0 +1,24 @@
+{
+ "key": "ad581cc593",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+ "title": "澳洲房市真的冷透了！连续四周拍卖清盘率不到一半",
+ "summary": "根据彭博社报道，澳大利亚房地产市场持续低迷，连续四周拍卖清盘率低于50%，凸显出当地房市正经历更深幅度的下滑。",
+ "body": [
+  "澳洲房市这一波降温看来是动真格了！根据彭博社的最新报道，澳大利亚的房地产市场近期陷入苦战，在过去的连续四周里，通过拍卖挂牌出售的房屋中，**成功找到买家的比例不到一半**，这也狠狠印证了当地房市正面临更深层的滑坡。"
+ ],
+ "tags": [
+  "澳洲房市",
+  "房产拍卖",
+  "海外房产",
+  "经济动态"
+ ],
+ "original_title": "Australia House Auctions Struggle as Property Downturn Deepens",
+ "lang": "en",
+ "published": "2026-12-06T05:07:05+00:00",
+ "created": "2026-12-06T13:29:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

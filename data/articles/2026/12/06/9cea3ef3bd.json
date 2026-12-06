@@ -1,0 +1,25 @@
+{
+ "key": "9cea3ef3bd",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+ "title": "大动作！证监会出手，追回近200亿违规占用资金",
+ "summary": "中国证监会今年已督促37家上市公司的主要股东，退回超过196亿元人民币的违规占用企业资金，显示出监管部门对公司治理的持续从严监管。",
+ "body": [
+  "今年以来，中国证监会持续加大对资本市场公司治理的监管力度，已成功督促37家上市公司的大股东，退回了总计**超过196亿元人民币**（约合29亿美元）的不当使用企业资金。",
+  "这一数据反映出监管层正在重拳打击大股东资金占用等违规乱象，进一步规范上市公司的资金运作，以切实保护中小投资者的合法权益。"
+ ],
+ "tags": [
+  "中国证监会",
+  "A股监管",
+  "资金占用",
+  "上市公司"
+ ],
+ "original_title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+ "lang": "en",
+ "published": "2026-12-06T10:47:17+00:00",
+ "created": "2026-12-06T13:27:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
