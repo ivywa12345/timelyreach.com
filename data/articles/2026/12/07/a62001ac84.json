@@ -1,0 +1,22 @@
+{
+ "key": "a62001ac84",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
+ "title": "在科技股承压之际，美国国债因就业报告利好而走强",
+ "summary": "由于科技股的抛售推动了对避险资产的需求，美国国债守住了周五的大部分涨幅。",
+ "body": [
+  "由于科技股的抛售推动了对避险资产的需求，美国国债守住了周五的大部分涨幅。",
+  "（以上为彭博社内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "彭博社"
+ ],
+ "original_title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
+ "lang": "en",
+ "published": "2026-12-07T14:48:11+00:00",
+ "created": "2026-12-07T15:20:05+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

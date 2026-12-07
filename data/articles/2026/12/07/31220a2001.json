@@ -1,0 +1,29 @@
+{
+ "key": "31220a2001",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/record-coffee-crop-in-brazil-may-fail-to-rebuild-exchange-stocks",
+ "title": "巴西咖啡大丰收也救不了急？爱喝咖啡的人要做好心理准备",
+ "summary": "尽管今年巴西咖啡迎来创纪录的大丰收，但分析认为这依然无法填补历史低位的交易所库存，咖啡市场的高波动性还将持续。",
+ "body": [
+  "如果你平时是个咖啡不离手的人，接下来可能得继续面对钱包缩水的压力了。根据彭博社（Bloomberg）的最新报道，虽然今年世界最大的咖啡生产国巴西迎来了**创纪录的大丰收**，但这可能依然不够用来重建目前处于历史低位的交易所库存，这意味着咖啡市场的价格震荡还要持续好一阵子。",
+  "## 丰收却难解库存之渴",
+  "这次Mumbi Gitau和Cole Martin两位作者指出，问题的核心在于全球需求依然坚挺，而交易所里积攒的库存实在是太少了。即使巴西的产量再创新高，大头也被日常消费和各路贸易商迅速消化掉了，很难留出足够的余量来把枯竭的库存重新充盈起来。",
+  "## 对海外华人的影响",
+  "对于咱们海外华人来说，无论是去星巴克（Starbucks）打卡，还是在家里自己用咖啡机做手冲，日常的提神成本短期内恐怕很难降下来了。爱喝这口的华人家长和上班族们，平时在采购咖啡豆或是在外面买咖啡时，可能得把这个持续波动的价格因素算进日常开销里了。"
+ ],
+ "tags": [
+  "咖啡",
+  "巴西丰收",
+  "物价",
+  "海外生活",
+  "经济趋势"
+ ],
+ "original_title": "Record Coffee Crop in Brazil May Fail to Rebuild Exchange Stocks",
+ "lang": "en",
+ "published": "2026-12-07T10:20:00+00:00",
+ "created": "2026-12-07T15:18:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

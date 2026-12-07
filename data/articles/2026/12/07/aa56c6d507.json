@@ -1,0 +1,22 @@
+{
+ "key": "aa56c6d507",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+ "title": "今日股市：特斯拉股价在SpaceX合并谈判结束后面临下行压力",
+ "summary": "纳斯达克开盘下跌；英伟达在又一个考验周的开端大幅下挫",
+ "body": [
+  "纳斯达克开盘下跌；英伟达在又一个考验周的开端大幅下挫",
+  "（以上为华尔街日报内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "华尔街日报"
+ ],
+ "original_title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+ "lang": "en",
+ "published": "2026-12-07T10:08:32+00:00",
+ "created": "2026-12-07T15:15:31+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

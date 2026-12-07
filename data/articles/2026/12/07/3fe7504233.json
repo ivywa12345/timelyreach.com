@@ -1,0 +1,28 @@
+{
+ "key": "3fe7504233",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/another-russian-fuel-retailer-imposes-nationwide-gasoline-curbs",
+ "title": "乌军频频空袭奏效？俄罗斯又一家大型加油站全国限购汽油！",
+ "summary": "由于近期乌克兰的袭击导致国内燃料产量下降，俄罗斯又有一家大型连锁加油站开始在全国范围内限制汽油销售。",
+ "body": [
+  "近期，俄罗斯的能源供应再次亮起红灯。继部分地区出现燃料紧张后，又一家俄罗斯大型连锁加油站宣布在全国范围内限制汽油销售。彭博社（Bloomberg News）指出，这一局面的直接导火索是乌克兰在最近几周对俄罗斯本土展开的密集袭击，导致该国的炼油和燃料生产能力受到严重打击。",
+  "## 乌军空袭打痛俄罗斯能源命脉",
+  "这次燃油限购并非孤立事件。随着乌克兰无人机和导弹对俄罗斯本土炼油厂的打击不断升级，俄罗斯的成品油产量大幅下滑。作为应对，燃油零售商们不得不采取配给制或限购措施，以确保库存能够维持基本的市场运转。",
+  "分析人士指出，能源基础设施作为俄罗斯的经济支柱和战争输血线，一旦持续遭到打击，不仅会直接影响前线战事，还可能对俄罗斯国内的物流、农业和民众日常生活造成连锁反应，推高整体通胀水平。"
+ ],
+ "tags": [
+  "俄罗斯",
+  "乌克兰局势",
+  "能源危机",
+  "汽油限购",
+  "国际新闻"
+ ],
+ "original_title": "Another Russian Fuel Retailer Sets Nationwide Gasoline Curbs",
+ "lang": "en",
+ "published": "2026-12-07T12:17:15+00:00",
+ "created": "2026-12-07T15:18:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
