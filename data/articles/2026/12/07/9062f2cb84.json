@@ -1,0 +1,27 @@
+{
+ "key": "9062f2cb84",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+ "title": "美股实现23小时交易！亚洲投资者迎来新玩法",
+ "summary": "华尔街全新的隔夜交易时段于周一在亚洲正式启动，让该地区投资者首次能够在常规营业时间内买卖美国主流交易所的股票。",
+ "body": [
+  "华尔街迎来重大变革，全新的隔夜交易时段在周一的亚洲市场正式拉开帷幕，这意味着亚洲投资者现在可以在自己的白天工作时间里，直接交易美国各大主流交易所的股票。",
+  "这项新机制打破了传统美股交易时间的限制，让身处亚洲的股民无需熬夜，就能在日常营业时间内灵活把握美股行情，参与资金买卖。",
+  "对于经常需要关注美股动态的海外华人来说，这项新功能省去了熬夜盯盘的辛苦，让大家在正常作息时间就能轻松管理自己的投资组合和资产配置。"
+ ],
+ "tags": [
+  "美股",
+  "隔夜交易",
+  "华尔街",
+  "亚洲投资者",
+  "海外理财"
+ ],
+ "original_title": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+ "lang": "en",
+ "published": "2026-12-06T23:00:00+00:00",
+ "created": "2026-12-07T03:29:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

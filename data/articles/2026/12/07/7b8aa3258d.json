@@ -1,0 +1,25 @@
+{
+ "key": "7b8aa3258d",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?mod=rss_markets_main",
+ "title": "日股顶住美国压力反弹！芯片股带头大涨",
+ "summary": "尽管美国就业数据疲软带来经济不确定性，日本股市周一依然实现反弹，日经指数上涨1.0%，芯片股领涨，成功收复了上周五的大跌失地。",
+ "body": [
+  "上周五日股刚经历了一场大跌，不过本周一（Nikkei Rises 1.0%）迎来了不错的反弹。虽然美国最近公布的就业数据不太好看，让大家对美国经济捏了一把汗，但日本股市并没有受到太大拖累，主要靠着芯片板块的强劲表现把大盘拉了回来。",
+  "市场分析认为，这次上涨主要归功于投资者对半导体相关股票的信心。作为亚洲股市的风向标之一，日本股市在经历上周五的急跌后，短线资金迅速入场抄底，推动日经指数整体回升了 **1.0%**。"
+ ],
+ "tags": [
+  "日本股市",
+  "芯片股",
+  "日经指数",
+  "华尔街日报"
+ ],
+ "original_title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
+ "lang": "en",
+ "published": "2026-12-07T00:59:00+00:00",
+ "created": "2026-12-07T03:28:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

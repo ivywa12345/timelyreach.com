@@ -1,0 +1,26 @@
+{
+ "key": "e9ab1d33c7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+ "title": "中东局势再度紧张，国际油价止跌回升",
+ "summary": "由于中东冲突持续引发市场对原油供应中断的担忧，国际油价在经历了两连跌后出现反弹。",
+ "body": [
+  "由于中东地区的持续冲突引发了市场对局势升级可能导致原油供应中断的担忧，国际油价在经历了两天连跌后终于迎来了反弹。",
+  "根据彭博社（Bloomberg）12月7日的报道，近期油市的波动主要受到地缘政治因素的主导。投资者们正密切关注中东局势的最新进展，任何供应方面的风吹草动都可能迅速放大市场的价格波动。",
+  "对于海外华人来说，油价的波动往往会直接传导至日常生活中的汽油成本，进而影响出行开支和整体通胀水平。近期有自驾通勤或出行计划的朋友，可以关注油价变化，合理安排加油时间。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "海外生活",
+  "财经资讯"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 7",
+ "lang": "en",
+ "published": "2026-12-06T23:03:02+00:00",
+ "created": "2026-12-07T03:28:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "7883c53eeb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
+ "title": "AI黑客要来偷比特币了？加密圈急着升级“防弹衣”！",
+ "summary": "华尔街日报报道称，随着人工智能技术的爆发，比特币及其他依赖同类技术的数字货币正面临前所未有的安全威胁，业内正紧急采取行动升级防御机制。",
+ "body": [
+  "人工智能（AI）技术的飞速发展，让加密货币行业坐不住了。根据《华尔街日报》（Wall Street Journal）记者 Vicky Ge Huang 的报道，AI 的突破性进展正在逼迫比特币（Bitcoin）以及众多依赖相似技术的数字货币展开一场与时间的赛跑，赶在被攻击前紧急筑牢防御工事。",
+  "虽然加密货币一直以高度安全著称，其底层技术也历经考验，但 AI 展现出的强大算力和破解潜力让业内感到恐慌。如果黑客利用成熟的 AI 工具实施攻击，现有的加密防护网可能会被撕开大口子，这也直接引发了整个行业对资产安全的新一轮焦虑。",
+  "对身在海外、习惯配置部分数字资产的华人投资者来说，技术底层的安全性直接关系到大家的“钱袋子”。虽然目前普通持币者还不需要过分惊慌，但这也提醒大家，加密市场的技术迭代极快，未来在选择钱包和资产托管时，安全级别将是更需要重点考察的指标。"
+ ],
+ "tags": [
+  "比特币",
+  "人工智能",
+  "加密货币",
+  "网络安全"
+ ],
+ "original_title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+ "lang": "en",
+ "published": "2026-12-07T00:00:00+00:00",
+ "created": "2026-12-07T03:27:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

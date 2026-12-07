@@ -1,0 +1,26 @@
+{
+ "key": "1d684f5beb",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews",
+ "title": "波兰求救柏林装听不见？德媒辣评：德国又对莫斯科认怂了！",
+ "summary": "华尔街日报发表评论指出，面对俄罗斯无人机袭击的威胁，波兰呼吁盟友提供帮助，但柏林方面却选择无动于衷，批评德国此举是在对莫斯科采取绥靖政策。",
+ "body": [
+  "波兰最近为了防范俄罗斯的无人机袭击急得团团转，四处向盟国求援，结果作为欧洲大国的德国却完全是一副冷漠耸肩的态度，根本不想插手。",
+  "著名评论员汤姆·罗根（Tom Rogan）在《华尔街日报》（The Wall Street Journal）撰文指出，柏林的这种冷淡回应，让人不得不担心欧洲最大经济体是否又回到了对莫斯科“大事化小、绥靖妥协”的老路上，这对于整个东欧的安全局势来说可不是什么好兆头。"
+ ],
+ "tags": [
+  "德国",
+  "波兰",
+  "俄罗斯",
+  "欧洲安全",
+  "国际时事"
+ ],
+ "original_title": "Opinion | Germany Reverts to Appeasing Moscow",
+ "lang": "en",
+ "published": "2026-12-06T19:58:00+00:00",
+ "created": "2026-12-07T03:29:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

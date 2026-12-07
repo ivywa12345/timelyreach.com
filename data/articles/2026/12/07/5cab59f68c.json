@@ -1,0 +1,29 @@
+{
+ "key": "5cab59f68c",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/memory-blockade-springs-leak-chinas-cxmt-starts-mass-producing-hbm-beijing-moves-lock-chip-tech",
+ "title": "芯片封锁破功了？长鑫存储已开始量产HBM！",
+ "summary": "美国对华芯片围堵原本寄希望于高带宽内存（HBM），但最新消息显示，中国长鑫存储（CXMT）已成功实现HBM3e的大规模量产，打破了该领域的绝对垄断。",
+ "body": [
+  "过去几年间，华盛顿在对华芯片战中唯一被认为“稳操胜券”的领域就是存储芯片。由于高带宽内存（HBM）是所有高端人工智能加速器不可或缺的堆叠DRAM，且此前仅有三家非中国企业能够制造，美国因此在2024年底对其出台了严格的对华销售禁令，业内曾普遍认为“没有HBM，中国就无法组装AI训练集群”。",
+  "然而，本周的多项行业动态彻底打破了这一设想。摩根士丹利大中华区芯片团队指出，长鑫存储（CXMT）已于11月正式进入HBM3e的量产阶段，良品率大约为 **40%**。与此同时，韩国媒体爆出北京正准备将三星（Samsung）和SK海力士刚刚从中国长江存储（YMTC）获得授权的晶圆键合技术列入出口限制清单。",
+  "## 封锁防线面临瓦解",
+  "随着长鑫存储在存储技术上取得重大突破，美国试图通过断供HBM来卡死中国AI发展的战略正在失效。野村证券（Nomura）大中华区芯片团队在最新的2027年展望报告中分析指出，随着美国商务部工业与安全局（BIS）进一步堵上云端漏洞，中国AI发展的瓶颈已从“需求问题”转变为“国内产能分配问题”。",
+  "这场供应链的突围不仅意味着国产AI算力正在加速摆脱外部依赖，对于关注全球半导体产业走向的海外华人来说，这也预示着中美在核心科技领域的竞争格局正在发生深远变化，芯片国产化替代的速度正在超越预期。"
+ ],
+ "tags": [
+  "长鑫存储",
+  "HBM",
+  "芯片战",
+  "人工智能",
+  "半导体"
+ ],
+ "original_title": "The Memory Blockade Springs A Leak: China's CXMT Starts Mass Producing HBM As Beijing Moves To Lock Up Chip Tech Samsung Just Licensed",
+ "lang": "en",
+ "published": "2026-12-07T00:30:00+00:00",
+ "created": "2026-12-07T03:30:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

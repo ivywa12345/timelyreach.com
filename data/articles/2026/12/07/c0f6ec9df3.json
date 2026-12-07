@@ -1,0 +1,25 @@
+{
+ "key": "c0f6ec9df3",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition",
+ "title": "冈比亚总统赢得第三任期：反对派没能捏成一股绳",
+ "summary": "冈比亚现任总统阿达马·巴罗在竞争激烈的周六大选中成功连任，赢得第三个任期。这次选举中，四分五裂的反对派未能团结支持单一候选人，最终让现任总统险胜。",
+ "body": [
+  "冈比亚现任总统阿达马·巴罗（Adama Barrow）在周六举行的大选中成功胜出，赢得他的第三个总统任期。这次选举竞争异常激烈，但由于反对派内部四分五裂，始终没能推出一位能代表所有反对派的统一候选人，最终让巴罗坐收渔利。",
+  "根据选举结果，这次投票过程咬得非常紧，反映出当地政治局势的分化。分析指出，如果反对派能够早日放下分歧、推出单一挑战者，选举结果可能就会走向另一个方向。不过，政治现实是他们未能实现整合，给了巴罗继续执政的空间。"
+ ],
+ "tags": [
+  "冈比亚",
+  "总统大选",
+  "阿达马·巴罗",
+  "海外政经"
+ ],
+ "original_title": "Gambia Leader Reelected in Face-off Against Split Opposition",
+ "lang": "en",
+ "published": "2026-12-06T17:23:44+00:00",
+ "created": "2026-12-07T03:28:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

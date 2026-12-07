@@ -1,0 +1,31 @@
+{
+ "key": "b8c1c05bd1",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/technology/americas-demographic-winter-could-turn-aging-boomers-next-big-demand-driver-robotaxis",
+ "title": "美国老龄化严重，婴儿潮老人成无人驾驶救星？",
+ "summary": "美国银行分析报告指出，随着人口老龄化加剧，65岁及以上老年群体正在成为购车主力。未来随着这批老人逐渐放弃开车，无人驾驶出租车（Robotaxi）有望成为解决他们出行需求的巨大新市场。",
+ "body": [
+  "美国正在迎来“人口严冬”，老龄化趋势不仅给经济带来挑战，也让华尔街看到了汽车行业的新商机——美银（Bank of America）分析师认为，日益增长的老龄人口可能成为推动无人驾驶出租车（Robotaxi）普及的下一个巨大动力。",
+  "## 银发族成购车主力",
+  "美国银行在最新报告中指出，目前 **65岁及以上** 的购车者占到新车购买量的 **27%**，而18至34岁年轻买家的比例仅为10%。在过去十年中，老年买家的市场份额已经上升了大约4.7个百分点。虽然老年人买车频率较低、更倾向于全款且用车周期更长，但他们对车辆配置和安全性能有着持续的需求。",
+  "美银证券汽车分析师亚历山大·佩里（Alexander Perry）在报告中表示：“我们预计年龄较大的买家会偏爱跨界车、高级驾驶辅助系统（ADAS）和更高配置。随着越来越多老年人减少或停止开车，他们对个人出行服务的需求被严重低估了，人口结构将成为自动驾驶服务的结构性东风。”",
+  "## 无人驾驶重塑出行",
+  "数据显示，34至79岁人群的驾照持有率一直保持在90%以上，但80至84岁人群的驾照持有率降至约88%，85岁及以上则进一步跌至71%。对于那些不再适合开车的老年人来说，Robotaxi不仅能帮他们重新找回出行自由，还能减轻未来政府对老年人交通补贴的财政压力。",
+  "虽然目前大多是年轻人尝鲜拍摄Robotaxi的体验视频，但随着婴儿潮一代逐渐老去，这群老年人有望成为自动驾驶出行服务最庞大的核心客户群。对于像特斯拉（Tesla）这样布局自动驾驶和Robotaxi业务的公司来说，这场“人口严冬”或许正孕育着意想不到的巨大红利。"
+ ],
+ "tags": [
+  "无人驾驶",
+  "Robotaxi",
+  "老龄化",
+  "美国经济",
+  "特斯拉"
+ ],
+ "original_title": "Could America's Demographic Winter Turn Aging Boomers Into Next Big Demand-Driver For Robotaxis",
+ "lang": "en",
+ "published": "2026-12-07T01:30:00+00:00",
+ "created": "2026-12-07T03:29:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

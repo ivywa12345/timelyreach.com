@@ -1,0 +1,28 @@
+{
+ "key": "0b44aa5f7c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/jensen-huang-in-the-hot-seat-37df7997?mod=rss_Technology",
+ "title": "黄仁勋被推上风口浪尖？华尔街日报最新关注",
+ "summary": "华尔街日报近日关注了科技圈的多项热点，其中英伟达掌门人黄仁勋成为焦点，同时OpenAI面临营收目标压力，加密技术出现漏洞，以及离婚父母追踪前任等现象也引发关注。",
+ "body": [
+  "知名财经媒体《华尔街日报》近日发布了一篇聚焦科技与社会热点的报道，其中英伟达（NVIDIA）CEO黄仁勋（Jensen Huang）的名字赫然在列，被形容为“坐在了热火朝天的座位上”，引发外界对芯片巨头走向的猜测。",
+  "## 科技圈的几大烦心事",
+  "- OpenAI目前的营收表现落后于预期目标\n- 备受依赖的网络加密技术出现了裂痕\n- 离婚父母利用科技手段追踪前夫前妻的现象越来越普遍",
+  "对于身处海外、关注科技股和AI浪潮的华人朋友来说，巨头们的最新动态不仅牵动着投资钱包，也折射出数字时代个人隐私与安全的隐忧。"
+ ],
+ "tags": [
+  "黄仁勋",
+  "英伟达",
+  "OpenAI",
+  "华尔街日报",
+  "科技热点"
+ ],
+ "original_title": "Jensen Huang in the Hot Seat",
+ "lang": "en",
+ "published": "2026-12-06T15:55:00+00:00",
+ "created": "2026-12-07T03:27:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

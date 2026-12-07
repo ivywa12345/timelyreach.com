@@ -1,0 +1,28 @@
+{
+ "key": "4ae12d8874",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+ "title": "英伟达卷入风波！全球股市上蹿下跳，比特币稳住了吗？",
+ "summary": "由于投资者对人工智能前景和英伟达丑闻的担忧，全球股市近期出现波动。与此同时，国债价格回落，比特币在经历暴跌后暂时企稳。",
+ "body": [
+  "最近金融市场的神经又紧绷了起来！由于市场正在重新掂量人工智能（AI）热潮的前景，再加上AI芯片龙头英伟达公司（Nvidia Corp.）卷入了一场不断发酵的风波，全球股市近期开启了上蹿下跳的波动模式。大家都在盯紧这只风向标，看看AI板块还能不能稳住。",
+  "## 市场最新动态",
+  "- 股票市场：由于投资者对AI交易前景感到担忧并聚焦英伟达丑闻，股市整体呈现波动态势。\n- 债市表现：美国国债抹去了上周五的部分涨幅，收益率有所回落。\n- 加密货币：比特币（Bitcoin）在经历了一轮大跌之后，目前暂时止跌企稳。",
+  "对咱们海外华人来说，无论是做科技股投资、买美债还是关注加密货币，近期市场震荡都意味着风险加剧。英伟达作为这波AI牛市的核心，其风吹草动直接牵动着科技股投资者的钱包，大家在调仓时可得系好安全带，千万别盲目跟风。"
+ ],
+ "tags": [
+  "金融市场",
+  "美股",
+  "英伟达",
+  "人工智能",
+  "比特币"
+ ],
+ "original_title": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-06T22:12:43+00:00",
+ "created": "2026-12-07T03:27:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

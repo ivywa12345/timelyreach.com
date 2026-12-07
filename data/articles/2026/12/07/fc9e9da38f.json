@@ -1,0 +1,25 @@
+{
+ "key": "fc9e9da38f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+ "title": "美联储决议和通胀数据逼近，金价亚洲早盘回落",
+ "summary": "由于投资者在美联储做出政策决定和关键通胀数据公布前权衡美国货币政策前景，黄金价格在亚洲早盘交易中出现下跌。",
+ "body": [
+  "在美联储即将做出政策决定以及重要通胀数据出炉之际，投资者正密切评估美国的货币政策走向，受此影响，黄金价格在亚洲早盘交易中走低。",
+  "广发期货（Guangfa Futures）指出，市场目前正在审视未来的利率前景，观望情绪浓厚。对于关注资产配置和保值的海外华人来说，接下来的美联储动向将直接影响美元走势和贵金属市场的波动。"
+ ],
+ "tags": [
+  "黄金",
+  "美联储",
+  "通胀",
+  "财经新闻"
+ ],
+ "original_title": "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy",
+ "lang": "en",
+ "published": "2026-12-07T01:39:00+00:00",
+ "created": "2026-12-07T03:30:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

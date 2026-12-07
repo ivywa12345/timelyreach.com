@@ -1,0 +1,28 @@
+{
+ "key": "f0ce081b71",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb?mod=rss_markets_main",
+ "title": "硅谷银行倒闭真相：独立调查揭开监管机构的荒唐失职！",
+ "summary": "华尔街日报社论指出，一项独立调查显示，美联储的监管在硅谷银行（Silicon Valley Bank）事件中彻底失败，暴露了相关监管政策的荒谬之处。",
+ "body": [
+  "近日，一项针对硅谷银行（Silicon Valley Bank）倒闭事件的独立调查结果出炉，将矛头直指美联储的监管漏洞，引发了金融界的高度关注。",
+  "## 监管为何会失职",
+  "这起独立调查详细剖析了硅谷银行崩盘前的种种迹象，指出美联储相关监管负责人在日常监督中存在严重盲区和失误，未能及时遏制风险的扩大，导致最终酿成金融大祸。",
+  "对在美华人来说，银行业的动荡和监管失灵不仅关乎宏观经济的稳定，更可能直接影响到大家的投资理财安全以及整体经济环境。"
+ ],
+ "tags": [
+  "硅谷银行",
+  "美联储",
+  "金融监管",
+  "华尔街日报",
+  "海外财经"
+ ],
+ "original_title": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
+ "lang": "en",
+ "published": "2026-12-06T16:13:00+00:00",
+ "created": "2026-12-07T03:29:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
