@@ -1,0 +1,24 @@
+{
+ "key": "9dbff39f6b",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
+ "title": "二战后首次！德国一州迎来了极右翼政府",
+ "summary": "德国萨克森-安哈特州议会投票选举选择德国选择党政治人物乌尔里希·齐格蒙德担任政府首脑，这是二战结束以来德国各州首次出现极右翼政府。",
+ "body": [
+  "二战后德国政坛迎来了一个历史性节点。根据《华尔街日报》报道，萨克森-安哈特州（Saxony-Anhalt）的议员们通过投票，正式让极右翼政党“德国选择党”（AfD）的政治人物乌尔里希·齐格蒙德（Ulrich Siegmund）出任政府首脑。这是自二战以来，德国各州首次出现由极右翼把持的政府，引发了各方关注。",
+  "长期以来，德国主流政党一直对极右翼势力采取“防火墙”策略，拒绝与其合作或分享权力。此次萨克森-安哈特州的投票结果打破了这一政治惯例，不仅反映了当地选民政治倾向的变化，也给德国全国的政治格局带来了新的冲击和不确定性。"
+ ],
+ "tags": [
+  "德国政坛",
+  "极右翼",
+  "欧洲政治"
+ ],
+ "original_title": "A German State Has a Far-Right Government for the First Time Since World War II",
+ "lang": "en",
+ "published": "2026-12-08T15:28:00+00:00",
+ "created": "2026-12-08T22:05:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

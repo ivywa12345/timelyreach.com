@@ -1,0 +1,27 @@
+{
+ "key": "1f68803d9a",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
+ "title": "美联储决议和英伟达财报在即，美股提前涨给你看？",
+ "summary": "在美联储公布利率决定以及人工智能龙头英伟达发布财报前夕，美国股市周三迎来上涨，交易员正密切关注央行信号。",
+ "body": [
+  "美联储周三即将公布最新的利率决定，而人工智能（AI）领域的风向标英伟达（Nvidia）也即将在本周发布财报。在两大重磅事件落地前，市场情绪明显回暖，推动美国股市提前走高，交易员们都在紧盯着央行会释放出什么样的政策信号。",
+  "> “市场正在等待美联储的下一步动作和AI龙头英伟达的最新指引。”",
+  "对于在美华人来说，美联储的货币政策直接关系到大家的房贷利率、车贷成本以及整体经济走势。而英伟达作为科技股的“定海神针”，其业绩表现也牵动着无数投资者的钱包。接下来的市场波动可能会比较大，大家在做资产配置时不妨多留个心眼。"
+ ],
+ "tags": [
+  "美联储",
+  "美股",
+  "英伟达",
+  "华尔街",
+  "利率决议"
+ ],
+ "original_title": "U.S. Stocks Up Ahead of Fed Decision",
+ "lang": "en",
+ "published": "2026-12-08T21:46:00+00:00",
+ "created": "2026-12-08T22:11:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

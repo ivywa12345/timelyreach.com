@@ -1,0 +1,31 @@
+{
+ "key": "fd7adc1fd6",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992",
+ "title": "加元惨了！创34年来最长季度连跌纪录",
+ "summary": "受美元走强和美联储鹰派预期等因素影响，加元兑美元汇率正在走向34年来最长的季度连跌纪录。",
+ "body": [
+  "近期准备去加拿大旅游或者有换汇需求的海外华人要注意了，加元正在经历罕见的持续下跌。根据彭博社的报道，在人工智能热潮以及市场对美联储（Federal Reserve）保持鹰派立场预期的双重推动下，美元持续走强，导致加元兑美元正走向自1992年以来最长的季度连跌纪录。",
+  "## 连跌背后有啥原因",
+  "这次加元走弱的核心原因在于美元的强势表现。近期美国的人工智能（AI）投资热潮吸引了大量国际资本回流美国，再加上市场押注美联储不会迅速大幅降息，使得美元资产的吸引力居高不下，直接把加元等主要非美货币比了下去。",
+  "对我们普通人的影响主要体现在：",
+  "- 如果您经常往返美加两地，或者需要将加元兑换成美元进行投资，汇率成本将会增加。",
+  "- 加拿大本地居民如果计划去美国消费或留学，近期需要支付更高的兑换成本。",
+  "- 不过，对于在美国赚取美元、有加元消费需求的群体来说，当前的汇率走势反而带来了一定的购买力优势。"
+ ],
+ "tags": [
+  "加元",
+  "美元汇率",
+  "美联储",
+  "海外理财",
+  "加拿大经济"
+ ],
+ "original_title": "Canadian Dollar Eyes Longest Quarterly Losing Run Since 1992",
+ "lang": "en",
+ "published": "2026-12-08T16:28:05+00:00",
+ "created": "2026-12-08T22:08:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

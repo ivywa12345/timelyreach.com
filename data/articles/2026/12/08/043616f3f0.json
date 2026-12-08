@@ -1,0 +1,26 @@
+{
+ "key": "043616f3f0",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
+ "title": "美联储决议在即，市场开始左右摇摆？",
+ "summary": "美联储即将做出重大决策，导致市场情绪走势犹豫不决，同时SpaceX迎来反弹，但汽车地带（AutoZone）遭遇了业绩增长的绊脚石。",
+ "body": [
+  "紧盯着美联储（Fed）即将出炉的利率决策，最近的金融市场表现得有些犹豫不决、上下摇摆。与此同时，商业巨头们的表现也是几家欢喜几家愁，其中太空探索技术公司（SpaceX）成功迎来了业务反弹，但汽车零部件零售巨头汽车地带（AutoZone）却在前进路上遇到了一道坎，业绩踩了刹车。",
+  "对咱们海外华人来说，美联储的每次利率风吹草动，都直接牵动着大家的房贷利率、投资账户甚至整体经济的神经。接下来的政策走向会如何，值得密切关注。"
+ ],
+ "tags": [
+  "美联储",
+  "股市",
+  "SpaceX",
+  "AutoZone",
+  "财经新闻"
+ ],
+ "original_title": "Markets Waver As Fed Decision Looms",
+ "lang": "en",
+ "published": "2026-12-08T21:37:00+00:00",
+ "created": "2026-12-08T22:05:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "3f3d4fac90",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-08/fed-faces-trump-s-wrath-with-another-interest-rate-hike-on-tap",
+ "title": "美联储又要加息？特朗普的怒火这次对准了他",
+ "summary": "美联储面临即将到来的又一次加息压力，主席候选人凯文·沃什（Kevin Warsh）虽然由总统任命，但誓言要让中央银行远离政治漩涡。",
+ "body": [
+  "美联储（Fed）近期再度面临加息的可能，而这也引来了美国总统特朗普（Donald Trump）的强烈不满和怒火。",
+  "在这场风暴的中心，新任美联储主席提名人凯文·沃什（Kevin Warsh）面临着微妙的处境。虽然他的职位由总统任命，但他已经公开表示，将坚决让中央银行保持独立性，远离政治干扰。"
+ ],
+ "tags": [
+  "美联储",
+  "加息",
+  "特朗普",
+  "凯文·沃什",
+  "美国经济"
+ ],
+ "original_title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
+ "lang": "en",
+ "published": "2026-12-08T21:04:02+00:00",
+ "created": "2026-12-08T22:06:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

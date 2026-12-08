@@ -1,0 +1,29 @@
+{
+ "key": "5f6bff28e3",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight",
+ "title": "急着退市小公司？美国证监会紧急踩刹车！",
+ "summary": "美国证监会（SEC）在面临法律诉讼后，暂停了一项旨在允许纽约证券交易所美国分所（NYSE American）更快将陷入困境的小型公司踢出交易所的新规则。",
+ "body": [
+  "话说，美国证券交易委员会（SEC）最近紧急按下了暂停键。他们把纽交所美国分所（NYSE American）的一项新规则给搁置了。原本这个规则要是通过了，交易所就能更麻利地把那些挣扎求生的小微企业给“清退”出局。",
+  "## 惹上官司被迫暂缓",
+  "事情的起因是这项新规遭到了法律挑战。虽然SEC之前开了绿灯，但面对随之而来的诉讼，监管机构不得不重新审视，决定先停下来看看情况再作打算。被这项规则影响的，主要是那些股价低迷、市值缩水的小型上市公司。",
+  "## 涉及哪些影响",
+  "对于在美股市场投资小型股的华人朋友来说，这个消息意味着那些濒临退市边缘的公司暂时多了一点喘息的时间。不过，这也再次提醒大家，投资中小市值股票的退市风险一直都在，下手前得擦亮眼睛看清楚。"
+ ],
+ "tags": [
+  "美国证监会",
+  "纽交所",
+  "美股退市",
+  "小型企业",
+  "SEC"
+ ],
+ "original_title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+ "lang": "en",
+ "published": "2026-12-08T21:23:34+00:00",
+ "created": "2026-12-08T22:11:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

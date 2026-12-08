@@ -1,0 +1,26 @@
+{
+ "key": "15223ebdf8",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews",
+ "title": "中国制造业狂砸钱！引发全球贸易新紧张",
+ "summary": "华尔街日报报道指出，中国强劲的工业支出正在全球范围内引发一场代价高昂的贸易“军备竞赛”，加剧了各国的贸易紧张局势。",
+ "body": [
+  "华尔街日报（Wall Street Journal）近日报道，中国正通过大规模的工业支出推动制造业发展，但这股强劲的势头正在全球范围内引发一场代价高昂的贸易“军备竞赛”，让其他国家感到压力山大，贸易摩擦持续升温。",
+  "在这场由制造业驱动的博弈中，各方都在寻找应对之道。例如，台湾地区正加码押注高科技武器蜂群，试图以此来遏制潜在的进攻威胁，这也反映出当前地缘政治与科技竞争的复杂局势。",
+  "对于海外华人来说，这种宏观层面的贸易紧张和产业竞争，未来很可能会波及到供应链、商品价格乃至相关行业的就业与投资环境，值得持续关注。"
+ ],
+ "tags": [
+  "中国制造业",
+  "贸易摩擦",
+  "供应链",
+  "海外华人"
+ ],
+ "original_title": "China’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone",
+ "lang": "en",
+ "published": "2026-12-08T11:55:00+00:00",
+ "created": "2026-12-08T22:07:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

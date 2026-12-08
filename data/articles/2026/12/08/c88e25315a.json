@@ -1,0 +1,27 @@
+{
+ "key": "c88e25315a",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+ "title": "比特币这次真的要凉了吗？专家说这个隐患才是致命棺材钉",
+ "summary": "经济学人发文探讨比特币是否会真正消亡，指出密码学领域的突破可能会成为其致命的最后一击。",
+ "body": [
+  "最近大家都在讨论加密货币的走势，而著名媒体《经济学人》（The Economist）最近抛出了一个很扎眼的问题：比特币这次是真的要彻底凉透了吗？",
+  "很多人觉得比特币经历了无数次暴涨暴跌都挺过来了，但这篇文章指出，如果未来密码学技术真的迎来重大突破，那可能就是真正的“棺材板钉子”了。",
+  "对于咱们海外华人来说，如果平时手里握着点加密资产或者关注区块链投资，这类底层技术的颠覆性风险还是得留个心眼，千万别盲目梭哈，管好自己的钱包最重要。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "经济学人",
+  "密码学",
+  "海外理财"
+ ],
+ "original_title": "Is bitcoin dead, for real this time?",
+ "lang": "en",
+ "published": "2026-12-08T19:02:14+00:00",
+ "created": "2026-12-08T22:06:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

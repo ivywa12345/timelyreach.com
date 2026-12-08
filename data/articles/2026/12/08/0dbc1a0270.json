@@ -1,0 +1,27 @@
+{
+ "key": "0dbc1a0270",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db?mod=rss_Technology",
+ "title": "思科总裁放话：老牌大厂靠AI能重新焕发青春？",
+ "summary": "思科总裁在WSJ CEO理事会峰会上表示，人工智能技术能够彻底解放那些面临落后风险的老牌传统企业。",
+ "body": [
+  "在近期举行的《华尔街日报》CEO理事会峰会（WSJ CEO Council Summit）上，思科系统公司（Cisco Systems）总裁发表了引人关注的看法，他认为人工智能（AI）不仅是科技巨头的专利，更能够为所谓的“遗产”传统企业带来颠覆性的解放和新生。",
+  "长期以来，许多成立数十年的传统老牌企业背负着沉重的历史包袱，在数字化转型和效率提升上面临巨大阻力。思科高管指出，通过合理引入和应用AI技术，这些公司有望打破原有的业务瓶颈，大幅提升运营效率，重新在现代商业竞争中占得先机。",
+  "对于海外华人群体来说，无论是身处科技行业还是传统商业领域，AI浪潮带来的效率革命都正在深刻改变职场规则。如何利用好这些新技术提升自身竞争力，将是未来一段时间职场人和企业主都需要认真面对的课题。"
+ ],
+ "tags": [
+  "思科",
+  "人工智能",
+  "传统企业",
+  "华尔街日报",
+  "职场发展"
+ ],
+ "original_title": "Cisco’s President Says AI Can Liberate ‘Legacy’ Companies",
+ "lang": "en",
+ "published": "2026-12-08T13:43:00+00:00",
+ "created": "2026-12-08T22:05:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

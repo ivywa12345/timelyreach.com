@@ -1,0 +1,25 @@
+{
+ "key": "1fa9b4f803",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+ "title": "通胀已经到头了？这家债券巨头语出惊人",
+ "summary": "债券巨头Pimco做出逆势预测，认为通胀已经见顶，投资者需要开始认真考虑这一变化。",
+ "body": [
+  "通胀真的已经到头了吗？全球知名债券巨头品浩（Pimco）最近做出了一个非常大胆且与主流观点相反的预测，认为通胀确实已经见顶，这在投资圈里引发了不小的讨论。",
+  "对于咱们普通投资者来说，如果通胀真的开始回落，不仅关系到手里的钱包和资产配置，还可能影响到美联储接下来的货币政策走向。具体该怎么应对，还得结合最新的市场动态仔细琢磨。"
+ ],
+ "tags": [
+  "通胀",
+  "投资",
+  "Pimco",
+  "美联储"
+ ],
+ "original_title": "Has inflation peaked? This bond giant says yes.",
+ "lang": "en",
+ "published": "2026-12-08T21:56:00+00:00",
+ "created": "2026-12-08T22:09:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

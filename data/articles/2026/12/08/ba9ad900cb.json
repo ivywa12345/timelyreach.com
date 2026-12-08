@@ -1,0 +1,27 @@
+{
+ "key": "ba9ad900cb",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
+ "title": "没了掌舵人，Substack能在AI时代火下去吗？新人现在太难出头了！",
+ "summary": "知名独立写作平台Substack在新兴创作者面临出头难和AI时代冲击的双重背景下，其未来发展引发外界关注。",
+ "body": [
+  "说到海外写作者和独立博主很爱用的平台，Substack绝对算一个。不过最近有外媒指出，这个缺少强力掌舵者的平台，在AI大潮汹涌的当下，正面临着不小的挑战，尤其是新创作者想在上面脱颖而出是越来越难了。",
+  "作为近年来备受推崇的订阅制写作平台，Substack靠着“让创作者直接连接读者”的模式吸引了大批独立记者和意见领袖。但根据《经济学人》(The Economist) 的观察，随着平台规模扩大和算法推荐时代的变化，新入局的素人创作者想复制前辈们的暴富神话，几乎难如登天。",
+  "对于在海外关注自媒体副业、或者习惯通过付费订阅获取深度资讯的华人朋友来说，平台流量向头部大咖倾斜的趋势越来越明显。如何在信息过载和AI生成内容泛滥的时代保持内容的独特性，不仅是Substack这个平台需要思考的难题，也是所有内容创作者不得不面对的现实考验。"
+ ],
+ "tags": [
+  "Substack",
+  "自媒体",
+  "人工智能",
+  "海外副业",
+  "内容创作"
+ ],
+ "original_title": "Can a rudderless Substack thrive in the AI era?",
+ "lang": "en",
+ "published": "2026-12-08T18:15:36+00:00",
+ "created": "2026-12-08T22:08:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

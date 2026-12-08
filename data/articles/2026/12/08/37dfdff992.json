@@ -1,0 +1,26 @@
+{
+ "key": "37dfdff992",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/why-do-ceos-keep-lining-up-for-congresss-dunk-tank-5827b907?mod=rss_opinion",
+ "title": "大厂高管去国会听证就是去“送人头”？其实大可不必",
+ "summary": "华尔街日报专栏文章指出，知名企业高管其实比想象中更容易拒绝国会的传票，如果黄仁勋早知道这一点就好了。",
+ "body": [
+  "大厂高管们为什么总是排着队去国会接受“拷问”？华尔街日报专栏作者菲利普·莱恩斯（Philippe Reines）近日撰文指出，其实这些知名企业高管比他们自己意识到的更容易拒绝国会传票，如果英伟达（NVIDIA）CEO黄仁勋早知道这一点就好了。",
+  "长期以来，面对国会的传唤，科技巨头和商业领袖往往选择妥协配合，乖乖走进听证会现场接受议员们的轮番质询。然而作者认为，这种“主动送上门”的做法不仅常常演变成政治秀，高管们也完全有底气说不。",
+  "这件事对海外华人的启示在于，不论是职场高管还是普通公众，面对权力和听证压力时，了解并运用自身的法律权利至关重要，盲目妥协往往无法解决问题。"
+ ],
+ "tags": [
+  "国会听证",
+  "大厂高管",
+  "黄仁勋",
+  "华尔街日报"
+ ],
+ "original_title": "Why Do CEOs Keep Lining Up for Congress’s Dunk Tank?",
+ "lang": "en",
+ "published": "2026-12-08T20:50:00+00:00",
+ "created": "2026-12-08T22:08:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
