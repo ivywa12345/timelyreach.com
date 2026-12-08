@@ -1,0 +1,27 @@
+{
+ "key": "328ea0c40b",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=rss_worldnews",
+ "title": "黄仁勋和自家总法律顾问，国会作证时咋没对上号？",
+ "summary": "英伟达CEO黄仁勋与公司总法律顾问蒂姆·特特在面对国会质询时，对Megaspeed等关键问题的回答出现了一些分歧。",
+ "body": [
+  "英伟达（Nvidia）CEO黄仁勋（Jensen Huang）和公司总法律顾问蒂姆·特特（Tim Teter）在国会关心的几个核心问题上，证词竟然出现了不一致的地方。",
+  "这起事件源于国会此前对英伟达业务提出的多项质询，其中涉及Megaspeed以及其他相关敏感议题。作为公司的最高掌舵人和首席法律把关人，两人在面对同一批问题时展现出的不同口径，迅速引起了外界的关注。",
+  "目前，英伟达官方尚未对两人证词的细微差异做出进一步的公开解释。我们将持续关注事件进展，看看这是否会给这家芯片巨头带来后续的合规压力。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国国会",
+  "科技监管",
+  "海外华人"
+ ],
+ "original_title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
+ "lang": "en",
+ "published": "2026-12-08T03:24:00+00:00",
+ "created": "2026-12-08T05:07:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

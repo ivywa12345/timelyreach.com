@@ -1,0 +1,28 @@
+{
+ "key": "798db787ba",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+ "title": "英伟达带崩大盘后反弹！纳指期货终于稳住了",
+ "summary": "在经历了两天的暴跌后，纳斯达克期货随AI板块回暖而上涨。英伟达盘后股价回血，同时原油和比特币价格下跌。",
+ "body": [
+  "经历了两天的连续抛售之后，美股纳斯达克期货终于迎来反弹。这场由芯片巨头英伟达公司（Nvidia Corp.）近期动荡引发的AI板块抛售潮总算稍稍降温，英伟达股价在盘后交易中出现回升。",
+  "## 市场动态与多空交织",
+  "- 纳斯达克期货随着人工智能交易的回稳而上涨\n- **英伟达**股价在盘后交易中强势反弹\n- 原油和比特币价格均出现下跌",
+  "对于关注美股和科技股的海外华人来说，英伟达的每一次震荡都直接牵动着投资者的神经。好在目前的盘后表现表明，市场对AI主线的信心正在试图恢复，不过大宗商品和加密货币的走弱也提醒大家，宏观市场的波动依然存在，投资理财还需保持谨慎。"
+ ],
+ "tags": [
+  "美股",
+  "纳斯达克",
+  "英伟达",
+  "人工智能",
+  "财经快讯"
+ ],
+ "original_title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-07T22:06:56+00:00",
+ "created": "2026-12-08T05:00:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

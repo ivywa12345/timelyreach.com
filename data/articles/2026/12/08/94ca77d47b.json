@@ -1,0 +1,25 @@
+{
+ "key": "94ca77d47b",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/republicans-food-stamps-work-requirement-congress-f9cf5d43?mod=rss_opinion",
+ "title": "还没开始就放弃？共和党在食品券改革上认怂了",
+ "summary": "华尔街日报社论指出，共和党人似乎已经放弃了对食品券（SNAP）少有的福利改革努力，这引发了外界对政策走向的关注。",
+ "body": [
+  "近日，据《华尔街日报》（The Wall Street Journal）社论报道，共和党人已经在考虑放弃一项难得的福利改革成功成果——针对食品券（SNAP）项目的调整。",
+  "长期以来，福利改革一直是共和党政策主张中的重要部分。然而，面对现实政治阻力与各方博弈，党内对食品券项目的改革力度似乎正在减弱，这也意味着这项曾经被视为突破口的改革面临搁浅的命运。"
+ ],
+ "tags": [
+  "共和党",
+  "福利改革",
+  "食品券",
+  "美国政治"
+ ],
+ "original_title": "A GOP Retreat on Food Stamps",
+ "lang": "en",
+ "published": "2026-12-07T22:40:00+00:00",
+ "created": "2026-12-08T05:00:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "641d621d2d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
+ "title": "国内铜价暴涨！中国11月铜进口量创近两年新高",
+ "summary": "由于国内铜供应紧张推高本土价格，贸易商有利可图，中国11月份的铜进口量飙升至近两年来的最高水平。",
+ "body": [
+  "由于国内市场供应吃紧推高了本地价格，贸易商们纷纷抓住套利机会进口金属，中国上个月的铜进口量创下了近两年来的最高纪录。",
+  "彭博社（Bloomberg News）报道指出，近期中国国内出现了一波明显的铜供应短缺（supply squeeze），这直接导致本土铜价出现飙升。这种价格反差给海内外贸易商打开了一个有利可图的“套利窗口”（arbitrage window），吸引大量海外铜资源加速涌入中国市场以满足强劲的工业需求。"
+ ],
+ "tags": [
+  "中国经济",
+  "铜进口",
+  "大宗商品",
+  "国际贸易"
+ ],
+ "original_title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+ "lang": "en",
+ "published": "2026-12-08T03:38:15+00:00",
+ "created": "2026-12-08T05:08:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "73346e70ab",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
+ "title": "美股科技股带崩亚洲？日经指数今天跌了1.1%",
+ "summary": "受隔夜美股科技股下跌以及高借贷成本担忧的影响，日本股市今日走低，日经指数下跌1.1%，电子制造商和贸易公司领跌。",
+ "body": [
+  "受隔夜美股科技股集体回调的影响，日本股市今天也未能幸免，日经指数收盘下跌了 **1.1%**。市场分析认为，投资者对高借贷成本的担忧依然挥之不去，直接拖累了当地盘面。",
+  "从盘面上看，这次带头下挫的主要主力是电子制造商和贸易公司。由于美股科技股的疲软情绪迅速传导至亚洲市场，导致相关板块承受了较大的抛售压力。目前全球资金对利率和借贷成本的敏感度极高，稍有风吹草动就会引发市场波动。"
+ ],
+ "tags": [
+  "日本股市",
+  "日经指数",
+  "美股影响",
+  "财经快讯"
+ ],
+ "original_title": "Nikkei Falls 1.1%, Dragged by Electronics Makers, Trading Houses",
+ "lang": "en",
+ "published": "2026-12-08T00:23:00+00:00",
+ "created": "2026-12-08T05:08:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,22 @@
+{
+ "key": "0d35d7656a",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+ "title": "美国国务院支付系统遭黑客攻击，已关闭：NBC",
+ "summary": "据NBC报道，美国国务院用于处理美国外交官海外付款的系统在遭受网络攻击后被关闭。",
+ "body": [
+  "据NBC报道，美国国务院用于处理美国外交官海外付款的系统在遭受网络攻击后被关闭。",
+  "（以上为CNBC内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "CNBC"
+ ],
+ "original_title": "U.S. State Department payment system hacked, shut down: NBC",
+ "lang": "en",
+ "published": "2026-12-08T02:33:29+00:00",
+ "created": "2026-12-08T05:06:08+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "e4bd94b2dd",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
+ "title": "日本30年期国债拍卖稳了！市场消化债务担忧，需求相当扎实",
+ "summary": "日本周二顺利完成30年期国债拍卖，市场需求强劲，投资者暂时抛开了对政府债务增加的担忧。",
+ "body": [
+  "周二，日本举行了30年期长期政府国债的拍卖，结果显示市场需求相当扎实。此前引发市场担忧的政府债务增加问题，并没有影响投资者的热情，大家用真金白银投出了信任票，让这场备受瞩目的国债发售顺利过关。",
+  "这次拍卖的背景是近期日本金融市场经历了一阵动荡，外界对日本政府不断膨胀的债务规模一直心存戒备。不过从周二的实际拍卖结果来看，市场情绪已经趋于稳定，投资者并没有因为债务隐患而退缩，反而展现出了良好的承接力。",
+  "对于在海外关注宏观经济的华人来说，日本国债市场的稳定不仅关乎日元汇率的走势，也会对全球债券收益率和外汇市场产生一定外溢影响。如果近期有涉及日元资产配置或汇率兑换需求的华人家长和投资者，可以持续关注日本央行后续的货币政策走向。"
+ ],
+ "tags": [
+  "日本国债",
+  "金融市场",
+  "海外投资",
+  "财经快讯"
+ ],
+ "original_title": "Japan 30-Year Bond Sale Draws Firm Demand as Markets Stabilize",
+ "lang": "en",
+ "published": "2026-12-08T03:41:09+00:00",
+ "created": "2026-12-08T05:07:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

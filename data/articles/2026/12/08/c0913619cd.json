@@ -1,0 +1,32 @@
+{
+ "key": "c0913619cd",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_Technology",
+ "title": "华尔街日报：特朗普面临对华强硬派新考验，中国制造占比惊人",
+ "summary": "华尔街日报最新早间风险报告指出，对华强硬派正利用英伟达危机测试特朗普的对华休战策略，同时摩根大通性侵诉讼案遭遇波折，而全球高达三分之一的商品均由中国制造。",
+ "body": [
+  "各位在美国的华人朋友注意了，最近华尔街又传出不少大新闻，从芯片巨头危机到全球供应链，每一件都可能跟咱们的钱包和生活息息相关。",
+  "## 强硬派借题发挥",
+  "华尔街日报的报道指出，国会的“中国鹰派”正在利用英伟达（Nvidia）相关的危机，来测试特朗普（Donald Trump）政府与中国达成的休战协议是否站得住脚。这说明在科技和地缘政治博弈上，美国政坛的火药味依然十足，后续会不会波及到相关科技股和在美华人的行业发展，还得拭目以待。",
+  "## 供应链与法律风波",
+  "除了中美博弈的最新变数，报告还提到了两个让人关注的焦点：",
+  "- 摩根大通（JPMorgan）面临的性侵诉讼案近期麻烦不断，诉讼推进过程一波三折。",
+  "- 全球**三分之一**的商品目前都由中国制造，这种高度集中的生产模式对世界其他地区来说，依然是一个巨大的挑战和难题。",
+  "对于咱们海外华人来说，大国关系的博弈和全球供应链的走向，往往会直接影响到股市、就业甚至是物价。我们会继续关注后续发展，大家不妨在评论区聊聊你怎么看。"
+ ],
+ "tags": [
+  "中美关系",
+  "英伟达",
+  "供应链",
+  "华尔街日报",
+  "特朗普"
+ ],
+ "original_title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
+ "lang": "en",
+ "published": "2026-12-07T12:41:00+00:00",
+ "created": "2026-12-08T05:04:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

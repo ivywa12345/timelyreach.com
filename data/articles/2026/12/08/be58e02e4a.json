@@ -1,0 +1,28 @@
+{
+ "key": "be58e02e4a",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
+ "title": "特斯拉和SpaceX合并谈崩！亚洲股市周二表现分化",
+ "summary": "周二亚洲股市表现分化，此前特斯拉与SpaceX的合并谈判宣告破裂，这一消息再度给美国科技股带来了下行压力。",
+ "body": [
+  "周二亚洲股市呈现涨跌互现的混合走势。这次市场波动的导火索，是电动车巨头特斯拉（Tesla）与太空探索技术公司 SpaceX 之间的合并谈判突然破裂，进而重新点燃了外界对美国科技股的抛售压力。",
+  "## 谈判破裂引发美股震荡",
+  "根据《华尔街日报》报道，特斯拉与 SpaceX 的合并意向未能达成一致。两家行业巨头牵手失败的消息传出后，直接波及到了大洋彼岸的美国科技股，悲观情绪随后迅速传导至亚洲资本市场，令周二的亚洲股市走势分化、走向不明。",
+  "对于关注海外资本市场的华人投资者来说，科技股的剧烈波动往往牵动着资产神经。近期美股科技板块频频受到重磅消息扰动，建议大家在资产配置上多留个心眼，密切关注后续市场情绪的变化。"
+ ],
+ "tags": [
+  "特斯拉",
+  "SpaceX",
+  "亚洲股市",
+  "美股科技股",
+  "财经快讯"
+ ],
+ "original_title": "Asian Stocks Mixed After Tesla-SpaceX Merger Talks Collapse",
+ "lang": "en",
+ "published": "2026-12-08T03:15:00+00:00",
+ "created": "2026-12-08T05:07:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

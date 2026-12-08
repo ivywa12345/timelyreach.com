@@ -1,0 +1,26 @@
+{
+ "key": "0500c3cbe5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/cholamandalam-is-said-to-plan-540-million-share-sale-next-week",
+ "title": "印度金融巨头出手！下周拟募资5.4亿美元",
+ "summary": "据知情人士透露，印度Cholamandalam Investment and Finance Co.计划最早于下周通过面向机构投资者的股票发售，筹集高达500亿卢比（约合5.4亿美元）的资金，这可能是今年印度最后几起大型股票发行之一。",
+ "body": [
+  "据知情人士透露，印度知名金融公司 Cholamandalam Investment and Finance Co. 正紧锣密鼓地筹备一场大型融资，计划最早于下周通过向机构投资者出售股票，筹集最多500亿卢比，折合约为 **5.4亿美元** 的资金。",
+  "作为印度市场备受关注的动作，这次股权发售很有可能是当地今年 **最后几起大型股票发行之一**。由于相关计划尚未公开，知情人士选择匿名透露了这一消息。",
+  "虽然这起资本运作主要发生在南亚市场，但对于关注全球新兴市场走势和跨境投资的海外投资者来说，岁末年初的资本动向往往能释放出市场流动性的重要信号。"
+ ],
+ "tags": [
+  "印度股市",
+  "融资",
+  "金融快讯",
+  "资本市场"
+ ],
+ "original_title": "Cholamandalam Is Said to Plan $540 Million Share Sale Next Week",
+ "lang": "en",
+ "published": "2026-12-08T04:34:16+00:00",
+ "created": "2026-12-08T05:04:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

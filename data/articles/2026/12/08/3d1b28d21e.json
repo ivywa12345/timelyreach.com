@@ -1,0 +1,28 @@
+{
+ "key": "3d1b28d21e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews",
+ "title": "西岸最后的基督徒小镇，怎么也成了被袭目标？",
+ "summary": "位于约旦河西岸的泰贝（Taybeh）是当地仅存的纯基督徒小镇，近期正面临以色列定居者日益加剧的骚扰与暴力威胁，当地居民对未来充满担忧。",
+ "body": [
+  "位于约旦河西岸的泰贝（Taybeh）是当地仅存的纯基督徒小镇，但最近这里却成了以色列定居者日益加剧的骚扰和暴力活动的袭击目标，让当地居民对小镇的未来感到深深的担忧。",
+  "## 传统小镇面临新威胁",
+  "泰贝一直以其独特的宗教文化背景和相对的平静在西岸地区闻名，然而随着当地局势的恶化，安全压力不断向这个历史悠久的基督徒社区蔓延，居民们的日常生活受到了严重干扰。",
+  "面对不断升级的摩擦与不安情绪，当地社区正面临着巨大的生存与安全考验，许多居民对于未来的局势发展感到无所适从。"
+ ],
+ "tags": [
+  "中东局势",
+  "西岸",
+  "基督徒小镇",
+  "泰贝",
+  "安全担忧"
+ ],
+ "original_title": "The West Bank’s Last All-Christian Town Fears for Its Future",
+ "lang": "en",
+ "published": "2026-12-08T03:00:00+00:00",
+ "created": "2026-12-08T05:00:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
