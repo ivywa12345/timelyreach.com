@@ -1,0 +1,26 @@
+{
+ "key": "2aa63819db",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c?mod=rss_Technology",
+ "title": "AI霸主OpenAI踩错节拍？在这个节骨眼上掉链子！",
+ "summary": "OpenAI近期似乎在关键时刻遇到了阻碍，与此同时，数据中心成为了政治焦点，SpaceX也正在进行巨额支出。",
+ "body": [
+  "最近科技圈风向有点微妙，头号AI玩家OpenAI被曝出在关键时刻似乎有些“掉链子”（OpenAI Is Stumbling at Exactly the Wrong Time），让外界对它的下一步动作捏了一把汗。",
+  "与此同时，整个行业的外围环境也并不轻松。大洋彼岸的数据中心建设现在成了政坛瞩目的焦点，各方利益交织，监管和能源压力都在增加。而另一边，马斯克旗下的太空探索技术公司（SpaceX）也没闲着，正在进行大手笔的资金投入。",
+  "对于关注科技股和AI发展的海外华人来说，这些行业巨头的动向往往直接影响着未来的技术走向甚至投资风向。我们会持续关注后续的发展。"
+ ],
+ "tags": [
+  "OpenAI",
+  "SpaceX",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "OpenAI Is Stumbling at Exactly the Wrong Time",
+ "lang": "en",
+ "published": "2026-12-08T17:00:00+00:00",
+ "created": "2026-12-08T18:19:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

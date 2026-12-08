@@ -1,0 +1,26 @@
+{
+ "key": "1bc6968a43",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+ "title": "乌克兰成美国党争牺牲品？白宫与基辅矛盾急剧升温",
+ "summary": "由于美国总统与民主党议员的持续对峙，白宫与乌克兰之间的紧张关系骤然加剧，基辅面临沦为党派争斗牺牲品的风险。",
+ "body": [
+  "美国总统与民主党议员的僵局正在持续升级，这场华盛顿的政治内斗已经波及到了海外，让乌克兰面临成为“无辜牺牲品”的严峻风险。",
+  "据《华尔街日报》报道，白宫与乌克兰之间的紧张气氛正在不断升温。核心问题在于，美国内政的党派之争已经威胁到了对基辅当局的关键支持，使其在白宫与民主党的博弈中处于极其被动的尴尬境地。",
+  "对于远在大洋彼岸的海外华人来说，美国政坛的内斗往往会引发连锁反应，不仅关乎美国政府预算和外交政策的走向，也直接牵动着国际局势的稳定与全球经济的神经。"
+ ],
+ "tags": [
+  "乌克兰",
+  "美国政治",
+  "白宫",
+  "民主党"
+ ],
+ "original_title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
+ "lang": "en",
+ "published": "2026-12-08T16:23:00+00:00",
+ "created": "2026-12-08T18:23:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

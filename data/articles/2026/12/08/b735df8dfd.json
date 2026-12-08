@@ -1,0 +1,27 @@
+{
+ "key": "b735df8dfd",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+ "title": "黄金还会大涨吗？当心美梦成真！",
+ "summary": "华尔街日报分析师探讨了黄金未来的走势以及可能带来的风险，同时提到特斯拉近期在产品发布上的失利。",
+ "body": [
+  "最近贵金属市场备受关注，华尔街日报（Wall Street Journal）专栏作家斯潘塞·雅各布（Spencer Jakab）撰文指出，黄金未来可能再度闪耀，但投资者也需要警惕背后的潜在风险。",
+  "## 黄金还会涨吗",
+  "文章分析了黄金市场的最新动态，虽然金价有再次上涨的潜力，但经济环境的变化意味着投资者不能盲目乐观，应当理性看待市场的波动。",
+  "与此同时，文章还顺便提到了电动汽车巨头特斯拉（Tesla）近期在新品发布上的表现并不尽如人意，未能达到市场预期。"
+ ],
+ "tags": [
+  "黄金",
+  "投资理财",
+  "特斯拉",
+  "华尔街日报"
+ ],
+ "original_title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+ "lang": "en",
+ "published": "2026-12-08T11:27:00+00:00",
+ "created": "2026-12-08T18:19:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

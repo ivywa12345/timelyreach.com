@@ -1,0 +1,28 @@
+{
+ "key": "d56d29e0b2",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/geopolitical/doj-757-jet-make-mystery-moscow-visit-leaves-just-one-hour-later",
+ "title": "司法部专机神秘飞莫斯科，只停留一小时？网友炸锅了",
+ "summary": "美国司法部的一架波音专机日前被开源情报社区发现在莫斯科进行了极为短暂的停留，引发外界对囚犯交换或秘密会谈的各种猜测。",
+ "body": [
+  "美国司法部（Department of Justice）的一架波音专机近日被网友抓包进行了一趟神秘的莫斯科之旅，在当地仅停留了一个多小时就匆匆离开，引发了外界的无限遐想。",
+  "根据社交平台X上的开源情报（OSINT）社区爆料，这架注册号为N874TW的波音757-223专机于周日傍晚从拉脱维亚首都里加起飞，目的地直指俄罗斯莫斯科。航班追踪服务Flightradar24的数据显示，飞机在莫斯科停留了 **短短一个多小时** 便再次起飞，随后飞回了伦敦。",
+  "爆料账号TheIntelFrog在X平台上发文称：“FBI VIP专机N874TW（代号JENA874）在经由拉脱维亚里加对俄罗斯莫斯科进行不到两小时的短暂访问后，已经返回伦敦。”外界普遍猜测，如此神速的折返可能意味着正在进行扣押人员移交、囚犯交换，或者是运送官员进行机密会谈。不过截至目前，美国司法部和其他官方机构均未对这次神秘飞行及其目的作出任何回应。",
+  "虽然官方保持沉默，但这类敏感的专机动态往往预示着重大外交或司法动作的官宣即将来临，也有可能最终石沉大海、永远成谜。对于关注美俄关系和国际动态的海外华人来说，这类高层专机的动向也常常是风向标之一。"
+ ],
+ "tags": [
+  "美国司法部",
+  "莫斯科",
+  "专机",
+  "囚犯交换",
+  "国际动态"
+ ],
+ "original_title": "DOJ 757 Jet Makes Mystery Moscow Visit, Leaves Just One Hour Later",
+ "lang": "en",
+ "published": "2026-12-08T13:20:00+00:00",
+ "created": "2026-12-08T18:24:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "15f4426a98",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/investors-exit-defense-stock-funds-on-blue-wave-sell-signal",
+ "title": "华盛顿变天风向突变？投资者正以历史级速度逃离军工股基金",
+ "summary": "由于华盛顿政治风向发生转变，五角大楼的军费开支面临不确定性，投资者正以历史最快速度从军工股基金中撤资。",
+ "body": [
+  "华盛顿的政治风向变了，靠吃国防饭的军工股基金这下坐不住了。彭博社（Bloomberg）报道称，由于政坛风向可能颠覆五角大楼（Pentagon）的预算开支，投资者正以**历史最高速度**从军工股基金中撤资，这被市场视为一个明显的“卖出信号”。",
+  "对于在美华人投资者来说，军工板块一直是美股中相对稳健的避风港之一。这次资金的大规模撤离，直接反映出市场对未来美国国防预算削减或转向的担忧。如果你手里持有这类板块的基金或股票，可能需要密切关注华盛顿后续的财政政策动向，评估其对你投资组合的影响。"
+ ],
+ "tags": [
+  "美股投资",
+  "军工股",
+  "华盛顿政治",
+  "财经新闻"
+ ],
+ "original_title": "Investors Exit Defense Stock Funds on Blue Wave ‘Sell Signal’",
+ "lang": "en",
+ "published": "2026-12-08T17:17:05+00:00",
+ "created": "2026-12-08T18:25:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

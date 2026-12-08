@@ -1,0 +1,26 @@
+{
+ "key": "bbb2a1cf9f",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
+ "title": "外媒辛辣吐槽：总统候选人居然打起了首都的主意？",
+ "summary": "《经济学人》发文讽刺美国某位总统候选人的奇葩提议，探讨了可能涉及的资金挪用和对首都形象的影响。",
+ "body": [
+  "近日知名外媒《经济学人》（The Economist）发表了一篇犀利的评论文章，把矛头对准了一位野心勃勃的美国总统候选人，调侃其提出的一些堪称“奇葩”的执政设想。",
+  "文章指出，这些提议不仅涉及对资金的 questionable（可疑）处理方式，更可能对美国的政治中心华盛顿特区造成难以言喻的影响，引发了外界对权力边界和公共资源使用的热议。",
+  "对于身在海外的华人来说，美国政坛的这类口水战和奇思妙想虽然看似荒诞，但往往牵动着联邦预算的走向和政策风向。我们将持续关注相关动态，看看这场政治博弈究竟会如何收场。"
+ ],
+ "tags": [
+  "美国政治",
+  "经济学人",
+  "总统大选",
+  "华盛顿"
+ ],
+ "original_title": "A modest proposal for an immodest president",
+ "lang": "en",
+ "published": "2026-12-08T15:43:56+00:00",
+ "created": "2026-12-08T18:17:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

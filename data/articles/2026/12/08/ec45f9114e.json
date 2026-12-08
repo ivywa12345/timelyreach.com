@@ -1,0 +1,26 @@
+{
+ "key": "ec45f9114e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
+ "title": "油价要跌？美国官方下调2027年汽油价格预期！",
+ "summary": "随着伊朗战争带来的原油供应冲击逐渐平息，美国政府下调了对2027年零售汽油价格的预测，这对消费者来说是个好消息。",
+ "body": [
+  "据彭博社（Bloomberg）报道，随着石油市场从伊朗战争（Iran war）引发的供应冲击中逐渐恢复正常，美国官方下调了对2027年零售汽油价格的预期，收回了此前预计消费者将承担更高油费的看法。",
+  "在此之前，由于中东局势紧张和供应中断，市场曾担心油价会长期高位运行。不过，随着局势缓和与供应担忧的缓解，相关预测迎来了修正。",
+  "对于在美华人来说，汽油价格的走势直接关系到日常通勤和生活成本。油价预期的下调意味着未来开车出行的压力有望减轻，能在一定程度上给家庭钱包“减负”。"
+ ],
+ "tags": [
+  "油价",
+  "美国经济",
+  "海外生活",
+  "通胀"
+ ],
+ "original_title": "US Cuts 2027 Gasoline Price Forecast as Oil Supply Concerns Ease",
+ "lang": "en",
+ "published": "2026-12-08T17:59:32+00:00",
+ "created": "2026-12-08T18:17:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

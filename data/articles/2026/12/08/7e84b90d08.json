@@ -1,0 +1,27 @@
+{
+ "key": "7e84b90d08",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+ "title": "急眼了！美司法部起诉中国高管，涉嫌违规转移英伟达芯片",
+ "summary": "美国司法部正式起诉一名为Megaspeed工作的中国高管及另外两人，指控他们涉嫌违规向中国转移受限制的英伟达芯片，此举正值华盛顿严查对华芯片出口违规之际。",
+ "body": [
+  "硅谷、华尔街和华盛顿最近都在紧盯着一件事：到底是谁违反了美国出口管制规定，把受限制的英伟达(Nvidia)芯片偷运给中国？这不，美国司法部(DOJ)最近就有了大动作，直接对三名涉案人员下了手。",
+  "根据MarketWatch的报道，司法部最新起诉了一名代表Megaspeed工作的中国高管，同时还有另外两人也被卷入其中。他们的核心罪名就是涉嫌违规转移英伟达芯片，绕过了美国严格的技术封锁线。",
+  "这件事再次说明，美国对高科技芯片流向的审查已经进入白热化阶段。对于咱们海外华人特别是高科技从业者来说，身处中美科技博览的夹缝中，无论是公司合规还是日常工作，涉及敏感技术和芯片的业务都要格外小心，千万别踩雷。"
+ ],
+ "tags": [
+  "美国司法部",
+  "英伟达芯片",
+  "出口管制",
+  "科技战",
+  "华人头条"
+ ],
+ "original_title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
+ "lang": "en",
+ "published": "2026-12-08T17:48:00+00:00",
+ "created": "2026-12-08T18:25:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

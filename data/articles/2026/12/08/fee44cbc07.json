@@ -1,0 +1,27 @@
+{
+ "key": "fee44cbc07",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews",
+ "title": "俄乌冲突烧到北极？斯瓦尔巴群岛正成法律战场",
+ "summary": "华尔街日报记者Matthew Luxmoore实地探访了位于北极圈内的挪威斯瓦尔巴群岛，这里正卷入一场要求莫斯科为入侵乌克兰支付赔偿的法律行动。",
+ "body": [
+  "俄乌战火不仅在东欧燃烧，现在连冷清的北极地区也未能幸免。华尔街日报记者马修·拉克穆尔（Matthew Luxmoore）近日实地探访了挪威属地斯瓦尔巴群岛（Svalbard），这里正被卷入一场试图让莫斯科为乌克兰战争付出代价的法律战中。",
+  "斯瓦尔巴群岛位于北极圈深处，地理位置特殊，长期以来一直有俄罗斯的采矿社区存在。然而随着俄乌冲突爆发，这个原本宁静的极地群岛也感受到了地缘政治的寒意，涉及当地权益的法律纠纷不断升级，成为国际博弈的一个缩影。",
+  "对于在海外关心国际局势的华人来说，这场冲突的外溢效应提醒我们，地缘政治的动荡正在穿透传统边界，甚至延伸到偏远的北极。随着全球供应链和国际法受到的冲击越来越广泛，身在海外更需要密切关注局势对全球经济和安全环境的潜在影响。"
+ ],
+ "tags": [
+  "俄乌冲突",
+  "北极",
+  "斯瓦尔巴群岛",
+  "地缘政治",
+  "华尔街日报"
+ ],
+ "original_title": "I Went to the High Arctic as Russia’s War With Ukraine Hits the Region",
+ "lang": "en",
+ "published": "2026-12-08T17:01:00+00:00",
+ "created": "2026-12-08T18:19:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

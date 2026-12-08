@@ -1,0 +1,27 @@
+{
+ "key": "ace011b4c9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+ "title": "股神巴菲特也带不动了？美国年轻人正在抛弃传统大牌",
+ "summary": "华尔街日报分析指出，巴菲特一向热爱投资经典美国品牌，但如今美国消费者的喜好已经变了，传统大牌风光不再。",
+ "body": [
+  "华尔街日报（The Wall Street Journal）专栏作家大卫·威纳（David Wainer）近日撰文指出，被奉为投资圭臬的股神巴菲特（Warren Buffett）一生钟爱各种家喻户晓的美国大牌，但一个现实是：如今的美国消费者对这些大品牌越来越无感了。",
+  "回顾历史，巴菲特的投资轨迹几乎完美复刻了美国消费品牌的崛起与衰落。从早期的经典产品到后来的各类国民级消费品，巴菲特靠着押注美国人的生活方式赚得盆满钵满。",
+  "然而时代变了，现在的美国消费者不再盲目迷信大品牌。无论是追求个性化的小众产品，还是更看重性价比，这种消费心理的转变正在让昔日风光无限的传统大牌走下神坛。",
+  "对咱们海外华人来说，平时在超市买东西或做投资时也能感受到这种变化。老牌大企不再是“闭眼买”的安全牌，消费市场的迭代正在加速，了解年轻一代的喜好变得越来越重要。"
+ ],
+ "tags": [
+  "巴菲特",
+  "美国消费",
+  "投资理财",
+  "商业趋势"
+ ],
+ "original_title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+ "lang": "en",
+ "published": "2026-12-08T10:30:00+00:00",
+ "created": "2026-12-08T18:25:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

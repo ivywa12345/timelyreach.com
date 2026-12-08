@@ -1,0 +1,28 @@
+{
+ "key": "0b8cd80c09",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
+ "title": "社交媒体疯传遭黑客攻击？摩根大通急发声：绝对没有这回事！",
+ "summary": "摩根大通否认了社交媒体上关于数据泄露的传闻，称没有发现任何遭受攻击的证据，公司股价随后收复了早前的失地。",
+ "body": [
+  "最近在海外社交媒体上突然传出摩根大通（JPMorgan Chase & Co.）遭遇数据泄露的谣言，导致其股价一度下跌。好在银行反应迅速，第一时间站出来辟谣，稳住了投资者的心。",
+  "## 股价虚惊一场",
+  "这起风波纯属空穴来风。摩根大通发言人明确表示，经过仔细排查，目前**没有发现任何数据泄露的证据**。受此谣言影响，该行股价在盘中曾出现下跌，但在辟谣声明发布后，股价很快收复了失地，重新回归正常。",
+  "对于咱们海外华人来说，银行账户和个人信息安全绝对是头等大事。虽然这次只是虚惊一场，但也提醒大家平时要多留意账户动态，开启银行的双重认证，保护好自己的血汗钱。"
+ ],
+ "tags": [
+  "摩根大通",
+  "数据泄露",
+  "华尔街",
+  "股价波动",
+  "网络安全"
+ ],
+ "original_title": "JPMorgan Sees ‘No Evidence’ of Data Breach After Stock Drop",
+ "lang": "en",
+ "published": "2026-12-08T16:07:35+00:00",
+ "created": "2026-12-08T18:24:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

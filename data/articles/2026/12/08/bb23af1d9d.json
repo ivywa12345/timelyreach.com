@@ -1,0 +1,27 @@
+{
+ "key": "bb23af1d9d",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+ "title": "特斯拉跌势未止？华尔街这波行情有点魔幻！",
+ "summary": "受SpaceX相关谈判未果影响，特斯拉股价继续下跌，而火箭公司收复昨日失地，纳斯达克则迎来了试探性反弹。",
+ "body": [
+  "最近的股市真是一波未平一波又起，火箭公司SpaceX相关的谈判没谈拢，直接把特斯拉（Tesla）带沟里去了，股价继续往下掉，不过好在纳斯达克（Nasdaq）总算缓过一口气，迎来了试探性的反弹。",
+  "根据华尔街日报的消息，特斯拉因为此前的收购/合作传闻没能落地，股价延续了之前的下跌趋势。不过，另一边的火箭公司倒是争气，硬是把昨天的跌幅给收复了回来，大盘整体也算是有惊无险。",
+  "对咱们在美华人来说，这种科技股和新能源板块的大幅震荡，直接影响的就是大家的投资账户和退休金401(k)。最近市场情绪多变，大家在调仓换股的时候可得系好安全带，多留个心眼。"
+ ],
+ "tags": [
+  "特斯拉",
+  "美股",
+  "SpaceX",
+  "纳斯达克",
+  "华人理财"
+ ],
+ "original_title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
+ "lang": "en",
+ "published": "2026-12-08T09:48:43+00:00",
+ "created": "2026-12-08T18:16:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

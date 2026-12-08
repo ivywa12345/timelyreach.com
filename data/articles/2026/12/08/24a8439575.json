@@ -1,0 +1,28 @@
+{
+ "key": "24a8439575",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
+ "title": "美国司法部出手！中国高管被控走私英伟达芯片",
+ "summary": "美国司法部首次对芯片走私案提起刑事指控，指控一名中国公司高管涉嫌协助Megaspeed向中国非法转移英伟达（Nvidia）的高端芯片。",
+ "body": [
+  "美国司法部近日对一名中国公司高管提起刑事指控，指控其涉嫌帮助一家名为Megaspeed的公司，违反美国出口管制向中国非法转移英伟达（Nvidia）的高端芯片。这是自英伟达CEO黄仁勋（Jensen Huang）与Alice Huang的相关事件公开后，美方首次针对芯片走私展开刑事起诉。",
+  "## 案件背景与影响",
+  "近年来，美国为了限制中国在人工智能领域的发展，对高端AI芯片实施了严格的出口管制。英伟达的高性能GPU一直是出口禁令的核心对象。此次案件凸显了美国执法部门对打击绕过出口管制、向中国输送敏感半导体技术的行为正在持续加码。",
+  "对于身处海外的华人来说，随着中美在科技领域的博弈日益白热化，相关的高科技供应链、跨境贸易以及合规审查正变得越来越严格。无论是从事科技行业的从业者，还是关注中美贸易的海外居民，未来在涉及敏感技术和高科技产品的跨境流动时，都需格外注意合规风险，以免卷入法律风波。"
+ ],
+ "tags": [
+  "美国司法部",
+  "英伟达",
+  "芯片走私",
+  "出口管制",
+  "中美科技战"
+ ],
+ "original_title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+ "lang": "en",
+ "published": "2026-12-08T17:22:00+00:00",
+ "created": "2026-12-08T18:16:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

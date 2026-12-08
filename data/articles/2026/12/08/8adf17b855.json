@@ -1,0 +1,27 @@
+{
+ "key": "8adf17b855",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/fidelity-s-riddell-turns-bullish-on-bonds-amid-risks-to-growth",
+ "title": "富达投资经理：全球经济没那么稳，我开始买国债了！",
+ "summary": "富达国际（Fidelity International）的投资经理Mike Riddell表示，由于市场对全球经济增长和利率上升过于乐观，他已转为看好政府债券。",
+ "body": [
+  "富达国际（Fidelity International）的投资经理Mike Riddell近日转变了投资风向，开始看多政府债券。他认为，目前的债务市场对全球经济能持续增长、利率会不断走高这事儿，表现得实在是太自信了。",
+  "简单来说，这位专家觉得市场把未来的经济形势想得太美好了。一旦经济增长放缓或者出现风险，大家就会重新疯抢避险资产，到时候政府债券的价格很可能会迎来一波上涨。",
+  "对于咱们海外华人来说，如果金融市场真的转向，利率预期发生变化，势必会影响到大家的房贷利率、储蓄收益以及投资组合。如果你手里有固定收益类的投资，不妨多关注一下债券市场的最新动向。"
+ ],
+ "tags": [
+  "富达国际",
+  "政府债券",
+  "经济增长",
+  "利率走势",
+  "海外理财"
+ ],
+ "original_title": "Fidelity’s Riddell Turns Bullish on Bonds Amid Risks to Growth",
+ "lang": "en",
+ "published": "2026-12-08T17:37:56+00:00",
+ "created": "2026-12-08T18:20:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "ac26388ded",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
+ "title": "美官员放狠话：伊朗石油快卖不出去了！",
+ "summary": "特朗普政府官员预测，由于即将实施的封锁，伊朗很快将无法出售任何石油，从而被迫就核野心进行谈判或面临崩溃。",
+ "body": [
+  "特朗普（Trump）政府的官员近日预测，由于即将到来的封锁措施，伊朗很快将彻底无法出售石油，德黑兰可能因此被迫放弃核野心，否则将面临国家崩溃的风险。",
+  "根据《华尔街日报》（Wall Street Journal）记者亚历山大·沃德（Alexander Ward）的报道，美方认为这一极端的经济施压手段将迫使伊朗回到谈判桌前，彻底改变其现有的核政策。"
+ ],
+ "tags": [
+  "伊朗石油",
+  "美国制裁",
+  "中东局势",
+  "核谈判"
+ ],
+ "original_title": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say",
+ "lang": "en",
+ "published": "2026-12-08T15:30:00+00:00",
+ "created": "2026-12-08T18:25:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "9f0e2e949d",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
+ "title": "中国法院大变样：改革和AI齐上阵，司法更公正了吗？",
+ "summary": "《经济学人》报道称，中国的法院系统正在通过改革和人工智能技术变得更加公正高效，但对于触碰共产党底线的人来说，法律系统依然提供不了多少保护。",
+ "body": [
+  "最近几年，中国的法院系统迎来了一波大变样，不仅推进了各种改革，连人工智能（AI）也成了断案的好帮手，让整个司法过程看起来更加公正和高效。",
+  "不过，《经济学人》（The Economist）指出，虽然普通案件的审理变得更规范了，但对于那些越过红线、挑战共产党权威的人来说，现有的法律系统依然无法提供真正的保护。"
+ ],
+ "tags": [
+  "中国司法",
+  "人工智能",
+  "法律改革",
+  "经济学人"
+ ],
+ "original_title": "Reforms are making China’s courts more just. AI is helping, too",
+ "lang": "en",
+ "published": "2026-12-08T17:28:02+00:00",
+ "created": "2026-12-08T18:19:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

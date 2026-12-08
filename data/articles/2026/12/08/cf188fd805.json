@@ -1,0 +1,27 @@
+{
+ "key": "cf188fd805",
+ "board": "news",
+ "source_id": "uscis",
+ "source_name": "美国移民局",
+ "source_url": "https://www.uscis.gov/newsroom/news-releases/alien-from-india-charged-with-false-claim-of-us-citizenship-and-unlawful-voting-in-2024-election",
+ "title": "印度籍女子涉嫌在2024大选中非法投票，面临多项指控！",
+ "summary": "明尼苏达州联邦大陪审团起诉了一名印度籍女子Shruti Chola，指控她在2024年11月5日的美国大选中假冒美国公民身份并进行非法投票。",
+ "body": [
+  "明尼苏达州联邦大陪审团正式起诉了一名印度籍女子肖拉（Shruti Chola），指控她在去年11月5日举行的美国大选中，明知自己不是公民却谎称公民并参与了非法投票。",
+  "根据起诉书，肖拉在投票时签署了明州法律要求的选民签名证书，并在宣誓或确认自己具备美国公民身份后投下了选票。美国公民及移民服务局（USCIS）在此次案件的调查中提供了关键协助。",
+  "肖拉目前面临多项罪名指控，包括一项投票信息虚假罪、一项为注册或投票而虚假声称公民身份罪，以及一项非法外籍人员投票罪。如果罪名成立，她每项虚假公民身份罪名最高将面临 **5年** 监禁，非法投票罪名则面临 **1年** 监禁，最终刑期将由联邦地区法院法官裁决。",
+  "需要注意的是，起诉书仅仅是一项指控，在法律审判证明有罪之前，所有被告均被推定为无罪。这起案件也再次提醒在美华人，非公民参与联邦及地方选举投票属于严重违法行为，切勿心存侥幸触碰法律红线。"
+ ],
+ "tags": [
+  "美国大选",
+  "非法投票",
+  "移民局",
+  "法律风险"
+ ],
+ "original_title": "Alien from India Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
+ "lang": "en",
+ "published": "2026-12-04T20:41:15+00:00",
+ "created": "2026-12-08T18:18:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
