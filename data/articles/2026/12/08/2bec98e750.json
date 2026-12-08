@@ -1,0 +1,27 @@
+{
+ "key": "2bec98e750",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b?mod=rss_worldnews",
+ "title": "厄尔尼诺大爆发！美洲南北两重天，暴雨野火还没到最惨的时候？",
+ "summary": "一场极为猛烈的厄尔尼诺现象正在美洲掀起狂风暴雨与森林大火，从太平洋沿岸的洪水到亚马孙的旱灾，而且气象专家表示它还没达到巅峰。",
+ "body": [
+  "最近美洲的天气可以说是彻底“疯”了。根据《华尔街日报》报道，一场迅速增强的厄尔尼诺气候事件正在美洲大陆肆虐，给太平洋沿岸城镇带来了严重洪涝，同时却让亚马孙雨林陷入了熊熊野火之中。更让人揪心的是，这场极端天气**还没迎来真正的巅峰**。",
+  "## 极端天气席卷美洲",
+  "- 太平洋沿岸多个城镇遭遇罕见洪水，居民生活受到严重影响\n- 亚马孙雨林则因持续干旱引发多起森林大火，生态环境面临严峻考验\n- 南北两端呈现出冰火两重天的极端反差，给当地农业和基础设施造成巨大打击",
+  "对于远在海外的华人来说，极端天气的频繁发生不仅可能推高当地的食品和日用品价格，影响大家的“钱包”，也提醒我们在日常生活中需要更加关注极端天气带来的安全与出行风险。"
+ ],
+ "tags": [
+  "厄尔尼诺",
+  "极端天气",
+  "美洲气候",
+  "华尔街日报"
+ ],
+ "original_title": "Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas",
+ "lang": "en",
+ "published": "2026-12-07T21:00:00+00:00",
+ "created": "2026-12-08T00:03:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

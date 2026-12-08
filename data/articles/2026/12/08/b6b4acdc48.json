@@ -1,0 +1,29 @@
+{
+ "key": "b6b4acdc48",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
+ "title": "巴西总统出大招管财政，又是砍预算又是加税，华尔街却根本不买账？",
+ "summary": "巴西总统卢拉政府近日推出了旨在控制债务的新财政方案，包括限制支出增长以及对银行和大科技公司加税，但这一举措并未打消投资者对巴西债务问题的疑虑。",
+ "body": [
+  "近日，巴西总统卢拉（Luiz Inacio Lula da Silva）的政府出台了一套全新的财政组合拳，试图通过限制支出增长和提高银行及大科技公司的税收来控制不断攀升的国家债务，然而这并没有让投资者感到安心。",
+  "## 财政新政难以服众",
+  "在这项备受关注的财政方案中，主要包含了收紧支出增长限制以及向金融机构和大型科技企业征收更高税收的举措。不过，市场和投资者对这些措施能否真正遏制巴西日益严重的债务危机普遍持怀疑态度。",
+  "## 市场反应冷淡",
+  "长期以来，巴西的财政健康状况一直是国际资本市场关注的焦点。此次卢拉政府虽然试图通过“开源节流”来安抚市场，但从投资者的实际反应来看，这些政策力度显然未能达到预期，市场信心依然不足。对于海外投资者而言，新兴市场国家的财政稳定直接关系到汇率和资产回报率，巴西此举能否真正稳住经济局势，还有待进一步观察。"
+ ],
+ "tags": [
+  "巴西经济",
+  "财政政策",
+  "卢拉",
+  "海外投资",
+  "加税政策"
+ ],
+ "original_title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
+ "lang": "en",
+ "published": "2026-12-07T15:22:39+00:00",
+ "created": "2026-12-08T00:06:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "6cd0ef577c",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/making-netflix-bail-out-the-bbc-2feb4e49?mod=rss_worldnews",
+ "title": "英国政府缺钱了？竟然想向奈飞等流媒体巨头征税",
+ "summary": "英国政府正考虑对奈飞等流媒体服务征收新税，以补贴陷入财务压力的英国广播公司（BBC）。",
+ "body": [
+  "最近英国政府的一个新动向引发了广泛关注，他们正考虑对各大流媒体服务征收一项新税，而这笔钱的主要用途竟然是用来补贴老牌官媒英国广播公司（BBC）。",
+  "作为英国的标志性媒体，BBC近年来面临着不小的财政压力。与此同时，以奈飞（Netflix）为代表的海外流媒体巨头在英国赚得盆满钵满，这也让英国政府打起了向它们“雁过拔毛”的主意，希望通过征税来平衡传统媒体和新兴流媒体之间的竞争环境。",
+  "对于海外华人来说，虽然这主要是英国国内的税收和媒体政策，但也折射出传统广电行业在流媒体冲击下的普遍困境。如果这项政策最终落地，不排除其他国家也会效仿，未来我们在海外看流媒体，或许要小心订阅费会不会因此水涨船高了。"
+ ],
+ "tags": [
+  "英国新闻",
+  "奈飞",
+  "BBC",
+  "流媒体税",
+  "海外生活"
+ ],
+ "original_title": "Opinion | Making Netflix Bail Out the BBC",
+ "lang": "en",
+ "published": "2026-12-07T22:38:00+00:00",
+ "created": "2026-12-08T00:06:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

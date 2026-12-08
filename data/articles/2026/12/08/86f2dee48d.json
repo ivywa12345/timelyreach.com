@@ -1,0 +1,25 @@
+{
+ "key": "86f2dee48d",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+ "title": "比特币末日钟又敲响？AI加密恐慌是虚惊一场吗",
+ "summary": "加密货币行业再次面临“末日预言”，这次的担忧主要来自人工智能（AI）加密恐慌，但市场是否能像过去那样再次绝地反击引发关注。",
+ "body": [
+  "加密货币行业从来不缺“末日预言”。从各种监管重拳出击，到行业巨头的轰然倒塌，每一次大风大浪都会引发外界对**比特币**的又一轮“丧钟敲响”。",
+  "然而，过去的经验表明，无论遭遇多大的打击，这个市场总能一次次地反弹复苏。面对如今由AI带来的加密安全担忧，业内人士也在思考这究竟只是一次短暂的波折，还是更严重危机的开始。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "人工智能",
+  "市场动态"
+ ],
+ "original_title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+ "lang": "en",
+ "published": "2026-12-07T21:51:00+00:00",
+ "created": "2026-12-08T00:07:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

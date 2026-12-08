@@ -1,0 +1,27 @@
+{
+ "key": "126e7f39fb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
+ "title": "日本三季度经济萎缩被证实，净出口成最大拖累？",
+ "summary": "根据彭博社报道，日本第三季度经济萎缩幅度经确认比最初估计的还要快，主要受到净出口疲软的影响。",
+ "body": [
+  "日本内阁府最新确认，受疲软的净出口拖累，日本经济在今年第三季度的萎缩速度比最初估计的还要快一些。",
+  "## 经济复苏遭遇阻力",
+  "此次修正数据表明，海外需求不振对日本经济造成了明显的负面影响。作为高度依赖出口的经济体，净出口数据的下滑直接压低了整体经济增长表现。",
+  "专家指出，虽然国内消费等其他因素也有影响，但外部贸易环境的疲软是当前日本经济面临的主要挑战之一。"
+ ],
+ "tags": [
+  "日本经济",
+  "海外贸易",
+  "经济萎缩",
+  "彭博社"
+ ],
+ "original_title": "Japan’s Economic Contraction Confirmed on Weak Net Exports",
+ "lang": "en",
+ "published": "2026-12-07T23:56:50+00:00",
+ "created": "2026-12-08T00:05:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

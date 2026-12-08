@@ -1,0 +1,28 @@
+{
+ "key": "f645701d30",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+ "title": "马斯克没法靠特斯拉了？SpaceX得自掏腰包搞AI！",
+ "summary": "特斯拉与SpaceX的潜在合并未能成行，这意味着马斯克的火箭公司必须独自承担巨额的人工智能建设资金。",
+ "body": [
+  "最近有消息称，埃隆·马斯克（Elon Musk）旗下的两家王牌公司此前曾探讨过合并，但最终未能成功。随着这次合并计划的告吹，SpaceX在未来推进庞大的人工智能（AI）基建项目时，将不得不完全依靠自己的资金实力来支撑。",
+  "## 独自承担巨额开销",
+  "作为一家太空探索技术公司（SpaceX），过去在推进各项宏伟计划时往往能得到多方资本支持。但随着AI技术的高速发展，构建相关的大型基础设施需要烧掉海量的资金。由于无法通过与特斯拉（Tesla）的合并来分摊压力或整合资源，SpaceX接下来只能“自力更生”，独自扛下这笔沉重的财务开支。",
+  "对于关注科技股和马斯克旗下企业动向的海外华人来说，这两家行业巨头各自独立发展意味着各自的财务风险和市场表现将完全切割。后续SpaceX在AI领域的独立投入会对其现金流产生怎样的影响，值得持续关注。"
+ ],
+ "tags": [
+  "马斯克",
+  "SpaceX",
+  "特斯拉",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "Without Tesla, SpaceX Is on Its Own Dime",
+ "lang": "en",
+ "published": "2026-12-07T18:13:00+00:00",
+ "created": "2026-12-08T00:07:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

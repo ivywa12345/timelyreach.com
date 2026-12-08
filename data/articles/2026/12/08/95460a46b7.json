@@ -1,0 +1,33 @@
+{
+ "key": "95460a46b7",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/07/us-news/nyc-council-bills-would-force-kalshi-polymarket-to-disclose-financial-risks-in-ads/",
+ "title": "年轻人炒预测市场亏惨了？纽约市长团队出手：Kalshi、Polymarket广告必须明示风险",
+ "summary": "纽约市议会周一推出了一系列新法案，旨在打击预测市场，强制Kalshi和Polymarket等公司在广告中披露财务风险，并关注其对年轻人的影响。",
+ "body": [
+  "最近几年火得不行的预测市场（Prediction markets）迎来监管重拳！纽约市议会在周一推出了一揽子新法案，准备好好管管 Kalshi 和 Polymarket 这样的平台。根据新规，这些公司以后打广告时，必须强制标明财务风险，不能再只宣传赚钱效应了。",
+  "## 年轻人成主力军",
+  "这套法案不仅要求披露风险，还要求市卫生局（Department of Health and Mental Hygiene）对预测市场交易的影响展开研究，并下令开展针对赌博成瘾的公众教育活动。市议会议长朱莉·梅宁（Julie Menin）指出，议会此前委托进行的调查发现，这些博彩公司正在严重影响年轻人。",
+  "根据今年1月1日至11月1日的数据，纽约市注册的 Kalshi 账户共有 484,000 个，其中大约有 **51,000个账户** 属于18岁到20岁的年轻人，还有 **78,600个账户** 属于21岁到24岁的年轻人。",
+  "> “预测市场公司正在把目标对准纽约人，尤其是年轻人，用虚假或误导性的信息引诱他们上钩并让他们越陷越深。” —— 市议会议长朱莉·梅宁（Julie Menin）",
+  "## 输掉的真金白银",
+  "预测市场的玩法五花八门，用户可以对政治选举、天气变化甚至是美联储降息等现实事件的未来结果进行押注。但伴随刺激而来的，是惨痛的钱包出血。",
+  "审计的早期数据显示，仅今年一年，纽约市民在 Kalshi 平台上的净交易损失就 **超过5200万美元**，其中甚至包括未成年用户亏掉的 **900万美元**。不仅如此，调查人员还发现这些平台用了各种老套的赌博营销手段，包括注册奖励、赞助名人以及体育赛事等。",
+  "这批法案将于12月14日举行听证会，届时议员们将深入讨论市议会调查的各项结果。对于在美华人特别是家中有年轻人的家庭来说，这类看似门槛低、能预测未来的“游戏”实际上风险极高，需要格外警惕资金安全和上瘾问题。"
+ ],
+ "tags": [
+  "纽约市议会",
+  "Kalshi",
+  "Polymarket",
+  "预测市场",
+  "金融风险"
+ ],
+ "original_title": "NYC Council bills would force Kalshi, Polymarket to disclose financial risks in ads",
+ "lang": "en",
+ "published": "2026-12-07T23:51:17+00:00",
+ "created": "2026-12-08T00:07:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

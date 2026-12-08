@@ -1,0 +1,26 @@
+{
+ "key": "fb4f67c977",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+ "title": "美股大跌叠加夜盘交易，这波行情怎么看？",
+ "summary": "12月初美股开局艰难，周一再度下跌，而此时纳斯达克和纽约证券交易所 Arca 正式推出了夜盘交易服务。",
+ "body": [
+  "对于想要全天候买卖股票的投资者来说，现在有了新的选择。据 MarketWatch 报道，随着纳斯达克（Nasdaq）和纽约证券交易所 Arca（NYSE Arca）正式推出夜盘交易，美股正逐渐走向 23/5 的全天候交易模式。不过，新业务上线的时机却遇上了大盘走弱。",
+  "本周一对投资者来说并不是个好日子。美国股市在 12 月初遭遇了艰难的开局，周一盘中股价再度出现下跌。这种市场情绪为刚刚起步的夜盘交易带来了一场现实考验，也让习惯了传统交易时间的股民们捏了一把汗。",
+  "对于关注美股的海外华人来说，无论是应对近期市场的震荡下行，还是未来尝试通过夜盘交易来灵活调整投资组合，都需要密切关注市场的最新动态，做好资产配置和风险管理，避免在行情波动时盲目操作。"
+ ],
+ "tags": [
+  "美股",
+  "夜盘交易",
+  "纳斯达克",
+  "股市行情"
+ ],
+ "original_title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+ "lang": "en",
+ "published": "2026-12-07T23:06:00+00:00",
+ "created": "2026-12-08T00:06:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

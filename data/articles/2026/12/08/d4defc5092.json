@@ -1,0 +1,24 @@
+{
+ "key": "d4defc5092",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-minister-loke-to-resume-duties-after-king-blocks-exit",
+ "title": "马来西亚交通部长闹辞职？国王亲自出手了！",
+ "summary": "马来西亚交通部长陆兆福因前总理纳吉布居家监禁风波一度请辞，但在国王下令留任后，已决定重返安瓦尔内阁继续履职。",
+ "body": [
+  "马来西亚政坛近日上演戏剧性一幕。因为抗议前总理纳吉布（Najib Razak）获得居家监禁待遇，交通部长陆兆福（Anthony Loke）此前愤而递交辞呈。不过，随着国家元首出面干预，这场内阁危机迅速平息。",
+  "民主行动党（Democratic Action Party）证实，在马来西亚国王亲自下令要求陆兆福留在总理安瓦尔（Anwar Ibrahim）的内阁团队后，这位交通部长已经接受挽留，将重返岗位继续履行职责。"
+ ],
+ "tags": [
+  "马来西亚",
+  "内阁变动",
+  "政坛新闻"
+ ],
+ "original_title": "Malaysia Minister Loke to Resume Duties After King Blocks Exit",
+ "lang": "en",
+ "published": "2026-12-07T23:25:26+00:00",
+ "created": "2026-12-08T00:06:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

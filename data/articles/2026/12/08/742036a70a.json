@@ -1,0 +1,28 @@
+{
+ "key": "742036a70a",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/congressional-democrats-ramp-up-scrutiny-of-elon-musk-and-data-centers-528b4110?mod=rss_Technology",
+ "title": "国会民主党人盯上马斯克和数据中心",
+ "summary": "美国国会众议院高级民主党人致信，标志着该党计划在下一届国会中加强对数据中心建设及亿万富翁马斯克的审查。",
+ "body": [
+  "美国国会众议院的一位高级民主党人近日发出了一封信函，释放出一个强烈信号：在即将到来的新一届国会中，民主党人将把矛头对准科技大亨埃隆·马斯克（Elon Musk）以及近年来疯狂扩张的数据中心建设，展开全面且深入的调查。",
+  "## 瞄准数据中心扩张",
+  "近年来，随着人工智能等技术的爆发，全美各地的数据中心如雨后春笋般涌现。然而，这些耗电巨大的庞然大物也引发了关于电网负荷、能源消耗和环境影响的巨大争议。民主党人此次将矛头对准数据中心，正是看准了这一民生与能源交织的焦点议题。",
+  "## 马斯克成重点关照对象",
+  "作为手握多家科技巨头的风云人物，马斯克（Elon Musk）此次也被列入了国会民主党人的重点审查名单中。议员们希望通过此举，进一步厘清科技巨头在基础设施建设中的权责边界，这也可能给相关行业的未来发展和政策走向带来新的变数。"
+ ],
+ "tags": [
+  "美国国会",
+  "马斯克",
+  "数据中心",
+  "民主党"
+ ],
+ "original_title": "Congressional Democrats Ramp Up Scrutiny of Elon Musk and Data Centers",
+ "lang": "en",
+ "published": "2026-12-07T19:48:00+00:00",
+ "created": "2026-12-08T00:03:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

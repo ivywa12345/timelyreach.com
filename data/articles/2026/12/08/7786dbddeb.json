@@ -1,0 +1,27 @@
+{
+ "key": "7786dbddeb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+ "title": "油价连跌四天！波斯湾出口坚挺，红海遇袭也拦不住？",
+ "summary": "由于波斯湾原油出口保持坚挺，抵消了油轮遇袭带来的地缘政治风险，国际油价遭遇连续第四天下跌。",
+ "body": [
+  "近期国际原油市场延续了下跌势头，迎来了连续第四个交易日收低。虽然近期中东地区针对油轮的袭击事件不断升级，按理说应当刺激油价上涨，但市场目前的焦点显然不在这一块。",
+  "根据彭博社（Bloomberg）的报道，支撑油价下跌的核心原因是波斯湾地区的石油出口依然保持了极强的韧性，出货量并未受到袭击事件的实质性干扰。充足的供应量成功对冲了地缘政治冲突带来的恐慌情绪，导致油价连续第四天（截至12月8日）震荡下行。",
+  "对于远在海外的华人来说，国际油价的持续回调无疑是个好消息。这意味着接下来的出行成本、开车加油以及相关物流费用有望进一步降低，大家的钱包能稍微喘口气了。"
+ ],
+ "tags": [
+  "油价",
+  "国际原油",
+  "波斯湾",
+  "海外生活",
+  "财经快讯"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 8",
+ "lang": "en",
+ "published": "2026-12-07T23:03:28+00:00",
+ "created": "2026-12-08T00:04:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

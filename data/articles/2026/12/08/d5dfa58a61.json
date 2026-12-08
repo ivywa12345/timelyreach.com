@@ -1,0 +1,27 @@
+{
+ "key": "d5dfa58a61",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+ "title": "关税大棒不管用了？华尔街股市对特朗普的威胁越来越“淡定”",
+ "summary": "尽管特朗普频频挥舞关税大棒，但股市投资者似乎已经习以为常、不再买账；不过，石油交易员们依然紧盯白宫的一举一动。",
+ "body": [
+  "最近一段时间，全球资本市场对美国当选总统特朗普（Donald Trump）的关税言论表现得异常冷静。虽然他不断在关税问题上放出狠话，但股票市场的投资者们似乎已经学会了“屏蔽”这些噪音，不再像以前那样闻风大跌。",
+  "不过，并非所有市场都对白宫免疫。与股市的淡定相比，石油交易员们依然高度警惕，时刻关注着白宫未来的政策走向可能给能源市场带来的冲击。",
+  "对于海外华人投资者来说，这意味着在布局资产时，不能再单纯把政客的口头威胁当作市场风向标，而应当更关注不同板块（如股市与大宗商品）的实际抗压能力与基本面。"
+ ],
+ "tags": [
+  "美股",
+  "特朗普",
+  "关税",
+  "石油交易",
+  "海外投资"
+ ],
+ "original_title": "Stock markets are tuning out Trump on tariffs",
+ "lang": "en",
+ "published": "2026-12-07T21:49:59+00:00",
+ "created": "2026-12-08T00:04:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

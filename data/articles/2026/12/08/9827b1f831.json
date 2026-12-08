@@ -1,0 +1,27 @@
+{
+ "key": "9827b1f831",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/better-antibiotics-would-mean-big-profit-for-big-pharma-bc28c9cc?mod=rss_opinion",
+ "title": "大药厂为何对新型抗生素不感兴趣？其实这里面有大商机！",
+ "summary": "华尔街日报专栏文章指出，医药巨头长期忽视新型抗生素研发其实是个误区，开发更好的抗生素不仅能挽救更多生命，还能从长远扩大其他药物的市场规模，带来巨大的商业利润。",
+ "body": [
+  "长期以来，大型制药公司对研发新型抗生素一直提不起兴趣，觉得这门生意不够赚钱。但专家指出，这种被冷落的药物研发其实大有可为，不仅能帮患者延长寿命，还能无形中扩大其他医疗治疗的市场。",
+  "## 改变观念迎接商机",
+  "- 新型抗生素研发长期受到忽视\n- 治愈患者能让其活得更久\n- 延长寿命将直接扩大其他医疗服务的市场需求",
+  "对于关注健康产业的海外华人来说，医药研发的动向不仅关乎前沿医疗技术的突破，也可能影响到长远的医疗成本和健康保障。"
+ ],
+ "tags": [
+  "抗生素",
+  "医药研发",
+  "华尔街日报",
+  "商业利润"
+ ],
+ "original_title": "Better Antibiotics Would Mean Big Profit for Big Pharma",
+ "lang": "en",
+ "published": "2026-12-07T22:50:00+00:00",
+ "created": "2026-12-08T00:05:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

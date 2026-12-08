@@ -1,0 +1,30 @@
+{
+ "key": "0dd9242442",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?mod=rss_Technology",
+ "title": "加州又要对AI巨头动手了？打算直接派审计员进驻公司",
+ "summary": "加州立法者正计划通过新法案，在OpenAI、Anthropic等大型人工智能公司内部嵌入安全审计员，以回应公众对AI技术日益增长的安全担忧。",
+ "body": [
+  "人工智能（AI）发展得太快，加州 lawmakers（立法者）坐不住了。为了打消公众对各大AI巨头的安全疑虑，他们最近正憋着一个大招——打算直接把“安全审计员”派到公司内部去监督。",
+  "## 盯着谁？怎么管？",
+  "这次被盯上的都是行业里的顶流，比如大名鼎鼎的 OpenAI 和 Anthropic 等大型 AI 研发企业。",
+  "虽然具体的监管细则还在推进中，但核心目的就是为了给飞速狂奔的 AI 技术系上安全带，让公众能更放心。",
+  "## 对咱们有什么影响",
+  "对于关注科技圈的海外华人来说，加州作为全美乃至全球的科技创新中心，这里的风吹草动往往会变成全美甚至全球的标准。如果这套“派驻审计员”的制度落地，不仅会直接影响硅谷大厂的研发节奏，甚至可能改变未来 AI 产品的安全性和普及速度。"
+ ],
+ "tags": [
+  "加州立法",
+  "人工智能",
+  "OpenAI",
+  "科技监管",
+  "硅谷动态"
+ ],
+ "original_title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+ "lang": "en",
+ "published": "2026-12-07T17:53:00+00:00",
+ "created": "2026-12-08T00:05:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

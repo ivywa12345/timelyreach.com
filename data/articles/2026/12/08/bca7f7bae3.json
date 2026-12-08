@@ -1,0 +1,25 @@
+{
+ "key": "bca7f7bae3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
+ "title": "专收破产医院的老板，自己也破产了？",
+ "summary": "收购了多家破产医院的美国医疗保健系统公司（American Healthcare Systems）老板迈克尔·萨里安（Michael Sarian）因面临财务违规指控，自己也陷入了破产境地。",
+ "body": [
+  "曾经专门接盘破产医院的美国医疗保健系统公司（American Healthcare Systems），如今其老板兼首席执行官迈克尔·萨里安（Michael Sarian）也自身难保，步入了破产的后尘。",
+  "根据《华尔街日报》报道，这位负责人此前已经面临多起指控其存在财务不当行为的诉讼。目前，这起事件的后续发展仍备受关注。对于关注美国医疗系统和社区健康的海外华人来说，医疗机构的频频财务危机可能会对当地的医疗资源分配和就医安全产生潜在影响。"
+ ],
+ "tags": [
+  "破产",
+  "美国医疗",
+  "商业新闻",
+  "海外快讯"
+ ],
+ "original_title": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
+ "lang": "en",
+ "published": "2026-12-07T21:42:00+00:00",
+ "created": "2026-12-08T00:05:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

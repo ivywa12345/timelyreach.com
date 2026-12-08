@@ -1,0 +1,29 @@
+{
+ "key": "9aa610d137",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
+ "title": "马斯克这回不合并了？盘点华尔街最新大新闻",
+ "summary": "特斯拉与SpaceX的合并计划未能推进，与此同时英伟达因延迟提交文件导致股价下跌，芯片股整体持续走低。",
+ "body": [
+  "华尔街最近又传出大消息，特斯拉 (Tesla) 和 SpaceX 的合并传闻最后没能落地，而科技圈和芯片股近期也迎来了一波震荡。",
+  "## 科技股表现低迷",
+  "除了特斯拉与 SpaceX 的动向备受关注外，半导体板块近期也面临压力。英伟达 (Nvidia) 因为延迟提交文件，导致股价出现下跌，整个芯片股板块也持续走低。",
+  "> “市场正在对这些科技巨头的最新动态做出反应。”",
+  "对于关注美股和科技投资的海外华人来说，近期芯片股的连续回调和头部公司的动态，可能会直接影响到大家的投资组合与资产配置，建议密切关注市场后续走向。"
+ ],
+ "tags": [
+  "特斯拉",
+  "SpaceX",
+  "英伟达",
+  "美股",
+  "芯片股"
+ ],
+ "original_title": "SpaceX-Tesla Merger Fails to Launch",
+ "lang": "en",
+ "published": "2026-12-07T21:28:00+00:00",
+ "created": "2026-12-08T00:06:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
