@@ -1,0 +1,25 @@
+{
+ "key": "1cbddb2b52",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/senate-republicans-farm-bill-spending-lame-duck-da3fba70?mod=rss_opinion",
+ "title": "国会“跛脚鸭”忙分赃？美媒痛批：正事不干光顾着塞私货",
+ "summary": "华尔街日报社论指出，在关键的农业法案上，参议员们往往更关注照顾地方利益的“猪肉桶”政治，而不是国防安全。",
+ "body": [
+  "近日，《华尔街日报》（The Wall Street Journal）编辑委员会发表社论，批评美国国会在“跛脚鸭”期间通过的农业法案（Farm Bill）陷入混乱，参议员们把精力全用在了争夺地方利益上，而不是国防等国家大事。",
+  "这篇题为《一场跛脚鸭时期的农业法案惨剧》（A Lame-Duck Farm Bill Fiasco）的文章指出，在国家安全等核心议题面临挑战的背景下，立法者却依然深陷利益博弈，优先考虑各自选区的“猪肉桶”（pork-barrel）项目，引发了舆论对国会效率和优先级的强烈不满。"
+ ],
+ "tags": [
+  "美国国会",
+  "农业法案",
+  "政治时局",
+  "华尔街日报"
+ ],
+ "original_title": "A Lame-Duck Farm Bill Fiasco",
+ "lang": "en",
+ "published": "2026-12-08T22:47:00+00:00",
+ "created": "2026-12-09T03:49:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

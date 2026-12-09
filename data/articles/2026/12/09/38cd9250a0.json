@@ -1,0 +1,26 @@
+{
+ "key": "38cd9250a0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
+ "title": "油价要跌？摩根士丹利下调布伦特油价预期",
+ "summary": "摩根士丹利将明年一季度布伦特原油价格预期下调了5美元/桶，主要因为预计全球市场明年将出现供应过剩。",
+ "body": [
+  "华尔街大行出手了！由于预计全球原油市场明年将再次出现供应过剩，摩根士丹利（Morgan Stanley）近日将明年第一季度布伦特原油的价格预期下调了 **5美元/桶**。",
+  "作为国际原油市场的风向标，摩根士丹利此次调整反映了对未来供需关系的最新判断。该机构指出，随着产能变化和市场需求调整，全球原油供应过剩的局面大概率会在明年回归，这也直接给近期的油价走势带来了压力。",
+  "对于在海外生活的华人来说，国际油价的下跌通常意味着一个好消息：大家的日常出行成本和开车油费有望减轻，能在一定程度上缓解通胀带来的钱包压力。"
+ ],
+ "tags": [
+  "摩根士丹利",
+  "原油价格",
+  "财经新闻",
+  "海外生活"
+ ],
+ "original_title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+ "lang": "en",
+ "published": "2026-12-09T02:54:15+00:00",
+ "created": "2026-12-09T03:51:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

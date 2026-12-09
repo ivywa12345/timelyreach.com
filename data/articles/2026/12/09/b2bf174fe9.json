@@ -1,0 +1,25 @@
+{
+ "key": "b2bf174fe9",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/government-funding-shutdown-ukraine-russia-iran-donald-trump-d439a21a?mod=rss_worldnews",
+ "title": "两党在华盛顿吵架，最高兴的是谁？",
+ "summary": "华尔街日报社论指出，华盛顿政客们在乌克兰和伊朗问题上的持续内斗和资金僵局，正在给美国的对手们送去可乘之机。",
+ "body": [
+  "最近华盛顿政坛为了战事资金吵得不可开交，两党在相关法案上的对立和威胁，简直成了美国对手们的意外大礼包。",
+  "这不仅让外界对美国的政治决策能力产生质疑，也让国际局势变得更加复杂和难以预测。"
+ ],
+ "tags": [
+  "美国政治",
+  "乌克兰",
+  "伊朗",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | The Ukraine-Iran Shutdown Hostage Game",
+ "lang": "en",
+ "published": "2026-12-08T22:41:00+00:00",
+ "created": "2026-12-09T03:51:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

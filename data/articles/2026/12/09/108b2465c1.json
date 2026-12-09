@@ -1,0 +1,27 @@
+{
+ "key": "108b2465c1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/wsj-got-a-rare-look-at-southern-lebanons-scorched-earth-d3a0c3ba?mod=rss_worldnews",
+ "title": "联合国维和部队准备撤离？黎巴嫩南部成了一片焦土",
+ "summary": "由于以色列与真主党的和平难以实现，联合国维和部队正准备撤离黎巴嫩南部战区，这引发了外界对未来局势的极大担忧。",
+ "body": [
+  "据《华尔街日报》报道，随着以色列和真主党（Hezbollah）之间的冲突持续升级且和平无望，联合国维和部队（U.N. peacekeepers）目前正准备撤离黎巴嫩南部这个交火不断的战争地带，各方对局势失控的担忧正在不断加剧。",
+  "黎巴嫩南部目前已经满目疮痍，化为了一片焦土。长期以来，维和部队一直在当地试图维持脆弱的平衡，但随着战事不断扩大，维和人员的安全和继续驻守的必要性都面临着巨大的现实挑战。",
+  "对于关注中东局势的海外华人来说，中东战局的持续动荡不仅牵动着国际能源和金融市场的神经，也再次让人看到了地缘政治冲突的残酷。局势若进一步恶化，不排除会对全球供应链和经济产生连锁反应。"
+ ],
+ "tags": [
+  "黎巴嫩",
+  "以色列",
+  "真主党",
+  "联合国",
+  "中东局势"
+ ],
+ "original_title": "WSJ Got a Rare Look at Southern Lebanon’s Scorched Earth",
+ "lang": "en",
+ "published": "2026-12-09T03:00:00+00:00",
+ "created": "2026-12-09T03:47:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

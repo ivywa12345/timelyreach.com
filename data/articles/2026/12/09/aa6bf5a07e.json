@@ -1,0 +1,27 @@
+{
+ "key": "aa6bf5a07e",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+ "title": "抛开英伟达和科技股，美股其实没那么糟？",
+ "summary": "根据MarketWatch报道，本季度标普500指数的科技板块因市场对人工智能交易、芯片走私以及英伟达的审视加剧而大幅下挫，但如果不看这些苦苦挣扎的科技股，大盘整体表现其实还算稳健。",
+ "body": [
+  "近期美股大盘让不少投资者捏了一把汗，特别是科技板块遭遇重挫。财经媒体MarketWatch指出，这主要是因为市场对人工智能（AI）热潮的质疑声浪变大，同时涉及芯片走私以及对芯片巨头英伟达（Nvidia）的严格审视不断增加，导致相关股票表现低迷。",
+  "不过，如果我们把表现挣扎的科技股和英伟达暂时抛开不看，标普500指数在这一季度的整体表现其实并没有想象中那么难看，依然保持了相对健康的底色。",
+  "这件事对海外华人的投资钱包有着直接的启示：虽然AI龙头股的波动让科技股持仓者心惊肉跳，但分散投资到其他板块或许能有效缓冲风险，盲目押注单一热门赛道需要承受更大波动。"
+ ],
+ "tags": [
+  "美股",
+  "英伟达",
+  "标普500",
+  "科技股",
+  "投资理财"
+ ],
+ "original_title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+ "lang": "en",
+ "published": "2026-12-08T22:16:00+00:00",
+ "created": "2026-12-09T03:50:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

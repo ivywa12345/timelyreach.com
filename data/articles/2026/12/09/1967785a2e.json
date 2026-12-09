@@ -1,0 +1,27 @@
+{
+ "key": "1967785a2e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+ "title": "黄仁勋现在得听他们的了？英伟达审计机构成“幕后大佬”",
+ "summary": "华尔街日报指出，知名会计师事务所普华永道作为英伟达的审计方，其对CEO黄仁勋的信任程度将直接决定黄仁勋在公司的权力和未来，审计机构正掌握着关键话语权。",
+ "body": [
+  "近日有媒体分析指出，芯片巨头英伟达（Nvidia）的审计机构普华永道（PwC）目前掌握着该公司的关键话语权，其态度甚至能直接影响CEO黄仁勋（Jensen Huang）在公司的地位。",
+  "## 审计机构的关键角色",
+  "这家会计师事务所是否能够完全信任并采纳英伟达CEO黄仁勋的话，成为了这位掌门人能否顺利在公司巩固权力的关键所在。这也反映出在如今的大型科技公司中，合规与审计机构对管理层的约束力正在不断增强。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "普华永道",
+  "美股动态",
+  "科技财经"
+ ],
+ "original_title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+ "lang": "en",
+ "published": "2026-12-09T01:00:00+00:00",
+ "created": "2026-12-09T03:49:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

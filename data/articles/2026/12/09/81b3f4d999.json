@@ -1,0 +1,30 @@
+{
+ "key": "81b3f4d999",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?mod=rss_Technology",
+ "title": "老美大厂急了！开发者集体叛逃去用中国AI？",
+ "summary": "根据华尔街日报报道，关键指标显示，企业和开发者正将大部分AI使用量从美国头部大模型转向中国新兴企业的产品，OpenAI和Anthropic面临威胁。",
+ "body": [
+  "最近科技圈出了个大新闻，根据《华尔街日报》专栏作家克里斯托弗·米姆斯（Christopher Mims）的报道，全球企业和开发者正在发生一场大规模的“移情别恋”——大家把手里绝大多数的AI使用量，从美国本土的顶尖AI实验室（frontier labs），悄悄转到了中国的新兴AI模型上。",
+  "这背后的核心原因，主要是因为中国产的AI模型不仅性能开始能打了，而且价格极其便宜，性价比直接拉满，让很多原本死抱美国大厂产品的企业直呼“真香”。",
+  "对于咱们在海外、尤其是关注科技圈和投资的华人朋友来说，这绝对是个值得关注的风向标：",
+  "- AI开发和使用的成本正在大幅下降，这意味着各种小团队和创业公司更容易用得起好用的AI工具",
+  "- 美国科技巨头（如OpenAI和Anthropic）面临来自东方的新压力，未来可能会在价格或技术更新上卷得更厉害",
+  "- 全球AI市场的格局不再是一枝独秀，中美两边的技术竞争正在进入真刀真枪拼性价比的新阶段"
+ ],
+ "tags": [
+  "OpenAI",
+  "Anthropic",
+  "中国AI",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+ "lang": "en",
+ "published": "2026-12-09T02:00:00+00:00",
+ "created": "2026-12-09T03:48:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "45df1331a8",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews",
+ "title": "中国公开最新军事装备，机器人士兵与卫星成焦点",
+ "summary": "中国近日公开展示了包括机器人士兵和卫星在内的一系列全新军事硬件，引发外界对中国军事技术扩张广度的关注。",
+ "body": [
+  "本周，中国通过公开展示一系列新型军事硬件，再次将外界的目光吸引到了其广泛的军事技术扩张上。",
+  "据《华尔街日报》（Wall Street Journal）报道，作者奥斯汀·拉姆齐（Austin Ramzy）指出，此次公开亮相的新型装备中，**机器人士兵**和**卫星**等前沿技术成为了各方关注的核心，充分展现了中国在军事科技领域不断推进边界的最新成果。"
+ ],
+ "tags": [
+  "军事科技",
+  "中国军队",
+  "机器人士兵",
+  "卫星"
+ ],
+ "original_title": "Robot Soldiers, Satellites Help China Push Boundaries of Military Tech",
+ "lang": "en",
+ "published": "2026-12-09T01:00:00+00:00",
+ "created": "2026-12-09T03:49:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

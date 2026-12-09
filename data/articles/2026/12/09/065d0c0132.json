@@ -1,0 +1,25 @@
+{
+ "key": "065d0c0132",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/canadas-antitrust-watchdog-eyes-gfl-deal-for-secure-waste-2de467d1?mod=rss_worldnews",
+ "title": "加拿大反垄断机构盯上45亿美元收购案",
+ "summary": "加拿大竞争局已获得法庭命令，将对GFL Environmental公司收购Secure Waste Infrastructure的45亿美元交易展开深入调查。",
+ "body": [
+  "加拿大反垄断执法机构近日出手，通过法院获取了一道命令，决定扩大对一起数十亿美元重组并购案的审查力度。",
+  "这起交易的主角是GFL环保公司（GFL Environmental），该公司计划以 **4.5亿美元** 的价格收购Secure Waste Infrastructure。由于涉及巨额资金和行业格局变动，加拿大竞争局（Competition Bureau）认为有必要进行更深入的调查，以评估其是否会损害市场竞争。目前该调查仍在推进中，相关涉事企业尚未给出最终的合规调整方案。"
+ ],
+ "tags": [
+  "加拿大",
+  "反垄断",
+  "收购",
+  "商业新闻"
+ ],
+ "original_title": "Canada’s Antitrust Watchdog Eyes GFL Deal for Secure Waste",
+ "lang": "en",
+ "published": "2026-12-08T16:29:00+00:00",
+ "created": "2026-12-09T03:50:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

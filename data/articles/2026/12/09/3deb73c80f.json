@@ -1,0 +1,25 @@
+{
+ "key": "3deb73c80f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
+ "title": "印尼新股上市首日暴涨25%， MSCI警告后罕见开门红",
+ "summary": "在国际指数供应商明晟（MSCI）发出降级警告后，印尼迎来了首个首次公开募股（IPO），PT Bumi Atsiri Prima公司的股票在上市首日大涨25%。",
+ "body": [
+  "在经历了一场指数风波后，印尼股市迎来了一次难得的亮眼首秀。根据彭博社报道，PT Bumi Atsiri Prima公司的股票在完成IPO后，于上市首日迎来了**25%**的强劲飙升。",
+  "这次新股上市的背景相当特殊。就在不久前，明晟（MSCI Inc.）刚刚向印尼市场发出了可能将其降级为“独立市场”状态（standalone status）的警告，这让当地资本市场捏了一把汗。在这样的整体悲观情绪下，PT Bumi Atsiri Prima的罕见大涨无疑给市场注入了一剂强心针，也证明了优质标的依然能吸引资金追捧。"
+ ],
+ "tags": [
+  "印尼股市",
+  "IPO",
+  "MSCI",
+  "新股上市"
+ ],
+ "original_title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+ "lang": "en",
+ "published": "2026-12-09T03:27:37+00:00",
+ "created": "2026-12-09T03:48:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

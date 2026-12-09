@@ -1,0 +1,26 @@
+{
+ "key": "73a13eaeaa",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+ "title": "中东油轮频遭袭击！油价止跌企稳，这是又要折腾啥？",
+ "summary": "周二国际油市在经历四连跌后的首次上涨后企稳，中东地区针对油轮的袭击不断升级，引发市场对能源出口中断的担忧。",
+ "body": [
+  "周二，国际油价在经历了一波四连跌后的首次上涨后企稳。最近中东地区针对油轮的袭击活动不断升级，让市场开始担心当地的能源出口会不会受到严重干扰。",
+  "根据彭博社（Bloomberg）记者Kanoko Matsuyama和Mia Gindis的报道，这已经是近期中东地缘政治紧张局势再次对大宗商品市场产生实质性扰动。虽然此前油价承受下行压力，但供应链的安全隐患迅速把投资者的目光重新拉回了供给中断的风险上。",
+  "对于远在海外的华人来说，国际油价的波动直接关系到我们日常生活中的汽油账单。如果中东局势进一步恶化导致能源供给受阻，大家的通勤成本和整体生活物价可能会再次面临上涨的压力。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "能源市场",
+  "海外生活"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 9",
+ "lang": "en",
+ "published": "2026-12-08T23:05:14+00:00",
+ "created": "2026-12-09T03:49:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

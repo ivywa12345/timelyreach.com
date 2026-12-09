@@ -1,0 +1,28 @@
+{
+ "key": "6c874ed9af",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+ "title": "英伟达财报前夕大盘虚了？纳指期货下挫，华尔街全在盯这俩大事！",
+ "summary": "由于投资者对人工智能板块持谨慎态度，加之美联储即将做出利率决议，美股下跌，纳指期货走弱。",
+ "body": [
+  "最近科技股的投资者们可以说是悬着一颗心。随着人工智能（AI）板块热度降温，再加上大家都在紧盯着英伟达公司（Nvidia Corp.）延迟发布的季度财报最终期限，美股大盘明显回调，纳指期货也跟着一起往下跌。",
+  "## 市场不安的双重打击",
+  "除了英伟达的财报让人揪心，宏观层面上也并不平静。美联储（Federal Reserve）即将到来的利率决策更是给本就充满不确定性的市场再添了一把火，让大家对未来的借贷成本和经济走势摸不透底。",
+  "在这种多重观望情绪的笼罩下，整个股市显得格外脆弱，投资者们纷纷选择捂紧钱袋子、保持谨慎。"
+ ],
+ "tags": [
+  "美股",
+  "纳斯达克",
+  "英伟达",
+  "美联储",
+  "人工智能"
+ ],
+ "original_title": "Nasdaq Futures Fall on AI Trade Woes, Kiwi Gains: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-08T22:08:46+00:00",
+ "created": "2026-12-09T03:50:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
