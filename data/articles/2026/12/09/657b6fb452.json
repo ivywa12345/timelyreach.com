@@ -1,0 +1,27 @@
+{
+ "key": "657b6fb452",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?mod=rss_worldnews",
+ "title": "日本航空大面积取消航班，竟是因为飞机出毛病了？",
+ "summary": "日本航空（Japan Airlines）近日因为设备故障取消了超过100个国内航班，在燃油成本飙升的背景下，这次停飞无疑让公司雪上加霜。",
+ "body": [
+  "如果你近期有去日本旅游或者出差的计划，可得留心了。日本航空（Japan Airlines）近日因为一系列设备故障问题，被迫取消了超过100个国内航班。对于本来就在应对经营压力的日航来说，这无疑是一记重击。",
+  "## 连环打击下的日航",
+  "这次大规模取消航班背后，是日航目前面临的多重困境。由于伊朗局势引发的油价波动，航空公司正承受着巨大的燃油成本压力，利润出现**显著下滑**。设备故障带来的停飞不仅影响了乘客的出行，更让公司的盈利能力进一步承压。",
+  "对在日华人或近期前往日本的旅客而言，这件事提醒大家出行前务必确认航班状态，毕竟航司一旦出现设备问题，后续的行程安排和转机补偿都会变得非常棘手。"
+ ],
+ "tags": [
+  "日本航空",
+  "航空资讯",
+  "出行提示",
+  "国际新闻"
+ ],
+ "original_title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
+ "lang": "en",
+ "published": "2026-12-09T09:45:00+00:00",
+ "created": "2026-12-09T18:00:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

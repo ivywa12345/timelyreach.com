@@ -1,0 +1,30 @@
+{
+ "key": "0ae873dc96",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/qrt-stops-payouts-on-external-stock-tips-as-strategy-disappoints",
+ "title": "靠外部炒股建议就能赚钱？这家对冲基金不玩了",
+ "summary": "知名量化对冲基金Qube Research & Technologies（QRT）近日宣布，暂停向提供股票投资建议的外部人员支付报酬，原因是相关策略回报不达预期。",
+ "body": [
+  "如果你以为靠给金融大佬出出主意就能轻松赚外快，现在的行情可能要让你失望了。总部位于伦敦的量化对冲基金Qube Research & Technologies（简称QRT）最近做了一个决定：暂停其“外部选股建议”付费计划。",
+  "## 业绩不佳引发反思",
+  "这家对冲基金此前一直通过一个特殊的项目，鼓励外部人员提交股票投资点子，并据此进行实盘交易。然而，由于该策略在今年的表现显著低于预期，公司决定“紧急刹车”。",
+  "根据知情人士透露，QRT今后将不再直接根据这些外部建议进行实盘操作，而是转为使用模拟测试来评估这些点子的有效性。这标志着这家基金在寻求外部智力支持方面的策略发生了重大转向。",
+  "## 对投资者的启示",
+  "这一变动再次提醒我们，在金融市场中，即使是专业的量化团队，面对复杂多变的宏观环境，单纯依靠外部信息源的策略也很难持续获得**超额收益**。对于普通投资者来说，这也说明了依靠所谓的“小道消息”或零散投资建议来运作资本，往往面临着极高的风险。"
+ ],
+ "tags": [
+  "QRT",
+  "对冲基金",
+  "投资策略",
+  "量化交易",
+  "金融新闻"
+ ],
+ "original_title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
+ "lang": "en",
+ "published": "2026-12-09T17:07:03+00:00",
+ "created": "2026-12-09T18:00:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
