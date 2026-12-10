@@ -1,0 +1,23 @@
+{
+ "key": "34bafb3832",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "OpenAI",
+ "source_url": "https://x.com/OpenAI/status/2130769873542205743",
+ "title": "OpenAI公布ChatGPT单次问答能耗与用水报告",
+ "summary": "OpenAI发布技术报告，披露回答一次典型ChatGPT或Codex查询所消耗的能源、水和温室气体排放。",
+ "body": [
+  "我们收到了很多关于回答你们的问题时ChatGPT消耗多少电力和水的问题。",
+  "为此我们进行了研究，并发布了一份完整的技术报告，内容是回答一次典型的ChatGPT或Codex查询所消耗的能源、水和温室气体排放。"
+ ],
+ "tags": [
+  "人工智能",
+  "OpenAI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-09T21:01:40+00:00",
+ "created": "2026-12-10T03:03:07+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
