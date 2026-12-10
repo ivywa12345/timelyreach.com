@@ -1,0 +1,28 @@
+{
+ "key": "9be0d95d9e",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+ "title": "比特币大跌是因为恐慌？Coinbase高管：别自己吓自己！",
+ "summary": "Coinbase首席财务官Alesia Haas表示，近期比特币的抛售主要是由新闻头条驱动的，而非实际的技术问题。她还透露，该平台存储的大部分比特币已经具备抗量子能力。",
+ "body": [
+  "加密货币交易所 Coinbase 的首席财务官阿莱西亚·哈斯（Alesia Haas）近日表示，近期比特币的抛售潮更多是由各种新闻头条引发的恐慌情绪造成的，而不是遇到了什么真正的技术难题。",
+  "## 量子威胁没那么可怕",
+  "针对外界对量子计算可能破解加密货币的担忧，哈斯给出了一颗定心丸。她指出，Coinbase 平台上存储的大部分比特币已经具备了**“后量子韧性”**（postquantum resilient），能够抵御未来量子计算带来的潜在安全威胁。",
+  "对于关注加密货币市场的在美华人投资者来说，市场风吹草动往往伴随着情绪化波动。在面对这类由新闻引发的下跌时，保持理性、看清底层技术事实，或许比盲目跟风抛售更能保护好自己的钱包。"
+ ],
+ "tags": [
+  "比特币",
+  "Coinbase",
+  "加密货币",
+  "量子计算",
+  "投资理财"
+ ],
+ "original_title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+ "lang": "en",
+ "published": "2026-12-09T23:24:00+00:00",
+ "created": "2026-12-10T01:12:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

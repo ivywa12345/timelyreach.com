@@ -1,0 +1,25 @@
+{
+ "key": "9203925d8d",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/lifestyle/workplace/in-person-review-how-to-make-the-office-work-aa64fff1?mod=rss_lifestyle",
+ "title": "天天去公司真的有用吗？华尔街日报这样说",
+ "summary": "华尔街日报探讨了重回办公室办公的利弊，指出面对面办公能提升协作和同事间的感情，而远程办公则有助于减少员工离职率。",
+ "body": [
+  "最近关于要不要回公司上班的讨论又火了，各大媒体和公司高管都在琢磨这事儿到底怎么搞才对。",
+  "办公室办公最大的好处就是能加强团队协作和同事之间的默契，大家坐在一起碰头效率确实高。不过硬币的另一面是，远程办公反而能帮公司留住人，减少员工跳槽的概率。",
+  "对于在外面打拼的华人上班族来说，如何在居家办公的自由和办公室的职业发展之间找平衡，依然是个让人头疼的问题。"
+ ],
+ "tags": [
+  "职场",
+  "远程办公",
+  "华尔街日报"
+ ],
+ "original_title": "‘In Person’ Review: How to Make the Office Work",
+ "lang": "en",
+ "published": "2026-12-09T20:45:00+00:00",
+ "created": "2026-12-10T01:07:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

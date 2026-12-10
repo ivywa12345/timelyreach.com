@@ -1,0 +1,28 @@
+{
+ "key": "9c7a0ce620",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/house-passes-shutdown-stopgap-while-iran-war-fight-stalls-senate",
+ "title": "美参院又卡壳！为啥民主党宁可冒着关门风险也要拦下这法案？",
+ "summary": "距离美国政府关门大限只剩几天，参议院民主党人集体投票阻挠了一项共和党提出的短期拨款法案，两党分歧的焦点竟然在于对伊朗战争的经费争议。",
+ "body": [
+  "美国政府又双叒叕面临关门危机了！在距离停摆大限仅剩几天之际，参议院的党争再度升级，民主党人直接出手，把共和党力推的一份短期拨款法案给拦了下来。",
+  "## 激烈的党派博弈",
+  "这次僵局的核心原因，是两党在是否及如何为伊朗相关冲突提供资金的问题上吵得不可开交。共和党原本希望通过这个临时法案（Stopgap Bill）来维持政府运转，但民主党人坚决不买账，认为其中涉及的伊朗战争相关经费存在严重问题，宁可冒着政府关门的风险也要将其否决。",
+  "目前距离预算耗尽已经火烧眉毛，如果两党不能在最后关头妥协，联邦政府部分部门即将面临停摆，这不仅会影响无数联邦雇员的生计，也将给本就敏感的美国经济带来不确定性。"
+ ],
+ "tags": [
+  "美国政府关门",
+  "参议院",
+  "民主党",
+  "共和党",
+  "伊朗"
+ ],
+ "original_title": "Senate Democrats Block Stopgap Bill Over Iran as Deadline Nears",
+ "lang": "en",
+ "published": "2026-12-09T18:38:50+00:00",
+ "created": "2026-12-10T01:08:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

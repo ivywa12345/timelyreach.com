@@ -1,0 +1,28 @@
+{
+ "key": "094ab4e1b1",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+ "title": "被制裁的俄企，还在往美国倒腾关键合金？",
+ "summary": "经济学人报道指出，尽管遭到美国制裁，一些被列入黑名单的俄罗斯公司可能仍在向美国输送关键战略合金，引发外界对供应链安全的担忧。",
+ "body": [
+  "美国对俄罗斯实施制裁后，许多俄企上了黑名单，但据《经济学人》报道，一种至关重要的战略合金可能仍在源源不断地输往美国，这引发了外界对美国供应链安全的重新审视。",
+  "## 战略金属的隐秘通道",
+  "长期以来，美国在某些关键工业合金和战略金属上对外部供应链存在依赖。虽然中国常常被视为供应链风险的主要来源，但俄罗斯同样是一个不容忽视的潜在风险点。多方数据显示，部分被制裁的俄罗斯实体可能通过转口贸易或其他复杂渠道，继续向美国市场输送这些核心工业原料。",
+  "## 对供应链的警示",
+  "业内人士分析，这一现象暴显了全球化供应链的复杂性以及制裁措施的局限性。对于关注国际贸易与地缘政治的海外华人来说，这也再次凸显了关键原材料供应波动对制造业成本和宏观经济的潜在影响。"
+ ],
+ "tags": [
+  "俄罗斯制裁",
+  "供应链安全",
+  "战略金属",
+  "经济学人"
+ ],
+ "original_title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+ "lang": "en",
+ "published": "2026-12-09T22:23:54+00:00",
+ "created": "2026-12-10T01:08:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

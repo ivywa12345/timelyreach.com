@@ -1,0 +1,26 @@
+{
+ "key": "df5e436ca7",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+ "title": "美联储重磅发布！12月经济预测数据出炉",
+ "summary": "美联储发布了12月8日至9日联邦公开市场委员会（FOMC）会议的最新经济预测数据，为市场提供未来经济走势参考。",
+ "body": [
+  "美联储理事会与联邦公开市场委员会（FOMC）在周三正式发布了最新的经济预测报告，汇总了与会官员对未来经济走势的最新评估与图表数据。",
+  "此次公布的数据涵盖了美联储对未来宏观经济各项核心指标的预测，对于观察接下来的货币政策走向具有重要参考价值。",
+  "对于在美华人来说，美联储的经济预测直接关系到美元汇率、贷款利率以及整体经济环境，将对大家的钱包和日常投资理财产生深远影响。"
+ ],
+ "tags": [
+  "美联储",
+  "经济预测",
+  "FOMC",
+  "利率"
+ ],
+ "original_title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+ "lang": "en",
+ "published": "2026-12-09T19:00:00+00:00",
+ "created": "2026-12-10T01:09:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

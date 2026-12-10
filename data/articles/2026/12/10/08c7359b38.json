@@ -1,0 +1,27 @@
+{
+ "key": "08c7359b38",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
+ "title": "NASA新望远镜发威！这组照片不仅好看，数据更是无价宝",
+ "summary": "美国国家航空航天局（NASA）利用一架全新望远镜拍摄并发布了最新的太空照片。这些图像不仅极具视觉美感，其背后的科学数据更将成为未来天文学研究的重要宝库。",
+ "body": [
+  "美国国家航空航天局（NASA）近日公布了由一架全新望远镜拍摄的最新太空影像。这些新照片不仅画面惊艳、极具观赏价值，更重要的是，它们带来了海量的天文观测数据，引发了科学界的广泛关注。",
+  "根据《经济学人》（The Economist）的报道，这架新望远镜传回的数据将彻底改变天文学家的研究方式。专家指出，这批高质量的观测资料将成为人类探索宇宙历史上最重要的天文资源之一，有望帮助科学家解开更多关于宇宙起源和星系演化的谜团。",
+  "> \"来自新望远镜的数据将成为未来最伟大的天文资源之一。\" —— 天文专家",
+  "对于关注科技与太空探索的海外华人来说，这类前沿天文成果不仅拓展了人类的认知边界，也再次展现了现代科技的飞跃。随着更多数据的公开，未来我们或许能更清晰地见证宇宙的奥秘。"
+ ],
+ "tags": [
+  "NASA",
+  "天文望远镜",
+  "太空探索",
+  "科技前沿"
+ ],
+ "original_title": "NASA’s new pictures are as important as they are beautiful",
+ "lang": "en",
+ "published": "2026-12-09T19:53:38+00:00",
+ "created": "2026-12-10T01:09:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "7a46ce863c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+ "title": "中东局势这么乱，油价怎么还稳如泰狗？",
+ "summary": "由于强劲的供应预期盖过了中东油轮遇袭升级带来的担忧，国际油市在清淡交易中保持平稳。",
+ "body": [
+  "近期中东地区针对油轮的袭击事件不断升级，但国际油市却并没有因此掀起大风浪。根据彭博社的报道，由于市场对未来原油供应强劲的预期占了上风，油价在清淡的交易中勉强稳住了阵脚。",
+  "虽然地缘政治冲突通常会直接推高能源价格，但目前的实际情况是，投资者更加关注全球原油的整体供需基本面。强劲的供应预期成功对冲了中东局势动荡带来的风险溢价，让油价没有出现暴涨。",
+  "对于在海外生活的华人朋友来说，国际油价保持平稳算是个好消息，这意味着短时间内大家的日常出行成本和加油钱包暂时不会受到太大冲击，可以稍微松一口气了。"
+ ],
+ "tags": [
+  "国际油价",
+  "中东局势",
+  "能源市场",
+  "海外生活"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 10",
+ "lang": "en",
+ "published": "2026-12-09T23:02:18+00:00",
+ "created": "2026-12-10T01:08:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

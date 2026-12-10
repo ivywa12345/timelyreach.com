@@ -1,0 +1,28 @@
+{
+ "key": "64f39fc426",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
+ "title": "美联储暗示抗通胀持久战：又要加息了？还有这些大新闻",
+ "summary": "华尔街日报最新消息，美联储释放信号将继续进行抗通胀持久战并可能再次加息，同时美国律师协会失去了法学院认证权，房屋销量也暴跌至2010年以来的最低水平。",
+ "body": [
+  "各位海外同胞注意了，最近美国经济又有大动作！根据《华尔街日报》的报道，美联储（Federal Reserve）最新释放出强烈信号，暗示这场旷日持久的抗通胀之战还没打完，接下来可能还要继续加息。",
+  "除了美联储的动向外，美国近期的经济和教育领域也接连爆出大新闻。根据报道，主要的变动包括：",
+  "- 美国律师协会（American Bar Association）被剥夺了认证法学院的权力\n- 美国房屋销量暴跌，创下了自 **2010年** 以来的最低纪录",
+  "对于咱们在海外生活的华人朋友来说，美联储如果再度加息，直接关系到大家的房贷利率、车贷成本以及整体的投资理财规划。而楼市的持续低迷也反映出高利率环境下的经济压力，大家在做购房和财务决策时还得捂紧钱包，多加小心。"
+ ],
+ "tags": [
+  "美联储",
+  "加息",
+  "美国经济",
+  "通货膨胀",
+  "海外生活"
+ ],
+ "original_title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+ "lang": "en",
+ "published": "2026-12-09T22:45:00+00:00",
+ "created": "2026-12-10T01:11:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

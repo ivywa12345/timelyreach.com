@@ -1,0 +1,26 @@
+{
+ "key": "081cc03721",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_Technology",
+ "title": "黄仁勋年薪自砍到1美元！英伟达到底出了啥状况？",
+ "summary": "英伟达公布了对首席执行官黄仁勋薪酬的大幅削减，并向其他高管发放了留任奖金，同时披露了公司目前正在进行的广泛内部调查。",
+ "body": [
+  "人工智能芯片巨头英伟达（Nvidia）近日公布了最新的高管薪酬调整方案，将首席执行官黄仁勋（Jensen Huang）的年薪大幅削减至 **1美元**，并向公司其他高管发放了留任奖金。",
+  "与此同时，英伟达在相关文件中披露了关于公司目前正在面临的大规模、且仍在持续的各项内部调查的详细信息，引发外界关注。",
+  "对于这次高管薪酬的重组和正在进行的调查，英伟达官方目前正在全面推进相关流程，后续进展仍有待公司进一步披露。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "薪酬调整",
+  "科技头条"
+ ],
+ "original_title": "Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuses to Other Executives",
+ "lang": "en",
+ "published": "2026-12-09T22:18:00+00:00",
+ "created": "2026-12-10T01:07:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

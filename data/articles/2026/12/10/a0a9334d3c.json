@@ -1,0 +1,25 @@
+{
+ "key": "a0a9334d3c",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+ "title": "博通AI芯片业务暴涨245%！财报后股价大涨",
+ "summary": "博通发布了强劲的业绩预测，其最新季度的AI芯片收入实现了245%的惊人增长，推动公司股价上涨。",
+ "body": [
+  "芯片制造商博通（Broadcom）近日发布了非常乐观的业绩预期，此前该公司刚刚公布了极其亮眼的季度财报，其中人工智能芯片的收入实现了 **245%** 的爆发式增长。",
+  "得益于这波强劲的AI浪潮和亮眼的财务预测，博通的股价在消息公布后应声上涨。这也再次证明了当前市场上对高性能AI芯片的旺盛需求依然没有减弱的迹象。"
+ ],
+ "tags": [
+  "博通",
+  "人工智能",
+  "芯片",
+  "美股"
+ ],
+ "original_title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+ "lang": "en",
+ "published": "2026-12-10T01:04:00+00:00",
+ "created": "2026-12-10T01:08:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

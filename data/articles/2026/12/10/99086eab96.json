@@ -1,0 +1,26 @@
+{
+ "key": "99086eab96",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews",
+ "title": "中东局势越来越乱，这个频频搞事的“胡塞武装”到底是什么来头？",
+ "summary": "华尔街日报报道指出，也门胡塞武装对沙特日益猖獗的袭击，正让美国对伊朗的博弈变得更加复杂。",
+ "body": [
+  "最近中东局势频频登上头条，其中一个让美国和沙特头疼不已的角色就是也门胡塞武装（Houthis）。他们最近对沙特阿拉伯发动了一系列越来越大胆的袭击，这不仅搅动了当地的安全局势，也让美国应对伊朗的战略变得更加复杂。",
+  "根据《华尔街日报》的报道，胡塞武装的这些激进举动，直接给本已紧张的中东局势火上浇油。虽然美国一直在全力应对来自伊朗的挑战，但胡塞武装在地区内的频频挑衅和军事行动，让美国和盟友的应对方案变得更加棘手和被动。"
+ ],
+ "tags": [
+  "中东局势",
+  "胡塞武装",
+  "美国外交",
+  "沙特阿拉伯",
+  "国际新闻"
+ ],
+ "original_title": "The Houthis Are Destabilizing the Middle East. Who Are They?",
+ "lang": "en",
+ "published": "2026-12-09T23:24:00+00:00",
+ "created": "2026-12-10T01:09:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

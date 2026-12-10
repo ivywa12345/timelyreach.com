@@ -1,0 +1,27 @@
+{
+ "key": "7be23cdcec",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+ "title": "美联储暗示加息接近尾声？科技股大涨，华人钱包能松口气了？",
+ "summary": "美联储主席凯文·沃什（Kevin Warsh）在预期中的加息后发表温和言论，市场对通胀受控且无需过度收紧货币政策的信心大增，带动美股与美债双双走高，科技股表现亮眼。",
+ "body": [
+  "美联储主席凯文·沃什（Kevin Warsh）在宣布符合预期的新一次加息后，发表了被市场解读为“不够鹰派”的言论，直接点燃了投资者的乐观情绪。大家普遍认为，美国有望在不大幅加息的前提下成功控制通胀，这让近期紧绷的金融市场松了一口气。",
+  "在这波乐观情绪的带动下，美股大盘与美债价格齐头并进，迎来了明显上涨。其中，备受市场关注的科技股表现格外抢眼，知名芯片巨头英伟达（Nvidia）等龙头企业股价纷纷走高，显示出投资者对科技板块的信心依然强劲。",
+  "对身在海外的华人来说，美联储货币政策走向的缓和，意味着未来贷款利率和房贷压力有望见顶，通胀对日常生活的侵蚀也可能放缓。不过专家提醒，经济走势仍有变数，大家的资产配置和日常开支依然需要量力而行，做好长期财务规划。"
+ ],
+ "tags": [
+  "美联储",
+  "美股",
+  "通胀",
+  "科技股",
+  "海外华人"
+ ],
+ "original_title": "Stocks Rise as Fed Seen Less Hawkish, Nvidia Gains: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-09T23:05:36+00:00",
+ "created": "2026-12-10T01:09:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

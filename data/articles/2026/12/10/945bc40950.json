@@ -1,0 +1,25 @@
+{
+ "key": "945bc40950",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-led-by-chip-stocks-d0c448b8?mod=rss_markets_main",
+ "title": "日股大涨1.4%！芯片股成最大功臣",
+ "summary": "受能源成本担忧缓解影响，日本股市周四上涨1.4%，芯片股领涨。",
+ "body": [
+  "日本股市周四表现强劲，日经指数上涨了 **1.4%**。市场分析认为，这主要是因为投资者对近期高昂能源成本的担忧有所降温，从而提振了整体市场信心。",
+  "在板块表现方面，芯片相关股票成为了推动此次大盘上涨的领头羊，带动多只科技股走高。"
+ ],
+ "tags": [
+  "日本股市",
+  "日经指数",
+  "芯片股",
+  "财经快讯"
+ ],
+ "original_title": "Nikkei Rises 1.4%, Led by Chip Stocks",
+ "lang": "en",
+ "published": "2026-12-10T00:48:00+00:00",
+ "created": "2026-12-10T01:12:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

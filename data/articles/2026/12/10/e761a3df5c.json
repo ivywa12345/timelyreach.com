@@ -1,0 +1,26 @@
+{
+ "key": "e761a3df5c",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-interest-rates-081b2e5a?mod=rss_opinion",
+ "title": "美联储主席沃什放话：对抗通胀才是帮老百姓捂紧钱包",
+ "summary": "华尔街日报编辑委员会发表评论认为，美联储主席沃什（Warsh）的观点是正确的，即打击通胀才是帮助美国家庭最好的方式。",
+ "body": [
+  "近日，《华尔街日报》编辑委员会（The Editorial Board）发表了一篇评论文章，聚焦美联储在应对通货膨胀方面的核心立场。",
+  "文章指出，美联储主席沃什（Warsh）明确表示，对抗通胀不仅仅是宏观经济调控的需要，更是切实保护普通美国家庭利益的最佳途径。",
+  "长期以来，物价上涨让许多依赖工资生活的普通人感到压力倍增。分析认为，只有把通胀率压下来，才能真正阻止老百姓的购买力缩水，对关心钱包和日常开销的海外华人来说，这也是最实在的民生问题。"
+ ],
+ "tags": [
+  "美联储",
+  "通货膨胀",
+  "经济民生",
+  "沃什"
+ ],
+ "original_title": "The Working Man’s Interest Rate Hike",
+ "lang": "en",
+ "published": "2026-12-09T22:49:00+00:00",
+ "created": "2026-12-10T01:08:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
