@@ -1,0 +1,25 @@
+{
+ "key": "03a0cd9df9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
+ "title": "美联储又加息了！美股淡定收盘，今年还要加两次？",
+ "summary": "美联储主席凯文·沃尔什（Kevin Warsh）任内第二次宣布加息，并暗示未来还会有更多加息动作，不过美股大盘对此反应平淡，最终基本持平收盘。",
+ "body": [
+  "在美联储主席凯文·沃尔什（Kevin Warsh）的任期内，美国股市迎来了又一次利率上调。这是他上台后的第二次加息，美联储同时释放了未来可能继续收紧货币政策的信号，不过当天的美国股市表现得相当淡定，最终几乎没有起伏、基本持平收盘。",
+  "这次利率决议不仅落地了当下的加息，还给出了未来的政策走向。面对通胀与经济形势，美联储的这一决定再次牵动着市场投资者的神经，也让大家的钱袋子和借贷成本面临新的变化。"
+ ],
+ "tags": [
+  "美联储",
+  "加息",
+  "美股",
+  "财经快讯"
+ ],
+ "original_title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+ "lang": "en",
+ "published": "2026-12-09T21:52:00+00:00",
+ "created": "2026-12-10T07:41:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

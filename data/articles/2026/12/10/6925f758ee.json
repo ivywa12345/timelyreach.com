@@ -1,0 +1,26 @@
+{
+ "key": "6925f758ee",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/sumitomo-mitsui-trust-sells-70-billion-of-riskiest-bank-bonds",
+ "title": "日本三井住友信托大手笔，狂发700亿高风险债券！",
+ "summary": "三井住友信托集团发售了700亿日元（约合4.35亿美元）的最高风险银行债券，在今年创纪录的发行潮中备受关注。",
+ "body": [
+  "近期日本金融市场迎来一波发行热潮，三井住友信托集团（Sumitomo Mitsui Trust Group Inc.）出手定价了 **700亿日元**（约合 **4.35亿美元**）的高风险银行债券。",
+  "这类债券属于银行资本工具中风险最高的一种，其清偿顺序仅排在股票的前面，属于垫底级别。不过，今年这类高风险金融工具的发行量已经创下了历史记录，市场需求依然火热。",
+  "对于海外华人投资者来说，此类高风险高回报的金融产品往往伴随着不小的波动性。在全球经济环境复杂多变的当下，这也提醒我们在关注海外资产配置时，需要格外留意各类金融机构的资本运作风险，看紧自己的钱包。"
+ ],
+ "tags": [
+  "日本金融",
+  "三井住友",
+  "债券发行",
+  "资产配置"
+ ],
+ "original_title": "Sumitomo Mitsui Trust Sells ¥70 Billion of Riskiest Bank Bonds",
+ "lang": "en",
+ "published": "2026-12-10T06:58:35+00:00",
+ "created": "2026-12-10T07:40:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

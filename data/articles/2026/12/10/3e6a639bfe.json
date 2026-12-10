@@ -1,0 +1,27 @@
+{
+ "key": "3e6a639bfe",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+ "title": "68岁退休拿40万美元了一次性赔偿，税会把我吃垮吗？",
+ "summary": "一位68岁的退休老人来信咨询，自己年收入98,000美元，若获得40万美元的一次性赔偿金，是否会面临沉重的税务打击。",
+ "body": [
+  "近日，一位68岁的退休老人向财经媒体MarketWatch的专栏作家昆汀·弗特雷尔（Quentin Fottrell）求助，称自己目前的生活费为每年 **98,000美元**，手里还有传统个人退休账户（Traditional IRA）未转入罗斯个人退休账户（Roth IRA）。他最担心的是，如果突然拿到 **400,000美元** 的一次性诉讼或协议赔偿金（lump-sum settlement），会不会交巨额税款把自己“压垮”。",
+  "## 退休理财与税务困境",
+  "这位老人坦言，自己虽然有足够的存款来支付转 Roth IRA 时产生的税费，但过去一直没有操作。如今面对这笔巨额的一次性资金注入，如何合理规划税务成了他最大的心病。在美国，一次性到账的大笔资金往往会被计入当年的应纳税所得额，极易将纳税人推入更高的联邦所得税税率档次。",
+  "这类税务问题对于海外华人和本地退休族来说都很常见。大额的突发收入不仅可能大幅增加当年的所得税负担，还可能影响医疗保险（如 Medicare）保费或是其他与收入挂钩的退休福利。面对类似情况，专业理财建议通常是咨询注册会计师（CPA）或财务规划师，通过分期领取或其他避税工具来平摊税负。"
+ ],
+ "tags": [
+  "退休规划",
+  "美国税务",
+  "理财投资",
+  "海外生活"
+ ],
+ "original_title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+ "lang": "en",
+ "published": "2026-12-10T01:45:00+00:00",
+ "created": "2026-12-10T07:38:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,33 @@
+{
+ "key": "839c564cba",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+ "title": "国产AI被反超？美国大模型不仅性能遥遥领先，连价格也更便宜了",
+ "summary": "根据行业基准测试机构Artificial Analysis的最新排名，美国AI模型在性能上大幅领先，前十名中已不见中国模型的踪影，且美国产品的性价比优势也正在显现。",
+ "body": [
+  "中美AI实力对比再生变化！根据行业情报基准测试机构Artificial Analysis截至周四的最新排名，全球前十名AI模型已被Anthropic、OpenAI和谷歌（Google）等美国巨头垄断，**没有一个中国AI模型进入前十**。",
+  "## 优势正在逐渐消失",
+  "知名智库荣鼎集团（Rhodium Group）在周四的一份报告中指出，过去中国AI实验室主要靠“开源、便宜且足够好用”来获得竞争优势，但这三大优势现在都面临侵蚀。此前，OpenAI在9月发布了GPT-6模型，在“单任务成本”上甚至比领先的中国AI模型还要便宜。",
+  "不过，中国本土大模型也在奋起直追。在本月最新发布的产品中，MiniMax的MiniMax-M4排名第11位，月之暗面（Moonshot）的Kimi K3.1 Pro紧随其后。此外，由于美国近期对英伟达（Nvidia）对华芯片销售实施了新的限制和审查，中国企业在获取用于训练新AI模型的先进半导体方面受到了进一步制约。",
+  "## 商业化成破局关键",
+  "尽管AI模型的性能排名激烈，但如何实现可持续的商业化收入仍是中美企业共同面临的课题。在技术竞争之外，中国科技巨头正纷纷加码企业级AI工具，试图通过场景落地来吸引用户。",
+  "- 腾讯推出了强调AI代理作为跨应用任务执行新界面的 WorkBuddy\n- 字节跳动将AI嵌入到成熟数字办公空间的飞书（Feishu）\n- 阿里巴巴正式成立AI业务专属部门，专注企业级工具 Qwen Work",
+  "行业分析师指出，目前这些企业级AI工具在跨网站和跨软件流畅运行方面仍面临挑战，未来谁能真正打通这一市场还有待观察。",
+  "对于关注科技股投资或从事AI行业的海外华人来说，中美AI在算力限制下的此消彼长，不仅关乎全球科技格局的演变，也直接影响着相关企业的商业前景和投资价值。"
+ ],
+ "tags": [
+  "人工智能",
+  "中美科技战",
+  "大模型排名",
+  "OpenAI",
+  "国产AI"
+ ],
+ "original_title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+ "lang": "en",
+ "published": "2026-12-10T07:24:51+00:00",
+ "created": "2026-12-10T07:39:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

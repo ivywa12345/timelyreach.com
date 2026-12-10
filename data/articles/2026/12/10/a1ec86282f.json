@@ -1,0 +1,25 @@
+{
+ "key": "a1ec86282f",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-09/modi-carney-likely-to-announce-trade-deal-intelligence-sharing-pact-in-canada",
+ "title": "印加关系要破冰？传两国本周将宣布贸易与情报合作",
+ "summary": "知情人士透露，印度和加拿大领导人本周会晤时，预计将宣布一项临时贸易协议以及涵盖军事训练和情报共享的合作协议。",
+ "body": [
+  "消息人士透露，印度和加拿大两国领导人本周会晤时，预计将宣布一项**临时贸易协议**以及涵盖军事训练和情报共享的合作协议。",
+  "根据彭博社报道，知情人士表示，双方有望借此次高层会面推动双边关系取得实质性进展，相关合作协议将涉及军事训练和情报共享等敏感领域。不过目前官方尚未公布具体细节。"
+ ],
+ "tags": [
+  "印度",
+  "加拿大",
+  "贸易协议",
+  "国际关系"
+ ],
+ "original_title": "Modi, Carney Likely to Announce Trade Deal, Intelligence-Sharing Pact in Canada",
+ "lang": "en",
+ "published": "2026-12-09T18:12:09+00:00",
+ "created": "2026-12-10T07:39:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

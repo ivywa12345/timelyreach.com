@@ -1,0 +1,27 @@
+{
+ "key": "07b1cd511b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/egypt-inflation-quickens-for-first-time-since-july-on-war-impact",
+ "title": "中东战火波及！埃及通胀几个月来首次抬头",
+ "summary": "受中东战事影响，埃及通货膨胀率在经历数月回落后首次出现反弹，此前埃及央行曾罕见加息以遏制经济压力。",
+ "body": [
+  "据彭博社（Bloomberg）报道，由于受到战争影响，埃及的通货膨胀率自去年7月以来首次出现加速上升。在此之前，为了应对伊朗相关冲突带来的经济压力，埃及曾采取了罕见的加息举措。",
+  "## 战火引发的经济压力",
+  "埃及官方此次面临的通胀抬头，主要是受到地区地缘政治紧张局势的直接冲击。尽管埃及央行此前已经通过提高利率试图稳住物价、化解潜在风险，但战局带来的外部压力依然推高了国内的物价水平。",
+  "这次通胀的回升打破了几个月来的平稳态势，也让外界对该地区未来的经济走势产生了新的担忧。"
+ ],
+ "tags": [
+  "埃及",
+  "通货膨胀",
+  "中东局势",
+  "彭博社"
+ ],
+ "original_title": "Egypt Inflation Quickens for First Time Since July on War Impact",
+ "lang": "en",
+ "published": "2026-12-10T07:10:30+00:00",
+ "created": "2026-12-10T07:39:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

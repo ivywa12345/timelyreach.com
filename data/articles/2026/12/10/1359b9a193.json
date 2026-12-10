@@ -1,0 +1,28 @@
+{
+ "key": "1359b9a193",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_Technology",
+ "title": "为了绕过芯片禁令，中国科技公司把主意打到了美国本土？",
+ "summary": "中国科技高管Lydia Zhang透露，她于11月下旬在硅谷待了一周，试图弄清楚如何在美国本土获取英伟达（Nvidia）芯片以规避出口管制。",
+ "body": [
+  "中国科技公司为了搞到受限制的高端芯片，现在连美国本土都不放过了。根据《华尔街日报》的报道，中国一家科技公司的企业高管Lydia Zhang在11月下旬特意跑去硅谷待了一周，四处打听能不能在美国境内搞到英伟达（Nvidia）的芯片，以此来绕过严格的出口管制。",
+  "## 硅谷寻芯的幕后背景",
+  "美国政府近年来对向中国出口高端人工智能芯片实施了重重封锁，导致国内科技企业在获取算力时面临巨大困难。在这种背景下，部分企业开始寻找各种可能的灰色地带或替代方案，甚至将目光投向了芯片设计和研发大本营的美国硅谷本土。",
+  "这次被曝光的行动折射出当前中国科技企业在算力焦虑下的真实处境：面对层层加码的出口限制，业界仍在千方百计寻找突破口，以维持在人工智能领域的研发竞争力。"
+ ],
+ "tags": [
+  "英伟达",
+  "芯片禁令",
+  "人工智能",
+  "硅谷",
+  "科技新闻"
+ ],
+ "original_title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+ "lang": "en",
+ "published": "2026-12-10T03:00:00+00:00",
+ "created": "2026-12-10T07:38:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

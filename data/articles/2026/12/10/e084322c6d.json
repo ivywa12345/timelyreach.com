@@ -1,0 +1,25 @@
+{
+ "key": "e084322c6d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/le-pen-s-party-won-t-support-friday-no-confidence-votes-tanguy",
+ "title": "法国极右翼松口？勒庞政党决定不投不信任票",
+ "summary": "法国极右翼政党国民联盟（National Rally）核心议员表示，该党将不支持周五针对政府的不信任动议，这为总理塞巴斯蒂安·勒科尔尼（Sebastien Lecornu）推进2027年预算案缓解了压力。",
+ "body": [
+  "法国政坛迎来了一个暂时喘息的机会。据彭博社报道，法国极右翼总统候选人玛丽娜·勒庞（Marine Le Pen）所在政党的一位关键议员于近日明确表示，他们将不会支持周五针对政府的不信任动议。",
+  "在此之前，法国总理塞巴斯蒂安·勒科尔尼（Sebastien Lecornu）正艰难地寻求通过关键的 **2027年预算案**。极右翼政党的这一表态，直接减轻了现政府垮台的政治压力，也让这项备受关注的财政预算案迎来了通过的曙光。"
+ ],
+ "tags": [
+  "法国政治",
+  "勒庞",
+  "预算案",
+  "欧洲政坛"
+ ],
+ "original_title": "Le Pen’s Party Won’t Support Friday No-Confidence Votes: Tanguy",
+ "lang": "en",
+ "published": "2026-12-10T06:52:16+00:00",
+ "created": "2026-12-10T07:41:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

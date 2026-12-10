@@ -1,0 +1,26 @@
+{
+ "key": "de38b8d490",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/its-true-canada-needs-to-beef-up-its-military-681e4b1f?mod=rss_opinion",
+ "title": "美国又来催了！加拿大真的得加点军费了？",
+ "summary": "特朗普并非首个抱怨渥太华防务投入不足的美国总统，加拿大在北美防务上的长期懈怠再次引发关注。",
+ "body": [
+  "说出来你可能不信，特朗普还真不是第一个嫌弃加拿大国防不够给力的美国总统。多年来，华盛顿一直在敦促渥太华承担更多北美防务责任，但进展似乎十分有限。",
+  "> “特朗普并非首个抱怨渥太华防务投入不足的美国总统。”——作者 Joe Varner",
+  "对于身处海外的华人来说，美加之间的防务压力不仅关乎宏观地缘政治，也可能在长期影响两国的财政支出、边境政策以及整体经济走向。"
+ ],
+ "tags": [
+  "加拿大",
+  "美国",
+  "军事防务",
+  "特朗普"
+ ],
+ "original_title": "It’s True: Canada Needs to Beef Up Its Military",
+ "lang": "en",
+ "published": "2026-12-09T22:45:00+00:00",
+ "created": "2026-12-10T07:37:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

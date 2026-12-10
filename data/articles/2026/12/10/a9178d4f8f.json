@@ -1,0 +1,24 @@
+{
+ "key": "a9178d4f8f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/bank-bulls-see-golden-period-lasting-another-year-taking-stock",
+ "title": "还能接着涨？欧洲银行业五连阳后被看好",
+ "summary": "尽管欧洲银行业股票已经经历了五年亮眼的表现，但市场迹象表明，这一上涨势头可能还将延续一年。",
+ "body": [
+  "近期有迹象显示，现在就断言欧洲银行业股票（European banking stocks）的涨势已经结束还为时过早，这个板块有望再迎来一年的黄金增长期。",
+  "回顾过去，欧洲银行业在过去五年中表现十分惊艳，吸引了大量投资者的目光。Bloomberg（彭博社）指出，多项市场证据表明，这一传统板块的上涨潜力尚未耗尽，未来依然具备继续走高的实力。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "银行业",
+  "金融投资"
+ ],
+ "original_title": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year",
+ "lang": "en",
+ "published": "2026-12-10T07:17:43+00:00",
+ "created": "2026-12-10T07:37:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

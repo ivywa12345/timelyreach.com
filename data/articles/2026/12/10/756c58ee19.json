@@ -1,0 +1,25 @@
+{
+ "key": "756c58ee19",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7?mod=rss_worldnews",
+ "title": "胡塞武装导弹满天飞，沙特王储怎么隐身了？",
+ "summary": "沙特阿拉伯王储穆罕默德·本·萨勒曼在胡塞武装袭击升级之际，一反常态地保持沉默，引发外界关注。",
+ "body": [
+  "近期中东局势持续紧张，也门胡塞武装（Houthi）对沙特阿拉伯（Saudi Arabia）的袭击不断升级，但过去十年里一直作为沙特改革代言人的王储穆罕默德·本·萨勒曼（Crown Prince Mohammed bin Salman）却迟迟没有向全国发表讲话，引发了外界的种种猜测。",
+  "回顾过去十年，这位沙特王储一直是国家政治经济改革的核心人物，无论是在国内的大刀阔斧还是对外政策上，一向都站在聚光灯下。然而面对此次日益严峻的安全挑战，他却选择留在幕后，保持了罕见的沉默。"
+ ],
+ "tags": [
+  "沙特王储",
+  "胡塞武装",
+  "中东局势",
+  "国际新闻"
+ ],
+ "original_title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
+ "lang": "en",
+ "published": "2026-12-10T03:00:00+00:00",
+ "created": "2026-12-10T07:37:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

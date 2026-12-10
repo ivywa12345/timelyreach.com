@@ -1,0 +1,24 @@
+{
+ "key": "7cfac09ec9",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299?mod=rss_worldnews",
+ "title": "FBI局长突然神秘访俄？网上飞机追踪器泄了底",
+ "summary": "联邦调查局局长帕特尔突访俄罗斯引发各方猜测，目前美官方已确认这一未公开的行程。",
+ "body": [
+  "近日，在线飞机追踪器捕捉到一架美国政府专机在莫斯科降落，引发了外界的种种猜测。随后，这一消息得到了证实，联邦调查局（FBI）局长帕特尔（Patel）对俄罗斯进行了一次事先未宣布的访问。",
+  "此次行程在社交媒体和网络上引发了广泛关注与讨论，但截至目前，美官方尚未披露此次访问的具体议程和会谈细节。"
+ ],
+ "tags": [
+  "FBI",
+  "俄罗斯",
+  "国际新闻"
+ ],
+ "original_title": "FBI Director Patel Makes Unannounced Trip to Russia",
+ "lang": "en",
+ "published": "2026-12-09T22:10:00+00:00",
+ "created": "2026-12-10T07:38:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

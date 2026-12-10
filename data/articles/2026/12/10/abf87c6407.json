@@ -1,0 +1,29 @@
+{
+ "key": "abf87c6407",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/military/inside-payload-bay-chinas-secret-spaceplane",
+ "title": "太科幻！商业卫星拍到中国神秘太空飞机舱门打开",
+ "summary": "卫星影像与情报提供商 Vantor 发布了人工智能“太空哨兵”平台，并首次公开了中国神秘太空飞机在轨道上打开载荷舱的高清卫星照片，引发外界对中美太空军事竞争的关注。",
+ "body": [
+  "卫星影像与情报提供商 Vantor（前身为 Maxar Intelligence）近日推出了由人工智能驱动的“太空哨兵”（Space Sentry）平台，并顺势抛出了一组前所未见的震撼照片——直接拍到了中国神秘太空飞机在轨打开载荷舱内部的画面。",
+  "## 舱内细节曝光",
+  "根据 Vantor 卫星分别在 **11月23日** 和 **11月30日** 捕获的图像显示，这架中国测试航天器（即太空飞机）在轨道上打开了其载荷舱，不仅部署了太阳能电池阵列，舱内的一个神秘组件也清晰可见。Vantor 美国政府业务执行副总裁兼总经理威尔·科科斯（Will Cocos）表示：“单张图片能告诉你的信息有限，你需要了解航天器随时间推移的行为方式。”",
+  "## 中美太空竞争加剧",
+  "此次影像的发布正值大国博弈敏感时期。据分析，中国和俄罗斯正在开发和部署能够在太空中干扰或破坏卫星的能力，这让支持通信、导航、情报和导弹预警的系统面临风险。与此同时，美国的同类机型——X-37B 太空飞机目前已进行了 **8次** 任务（7次已完成，第1次仍在轨道运行）。这些迹象表明，中美两国在太空领域的军事竞争正在不断加剧，太空战在不久的将来势必成为焦点。"
+ ],
+ "tags": [
+  "太空飞机",
+  "中美竞争",
+  "卫星影像",
+  "航天科技",
+  "Vantor"
+ ],
+ "original_title": "Inside The Payload Bay Of China's Secret Spaceplane",
+ "lang": "en",
+ "published": "2026-12-10T06:00:00+00:00",
+ "created": "2026-12-10T07:39:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
