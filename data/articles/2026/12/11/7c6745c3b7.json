@@ -1,0 +1,26 @@
+{
+ "key": "7c6745c3b7",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+ "title": "昨天刚惊魂未定，今天股市怎么又涨回来了？",
+ "summary": "美股在经历周四的大跌后周五回升，同时原油价格因需求疲软而大幅下跌。",
+ "body": [
+  "美股在周四经历了一场市场惊吓（Freakout）之后，周五迎来了反弹，主要股指纷纷上涨。",
+  "与此同时，原油市场传出消息，由于市场需求疲软，油价出现了大幅下挫。",
+  "对于关注投资和资产配置的海外华人来说，近期市场的剧烈波动提醒我们需要格外关注宏观经济数据对股市和油价的连锁反应，及时评估自身的投资组合风险。"
+ ],
+ "tags": [
+  "美股",
+  "股市行情",
+  "油价下跌",
+  "海外投资"
+ ],
+ "original_title": "Stock Market Today: Stocks Rise After Thursday’s Freakout",
+ "lang": "en",
+ "published": "2026-12-11T10:06:26+00:00",
+ "created": "2026-12-11T18:07:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

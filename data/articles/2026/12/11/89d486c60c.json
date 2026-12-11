@@ -1,0 +1,29 @@
+{
+ "key": "89d486c60c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+ "title": "油价又跌了！欧洲股市连着两天“打摆子”，这回谁最受伤？",
+ "summary": "欧洲股市连续两个交易日走低，能源股成重灾区，背后还有美联储利率政策和AI投资降温的隐忧。",
+ "body": [
+  "欧洲股市最近有点“蔫”，连续两天集体走低。罪魁祸首之一就是油价下跌，拖累了能源板块的表现，让投资者的情绪变得相当谨慎。",
+  "## 市场为什么“绿”了？",
+  "这次下跌不仅仅是因为能源价格的波动，市场还笼罩在两层阴影之下：首先是大家对美联储（Federal Reserve）迟迟不降息的“鹰派”预期感到焦虑；其次，近期 AI 领域投融资热度显露疲态，资本市场开始担心前期疯狂烧钱的 AI 项目是否真的能持续造血。",
+  "## 对咱们有什么影响？",
+  "对于在海外打拼的华人来说，欧洲股市的震荡虽远，但逻辑互通。如果美联储继续维持高利率，意味着房贷利息和借贷成本短期内很难松动；而 AI 投资的冷却信号则提醒大家，在关注科技行情时要多留个心眼，不要盲目跟风，毕竟全球资本市场的流动性预期正在发生微妙的改变。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "能源板块",
+  "美联储",
+  "AI投资",
+  "全球金融"
+ ],
+ "original_title": "European Stocks Decline as Lower Oil Prices Hit Energy Shares",
+ "lang": "en",
+ "published": "2026-12-11T08:20:30+00:00",
+ "created": "2026-12-11T18:11:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "d0d0930caf",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+ "title": "手脚不干净？美联储出手禁业三家银行前员工",
+ "summary": "美联储对三家银行的前员工发布联合禁业令，涉及挪用客户资金和内部贪污等违规行为。",
+ "body": [
+  "美联储（Federal Reserve Board）在周五发布公告，宣布对三名来自不同银行的前雇员正式实施执法行动，永久禁止他们从事银行业务。",
+  "这三起案件分别发生在俄克拉荷马州、夏威夷州和德克萨斯州，涉事人员均已被禁止再次进入金融行业：\n- 俄克拉荷马州 BancFirst 前员工库尔蒂斯·威尔逊（Kurtis S. Wilson）：因挪用客户资金被禁业\n- 夏威夷州夏威夷银行（Bank of Hawaii）前员工乔丹·弗朗西斯·L·瓦伦苏埃拉（Jordan Francis L. Valenzuela）：因银行内部贪污被禁业\n- 德克萨斯州弗罗斯特银行（Frost Bank）前员工小卡尔文·W·纳尔逊（Calvin W. Nelson, Jr.）：因银行内部贪污被禁业",
+  "近年来金融监管机构对行业内部的合规和职业操守审查愈发严格。这再次提醒大家，金融从业人员一旦触碰法律和职业底线，不仅会丢掉饭碗，还将面临终身行业禁入的严厉惩罚。"
+ ],
+ "tags": [
+  "美联储",
+  "银行监管",
+  "金融合规",
+  "华人理财"
+ ],
+ "original_title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+ "lang": "en",
+ "published": "2026-12-11T16:00:00+00:00",
+ "created": "2026-12-11T18:09:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

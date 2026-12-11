@@ -1,0 +1,25 @@
+{
+ "key": "c0e66eb74a",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f?mod=rss_Technology",
+ "title": "堪萨斯城一家健身房，怎么就成了UFC假赛风暴的中心？",
+ "summary": "根据华尔街日报报道，堪萨斯城郊区的一家健身房被检察官指出与相隔三年发生的数起UFC假赛丑闻有着共同的联系。",
+ "body": [
+  "近日，一场涉及终极格斗冠军赛（UFC）的假赛丑闻引发关注。根据检察官透露，相隔三年发生的多起假赛事件背后，竟然有着一个共同的源头——位于堪萨斯城郊区的一家健身房。",
+  "目前该案件仍在调查中，司法部门正在深入挖掘该健身房在这些操纵比赛事件中所扮演的具体角色，以及涉案人员是如何一步步影响比赛结果的。"
+ ],
+ "tags": [
+  "UFC",
+  "假赛丑闻",
+  "体育新闻",
+  "海外华人"
+ ],
+ "original_title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
+ "lang": "en",
+ "published": "2026-12-11T15:05:00+00:00",
+ "created": "2026-12-11T18:10:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

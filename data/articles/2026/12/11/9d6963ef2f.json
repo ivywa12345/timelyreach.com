@@ -1,0 +1,25 @@
+{
+ "key": "9d6963ef2f",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+ "title": "美联储突然变脸要加息？其实是被这俩字给逼急了！",
+ "summary": "美联储官员近期突然一改常态，对通胀和加息态度变得强硬，MarketWatch分析指出，这背后的核心原因就是通胀的“溢出效应”。",
+ "body": [
+  "面对持续了一年多且顽固不化的美国通胀，为什么美联储官员最近突然开始大放狠词、甚至考虑激进加息了？财经媒体 MarketWatch 的记者 Jeffry Bartash 给出了答案：原因很简单，就两个字——溢出（Spillover）。",
+  "过去这一年多里，美国通货膨胀一直居高不下。然而最近一段时间，美联储的态度发生了微妙而明显的转变，开始频频释放可能继续加息的强硬信号。根据分析，这种转变并不是因为短期的数据波动，而是因为通胀的影响已经开始扩散，产生了无法忽视的溢出效应，迫使美联储官员不得不坐不住了，开始重拳出击。"
+ ],
+ "tags": [
+  "美联储",
+  "通胀",
+  "加息",
+  "美国经济"
+ ],
+ "original_title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+ "lang": "en",
+ "published": "2026-12-11T18:01:00+00:00",
+ "created": "2026-12-11T18:09:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

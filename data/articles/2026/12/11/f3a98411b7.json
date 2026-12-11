@@ -1,0 +1,26 @@
+{
+ "key": "f3a98411b7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive",
+ "title": "美国众议院通过新农业法案：E15汽油有望全年开卖！",
+ "summary": "美国众议院通过了延宕已久的新农业法案，其中包含允许全年、全国范围内销售高乙醇含量的E15汽油，这对急于消化过剩玉米供应的农业集团来说是一大胜利。",
+ "body": [
+  "美国众议院近日终于通过了一项备受关注的新农业法案（Farm Bill），其中最引人注目的一点，是决定允许全美全年销售更高乙醇含量的 **E15汽油**。",
+  "这项法案的通过，对于一直焦急寻找销路的美国农业集团来说无疑是一场及时雨。近年来玉米供应不断膨胀，种植户们急需扩大市场需求来消化库存。随着E15汽油解禁全年销售，玉米种植业者终于迎来了他们期盼已久的胜利。"
+ ],
+ "tags": [
+  "美国农业法案",
+  "E15汽油",
+  "美国众议院",
+  "玉米供应",
+  "能源政策"
+ ],
+ "original_title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
+ "lang": "en",
+ "published": "2026-12-11T15:57:13+00:00",
+ "created": "2026-12-11T18:08:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

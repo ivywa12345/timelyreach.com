@@ -1,0 +1,26 @@
+{
+ "key": "d68f530395",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+ "title": "利用保险代理人，这伙人设局坑走5000万美元！",
+ "summary": "一名骗子通过保险代理人兜售高达5000万美元的庞氏骗局，再次暴露出熟人推荐和信任背书在投资诈骗中的巨大破坏力。",
+ "body": [
+  "投资骗局往往最会利用销售人员与邻居、熟人之间建立起来的信任关系，最近一起曝光的案件就是典型。根据《华尔街日报》专栏作家杰森·茨威格 (Jason Zweig) 的报道，一名诈骗分子竟然通过保险代理人作为“白手套”，成功向投资者推销了一个规模高达 **5000万美元** 的庞氏骗局。",
+  "这类案件的套路通常是利用保险代理人日常积累的客户信任。许多海外华人在买保险或做理财时，习惯了对熟人或专业代理人的顺从，往往放松了对投资项目本身的警惕。骗子正是看中了这一点，通过代理人将有毒的金融产品源源不断地卖出去。",
+  "我们在面对熟人推荐的高回报投资时，千万不要只看交情就盲目掏钱。在把辛苦赚来的美金交出去之前，一定要对项目的底层资产进行彻底调查，避免落入庞氏骗局的陷阱，守护好自己的钱包和资产安全。"
+ ],
+ "tags": [
+  "庞氏骗局",
+  "投资防骗",
+  "保险代理人",
+  "海外理财安全"
+ ],
+ "original_title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+ "lang": "en",
+ "published": "2026-12-11T14:00:00+00:00",
+ "created": "2026-12-11T18:09:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

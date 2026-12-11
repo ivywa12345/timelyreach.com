@@ -1,0 +1,33 @@
+{
+ "key": "aa6c019c15",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+ "title": "美国运通等大厂401(k)系统瘫痪！几百万人的养老钱被锁，遭遇集体诉讼",
+ "summary": "美国知名养老金服务商Principal Financial Group发生持续数日的系统故障，导致美国运通、香料巨头McCormick等多家大公司的员工无法登录、调整或提取401(k)退休账户。Principal称系统遭可疑活动而主动断网排查，目前已面临退休投资者的集体诉讼。",
+ "body": [
+  "近日，包括美国运通（American Express）和香料巨头麦考密克（McCormick）在内的多家美国大公司纷纷向员工发出警告，称其401(k)退休金服务商Principal Financial Group（简称Principal）发生系统故障，导致员工无法正常访问和操作自己的退休账户。",
+  "## 影响波及多家知名企业",
+  "这场故障已经持续超过一周，波及范围极广。根据各公司提交给美国证券交易委员会（SEC）的文件显示：",
+  "- 美国运通的系统黑客黑障始于12月4日，员工无法登录查看账户信息\n- 麦考密克自12月3日起受影响，员工无法更改缴款或申请困难提现\n- 连锁便利店Casey's General Stores和First Community Bankshares等中小企业及银行也纷纷中招",
+  "Principal在官方网站上回应称，其在12月2日首次发现“可疑活动”，为了“保护客户数据和账户”，主动将部分后端和面向客户的系统离线。公司强调，目前的退休储蓄是“安全的并且仍在投资中”，调查仍在进行，若个人信息受影响将另行通知。",
+  "## 投资者怒告并面临诉讼",
+  "面对账户被锁的困境，愤怒的退休投资者已于周三在美国艾奥瓦州南区联邦地区法院提起拟议的集体诉讼，指控Principal未能提供账户访问权限，给他们造成了财务损失，并违反了《雇员退休收入保障法》（ERISA）。",
+  "虽然联邦法律通常要求服务商在黑障期前30天发出通知，但Principal在12月9日发布的公告中表示，由于情况具有不可预测性，无法提前发出通知。",
+  "对于在美华人打工人来说，年终岁尾正是调整投资组合、规划税务的好时机。如果你的401(k)恰好托管在Principal或其合作机构，近期务必多留心账户动态，如遇到无法登录或操作受阻，建议及时保存相关截图并关注公司的官方HR通知。"
+ ],
+ "tags": [
+  "401k",
+  "美国运通",
+  "养老金",
+  "系统故障",
+  "集体诉讼"
+ ],
+ "original_title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+ "lang": "en",
+ "published": "2026-12-11T17:19:37+00:00",
+ "created": "2026-12-11T18:09:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

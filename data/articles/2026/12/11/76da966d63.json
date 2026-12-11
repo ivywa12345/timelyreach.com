@@ -1,0 +1,28 @@
+{
+ "key": "76da966d63",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding",
+ "title": "AI烧钱无底洞？华尔街盯上的“私人信贷”可能也不够用了！",
+ "summary": "彭博社分析指出，随着人工智能（AI）融资进入下一阶段，“私人信贷2.0”模式可能无法满足庞大的资金需求。",
+ "body": [
+  "人工智能（AI）的烧钱大战还在升级，但华尔街正面临一个大麻烦：下一阶段的巨额融资究竟从哪儿来？",
+  "## 资本缺口巨大",
+  "- AI基础设施建设需要天文数字般的资金支持\n- 被寄予厚望的“私人信贷2.0（Private credit 2.0）”可能面临资金枯竭的风险\n- 传统的融资渠道和目前的非银行借贷规模，或许根本无法填补AI行业未来的巨大资金黑洞",
+  "对于关注科技股投资的海外华人来说，AI产业链的资金链条是否稳固，将直接关乎相关企业的估值和你的投资钱包。如果后续资金跟不上，这股AI狂潮可能会踩下急刹车。"
+ ],
+ "tags": [
+  "人工智能",
+  "华尔街",
+  "私人信贷",
+  "AI融资",
+  "海外投资"
+ ],
+ "original_title": "The Big Problem with the Next Leg of AI funding",
+ "lang": "en",
+ "published": "2026-12-11T16:33:07+00:00",
+ "created": "2026-12-11T18:13:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

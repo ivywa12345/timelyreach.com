@@ -1,0 +1,30 @@
+{
+ "key": "96ffd0af4f",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+ "title": "年底美股波动心慌？学会“税损收割”这招，帮你省下一笔真金白银",
+ "summary": "随着年底临近，面对动荡的市场行情，投资者如何利用“税损收割”策略来优化报税，减少不必要的支出？",
+ "body": [
+  "又到了年底报税规划的关键期。最近美股市场在AI板块热度回落和高利率预期的双重夹击下波动不断，不少投资者的账户也跟着“坐过山车”。如果你手里持有的部分股票目前处于亏损状态，现在其实是个盘点仓位、通过“税损收割”（Tax-loss harvesting）来省税的好时机。",
+  "## 什么是“税损收割”？",
+  "简单来说，就是趁着投资亏损时，把这些亏损的股票卖掉，用这部分“损失”去抵消你今年赚到的资本利得。根据税务规则，如果亏损超过了获利，你甚至可以利用超出部分来抵消每年最高 **3000美元** 的普通收入，剩下的亏损还能结转到以后年度使用。",
+  "## 操作时的注意事项",
+  "- 不要违规触碰“洗售规则”（Wash-sale rule）：如果你卖出亏损股票后的30天内，买入了完全相同或实质相似的股票，这笔亏损在报税时就不能用来抵扣了。\n- 考虑交易成本：卖出和买入过程中的佣金或买卖价差（Spread）需要纳入考量，确保省下的税钱高于交易成本。\n- 维持投资纪律：不要为了省税而打乱长期的资产配置计划，如果这只股票从长线看依然优秀，考虑换成同类板块的其他产品来保持市场敞口。",
+  "对于在美华人来说，合理的税务筹划直接关系到每一年的“报税单”。在市场表现不佳的年份，与其看着账户心疼，不如主动出击把账面损失转化为抵税利器，变相守住自己的钱袋子。"
+ ],
+ "tags": [
+  "美股",
+  "报税",
+  "税务规划",
+  "投资理财",
+  "税损收割"
+ ],
+ "original_title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+ "lang": "en",
+ "published": "2026-12-11T17:49:00+00:00",
+ "created": "2026-12-11T18:12:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

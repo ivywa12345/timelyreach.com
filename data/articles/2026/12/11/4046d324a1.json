@@ -1,0 +1,28 @@
+{
+ "key": "4046d324a1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758?mod=rss_worldnews",
+ "title": "从总理变回反对派领袖，内塔尼亚胡卸任后麻烦才刚开始？",
+ "summary": "以色列前总理内塔尼亚胡卸任并转任反对派领袖后，正面临10月7日袭击事件调查、腐败审判以及国际逮捕令等多重法律与政治挑战。",
+ "body": [
+  "随着以色列政坛变动，前总理内塔尼亚胡（Benjamin Netanyahu）正式卸任并成为反对派领袖，然而等待他的却是一条充满危机与挑战的道路。",
+  "## 四面楚歌的法律困境",
+  "目前悬在内塔尼亚胡头上的不仅是国内外的多重压力，其面临的法律危机主要包含以下几个方面：",
+  "- 针对10月7日哈马斯袭击事件的独立调查正在逼近\n- 多起长期的腐败审判仍在审理当中\n- 面临来自国际社会的逮捕令威胁",
+  "对于这位长期主导以色列政坛的政客而言，失去总理豁免权和行政主导权后，如何应对接踵而至的司法诉讼将是他接下来最大的政治考验。"
+ ],
+ "tags": [
+  "以色列",
+  "内塔尼亚胡",
+  "国际政治",
+  "法律诉讼"
+ ],
+ "original_title": "Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office",
+ "lang": "en",
+ "published": "2026-12-11T17:00:00+00:00",
+ "created": "2026-12-11T18:07:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

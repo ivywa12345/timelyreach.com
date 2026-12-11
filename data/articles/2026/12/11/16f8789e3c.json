@@ -1,0 +1,26 @@
+{
+ "key": "16f8789e3c",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/us-seizes-plane-canadian-pilot-used-to-drop-leaflets-over-havana",
+ "title": "加拿大飞行员古巴撒传单，飞机在美国被扣了！",
+ "summary": "上周在古巴哈瓦那上空撒传单引发轰动的一名加拿大飞行员已被停飞，其驾驶的飞机目前已被美国扣押。",
+ "body": [
+  "上周在古巴首都哈瓦那上空低空飞行并抛洒政治传单的加拿大飞行员（Canadian pilot）摊上大事了，不仅本人已经被停飞，连他使用的飞机也被美国执法部门扣押。",
+  "这起事件发生在上一周，当时这架飞机突然出现在哈瓦那上空，机上人员向下抛洒传单。这一举动不仅让古巴政府高度警惕，也让当地反对派阵营颇为激动。目前，关于这名飞行员的具体身份以及美国扣押飞机的进一步细节仍在处理中。",
+  "彭博社（Bloomberg）记者 Jim Wyss 报道指出，这次越境撒传单的行动已经引起了相关国家的高度关注，后续是否会涉及跨国法律追责还有待观察。"
+ ],
+ "tags": [
+  "古巴",
+  "加拿大",
+  "美国执法",
+  "海外新闻"
+ ],
+ "original_title": "US Seizes Plane Canadian Pilot Used to Drop Leaflets Over Havana",
+ "lang": "en",
+ "published": "2026-12-11T17:52:37+00:00",
+ "created": "2026-12-11T18:08:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
