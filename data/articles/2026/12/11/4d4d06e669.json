@@ -1,0 +1,25 @@
+{
+ "key": "4d4d06e669",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/10/seeking-limits-on-deportations",
+ "title": "最高法院开审！移民驱逐手段合法吗？",
+ "summary": "美国最高法院正在审理一项关于如何震慑和限制移民的案件，这关乎驱逐出境方法的合法性。",
+ "body": [
+  "美国最高法院目前正在审理一起备受关注的案件，核心议题是评估和探讨限制移民手段的合法性，以此来判断政府在震慑和驱逐移民时所使用的方法是否合规。",
+  "这起案件直接关系到美国移民政策的走向，也牵动着无数身在美国的移民以及关心移民议题的民众的心。最高法院的最终裁决，可能会对未来的边境管控和移民法律诉讼产生深远影响。"
+ ],
+ "tags": [
+  "美国最高法院",
+  "移民政策",
+  "驱逐出境",
+  "法律"
+ ],
+ "original_title": "Seeking limits on deportations",
+ "lang": "en",
+ "published": "2026-12-10T14:07:35+00:00",
+ "created": "2026-12-11T03:56:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

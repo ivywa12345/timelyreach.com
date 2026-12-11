@@ -1,0 +1,29 @@
+{
+ "key": "b0cc1a6358",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+ "title": "黄仁勋又去国会了！这次拿出了防止芯片走私的新招",
+ "summary": "英伟达CEO黄仁勋在出席国会听证会前公布了新的芯片防走私计划，旨在解决之前引发关注的芯片转卖问题。",
+ "body": [
+  "近日，英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）再次亮相国会。根据他为众议院听证会准备的发言稿，英伟达正计划推出一套全新的系统，用来堵住高端芯片流向未授权地区的漏洞。",
+  "## 应对走私质疑",
+  "这套新系统如果早点投入使用，“本可以解决外界对 Megaspeed 芯片分流问题的担忧”。近期，英伟达的芯片出口合规性问题一直是国会关注的焦点，黄仁勋此次主动拿出新方案，显然是为了打消议员们的顾虑，证明公司正在积极加强监管。",
+  "## 对海外华人的影响",
+  "对于关注科技股和芯片行业的海外华人来说，美国对华芯片出口管制的收紧和合规审查的升级，直接影响到相关产业链的走向以及英伟达未来的市场布局。我们将持续关注这套防走私系统后续的实际落地效果。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国国会",
+  "芯片出口",
+  "科技新闻"
+ ],
+ "original_title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+ "lang": "en",
+ "published": "2026-12-10T22:25:00+00:00",
+ "created": "2026-12-11T03:55:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "0477f71a6c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+ "title": "美联储大佬们罕见内讧！放宽银行资本要求，能省下多少钱？",
+ "summary": "美联储最终敲定了饱受争议的银行资本规则，允许美国各大银行减少数十亿美元的风险准备金，但这一决定遭到了三位民主党籍理事的罕见反对。",
+ "body": [
+  "近日，美联储（Federal Reserve）最终敲定了最新的银行资本规则，这项新规将允许全美各大银行少留存数十亿美元的资本来应对经济下行风险。然而，这一决定在内部引发了罕见的分歧，三位民主党任命的理事对该规则提出了质疑和反对。",
+  "这项新规的核心是调整了银行在经济衰退时需要持有的资本金要求，允许金融机构释放更多资金用于放贷和日常运营。反对者认为，此举可能会削弱银行抵御潜在金融风暴的安全垫。不过，支持者则表示，这能在保障金融体系安全的同时，为市场注入更多流动性。",
+  "对海外华人和普通民众而言，银行资本规则的调整直接关系到贷款利率、房贷审批的松紧以及整体金融市场的稳定。虽然银行能省下巨额资金，但公众也需要关注这是否会增加未来金融系统的不确定性。"
+ ],
+ "tags": [
+  "美联储",
+  "银行资本规则",
+  "金融监管",
+  "经济风向"
+ ],
+ "original_title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+ "lang": "en",
+ "published": "2026-12-10T17:38:00+00:00",
+ "created": "2026-12-11T03:54:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

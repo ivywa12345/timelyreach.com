@@ -1,0 +1,28 @@
+{
+ "key": "44cff419c2",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+ "title": "401(k)买私募股权？特朗普说行，巴菲特说不行",
+ "summary": "特朗普支持将私募股权引入401(k)退休账户，但巴菲特等反对者认为其中风险太大，且许多已有另类投资选项的账户实际参与率极低。",
+ "body": [
+  "最近有消息称，特朗普正考虑允许人们把私募股权（Private equity）放进自己的 401(k) 退休账户里，这让很多关注理财的海外华人议论纷纷。不过，这件事其实在投资界争议不小，股神巴菲特此前就明确表示过反对。",
+  "## 另类投资遇冷",
+  "虽然不少 401(k) 账户现在已经提供对冲基金、黄金甚至加密货币等选项，但真正选择购买的人其实寥寥无几。业内人士指出，这背后往往是有充分理由的，普通投资者对这类高风险资产普遍保持谨慎。",
+  "对于咱们普通老百姓来说，退休账户里的每一分钱都关系到晚年生活。虽然多一种投资渠道听起来选择变多了，但私募股权流动性差、收费高，把它们放进养老钱的篮子里，到底能不能带来稳稳的幸福，还得打个大问号。"
+ ],
+ "tags": [
+  "特朗普",
+  "401(k)",
+  "私募股权",
+  "巴菲特",
+  "退休理财"
+ ],
+ "original_title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+ "lang": "en",
+ "published": "2026-12-10T22:26:00+00:00",
+ "created": "2026-12-11T03:54:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

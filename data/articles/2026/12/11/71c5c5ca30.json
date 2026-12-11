@@ -1,0 +1,26 @@
+{
+ "key": "71c5c5ca30",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+ "title": "通胀太顽固！金价刚创下数月最大跌幅又崩了？",
+ "summary": "由于美国通胀数据持续顽固，进一步加剧了市场对美联储继续加息的预期，国际金价在经历9月以来最大单日跌幅后继续走低。",
+ "body": [
+  "黄金价格近期遭遇连续重挫，在刚刚经历了去年9月以来最大单日跌幅后，跌势仍在进一步扩大。这主要是因为美国最新的通胀数据表现“十分顽固”，彻底坐实了市场对美国联邦储备委员会（简称美联储，Federal Reserve）将继续加息的预期。",
+  "此前公布的经济数据显示，美国的通胀压力并未如预期般轻易消散。只要通胀一日不除，美联储就更有可能维持甚至加大紧缩货币政策的力度。受此影响，不产生利息的黄金资产在面对高利率环境时，吸引力明显下降，导致投资者纷纷抛售黄金。",
+  "对于在美华人来说，美联储持续加息意味着背负的房贷、车贷和信用卡利息依然会居高不下，整体借贷成本保持高位。同时，这也提醒我们在进行家庭资产配置时，需要密切关注宏观经济和利率走向，适时调整投资组合以应对市场波动。"
+ ],
+ "tags": [
+  "黄金价格",
+  "美联储加息",
+  "美国通胀",
+  "海外理财"
+ ],
+ "original_title": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
+ "lang": "en",
+ "published": "2026-12-10T23:35:47+00:00",
+ "created": "2026-12-11T03:55:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

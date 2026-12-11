@@ -1,0 +1,25 @@
+{
+ "key": "07143e59bd",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/energy-oil/oil-declines-robust-supply-expectations-likely-offset-mideast-conflict-68fef037?mod=rss_worldnews",
+ "title": "中东打得热火朝天，油价怎么反而跌了？",
+ "summary": "由于市场预期年底前全球原油供应依旧强劲，抵消了中东局势升级带来的担忧，亚洲交易时段国际油价出现下跌。",
+ "body": [
+  "中东地区的冲突近期不断升级，按理说这通常会刺激油价上涨，但现实却让人有点意外。根据澳新银行研究部（ANZ Research）的分析，由于市场普遍预计年底前的原油供应将保持稳健，这一预期成功抵消了地缘政治冲突对油价的支撑，导致亚洲交易时段油价反而向下走低。",
+  "对于在海外生活的华人朋友来说，国际油价的回落是个好消息。油价下跌意味着近期去加油站加油时，钱包的压力可能会稍微减轻一点，出行成本也能有所降低。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "海外生活",
+  "经济动态"
+ ],
+ "original_title": "Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict",
+ "lang": "en",
+ "published": "2026-12-11T02:24:00+00:00",
+ "created": "2026-12-11T03:57:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "864a9cc5bc",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_Technology",
+ "title": "疯狂砸钱搞AI，美国这波豪赌要翻车？警报已经拉响！",
+ "summary": "华尔街日报报道指出，美国对人工智能的空前押注正面临越来越大的压力，从数据中心建设放缓到违约风险飙升，种种红灯正在闪烁。",
+ "body": [
+  "最近这段时间，美国上下对人工智能（AI）的疯狂砸钱可以说是史无前例，但最新的迹象表明，这场豪赌可能正在踩下刹车。",
+  "根据《华尔街日报》记者 Peter Rudegeair 的报道，目前AI基础设施建设的各个环节都开始出现吃力的信号。这些危险的苗头主要包括：",
+  "- 部分数据中心的建设速度开始放缓\n- 违约风险正在急剧飙升\n- 市场利率持续走高\n- 背后金主们的态度变得更加谨慎",
+  "对于身处海外的华人来说，AI浪潮不仅关乎科技圈的热闹，更直接影响着大家的钱包、就业市场以及经济走向。如果这波热潮踩急刹车，相关行业的投资、股票乃至工作机会都可能受到波及，后续发展值得密切关注。"
+ ],
+ "tags": [
+  "人工智能",
+  "华尔街日报",
+  "美国经济",
+  "科技泡沫",
+  "海外华人"
+ ],
+ "original_title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+ "lang": "en",
+ "published": "2026-12-11T02:00:00+00:00",
+ "created": "2026-12-11T03:53:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

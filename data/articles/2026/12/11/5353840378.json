@@ -1,0 +1,27 @@
+{
+ "key": "5353840378",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
+ "title": "AI股突然遭遇抛售！竟是因为这家数据中心不干了？",
+ "summary": "Nscale暂停数据中心项目引发AI板块大跌，同时通胀数据缓解但股市整体走低。",
+ "body": [
+  "最近科技圈和股市又不太平了，人工智能板块突然迎来了一波抛售潮，而罪魁祸首竟然是一家名为 Nscale 的公司暂停了其数据中心项目。这让本来就紧绷的投资者神经更加敏感，大家都在担心这会不会是 AI 泡沫破裂的前兆。",
+  "## 市场反应与通胀背景",
+  "受Nscale项目暂停的消息影响，整个 AI 板块应声下跌，投资者的恐慌情绪迅速蔓延。与此同时，宏观经济方面传出了一些相对温和的消息，最新数据显示美国通货膨胀有所缓解，但即便如此，整体股市依然呈现下跌趋势，市场资金显得非常谨慎。",
+  "对咱们在美华人来说，这种科技股的剧烈波动不仅关乎华尔街的账面数字，也直接影响到许多人的投资组合和养老金账户。如果 AI 基础建设的步伐真的放缓，相关产业链的工作机会和科技行业的走势也可能面临新的变数，近期理财时需要格外注意风险。"
+ ],
+ "tags": [
+  "人工智能",
+  "美股",
+  "数据中心",
+  "通货膨胀"
+ ],
+ "original_title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+ "lang": "en",
+ "published": "2026-12-10T21:21:00+00:00",
+ "created": "2026-12-11T03:52:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

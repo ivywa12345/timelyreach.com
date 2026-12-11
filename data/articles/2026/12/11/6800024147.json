@@ -1,0 +1,25 @@
+{
+ "key": "6800024147",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
+ "title": "摩根大通要在伦敦建金字塔大楼了！",
+ "summary": "摩根大通计划在伦敦建造一座造型独特的金字塔形摩天大楼，由英国著名建筑师诺曼·福斯特领衔设计，将成为其纽约新总部大楼的“2.0升级版”。",
+ "body": [
+  "摩根大通（JPMorgan Chase）最近曝光了他们在英国伦敦的全新总部大楼设计方案。这座大楼采用了吸睛的金字塔造型，由英国知名建筑师诺曼·福斯特（Norman Foster）及其事务所操刀设计。",
+  "从规划来看，这座新建筑被视为摩根大通在纽约曼哈顿刚落成不久的闪亮新总部的“2.0升级版”，延续了该行一贯的高端现代设计风格，未来有望成为伦敦金融城的新地标。"
+ ],
+ "tags": [
+  "摩根大通",
+  "伦敦",
+  "建筑设计",
+  "华尔街"
+ ],
+ "original_title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
+ "lang": "en",
+ "published": "2026-12-10T15:29:00+00:00",
+ "created": "2026-12-11T03:56:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "79ccd9f00c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+ "title": "美元借贷太贵？巴西和澳洲巨头跑去中国发“熊猫债”借便宜钱了！",
+ "summary": "巴西政府和澳洲铁矿石巨头Fortescue本周成功发行熊猫债，票面利率创下多年新低，成为最新一批利用中国低成本融资来避开高昂美元借贷成本的海外发行人。",
+ "body": [
+  "在美联储高利率让美元借贷成本居高不下的背景下，海外主权国家和企业开始寻找更划算的融资渠道。本周，南美最大国家巴西以及澳大利亚矿业巨头福特斯库集团（Fortescue Ltd.）纷纷在中国银行间债券市场发行了“熊猫债”，并且拿到了多年来最低的票面利率。",
+  "## 什么是熊猫债的诱惑",
+  "所谓熊猫债，是指境外机构在中国境内发行的以人民币计价的债券。对这些海外发行人来说，吸引力显而易见：",
+  "- 中国的借贷成本相对较低，能帮企业和政府省下真金白银\n- 避开了美联储高利率带来的美元融资压力\n- 成功吸引了寻求多元化配置的中国境内投资者",
+  "这次巴西和福特斯库集团（Fortescue Ltd.）的发债成本双双降到了 **3%以下**，创下了他们近年来在华融资的最优利率。这也证明了在当前全球金融环境下，人民币债券市场对海外优质发行人的吸引力正在持续上升。"
+ ],
+ "tags": [
+  "熊猫债",
+  "海外融资",
+  "美元利率",
+  "巴西",
+  "Fortescue"
+ ],
+ "original_title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
+ "lang": "en",
+ "published": "2026-12-11T03:20:28+00:00",
+ "created": "2026-12-11T03:57:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

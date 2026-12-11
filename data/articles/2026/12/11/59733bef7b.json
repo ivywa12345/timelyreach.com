@@ -1,0 +1,25 @@
+{
+ "key": "59733bef7b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+ "title": "铁矿石跌到三周最低，中国钢材需求疲软是主因",
+ "summary": "受中国钢材产量低迷和冬季备货缓慢拖累，铁矿石价格连续第二天走低，触及三周以来的最低水平。",
+ "body": [
+  "铁矿石价格遭遇连续下跌，根据彭博社（Bloomberg）报道，由于中国市场的钢材需求表现疲软，加上冬季备货节奏放缓，铁矿石期货价格在近期迎来了**三周以来的最低点**。",
+  "市场分析指出，目前中国国内的钢材产量持续低迷，直接压制了上游原材料的需求。同时，往年这个时候常见的冬季集中备货潮在今年也显得异常缓慢，导致买方观望情绪浓厚，进一步拖累了铁矿石的行情表现。"
+ ],
+ "tags": [
+  "铁矿石",
+  "中国钢材需求",
+  "大宗商品",
+  "彭博社"
+ ],
+ "original_title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+ "lang": "en",
+ "published": "2026-12-11T03:38:32+00:00",
+ "created": "2026-12-11T03:53:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

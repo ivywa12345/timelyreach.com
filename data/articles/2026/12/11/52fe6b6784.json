@@ -1,0 +1,27 @@
+{
+ "key": "52fe6b6784",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+ "title": "AI烧钱无底洞加上美联储高利率，新兴市场股市惨遭血洗！",
+ "summary": "受科技股抛售潮拖累，新兴市场股票和货币全线走低。市场担忧美国借贷成本可能进一步上升，加剧了人工智能项目对巨额资金需求的焦虑。",
+ "body": [
+  "由于市场对美国借贷成本可能进一步上升的担忧加剧，加上人工智能（AI）项目庞大的资金需求引发焦虑，新兴市场股市和货币近日双双遭遇重挫，其中科技股板块更成为抛售的重灾区。",
+  "彭博社（Bloomberg）记者Bhaskar Dutta指出，近期全球金融市场紧盯美国利率动向。由于通胀和经济数据频频释放鹰派信号，市场担心高利率环境将维持更久。与此同时，AI技术的研发和基建属于重资产投入，巨额的资金缺口在资金成本高企的背景下，让投资者感到越来越不安，最终引发了新兴市场的整体回调。",
+  "对海外华人来说，全球金融市场的这种联动调整往往会通过汇率和投资回报波及个人资产配置。如果美国利率居高不下、新兴市场资产波动加剧，华人在进行跨国投资、汇款或是配置美元资产时，需要格外注意防范汇率波动和科技股估值回调带来的风险。"
+ ],
+ "tags": [
+  "新兴市场",
+  "人工智能",
+  "美联储利率",
+  "科技股抛售",
+  "海外投资"
+ ],
+ "original_title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
+ "lang": "en",
+ "published": "2026-12-11T03:31:14+00:00",
+ "created": "2026-12-11T03:56:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
