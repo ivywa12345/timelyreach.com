@@ -1,0 +1,25 @@
+{
+ "key": "3a2556acd8",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2131397844456362122",
+ "title": "美国数据中心达5159座，超过其后九国总和",
+ "summary": "美国拥有5159座数据中心，超过其后九个国家的总和，占全球13384座的38.5%，英国608座、德国583座、中国488座，弗吉尼亚州独占728座。",
+ "body": [
+  "美国拥有5159座数据中心，超过其后九个国家的总和，据Data Center Map统计。",
+  "这占全球13384座数据中心的38.5%，包括已规划和在建项目。",
+  "其后依次为英国608座、德国583座和中国488座。仅弗吉尼亚州就有728座。"
+ ],
+ "tags": [
+  "数据中心",
+  "美国",
+  "AI基建"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-11T14:37:00+00:00",
+ "created": "2026-12-11T19:11:06+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

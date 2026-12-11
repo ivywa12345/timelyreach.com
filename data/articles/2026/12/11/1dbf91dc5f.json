@@ -1,0 +1,24 @@
+{
+ "key": "1dbf91dc5f",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2131415963908358570",
+ "title": "得州电网运营商驳回18个数据中心项目申请",
+ "summary": "据彭博社报道，得州电网运营商驳回了18个无法证明融资或土地所有权的数据中心项目，此前州长已冻结新的数据中心并网，申请总量约474吉瓦。",
+ "body": [
+  "据彭博社报道，得州电网运营商已驳回18个数据中心项目，原因是这些项目无法证明融资或土地所有权。",
+  "此前，州长阿博特已冻结新的数据中心电网接入，等待审计。相关申请总量约为474吉瓦。"
+ ],
+ "tags": [
+  "数据中心",
+  "得州",
+  "电网"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-11T15:49:00+00:00",
+ "created": "2026-12-11T19:11:06+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
