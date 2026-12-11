@@ -1,0 +1,25 @@
+{
+ "key": "146c7f1ba9",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/how-eisenkot-beat-the-odds-to-end-netanyahu-s-grip-on-israel",
+ "title": "以色列变天？铁汉艾森科特联手逼宫内塔尼亚胡",
+ "summary": "前以色列军事参谋长加迪·艾森科特正加紧组建联合政府，试图打破内塔尼亚胡长达三十年的政治垄断。",
+ "body": [
+  "周三傍晚，正当以色列民众准备迎接光明节第六个夜晚时，前以色列军事参谋长加迪·艾森科特（Gadi Eisenkot）正身处海滨城市荷兹利亚，争分夺秒地敲定组建联合政府的协议。",
+  "这场政治博弈的目标直指长期主导以色列政坛的现任总理本雅明·内塔尼亚胡（Benjamin Netanyahu），意图终结他持续了三十年的政治统治。"
+ ],
+ "tags": [
+  "以色列",
+  "内塔尼亚胡",
+  "中东局势",
+  "政治变动"
+ ],
+ "original_title": "How Eisenkot Beat the Odds to End Netanyahu’s Grip on Israel",
+ "lang": "en",
+ "published": "2026-12-10T20:39:00+00:00",
+ "created": "2026-12-11T01:32:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

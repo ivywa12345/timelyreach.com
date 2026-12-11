@@ -1,0 +1,27 @@
+{
+ "key": "1ed01b2171",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
+ "title": "中国法院悄悄变公正了？外媒：只要不碰红线",
+ "summary": "《经济学人》报道称，中国法院在处理普通民商事案件时变得更加公正，但前提是不能威胁到执政党的利益。",
+ "body": [
+  "最近几年，海外媒体注意到中国司法系统出现了一个令人意外又欢迎的转变：在处理不涉及政治的普通民商事案件时，法官们变得越来越公正专业了。",
+  "## 司法公正的边界在哪里",
+  "英国权威媒体《经济学人》（The Economist）指出，中国法院在审理经济、合同等常规纠纷时，判决质量有所提升。然而，这种公正并非无条件的。文章强调，只要这些案件不触及执政党的利益、不挑战政治底线，司法系统就展现出了更高的专业度和独立性。",
+  "对于经常和国内有商业往来或者关注国内法治环境的海外华人来说，了解这种“有边界的公正”有助于更准确地评估国内市场的法律风险和营商环境。"
+ ],
+ "tags": [
+  "中国法治",
+  "经济学人",
+  "司法改革",
+  "营商环境"
+ ],
+ "original_title": "A surprising, welcome shift in China’s justice system",
+ "lang": "en",
+ "published": "2026-12-10T11:19:03+00:00",
+ "created": "2026-12-11T01:35:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

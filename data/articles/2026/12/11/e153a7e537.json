@@ -1,0 +1,26 @@
+{
+ "key": "e153a7e537",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
+ "title": "太空快要打仗了？人类得赶紧立规矩！",
+ "summary": "经济学人探讨太空战争风险增加的现状，指出国际战争法同样适用于太空轨道，亟需明确相关规则以应对未来的潜在冲突。",
+ "body": [
+  "最近几年，太空里的火药味越来越浓了。根据《经济学人》（The Economist）的最新分析，随着各国太空技术的飞速发展，轨道上的安全风险正在急剧上升，如何在太空中避免冲突、制定明确的交战规则已经成了当务之急。",
+  "虽然太空看起来高高在上、空旷无比，但国际上的战争法其实一样适用于轨道。面对日益复杂的太空竞争，专家呼吁国际社会必须重视这一新领域的安全防线，防止地面上的地缘政治冲突蔓延到几百公里的高空。",
+  "对于海外华人来说，现代社会的通信、导航、金融交易全靠天上的卫星支撑，太空如果真的发生冲突，我们的钱包、工作和日常生活都可能受到直接冲击。"
+ ],
+ "tags": [
+  "太空战争",
+  "国际法",
+  "科技安全",
+  "经济学人"
+ ],
+ "original_title": "What to do about the increasing risk of war in space",
+ "lang": "en",
+ "published": "2026-12-10T14:07:34+00:00",
+ "created": "2026-12-11T01:32:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

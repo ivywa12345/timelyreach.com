@@ -1,0 +1,30 @@
+{
+ "key": "dc14fbec76",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+ "title": "股价暴跌13%！游戏驿站突然宣布增发股份，难道想买下eBay？",
+ "summary": "游戏驿站（GameStop）因提议将其股份数量增加一倍以上，导致股价重挫13%，筹集的资金可能用于竞购eBay等用途。",
+ "body": [
+  "美国散户大本营游戏驿站（GameStop）的股价遭遇重挫，单日暴跌了 **13%**。这次股价崩盘的导火索，是该公司突然抛出了一项震惊市场的重大计划——准备把公司的股票数量增加一倍以上。",
+  "## 巨量增发引发震动",
+  "根据游戏驿站（GameStop）发布的公告，公司计划通过大规模发行新股来筹集资金。虽然具体的增发细节还在推进中，但将股份直接翻倍的动作让投资者感到恐慌，担心现有股票被严重稀释，从而导致股价在盘中和盘后遭到猛烈抛售。",
+  "## 筹钱可能为了买eBay",
+  "对于这笔巨资的用途，游戏驿站（GameStop）透露了一个让人意想不到的方向：筹集到的资金可能会用于各种战略用途，甚至包括资助对知名电商平台eBay的竞购投标。这一跨界操作让外界直呼看不懂。",
+  "作为曾经轰动华尔街的“散户概念股”，游戏驿站（GameStop）的一举一动都自带流量。这次能不能通过资本运作成功转型还是个未知数，但对于持有该股票的投资者来说，钱包又要经历一次惊心动魄的考验了。"
+ ],
+ "tags": [
+  "游戏驿站",
+  "GameStop",
+  "美股",
+  "股票增发",
+  "eBay"
+ ],
+ "original_title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+ "lang": "en",
+ "published": "2026-12-11T00:16:00+00:00",
+ "created": "2026-12-11T01:33:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

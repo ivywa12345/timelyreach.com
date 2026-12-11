@@ -1,0 +1,26 @@
+{
+ "key": "1a9b990b6c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679?mod=rss_Technology",
+ "title": "黄仁勋被国会质询！英伟达紧急重组海外业务",
+ "summary": "英伟达CEO黄仁勋近日向美国众议院情报委员会详细介绍了公司海外业务的重大重组，此前该公司的海外运营曾卷入相关丑闻，不过最新的闭门简报仍让部分国会议员感到不满。",
+ "body": [
+  "英伟达（Nvidia）首席执行官黄仁勋（Jensen Huang）近日向美国国会众议院情报委员会（House Intelligence Committee）进行了一场闭门简报，详细说明了公司为了应对“爱丽丝·黄（Alice Huang）丑闻”而对海外业务进行的全面重组，但这也引发了部分议员的不满情绪。",
+  "这起风波直接促成了英伟达对其全球业务架构的调整。黄仁勋在会上向议员们解释了公司采取的应对措施和整改方案，希望以此平息外界对相关合规问题的担忧，不过从委员会成员的反应来看，部分议员对目前的解释和调整力度依然感到 frustrat（沮丧）和不够彻底。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "海外业务",
+  "国会简报",
+  "商业丑闻"
+ ],
+ "original_title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+ "lang": "en",
+ "published": "2026-12-10T22:33:00+00:00",
+ "created": "2026-12-11T01:34:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

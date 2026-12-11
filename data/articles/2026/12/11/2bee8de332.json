@@ -1,0 +1,30 @@
+{
+ "key": "2bee8de332",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand",
+ "title": "股市大跌黑客袭扰，澳洲国债成“避风港”遭到疯抢！",
+ "summary": "由于科技股遭遇抛售拖累股市下跌，加上大面积的网络攻击事件，投资者纷纷涌入债市寻求庇护，推动澳大利亚国债涨势进一步扩大。",
+ "body": [
+  "最近澳洲金融市场不太平，股市遭遇科技股带头的大跌，再加上各种网络攻击事件接连发生，吓得资金纷纷往安全的地方跑。这直接导致澳大利亚国债（Australia’s bonds）的涨势进一步扩大，大家都在抢着买避险资产。",
+  "## 避险情绪持续升温",
+  "这次澳洲国债行情火爆，主要有两大推手：",
+  "- 科技板块领跌导致股市遭遇重挫，市场风险偏好急剧降温",
+  "- 接连不断的网络攻击事件引发了投资者对安全和稳定性的担忧",
+  "在这些不确定因素的夹击下，资金迅速从风险资产撤离，转而涌入国债市场寻求庇护，推动债券价格持续走高。"
+ ],
+ "tags": [
+  "澳大利亚",
+  "国债",
+  "避险资产",
+  "股市行情",
+  "网络安全"
+ ],
+ "original_title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
+ "lang": "en",
+ "published": "2026-12-11T01:03:50+00:00",
+ "created": "2026-12-11T01:34:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

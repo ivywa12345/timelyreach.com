@@ -1,0 +1,29 @@
+{
+ "key": "9e93363e53",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+ "title": "美国金融监管大洗牌！美联储敲定银行资本新规，对我们的钱包有啥影响？",
+ "summary": "美联储等多家美国金融监管机构联合发布了现代化银行资本框架的最终规则，旨在精简要求并更好地匹配风险，新规将于2028年1月1日起正式生效。",
+ "body": [
+  "近日，美国联邦存款保险公司（Federal Deposit Insurance Corporation, FDIC）、美联储理事会（Federal Reserve Board）和货币监理署（Office of the Comptroller of the Currency, OCC）联合敲定了旨在现代化银行资本框架的最终规则，适用於各种规模的银行。",
+  "自金融危机以来，大型银行的资本水平已经翻了一番多，增幅超过 **1万亿美元**。在这些新规则出台后，监管机构预计大型银行的资本要求将略有下降，而较小规模银行的资本要求则会适度下降，这反映出小银行更倾向于传统的放贷业务。",
+  "这些新规将于 **2028年1月1日** 正式生效，部分条款设有过渡期。对于在美华人来说，银行资本监管的调整虽然直接由机构执行，但它将长期影响银行的放贷意愿、房贷政策以及整体金融系统的稳健性，关乎大家的贷款利率和资金安全。",
+  "美国银行监管",
+  "美联储",
+  "巴塞尔协议III"
+ ],
+ "tags": [
+  "美国银行",
+  "美联储",
+  "房贷",
+  "金融监管"
+ ],
+ "original_title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+ "lang": "en",
+ "published": "2026-12-10T16:45:00+00:00",
+ "created": "2026-12-11T01:33:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

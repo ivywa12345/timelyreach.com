@@ -1,0 +1,24 @@
+{
+ "key": "2bb36f48a1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732?mod=rss_worldnews",
+ "title": "变天了！内塔尼亚胡被赶下台，前将军出任以色列新总理",
+ "summary": "以色列政坛发生重大变动，前将军加迪·艾森科特击败内塔尼亚胡，成为新任总理并组建了多元化新政府。",
+ "body": [
+  "以色列政坛迎来大地震，前将军加迪·艾森科特（Gadi Eisenkot）成功击败本雅明·内塔尼亚胡（Benjamin Netanyahu），正式出任该国新总理，并组建了一个全新的多元化政府。"
+ ],
+ "tags": [
+  "以色列",
+  "内塔尼亚胡",
+  "国际政坛",
+  "中东局势"
+ ],
+ "original_title": "Israeli Lawmakers Vote to Oust Netanyahu From Power",
+ "lang": "en",
+ "published": "2026-12-11T00:03:00+00:00",
+ "created": "2026-12-11T01:31:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

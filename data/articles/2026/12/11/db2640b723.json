@@ -1,0 +1,26 @@
+{
+ "key": "db2640b723",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+ "title": "管它打不打仗？阿布扎比野心不小，想当全球资本老大！",
+ "summary": "阿布扎比近日举办了年度金融盛会，借此展示其不畏地缘政治冲突、试图成为全球资本中心的巨大野心。",
+ "body": [
+  "在中东局势动荡的背景下，阿布扎比（Abu Dhabi）近日举办了其年度金融盛会，向外界狠狠秀了一把肌肉，明确表达了他们想成为全球资本核心的宏大志向。",
+  "作为富得流油的波斯湾金融重镇，阿布扎比近几年一直在加快吸引全球资金和顶尖金融机构的步伐。面对各种不确定性，当地主权财富基金依然动作频频，试图在全球金融版图上占据更重要的生态位。",
+  "对于海外华人投资者和从业者来说，中东地区正在成为传统欧美市场之外的一个重要资金蓄水池，其未来的政策走向和投资机会值得持续关注。"
+ ],
+ "tags": [
+  "阿布扎比",
+  "全球资本",
+  "中东经济",
+  "主权财富基金"
+ ],
+ "original_title": "War or no war, Abu Dhabi wants to be the capital of capital",
+ "lang": "en",
+ "published": "2026-12-10T10:10:45+00:00",
+ "created": "2026-12-11T01:32:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

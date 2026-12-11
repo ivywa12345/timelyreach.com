@@ -1,0 +1,26 @@
+{
+ "key": "276af78995",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/obamacare-fraud-justice-department-2d023ea6?mod=rss_opinion",
+ "title": "奥巴马医保漏洞太大？联邦起诉揭开惊天骗局",
+ "summary": "华尔街日报社论指出，本周的一起联邦起诉案再次暴露了奥巴马医保（ObamaCare）系统不仅漏洞百出，而且行骗极其容易且暴利。",
+ "body": [
+  "近日，一项联邦起诉书曝光了针对奥巴马医保（ObamaCare）的大规模欺诈案件，再次引发舆论对该医疗保障系统漏洞的关注。正如《华尔街日报》（The Wall Street Journal）编辑委员会指出，这不仅证明了此类骗局操作起来非常容易，同时也极其“丰厚利润”。",
+  "近年来，随着联邦医疗补贴的增加，不法分子也盯上了这块“肥肉”。虽然官方不断强调审核机制，但实际操作中，身份盗用和虚假申报的情况依然屡禁不止，给国家财政造成了巨大损失。",
+  "对于关注美国医疗政策和税收动向的华人来说，此类联邦重拳打击医保欺诈的案件提醒大家，相关监管部门正在收紧网。无论是购买保险还是处理相关税务补贴，务必通过合规渠道办理，以免卷入不必要的法律风险。"
+ ],
+ "tags": [
+  "奥巴马医保",
+  "医保诈骗",
+  "联邦起诉",
+  "美国医疗"
+ ],
+ "original_title": "ObamaCare Fraud Is Easy to Do",
+ "lang": "en",
+ "published": "2026-12-10T23:13:00+00:00",
+ "created": "2026-12-11T01:34:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

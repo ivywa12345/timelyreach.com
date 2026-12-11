@@ -1,0 +1,25 @@
+{
+ "key": "63882f2532",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/plan-to-speed-chinese-car-ban-bill-hits-roadblock-in-us-senate",
+ "title": "急着全面封杀中国汽车？美国参议院这步棋卡壳了！",
+ "summary": "一项旨在快速推进禁止在美国进口、销售或制造中国汽车的法案在参议院受阻，该法案的前景目前变得扑朔迷离。",
+ "body": [
+  "据彭博社（Bloomberg）报道，周四（当地时间），一项试图通过“快车道”审议来禁止美国境内进口、销售或制造中国汽车的立法努力遭遇挫折，最终未能获得通过。随着国会议员们正赶在明年1月共和党人即将接管众议院和参议院之前完成立法工作，这项提案的最终命运目前变得十分扑朔迷离。",
+  "这项法案旨在从源头上阻断中国汽车进入美国市场。在当前的地缘政治环境下，针对中国汽车供应链和整车的限制措施一直是国会两党关注的焦点。然而，赶在权力交接前的“末班车”立法效率极高但也阻力重重，任何一位议员的反对都可能导致快车道计划功亏一篑。"
+ ],
+ "tags": [
+  "美国国会",
+  "中国汽车",
+  "供应链",
+  "海外华人"
+ ],
+ "original_title": "Effort to Speed Chinese Car Ban Bill Hits Roadblock in US Senate",
+ "lang": "en",
+ "published": "2026-12-11T00:42:45+00:00",
+ "created": "2026-12-11T01:34:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

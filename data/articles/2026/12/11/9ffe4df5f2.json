@@ -1,0 +1,24 @@
+{
+ "key": "9ffe4df5f2",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+ "title": "英伟达的“中国难题”：从芯片流向到间谍风波",
+ "summary": "英伟达的AI芯片去向问题引发了一连串风波，牵涉到新加坡买家、间谍指控及中美政坛震荡，给科技市场带来巨大冲击。",
+ "body": [
+  "事情还得从英伟达（Nvidia）的AI芯片究竟卖到了哪里开始说起。随着调查的深入，线索指向了一家新加坡芯片买盘、一起据传涉及中国疑似间谍的外遇事件，并在华盛顿和北京两地引发了政治风暴，让整个科技行业和资本市场都捏了一把汗。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI芯片",
+  "科技风波",
+  "中美关系"
+ ],
+ "original_title": "Nvidia’s China problem: A map through the indictments",
+ "lang": "en",
+ "published": "2026-12-10T17:31:32+00:00",
+ "created": "2026-12-11T01:35:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

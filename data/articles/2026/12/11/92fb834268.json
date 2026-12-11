@@ -1,0 +1,24 @@
+{
+ "key": "92fb834268",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+ "title": "中东船只挨炸，油价怎么反而要跌？",
+ "summary": "由于市场对供应充足的预期压倒了中东局势升级的担忧，油价本周恐将录得下跌。",
+ "body": [
+  "彭博社（Bloomberg）在12月11日的报道中指出，尽管中东地区针对油轮的袭击事件不断升级，但国际油价本周依然呈下跌趋势。这背后的主要原因是，市场目前更看重未来强劲的石油供应前景，这一因素完全盖过了地缘政治冲突带来的供应中断风险。"
+ ],
+ "tags": [
+  "油价",
+  "国际原油",
+  "中东局势",
+  "能源市场"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 11",
+ "lang": "en",
+ "published": "2026-12-10T23:04:47+00:00",
+ "created": "2026-12-11T01:32:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

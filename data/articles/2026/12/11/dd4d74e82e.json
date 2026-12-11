@@ -1,0 +1,30 @@
+{
+ "key": "dd4d74e82e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+ "title": "亚股全线大跌！AI泡沫要破还是美联储要搞事情？",
+ "summary": "亚洲股市因AI融资担忧和美联储可能进一步收紧货币政策引发科技股抛售而大幅下跌，避险资金则涌入债券市场。",
+ "body": [
+  "亚洲股市今天集体遭遇重挫，科技股成为重灾区，这场大跌背后的导火索直指两个字：AI。",
+  "## 科技股遭遇资金大举抛售",
+  "根据彭博社报道，由于市场对人工智能（AI）领域的巨额资金投入以及未来盈利前景感到担忧，再加上美联储（Federal Reserve）可能进一步收紧货币政策的预期，亚洲科技股迎来了猛烈抛售，导致股市整体下滑。",
+  "在股市一片哀嚎的同时，资金纷纷寻找避风港。由于市场避险情绪高涨，债券市场迎来了强劲反弹，债券价格走高。",
+  "## 对海外华人的影响",
+  "对于关注投资理财的海外华人来说，近期全球金融市场波动剧烈，AI概念股的高估值正面临严峻考验。如果你手里握有相关科技股或基金，务必密切关注美联储的政策走向和市场情绪变化，做好资产配置，防范投资风险。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "人工智能",
+  "美联储",
+  "科技股",
+  "海外投资"
+ ],
+ "original_title": "Asian Stocks Tumble on AI Concerns, Bonds Climb: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-10T22:22:23+00:00",
+ "created": "2026-12-11T01:36:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

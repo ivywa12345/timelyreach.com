@@ -1,0 +1,26 @@
+{
+ "key": "b093e271f0",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_Technology",
+ "title": "估值高达150亿美元！金融科技巨头Plaid明年要上市了",
+ "summary": "知名金融科技公司Plaid计划于明年进行备受期待的首次公开募股（IPO），估值可能达到150亿美元或更高。",
+ "body": [
+  "如果你用过Venmo或者各种理财App绑定银行账户，大概率背后都用到了Plaid的技术。据《华尔街日报》报道，这家备受瞩目的金融科技公司Plaid计划在明年进行备受期待的首次公开募股（IPO）。",
+  "知情人士透露，此次上市的估值目标预计在 **150亿美元** 或更高。作为连接用户银行账户与各类金融科技应用的桥梁，Plaid的上市动作可以说是近年来金融科技领域的一大风向标。",
+  "对身在海外的华人来说，这类科技巨头的上市不仅折射出资本市场对金融科技板块信心的恢复，也可能带来新的投资机会。我们会持续关注其后续的上市进展。"
+ ],
+ "tags": [
+  "Plaid",
+  "IPO",
+  "金融科技",
+  "美股"
+ ],
+ "original_title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+ "lang": "en",
+ "published": "2026-12-11T00:03:00+00:00",
+ "created": "2026-12-11T01:32:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

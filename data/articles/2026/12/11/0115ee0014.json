@@ -1,0 +1,29 @@
+{
+ "key": "0115ee0014",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+ "title": "美股周四集体跳水！通胀数据吓坏华尔街，大家都在担心美联储会把牛市“整崩”？",
+ "summary": "周四公布的通胀报告加剧了市场对美联储持续加息的担忧，投资者害怕央行用力过猛，导致美股遭遇重挫。",
+ "body": [
+  "周四（当地时间），美国股市遭遇了一场集体跳水，投资者们的焦虑情绪再度被点燃。这一切的导火索，是最新出炉的通胀报告再次强化了市场的普遍预期：为了彻底降服通胀，美国联邦储备委员会（简称美联储，Fed）恐怕还要继续疯狂加息，甚至有可能“矫枉过正”、下手太狠。",
+  "## 加息预期引发恐慌情绪",
+  "根据《华尔街日报》记者 Sam Goldfarb 的报道，这份让市场胆战心惊的通胀数据一经发布，直接粉碎了部分投资者对美联储即将放缓加息的幻想。华尔街现在普遍担心，央行为了把通胀压下去，会在加息的路上刹不住车，最终可能亲手把好不容易维持至今的股市牛市给“整崩”了。",
+  "## 投资者面临潜在影响",
+  "对于咱们海外华人来说，大盘动荡直接关系到个人的投资组合和退休账户。在这种股市剧烈波动、加息周期不知何时是个头的时候，大家的钱包管理、资产配置以及未来的贷款成本都可能受到波及，理财时需要格外谨慎。"
+ ],
+ "tags": [
+  "美股",
+  "美联储",
+  "通胀",
+  "加息",
+  "华尔街日报"
+ ],
+ "original_title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
+ "lang": "en",
+ "published": "2026-12-10T21:58:00+00:00",
+ "created": "2026-12-11T01:35:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

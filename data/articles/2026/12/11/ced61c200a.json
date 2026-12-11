@@ -1,0 +1,27 @@
+{
+ "key": "ced61c200a",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+ "title": "跌惨了！英伟达市值蒸发近一万亿美元",
+ "summary": "芯片巨头英伟达的股价遭遇重挫，自CEO黄仁勋回归以来累积的涨幅几乎全部吐回，市值蒸发将近1万亿美元。",
+ "body": [
+  "近期，芯片巨头英伟达（Nvidia）在资本市场上遭遇滑铁卢。根据MarketWatch报道，自CEO黄仁勋（Jensen Huang）重新掌舵以来，这家公司市值已经累积蒸发了 **近1万亿美元**。",
+  "这波股价暴跌可以说是“坐过山车”。此前英伟达凭借人工智能浪潮股价一路狂飙，创下惊人涨幅，然而随着市场波动和投资情绪降温，公司不仅把之前的涨幅基本全盘吐回，还面临着巨大的市值缩水压力。",
+  "对于关注美股和科技股的海外华人投资者来说，英伟达作为近年来华尔街的“顶梁柱”，其剧烈震荡直接影响着不少人的投资账户和退休金收益。这也再次提醒大家，高回报往往伴随着高风险，科技股板块的波动不容小觑。"
+ ],
+ "tags": [
+  "英伟达",
+  "美股",
+  "黄仁勋",
+  "市值蒸发",
+  "科技股"
+ ],
+ "original_title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+ "lang": "en",
+ "published": "2026-12-10T22:41:00+00:00",
+ "created": "2026-12-11T01:36:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
