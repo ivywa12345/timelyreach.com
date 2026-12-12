@@ -1,0 +1,29 @@
+{
+ "key": "37942ef305",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+ "title": "401(k)被锁9天？这家金融巨头出大事了，成千上万人的养老钱动不了",
+ "summary": "美国养老金巨头Principal Financial遭遇严重网络安全事故，导致包括美国运通（American Express）员工在内的数千名用户无法登录401(k)账户，且故障已持续超过一周。",
+ "body": [
+  "如果你最近发现自己的401(k)养老金账户怎么也登不进去，千万别以为是自己密码忘了，这可能是因为美国大型养老金管理机构信安金融集团（Principal Financial）正深陷严重的网络安全危机。截至本周五，这已经是用户被挡在账户门外的第9天了。",
+  "## 养老金成了“数字锁死”的囚徒",
+  "这次故障的影响范围相当大，不仅普通个人客户叫苦连天，连美国运通（American Express）这样的大公司员工也无法访问各自的养老金账户。目前公司股价在消息传出后出现波动，华尔街显然对这种长期且大规模的系统瘫痪感到忧心忡忡。",
+  "此次事件的核心在于系统的完全失控。受影响的用户不仅无法进行资产调整，连查看账户余额这种基本操作都成了奢望。在股市波动频繁的时期，**无法管理养老金资产**无疑让成千上万的职场人倍感焦虑。",
+  "对于在美华人来说，这类事件敲响了警钟：虽然401(k)是积累养老金的重要手段，但账户管理高度依赖金融机构的数字化平台。如果公司或供应商遭遇严重的网络攻击，个人的财务自主权会瞬间被剥夺。建议大家不仅要关注投资收益，平时也要备份好账户相关的纸质凭证，并时刻留意自己所在公司的内部通知。"
+ ],
+ "tags": [
+  "401k",
+  "Principal Financial",
+  "网络安全",
+  "美国养老金",
+  "职场"
+ ],
+ "original_title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+ "lang": "en",
+ "published": "2026-12-11T22:23:00+00:00",
+ "created": "2026-12-12T09:34:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

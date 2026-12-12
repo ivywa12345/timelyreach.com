@@ -1,0 +1,27 @@
+{
+ "key": "e088d1063e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=rss_worldnews",
+ "title": "保住加拿大工厂！Stellantis 拿政府钱不卖地了",
+ "summary": "汽车巨头 Stellantis 与加拿大政府达成协议，将获得约3.3亿美元补贴，从而终止了向当地国防公司出售多伦多地区装配厂的计划。",
+ "body": [
+  "汽车巨头斯特兰蒂斯（Stellantis）在加拿大的一场“买卖纠纷”终于有了结果。此前该公司曾计划将位于多伦多附近的一家装配厂出售给一家当地国防承包商，但这一计划现已彻底叫停。作为交换，加拿大政府同意在未来三年内向Stellantis支付约 **3.3亿美元** 的补贴。",
+  "## 为什么要花钱留工厂？",
+  "这件事的背景其实很简单：汽车制造业是当地经济和就业的重要支柱。通过政府出资补助，Stellantis 将能够继续维持该厂的运营，这对当地的供应链和工人就业来说是个利好消息。对于在加拿大的华人朋友来说，这意味着相关汽车产业链的岗位更加稳定，同时也反映出政府在保护关键制造业资产上的积极态度。",
+  "- 加拿大政府将在三年内分批支付这笔资金。\n- Stellantis 明确表示，将取消原本与某国防公司签署的工厂出售合同。\n- 该协议确保了关键产能不会外流或转型，维持了当地工业布局的完整性。"
+ ],
+ "tags": [
+  "Stellantis",
+  "加拿大",
+  "汽车工业",
+  "海外就业"
+ ],
+ "original_title": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
+ "lang": "en",
+ "published": "2026-12-11T19:26:00+00:00",
+ "created": "2026-12-12T09:34:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

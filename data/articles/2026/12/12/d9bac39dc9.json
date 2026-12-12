@@ -1,0 +1,25 @@
+{
+ "key": "d9bac39dc9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
+ "title": "美股大跳水，欧洲股市跟着“遭殃”全面转跌",
+ "summary": "受周四美股剧烈抛售的影响，欧洲股市周五开盘呈现全面下跌态势，所有行业板块均未能幸免。",
+ "body": [
+  "美股这波“感冒”，欧洲股市直接“发烧”。紧随周四美国市场的惨淡表现，欧洲各大股指周五全线低开，市场上几乎找不到任何避风港。",
+  "目前欧洲各主要市场的板块悉数处于亏损状态。对于咱们在海外打拼的华人投资者来说，这种跨市场的连锁反应值得警惕。如果你的退休金账户（401k）或个人理财账户里配置了较多海外资产，短期的波动在所难免，建议此时多看少动，保持现金流稳定是应对全球市场震荡的明智之选。"
+ ],
+ "tags": [
+  "股市行情",
+  "全球金融",
+  "投资理财",
+  "海外生活"
+ ],
+ "original_title": "European Indexes Fall Across Board After U.S. Stock Selloff",
+ "lang": "en",
+ "published": "2026-12-11T08:22:00+00:00",
+ "created": "2026-12-12T09:34:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

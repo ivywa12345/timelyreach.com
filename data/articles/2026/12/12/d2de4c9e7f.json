@@ -1,0 +1,28 @@
+{
+ "key": "d2de4c9e7f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+ "title": "美股周五表现平平，这周大家钱包缩水了吗？",
+ "summary": "美国股市周五收盘涨跌互现，未能扭转本周的下跌颓势，尽管油价大跌带来一定缓冲，但AI热潮的降温依然让投资者心存芥蒂。",
+ "body": [
+  "美股本周画上了一个不怎么好看的句号。周五市场表现得相当纠结，三大指数最终涨跌不一，虽然没能出现强劲的反弹，但好歹在油价暴跌的掩护下，市场对AI产业投入缩水的担忧稍微缓解了一些。",
+  "## 本周市场到底发生了什么",
+  "这次下跌主要是因为大家对之前疯涨的AI板块开始产生怀疑，担心过高的基建投入能否换回预期的回报。不过，周五油价的突然跳水让通胀压力减轻了不少，这也给那些担心成本的投资者找了个喘息的理由。",
+  "对于在美华人的投资者来说，这周确实不好过。虽然油价下跌对开车一族是利好，但如果你配置了大量科技股，这几天的账面市值恐怕都受到了不少冲击。建议大家近期还是稳扎稳打，密切关注市场对于AI投入规模的后续表态，别被市场的短期波动搞得心态崩了。"
+ ],
+ "tags": [
+  "美股",
+  "投资理财",
+  "华尔街",
+  "AI产业",
+  "油价"
+ ],
+ "original_title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+ "lang": "en",
+ "published": "2026-12-11T22:13:00+00:00",
+ "created": "2026-12-12T09:30:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

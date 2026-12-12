@@ -1,0 +1,25 @@
+{
+ "key": "cfb16d13fb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+ "title": "突发！塞尔维亚军工厂接连爆炸，伤者众多、数千人紧急撤离",
+ "summary": "塞尔维亚首都贝尔格莱德附近的一家国防工厂发生连环爆炸，造成多人受伤，周边数千居民被迫疏散。",
+ "body": [
+  "据外媒报道，塞尔维亚首都贝尔格莱德（Belgrade）附近的一家国防工厂近日突发连环爆炸。巨大的爆炸冲击波不仅导致工厂内部人员伤亡，还迫使周边区域数千名居民在极短时间内紧急撤离，现场情况一度非常混乱。",
+  "塞尔维亚内政部的一位官员表示，目前伤者人数已经达到“数十人”级别，救援力量正在全力搜救。虽然具体的事故原因尚在调查中，但由于工厂存储有大量军工原材料，爆炸威力惊人，当地政府已要求周边居民务必远离事故现场，以防发生二次爆炸带来的风险。"
+ ],
+ "tags": [
+  "塞尔维亚",
+  "爆炸",
+  "国际新闻",
+  "突发事件"
+ ],
+ "original_title": "Serbia Defense Factory Blasts Injure Many, Force Evacuations",
+ "lang": "en",
+ "published": "2026-12-12T07:04:45+00:00",
+ "created": "2026-12-12T09:32:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

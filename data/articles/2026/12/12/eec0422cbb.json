@@ -1,0 +1,33 @@
+{
+ "key": "eec0422cbb",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+ "title": "英伟达不仅卖芯片还要“管货”？这波操作对财报影响有多大？",
+ "summary": "芯片巨头英伟达（Nvidia）正在改变其核心芯片的供应模式，试图严厉打击芯片转售和违规流向。分析师预测，此举可能会在短期内对其营收造成一定波动。",
+ "body": [
+  "人工智能芯片龙头英伟达（Nvidia）近期传出新动作：公司正在调整其旗舰产品的供应策略，目的直指那些私下倒卖芯片或非法转移算力的行为。简单来说，以后想从英伟达拿到这些紧俏的“算力黄金”，门槛可能会更高、审核会更严。",
+  "## 为什么要动供应模式？",
+  "在全球AI竞赛背景下，英伟达的高端芯片一直供不应求。为了保证产品精准供应给真正需要的大客户，防止产品被转卖到限制地区或用途不明的第三方手中，英伟达决定收紧供应渠道，加强对货源流向的监控。",
+  "## 对营收影响几何？",
+  "这次调整在资本市场引起了关注。尽管大部分投资者看好其长期布局，但也有分析师给出了审慎的看法：",
+  "- 此次策略调整可能会在短期内造成一定的摩擦成本。",
+  "- 部分市场准入的严格化，预计会对2028财年的营收产生“温和”影响。",
+  "对于在美华人来说，这一变动主要影响那些在科技行业工作、或持有半导体板块股票的投资者。虽然长期来看，稳固的供应链有助于维持英伟达的护城河，但对于短期内依赖芯片分销的供应链企业或相关从业者，可能会迎来更严格的合规审计压力。",
+  "简而言之，英伟达正在从单纯的“卖货”向“管货”转型，**2028财年的营收波动**将是衡量这一政策是否成功的关键指标。"
+ ],
+ "tags": [
+  "英伟达",
+  "Nvidia",
+  "AI芯片",
+  "科技新闻",
+  "美股"
+ ],
+ "original_title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+ "lang": "en",
+ "published": "2026-12-11T22:27:00+00:00",
+ "created": "2026-12-12T09:33:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "aa051ffe1e",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=rss_Technology",
+ "title": "软银卖掉这家AI公司，只因它和黄仁勋的亲戚扯上了关系？",
+ "summary": "软银因担心与英伟达CEO黄仁勋的亲属存在关联，果断抛售了一家数据中心初创公司SkyVault。",
+ "body": [
+  "软银集团（SoftBank Group）最近做了一个出人意料的决定：他们卖掉了旗下一家名为SkyVault的数据中心初创公司。据《华尔街日报》报道，这次“割肉”并非因为公司经营不善，而是为了避嫌，防止与英伟达（Nvidia）CEO黄仁勋（Jensen Huang）的亲戚产生关联。",
+  "## 核心原因：为了避嫌",
+  "这件事的背景有点微妙。此前，黄仁勋曾向软银CEO孙正义（Masayoshi Son）极力推荐过SkyVault，称赞这是一家非常有潜力的公司。由于两家巨头在AI领域的紧密合作，软银对黄仁勋的背书十分看重。",
+  "然而，软银在后续尽职调查中发现，SkyVault与黄仁勋的亲属Alice Huang存在潜在联系。为了规避可能的利益冲突或合规风险，软银最终选择了将股份出售，以此与该项目划清界限。",
+  "## 对华人的启示",
+  "对于在科技圈或投资圈打拼的华人来说，这件事释放了一个重要信号：即便是在顶尖的AI初创圈子，**合规审查的底线依然不可逾越**。哪怕有大佬光环加持，一旦涉及到关联交易或敏感背景，大资本依然会选择“断臂求生”。在美从业者在处理相关业务时，务必提前做好背景调查，避免因人情关系踩中红线。"
+ ],
+ "tags": [
+  "软银",
+  "黄仁勋",
+  "英伟达",
+  "AI",
+  "商业合规"
+ ],
+ "original_title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+ "lang": "en",
+ "published": "2026-12-12T04:39:00+00:00",
+ "created": "2026-12-12T09:31:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

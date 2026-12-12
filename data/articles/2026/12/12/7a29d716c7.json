@@ -1,0 +1,28 @@
+{
+ "key": "7a29d716c7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+ "title": "今年风头正劲的欧洲股市，明年还能继续“躺赢”吗？",
+ "summary": "全球金融巨头黑岩（BlackRock）和百达资产管理（Pictet Asset Management）发出警告，欧洲股市今年表现亮眼，但这种优势恐怕难以延续至2027年。",
+ "body": [
+  "今年全球市场因为人工智能（AI）热潮震荡不断，原本被当作“避风港”的欧洲股市反而趁势走强，跑赢了不少对手。不过，华尔街大佬们现在却给欧洲股市浇了一盆冷水。",
+  "## 避风港光环即将褪色？",
+  "全球顶尖资产管理机构黑岩（BlackRock）和百达资产管理（Pictet）的分析师近期纷纷表态，对欧洲股市未来的增长潜力持怀疑态度。大家之所以看好欧洲，是因为这里的科技股比例相对较低，在AI行情波动时起到了缓冲作用，但这种“保守策略”可能在接下来的增长周期里吃亏。",
+  "分析师们认为，随着AI带来的产业革命深入，未来市场的核心竞争力依然在于高成长性科技资产。对于咱们在美华人来说，如果你的投资组合里配置了大量欧洲蓝筹股，可能需要警惕了：一旦全球市场风险偏好回升，资金很可能从防御性的欧洲市场撤出，转而涌向增长潜力更大的美股科技板块，这意味着**欧洲股市在2027年的表现可能会被进一步甩开**。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "投资理财",
+  "黑岩",
+  "人工智能",
+  "全球经济"
+ ],
+ "original_title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+ "lang": "en",
+ "published": "2026-12-12T09:00:00+00:00",
+ "created": "2026-12-12T09:31:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

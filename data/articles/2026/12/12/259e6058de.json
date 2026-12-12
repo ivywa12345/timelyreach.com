@@ -1,0 +1,27 @@
+{
+ "key": "259e6058de",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/it-found-shackletons-lost-ship-now-its-hunting-for-flight-mh370-c3f6ba7b?mod=rss_worldnews",
+ "title": "找到沙克尔顿沉船的硬核团队出动了！这次能揭开马航MH370之谜吗？",
+ "summary": "曾经发现传奇探险家沙克尔顿失踪船只的海洋机器人公司Ocean Infinity，近日开启了寻找马航MH370的最新任务，若找不到残骸则分文不收。",
+ "body": [
+  "曾因在南极深海定位到著名探险家沙克尔顿（Ernest Shackleton）失踪百年的“坚忍号”（Endurance）而名声大噪的海洋机器人公司Ocean Infinity，最近又接下了一单艰巨任务——搜寻失踪多年的马航MH370客机。",
+  "## 悬赏7000万美元的生死时速",
+  "这家位于美国的顶尖海洋测绘公司，目前已在印度洋启动了一项为期60天的深海搜寻计划。这次任务采取了极具博弈色彩的“不成功便成仁”模式：只有在该公司找到飞机残骸的情况下，马来西亚政府才会支付高达 **7000万美元** 的酬金，如果空手而归，则一分钱都拿不到。",
+  "自2014年MH370离奇失踪以来，这架载有239人的波音777客机始终下落不明。此次Ocean Infinity利用先进的自主水下航行器（AUV）集群进行地毯式搜寻，被视为人类解开航空史上最大谜团的又一次重要努力。对于关注航空安全和海外长途出行的华人家庭来说，这一进展或许能为受害者家属带来迟来的真相。"
+ ],
+ "tags": [
+  "马航MH370",
+  "科技探索",
+  "海洋机器人",
+  "搜救"
+ ],
+ "original_title": "It Found Shackleton’s Lost Ship. Now It’s Hunting for Flight MH370.",
+ "lang": "en",
+ "published": "2026-12-11T19:00:00+00:00",
+ "created": "2026-12-12T09:30:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
