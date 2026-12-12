@@ -1,0 +1,27 @@
+{
+ "key": "7131d7de4b",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/does-anyone-in-washington-want-to-avoid-a-debt-crisis-49f31d3b?mod=rss_opinion",
+ "title": "华盛顿两党闹剧不断，真没人想管债务危机了吗？",
+ "summary": "《华尔街日报》专栏作家撰文批评美国国会两党的财政辩论，指出双方的极度不负责任正将国家推向债务危机的边缘。",
+ "body": [
+  "近日国会关于债务问题的辩论再次引发关注，分析人士指出，目前的政坛现状充分暴露出两党在财政问题上的极度轻率与不负责任。",
+  "这场持续的党派争斗不仅让外界对华盛顿的治理能力产生怀疑，也让美国经济悬于一线，随时可能面临巨大的债务违约风险。",
+  "> “今天的国会辩论充分暴露了两党的鲁莽。” —— James Freeman",
+  "对于远在海外的华人来说，美国的财政动荡和债务危机可能引发金融市场震荡，进而影响到大家的投资、汇率甚至是工作和身份等切身利益，值得持续关注。"
+ ],
+ "tags": [
+  "债务危机",
+  "美国国会",
+  "华盛顿政治",
+  "两党争斗"
+ ],
+ "original_title": "Does Anyone in Washington Want to Avoid a Debt Crisis?",
+ "lang": "en",
+ "published": "2026-12-11T22:50:00+00:00",
+ "created": "2026-12-12T03:45:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

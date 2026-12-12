@@ -1,0 +1,29 @@
+{
+ "key": "dc20dce2ac",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+ "title": "牛肉荒急眼了？美国顶着疫情风险重启德州墨西哥活牛进口",
+ "summary": "为了缓解国内严重的牛肉短缺，特朗普政府不顾新世界螺旋蝇疫情激增，决定重新开放德克萨斯州的一个港口用于接收墨西哥活牛进口。",
+ "body": [
+  "为了应对国内持续的牛肉荒，美国政府最近又出新招。彭博社（Bloomberg）报道称，美国将重新开放德克萨斯州的一个港口，专门用来接收从墨西哥进口的活牛，不过这一决定是在寄生虫“新世界螺旋蝇”（New World screwworm）病例激增的背景下做出的。",
+  "## 缓解肉荒与疫情风险的博弈",
+  "这次重新开放港口是特朗普（Trump）政府为了缓解美国国内**牛肉供应短缺**和居高不下肉价的最新举动。然而，此举也伴随着不小的争议。目前，致命的寄生虫新世界螺旋蝇病例正在激增，这种专门吞噬温血动物活体组织的可怕寄生虫，一旦传入可能对当地畜牧业造成毁灭性打击。",
+  "## 对海外华人的影响",
+  "对于在美华人来说，肉价一直是日常生活开销的重要部分。牛肉短缺直接推高了超市里的肉类价格。虽然政府此举有望在一定程度上增加市场供应、平抑肉价，让大家的钱包稍微缓一口气，但也让人不得不担忧进口肉类可能带来的卫生和疫情隐患。"
+ ],
+ "tags": [
+  "美国牛肉",
+  "通货膨胀",
+  "物价上涨",
+  "德州",
+  "墨西哥进口"
+ ],
+ "original_title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+ "lang": "en",
+ "published": "2026-12-12T00:48:35+00:00",
+ "created": "2026-12-12T03:48:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

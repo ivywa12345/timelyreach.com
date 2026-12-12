@@ -1,0 +1,26 @@
+{
+ "key": "12509b8048",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/angels-on-the-tarmac-at-ohare-8f692f6d?mod=rss_lifestyle",
+ "title": "奥黑尔机场的惊险一幕：灾难边缘的奇迹与感动",
+ "summary": "华尔街日报专栏文章指出，灾难往往能激发神圣的干预，并成为肯定生命意义的时刻。",
+ "body": [
+  "生活中的突发灾难有时会带来意想不到的温情，甚至成为让人重新审视生命意义的深刻时刻。",
+  "正如专栏作家戴夫·希夫利特（Dave Shiflett）在文章中所说：“灾难往往会引来神圣的干预，并成为肯定生命意义的时刻。”",
+  "这件事提醒身在海外的我们，在面对生活中的各种不确定性和突发状况时，往往能看到人性中最善良、最温暖的一面。"
+ ],
+ "tags": [
+  "奥黑尔机场",
+  "生活感悟",
+  "突发事件",
+  "海外生活"
+ ],
+ "original_title": "Opinion | Angels on the Tarmac at O’Hare",
+ "lang": "en",
+ "published": "2026-12-11T21:14:00+00:00",
+ "created": "2026-12-12T03:48:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

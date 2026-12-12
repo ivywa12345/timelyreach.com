@@ -1,0 +1,27 @@
+{
+ "key": "379da5b6bd",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+ "title": "股市大跌后终于稳住了！债市收益率连着跌，航空股迎来大爆发",
+ "summary": "经历前几天的急跌后，美国股市终于止跌企稳，同时国债收益率进一步下降，航空股板块表现强劲。",
+ "body": [
+  "经历了一波猛烈的下跌之后，美国股市在近期终于迎来了难得的平静和稳定。",
+  "除了大盘稳住阵脚外，金融市场还出现了两个明显的走向：\n- 国债收益率进一步下跌\n- 航空股板块强势上涨，表现抢眼",
+  "对于咱们普通海外华人来说，金融市场的这种波动直接关系到大家的投资账户和退休金。虽然股市暂时稳住了，但美债和行业板块的此消彼长也提醒大家，资产配置还是得灵活应对，多关注接下来的经济走向。"
+ ],
+ "tags": [
+  "美股",
+  "金融市场",
+  "国债收益率",
+  "航空股",
+  "海外理财"
+ ],
+ "original_title": "Stocks Stabilize After Big Drop",
+ "lang": "en",
+ "published": "2026-12-11T21:37:00+00:00",
+ "created": "2026-12-12T03:46:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

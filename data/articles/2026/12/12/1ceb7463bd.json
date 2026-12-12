@@ -1,0 +1,27 @@
+{
+ "key": "1ceb7463bd",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-may-hold-up-saudi-nuclear-deal-over-abraham-accords-pledge",
+ "title": "想拿美国核技术？特朗普：沙特必须先和以色列建交！",
+ "summary": "根据美国高级官员透露，美国总统唐纳德·特朗普（Donald Trump）坚持要求沙特阿拉伯先与以色列实现关系正常化，才会推进允许沙特获取美国核技术的协议。",
+ "body": [
+  "美国高级官员近日透露，美国总统唐纳德·特朗普（Donald Trump）在沙特核协议上态度强硬，他坚持认为，沙特阿拉伯必须首先与以色列实现外交关系正常化，作为交换条件，美国才会协助沙特获得核技术。",
+  "这项备受瞩目的美沙核协议允许沙特在境内获取和开发美国核技术。然而，特朗普政府将其与旨在推动中东和平的“亚伯拉罕协议（Abraham Accords）”紧密捆绑，要求沙特必须先对以色列做出建交承诺，否则协议将面临搁置。",
+  "目前，沙特与以色列的关系走向一直是中东地缘政治的核心焦点。特朗普此举表明，美国在推动中东国家与以色列建交的立场上依然没有松口，这也将直接决定未来美沙两国在尖端科技合作上的走向。"
+ ],
+ "tags": [
+  "特朗普",
+  "沙特核协议",
+  "以色列",
+  "中东局势",
+  "外交政策"
+ ],
+ "original_title": "Trump May Hold Up Saudi Nuclear Deal Over Abraham Accords Pledge",
+ "lang": "en",
+ "published": "2026-12-12T01:22:21+00:00",
+ "created": "2026-12-12T03:47:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

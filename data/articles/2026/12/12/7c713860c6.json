@@ -1,0 +1,28 @@
+{
+ "key": "7c713860c6",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835?mod=rss_Technology",
+ "title": "网购族要多掏钱？亚马逊迎战新法案",
+ "summary": "亚马逊面临一项旨在强化快递员权益的新法案，批评者担忧这最终会让消费者买单。",
+ "body": [
+  "近日，一项名为《快递保护法》（Delivery Protection Act）的新法案引发关注，该法案旨在为全美最大电商亚马逊（Amazon）等企业的快递和配送工人争取更多权益和保护。",
+  "## 消费者将面临涨价",
+  "支持者认为新法案能有效改善快递员的工作环境，但批评者和反对声音指出，合规成本的大幅上升势必会转嫁到买家头上，导致网购族在下单时不得不支付更多的费用。",
+  "这项法案的后续进展不仅关系到这家零售巨头的运营成本，也可能直接影响到广大海外华人的网购钱包。",
+  "对于习惯了网购便利的消费者来说，未来物流成本的变化很可能会体现在日常的订单金额上。"
+ ],
+ "tags": [
+  "亚马逊",
+  "网购",
+  "美国经济",
+  "快递行业"
+ ],
+ "original_title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+ "lang": "en",
+ "published": "2026-12-11T21:02:00+00:00",
+ "created": "2026-12-12T03:46:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

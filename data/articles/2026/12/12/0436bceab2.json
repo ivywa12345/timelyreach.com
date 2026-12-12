@@ -1,0 +1,26 @@
+{
+ "key": "0436bceab2",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+ "title": "突发！特朗普宣布俄乌圣诞期间停火",
+ "summary": "美国当选总统特朗普宣布，在与俄罗斯总统普京通话后，俄乌双方同意在圣诞节期间停火，并进行战俘交换。",
+ "body": [
+  "美国当选总统特朗普（Donald Trump）周三表示，在与俄罗斯总统普京（Vladimir Putin）通话后，俄乌双方已经同意在俄罗斯的圣诞节期间实现停火。",
+  "特朗普同时透露，除了临时停火之外，俄罗斯和乌克兰还同意进行一次战俘交换。目前，相关细节和具体执行时间仍在关注中。",
+  "对于关注国际局势的海外华人来说，俄乌冲突的任何缓和迹象都可能对全球能源价格、供应链以及地缘政治产生影响，进而间接牵动我们的生活和钱包。"
+ ],
+ "tags": [
+  "特朗普",
+  "俄乌冲突",
+  "停火协议",
+  "国际新闻"
+ ],
+ "original_title": "Trump Announces Ukraine Ceasefire Over Russia’s Christmas After Putin Call",
+ "lang": "en",
+ "published": "2026-12-11T21:56:00+00:00",
+ "created": "2026-12-12T03:49:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

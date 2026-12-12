@@ -1,0 +1,26 @@
+{
+ "key": "8fd44c4fab",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
+ "title": "AI把数字加密干碎了？全球掀起保卫战",
+ "summary": "人工智能的发展削弱了数字经济赖以生存的密码学基础，全球正在加紧寻找安全可靠的替代方案。",
+ "body": [
+  "人工智能（AI）的飞速发展正在动摇数字经济的根基，连网购和银行转账的安全底线都受到了威胁。",
+  "目前，全球科技界和学术界正在加紧寻找能够被证明是绝对安全的替代方案，以应对AI带来的密码学危机。",
+  "对于在美华人来说，数字安全的底层逻辑一旦改变，未来可能影响到个人账户安全、线上交易乃至整个数字经济的稳定。"
+ ],
+ "tags": [
+  "人工智能",
+  "网络安全",
+  "密码学",
+  "数字经济"
+ ],
+ "original_title": "AI has weakened the cryptography underpinning the digital economy",
+ "lang": "en",
+ "published": "2026-12-10T14:07:35+00:00",
+ "created": "2026-12-12T03:47:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

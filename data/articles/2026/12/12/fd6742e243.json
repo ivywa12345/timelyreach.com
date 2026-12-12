@@ -1,0 +1,33 @@
+{
+ "key": "fd6742e243",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+ "title": "401(k)大厂遭遇系统瘫痪！数百万客户登不上账户，CEO紧急道歉",
+ "summary": "美国知名退休金服务商Principal Financial Group因发现“可疑活动”主动关闭后台和客户系统，导致数百万401(k)客户连续多日无法访问账户。公司CEO已发信致歉并确认退休金安全，但目前已面临集体诉讼。",
+ "body": [
+  "美国大型401(k)退休金服务商 Principal Financial Group（信安金融集团）近日遭遇严重系统故障，数百万客户连续多天无法登录和访问自己的退休账户。",
+  "总部位于爱荷华州得梅因的 Principal 表示，他们在 **12月2日** 发现技术环境中存在“可疑活动”，为了保护客户数据和账户安全，主动将后端和面向客户的系统下线。大批用户随后在 X、Reddit 等社交媒体和故障追踪网站 Downdetector 上表达了强烈不满。截至6月30日，该公司服务着 **8300万** 客户。",
+  "## CEO公开致歉并回应进展",
+  "面对铺天盖地的质疑，Principal 董事长、总裁兼首席执行官 Deanna Strable 于周五下午发表声明，承认此次中断给客户带来了挫折和不确定性，并表示公司正在与顶尖网络安全专家合作进行调查。",
+  "> “保护您的资金和个人信息是我们的最高优先级。我们正以紧迫感恢复服务，但绝不会为了速度而牺牲安全性。” —— Deanna Strable, Principal CEO",
+  "Principal 在更新中列出了以下关键进展：\n- 您的退休savings（退休储蓄）是安全的，且继续处于投资状态。\n- 我们的联系中心已开放并提供服务。\n- 托管业务的电子支付正在按计划处理，养老金和年金的自动电子支付处理也已恢复。\n- 您的保险保障依然有效，保险理赔正在处理和支付中。",
+  "## 面临诉讼与网络安全风波",
+  "由于无法访问401(k)账户，退休投资者已于周三在爱荷华州南部联邦地区法院对 Principal 提起拟议的集体诉讼，指控其违反了《雇员退休收入保障法》（ERISA）。美国运通（American Express）和 McCormick 等大公司本周也向员工通报了此次中断影响。",
+  "网络安全专家指出，在防范网络攻击和保持系统更新之间，金融机构正陷入两难境地。专家建议，待账户恢复访问后，客户应仔细核对余额和近期交易，平时保存好纸质或电子账单作为凭证，并开启多因素认证（MFA）防范风险。"
+ ],
+ "tags": [
+  "401k",
+  "PrincipalFinancial",
+  "网络安全",
+  "退休账户",
+  "美国财经"
+ ],
+ "original_title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+ "lang": "en",
+ "published": "2026-12-11T21:42:31+00:00",
+ "created": "2026-12-12T03:47:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

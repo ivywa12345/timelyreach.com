@@ -1,0 +1,27 @@
+{
+ "key": "d537958bc8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+ "title": "太惨了！纽约最大商场CMBS债券持有人遭遇100%血亏",
+ "summary": "彭博社报道称，与纽约最大购物中心绑定的商业抵押贷款支持证券（CMBS）的投资者遭遇了100%的投资损失，这在同类资产中尚属首次，打击沉重。",
+ "body": [
+  "买过商业地产债券的朋友们注意了，最近美国市场上演了极其罕见的一幕——购买与纽约最大购物中心相关联的商业抵押贷款支持证券（CMBS）的投资者，竟然遭遇了**100%的本金血亏**，这在资产类别历史上可以说是破天荒头一遭。",
+  "根据彭博社（Bloomberg）的报道，这次爆雷的资产直接绑定了纽约州最大的购物中心（New York's largest mall）。随着商业地产持续面临压力，这类曾经被视为稳健投资的CMBS产品也露出了獠牙，直接给投资者带来了毁灭性打击。",
+  "对于在海外打拼、喜欢投资房地产或相关金融产品的华人来说，这绝对是一个危险的信号。在当前高利率环境下，商业地产的风险正在加速暴露，大家的钱包和投资组合在做资产配置时，真的得更加小心谨慎了。"
+ ],
+ "tags": [
+  "商业地产",
+  "CMBS",
+  "投资理财",
+  "纽约",
+  "金融风险"
+ ],
+ "original_title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+ "lang": "en",
+ "published": "2026-12-11T23:36:40+00:00",
+ "created": "2026-12-12T03:49:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

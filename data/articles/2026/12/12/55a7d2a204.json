@@ -1,0 +1,25 @@
+{
+ "key": "55a7d2a204",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology",
+ "title": "OpenAI急了？新模型能不能行，直接关乎身家性命！",
+ "summary": "OpenAI高管承认GPT-6.2 Astra市场反应不佳，寄希望于新模型的发布能重新拉动销售增长。",
+ "body": [
+  "近日，人工智能巨头 OpenAI 的财务状况和高管表态引发关注。公司管理层承认，此前推出的 **GPT-6.2 Astra** 市场反响较差，并没有达到预期效果。",
+  "为了扭转局面，OpenAI 目前正把宝押在即将推出的新模型上，希望通过新品发布来重新点燃销售增长的引擎，应对激烈的市场竞争。"
+ ],
+ "tags": [
+  "OpenAI",
+  "人工智能",
+  "GPT-6.2 Astra",
+  "科技新闻"
+ ],
+ "original_title": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+ "lang": "en",
+ "published": "2026-12-11T23:30:00+00:00",
+ "created": "2026-12-12T03:45:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

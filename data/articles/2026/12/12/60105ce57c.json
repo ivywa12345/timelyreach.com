@@ -1,0 +1,28 @@
+{
+ "key": "60105ce57c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+ "title": "养老金巨头遭遇黑客！数万人的401(k)账号被锁9天",
+ "summary": "美国知名养老金服务商Principal Financial因遭遇网络攻击，关闭了面向客户的系统长达9天，导致用户无法正常访问自己的401(k)退休账户，这也是近期金融系统频发的科技故障之一。",
+ "body": [
+  "如果你在美国存了401(k)养老金，用的是Principal Financial这家公司，最近可能急坏了。上周该公司遭遇了一场网络攻击，为了安全起见，他们直接把面向客户的系统给全部下线了。结果这一关就是整整9天，大批用户死活登不上自己的账户，眼睁睁看着自己的退休钱被“锁”在里面动弹不得。",
+  "## 养老金安全敲响警钟",
+  "这次事件可不是小打小闹，它直接暴露出当前美国金融科技系统在应对黑客攻击时的脆弱性。近年来，从银行到投资理财平台，各种技术故障和网络安全事件层出不穷，不仅让普通人的资产管理大受影响，也让人不得不捏一把冷汗——我们存在网上的血汗钱，到底安不安全？",
+  "对于在美华人来说，管好自己的401(k)和退休投资账户至关重要。虽然这类系统故障通常只是暂时的，账户里的钱一般不会凭空消失，但遇到紧急需要调配资金的时候，被锁上几天也够让人焦头烂额的了。建议大家平时多留意各大金融机构的安全通知，开启双重认证，关键时刻也能少一分慌乱。"
+ ],
+ "tags": [
+  "401k",
+  "养老金",
+  "网络安全",
+  "在美生活",
+  "理财防骗"
+ ],
+ "original_title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+ "lang": "en",
+ "published": "2026-12-11T22:04:00+00:00",
+ "created": "2026-12-12T03:45:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "f6797cdbeb",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/see-how-the-gulfs-shimmering-skyscrapers-became-a-big-point-of-vulnerability-6150a4cf?mod=rss_worldnews",
+ "title": "海湾土豪的摩天大楼，怎么成了现代战争的“软肋”？",
+ "summary": "华尔街日报报道，中东海湾地区的闪亮摩天大楼如今成了安全软肋，低成本无人机和远程导弹让这些经济繁荣的象征变成了脆弱的活靶子。",
+ "body": [
+  "曾几何时，中东海湾国家那些闪闪发光的摩天大楼是经济实力的终极象征。但据《华尔街日报》报道，随着低成本无人机和远程导弹的普及，这些曾经风光无限的地标建筑，如今集体变成了敌方眼中的“大号活靶子”。",
+  "> “低成本无人机和远程导弹彻底改变了局势，让这些地区经济实力的象征变成了打击目标。” —— 华尔街日报",
+  "对于在海外打拼、关注全球局势的华人来说，中东地缘政治的任何风吹草动，往往都会通过国际油价、全球供应链间接影响到我们的钱包和生活成本。这也再次印证了，在复杂的国际大环境里，再宏伟的基建也可能隐藏着意想不到的安全漏洞。"
+ ],
+ "tags": [
+  "中东局势",
+  "摩天大楼",
+  "无人机威胁",
+  "海湾国家"
+ ],
+ "original_title": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability",
+ "lang": "en",
+ "published": "2026-12-12T03:00:00+00:00",
+ "created": "2026-12-12T03:46:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

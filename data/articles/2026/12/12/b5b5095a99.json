@@ -1,0 +1,27 @@
+{
+ "key": "b5b5095a99",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/squandering-the-gops-final-days-dda81dde?mod=rss_opinion",
+ "title": "参议院这是要闹哪样？放着正事不干，非要搞“猪肉法案”",
+ "summary": "华尔街日报编辑委员会发文批评，美国参议院可能会把充满利益勾兑的农业法案置于法官任命、国防和国家安全等重大会议之前，引发争议。",
+ "body": [
+  "近日，《华尔街日报》发表了一篇编辑委员会（The Editorial Board）文章，批评美国参议院（Senate）目前的优先事项出了严重问题，竟然打算把一个充满利益勾兑的农业法案排在联邦法官任命、国防和国家安全等关键议题的前面。",
+  "简单来说，参议院现在面临着日程安排的抉择。批评者指出，那些夹带了大量地方利益和游说私货的农业法案（farm bill），本不应该凌驾于关乎国家根本的国防安全和司法审判等正事之上。",
+  "这不仅让外界对国会的效率产生质疑，也让人担忧真正紧迫的国家大事会被政治博弈所耽误。对于关注美国政治走向和国家安全的海外华人来说，国会这种“轻重不分”的操作，往往会直接影响到联邦政府的正常运转以及各项关键政策的落地。"
+ ],
+ "tags": [
+  "美国国会",
+  "参议院",
+  "农业法案",
+  "国家安全",
+  "华尔街日报"
+ ],
+ "original_title": "Squandering the GOP’s Final Days",
+ "lang": "en",
+ "published": "2026-12-11T22:48:00+00:00",
+ "created": "2026-12-12T03:47:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

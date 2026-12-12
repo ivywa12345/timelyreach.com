@@ -1,0 +1,26 @@
+{
+ "key": "0912084e64",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+ "title": "虚惊一场！参议院惊险通过临时拨款法案，美国政府免于“关门”",
+ "summary": "美国参议院在午夜关门期限前的最后几个小时，通过了一项临时开支法案，成功避免了联邦政府陷入停摆，同时也推迟了国会民主党人与白宫之间关于伊朗战争的政治交锋。",
+ "body": [
+  "就在美国联邦政府面临午夜“关门”的最后几个小时，参议院终于踩着刹车通过了一项临时拨款法案，让政府得以继续运转，也让全美上下松了一口气。",
+  "这项临时开支法案的核心作用就是为政府续命，争取更多协商时间。不过，这也暂时延缓了国会民主党人与白宫之间，围绕备受争议的伊朗战争展开的正面交锋。",
+  "对于在美华人来说，虽然政府这次没有关门，各项联邦服务和福利得以正常发放，但国会两党在预算和重大对外政策上的争斗远没有结束。后续的政治拉锯战随时可能影响到经济走向和政策变化，需要持续关注。"
+ ],
+ "tags": [
+  "美国政府停摆",
+  "参议院",
+  "联邦预算",
+  "伊朗战争"
+ ],
+ "original_title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
+ "lang": "en",
+ "published": "2026-12-12T01:58:21+00:00",
+ "created": "2026-12-12T03:45:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

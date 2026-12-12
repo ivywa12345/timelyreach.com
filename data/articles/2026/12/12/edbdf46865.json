@@ -1,0 +1,25 @@
+{
+ "key": "edbdf46865",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
+ "title": "IMF突然放水！12亿美元救急巴基斯坦",
+ "summary": "国际货币基金组织（IMF）批准向巴基斯坦发放12亿美元贷款，帮助该国应对中东冲突带来的经济冲击。",
+ "body": [
+  "国际货币基金组织（IMF）近日正式点头，批准向巴基斯坦发放高达 **12亿美元** 的贷款。这笔资金将直接注入该国，帮助其缓解由于中东局势动荡而引发的财务危机。",
+  "受中东地区冲突的外溢影响，巴基斯坦（Pakistan）近期面临不小的经济压力。IMF这次出手，主要是为了给该国的财政状况提供紧急支撑，帮助其渡过这段时期的经济难关。"
+ ],
+ "tags": [
+  "IMF",
+  "巴基斯坦",
+  "国际财经",
+  "贷款救助"
+ ],
+ "original_title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
+ "lang": "en",
+ "published": "2026-12-12T01:21:50+00:00",
+ "created": "2026-12-12T03:45:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

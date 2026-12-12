@@ -1,0 +1,27 @@
+{
+ "key": "0762576cd5",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
+ "title": "节日聚餐食物放桌上多久会变质？快来看看这篇避坑指南",
+ "summary": "经济学人发布节日食品安全指南，提醒大家注意餐桌上食物的放置时间，避免病从口入。",
+ "body": [
+  "过节家里聚餐，一大桌子好吃的往往一放就是好几个小时。最近，《经济学人》（The Economist）发布了一份节日饮食安全指南，专门提醒大家怎么防范肠胃炎等“节日病”，让大家吃得开心又安心。",
+  "## 谨防病从口入",
+  "节日期间聚会频繁，食物长时间暴露在室温下极易滋生细菌。指南指出，为了家人的健康，特别是老人和小孩的肠胃着想，一定要注意把握食物在室温下存放的时间界限，防止食物变质引发健康问题。",
+  "对于在海外生活的华人家庭来说，节日聚餐往往准备了大量中西式菜肴。及时清理剩菜、科学保存食物，不仅能保护全家人的健康，还能避免不必要的医疗麻烦，让节日过得更舒心。"
+ ],
+ "tags": [
+  "食品安全",
+  "节日聚餐",
+  "海外生活",
+  "健康饮食"
+ ],
+ "original_title": "How long should you leave food on the table?",
+ "lang": "en",
+ "published": "2026-12-11T17:34:34+00:00",
+ "created": "2026-12-12T03:45:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
