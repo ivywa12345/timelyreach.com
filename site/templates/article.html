@@ -52,10 +52,12 @@
       {{ ad(ads, 'article_top') }}
       <div class="post-body">
         {# the free translator's summary is the start of the first paragraph; don't print it twice #}
-        {% for p in a.body if not (a.summary and p.startswith(a.summary[:40])) %}{{ p|rich }}{% endfor %}
+        {% set blocks = a.body|reject('none')|list %}
+        {% for p in blocks if not (a.summary and p.startswith(a.summary[:40])) %}{{ p|rich }}{% if loop.index == 3 and blocks|length >= 8 and related %}
+        <aside class="inline-related"><span>延伸阅读</span> <a href="/t/{{ related[0].path }}">{{ related[0].title }}</a></aside>{% endif %}{% endfor %}
       </div>
       <footer class="post-foot">
-        {% if a.tags %}<p class="tags">{% for t in a.tags %}<a class="tag" href="/search?q={{ t|urlencode }}">#{{ t }}</a>{% endfor %}</p>{% endif %}
+        {% if a.tags %}<p class="tags">{% for t in a.tags %}<a class="tag" href="{{ '/tag/' ~ tag_slugs[t] if tag_slugs and t in tag_slugs else '/search?q=' ~ (t|urlencode) }}">#{{ t }}</a>{% endfor %}</p>{% endif %}
         {% if a.source_id == 'brief' %}
         <p class="source muted">汇总自本站<a href="/f/finance/">财经要闻</a>和<a href="/f/news/">美国新闻</a>，点进各版块看详细报道。</p>
         {% elif not a.show_link %}
@@ -73,6 +75,20 @@
       </footer>
     </article>
     {{ ad(ads, 'article_bottom') }}
+
+    {% if related %}
+    <section class="article-wrap more-reading" aria-label="继续阅读">
+      <div class="section-head"><h2>接着看</h2></div>
+      <ul class="more-list">
+        {% for r in related[:5] %}<li><a href="/t/{{ r.path }}">{{ r.title }}</a><span class="muted small">{{ board_map[r.board].name if board_map and board_map.get(r.board) else '' }} · {{ r.created|date_cn }}</span></li>{% endfor %}
+      </ul>
+      <p class="more-links">
+        {% if board %}<a class="btn btn-ghost btn-small" href="/f/{{ board.id }}/">更多{{ board.name }} →</a>{% endif %}
+        <a class="btn btn-ghost btn-small" href="/f/picks/">大佬观点</a>
+        <a class="btn btn-ghost btn-small" href="/">回首页看今日头条</a>
+      </p>
+    </section>
+    {% endif %}
 
     <section class="article-wrap" id="comments" data-thread-key="{{ a.thread_key }}" data-locked="0">
       <div class="section-head"><h2>网友跟帖</h2></div>

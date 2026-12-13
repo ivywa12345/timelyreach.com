@@ -53,3 +53,28 @@ def test_articles_older_than_page_days_are_not_built(tmp_path):
     out = build.build_site(tmp_path / "site", store=store, user_threads=[], stats={})
     pages = [p.name for p in (out / "t").rglob("*.html")]
     assert any("newone" in n for n in pages) and not any("oldone" in n for n in pages)
+
+
+def test_tags_related_and_thin_pages(tmp_path):
+    from datetime import datetime, timezone
+
+    from timelyreach import build
+    from timelyreach.models import Article
+    from timelyreach.store import Store
+
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    store = Store(tmp_path / "data")
+    for i in range(5):
+        store.save_article(Article(key=f"k{i}", board="finance", source_id="s", source_name="S", source_url=f"https://x/{i}",
+                                   title=f"title {i}", summary="s", body=["正文" * 120], original_title=f"Nvidia story {i}",
+                                   tags=["Nvidia"], created=now, rewriter="llm"))
+    store.save_article(Article(key="thin", board="finance", source_id="s", source_name="S", source_url="https://x/t", title="t",
+                               summary="s", body=["short"], original_title="Thin one", tags=["Nvidia"], created=now, rewriter="free-translate"))
+    out = build.build_site(tmp_path / "site", store=store, user_threads=[], stats={})
+    assert (out / "tag/nvidia.html").exists()
+    sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
+    assert "/tag/nvidia" in sitemap and "thin-one" not in sitemap and "nvidia-story-1" in sitemap
+    thin = next(p for p in (out / "t").rglob("thin-one-*.html")).read_text(encoding="utf-8")
+    assert 'content="noindex,follow"' in thin
+    full = next(p for p in (out / "t").rglob("nvidia-story-1-*.html")).read_text(encoding="utf-8")
+    assert 'href="/tag/nvidia"' in full and "more-reading" in full

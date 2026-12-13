@@ -57,6 +57,62 @@ def rich_text(block: str) -> Markup:
     return Markup("<p>" + "<br>".join(_inline(ln) for ln in lines) + "</p>")
 
 
+TAG_MIN_ARTICLES = 4   # a tag gets its own hub page once this many articles carry it
+TAG_MAX_PAGES = 120    # ...and only the most used ones (Cloudflare Pages file limit)
+TAG_PAGE_ITEMS = 60
+
+
+def is_thin(a: Article) -> bool:
+    """Machine-translated snippets and stubs: kept for readers, kept out of the search index and sitemap."""
+    return a.rewriter == "free-translate" or sum(len(p) for p in a.body) < 200
+
+
+def tag_slug(tag: str) -> str:
+    from .models import url_words
+
+    return url_words(tag)
+
+
+def pick_tag_hubs(articles: list[Article]) -> dict[str, tuple[str, list[Article]]]:
+    """tag -> (slug, articles newest first) for the most used tags; indexable articles only."""
+    by_tag: dict[str, list[Article]] = {}
+    for a in articles:
+        if is_thin(a):
+            continue
+        for t in a.tags:
+            by_tag.setdefault(t, []).append(a)
+    ranked = sorted(by_tag.items(), key=lambda kv: -len(kv[1]))
+    hubs: dict[str, tuple[str, list[Article]]] = {}
+    used: set[str] = set()
+    for tag, items in ranked:
+        slug = tag_slug(tag)
+        if len(items) < TAG_MIN_ARTICLES or not slug or slug in used or len(hubs) >= TAG_MAX_PAGES:
+            continue
+        used.add(slug)
+        hubs[tag] = (slug, items)
+    return hubs
+
+
+def related_for(a: Article, by_tag: dict[str, list[Article]], by_board: list[Article], n: int = 6) -> list[Article]:
+    """Same-topic reading first (shared tags, across boards), then the rest of the board."""
+    score: dict[str, int] = {}
+    pool: dict[str, Article] = {}
+    for t in a.tags:
+        for r in by_tag.get(t, []):
+            if r.key != a.key:
+                score[r.key] = score.get(r.key, 0) + 1
+                pool[r.key] = r
+    ranked = sorted(pool.values(), key=lambda r: (score[r.key], r.created), reverse=True)[:n]
+    seen = {r.key for r in ranked} | {a.key}
+    for r in by_board:
+        if len(ranked) >= n:
+            break
+        if r.key not in seen:
+            ranked.append(r)
+            seen.add(r.key)
+    return ranked
+
+
 def _env() -> Environment:
     env = Environment(
         loader=FileSystemLoader(SITE_SRC_DIR / "templates"),
@@ -239,9 +295,20 @@ def build_site(out: Path = OUTPUT_DIR, store: Store | None = None, user_threads:
                 user_threads=[t for t in user_threads if t.get("board") == board.id][:50] if n == 1 else [],
             )
 
+    hubs = pick_tag_hubs(articles)
+    tag_index: dict[str, list[Article]] = {}
+    for a in articles:
+        for t in a.tags:
+            tag_index.setdefault(t, []).append(a)
+
+    # Tag hub pages: a crawlable topic index that also keeps readers moving between articles
+    for tag, (slug, items) in hubs.items():
+        render("tag.html", f"tag/{slug}.html", canonical=f"{site.base_url}/tag/{slug}", tag=tag, items=items[:TAG_PAGE_ITEMS],
+               total=len(items))
+
     # Article pages
     for i, a in enumerate(articles):
-        related = [r for r in by_board.get(a.board, []) if r.key != a.key][:6]
+        related = related_for(a, tag_index, by_board.get(a.board, []))
         render(
             "article.html",
             f"t/{a.path}.html",
@@ -249,6 +316,8 @@ def build_site(out: Path = OUTPUT_DIR, store: Store | None = None, user_threads:
             a=a,
             board=site.board_map.get(a.board),
             related=related,
+            noindex=is_thin(a),
+            tag_slugs={t: v[0] for t, v in hubs.items()},
         )
 
     # Old hash-only URLs (/t/2026/11/09/36a249c778) already in Google's index and in shared links.
@@ -298,20 +367,24 @@ def build_site(out: Path = OUTPUT_DIR, store: Store | None = None, user_threads:
         [{"t": a.title, "s": a.summary[:80], "u": f"/t/{a.path}", "k": a.slug, "b": a.board, "d": a.created[:10]} for a in articles[:3000]],
         ensure_ascii=False, separators=(",", ":"),
     ))
-    _write_seo_files(out, site, articles, user_threads, now)
+    _write_seo_files(out, site, articles, user_threads, now, hubs)
     _write(out / "CNAME", site.base_url.split("//", 1)[-1] + "\n")
     _write(out / ".nojekyll", "")
     log.info("built %d articles, %d reader threads into %s", len(articles), len(user_threads), out)
     return out
 
 
-def _write_seo_files(out: Path, site: SiteConfig, articles: list[Article], user_threads: list[dict], now: str) -> None:
+def _write_seo_files(out: Path, site: SiteConfig, articles: list[Article], user_threads: list[dict], now: str,
+                     hubs: dict | None = None) -> None:
     base = site.base_url
     urls: list[tuple[str, str, str]] = [(base + "/", now, "hourly")]
     for b in site.boards:
         urls.append((f"{base}/f/{b.id}/", now, "hourly"))
+    for tag, (slug, items) in (hubs or {}).items():
+        urls.append((f"{base}/tag/{slug}", items[0].created, "daily"))
     for a in articles:
-        urls.append((f"{base}/t/{a.path}", a.created, "weekly"))
+        if not is_thin(a):
+            urls.append((f"{base}/t/{a.path}", a.created, "weekly"))
     for t in user_threads:
         urls.append((f"{base}/p/{t['id']}", t.get("updated_at") or t.get("created_at") or now, "daily"))
     urls.append((f"{base}/about", now, "monthly"))
@@ -324,7 +397,7 @@ def _write_seo_files(out: Path, site: SiteConfig, articles: list[Article], user_
 
     # Google News sitemap: only articles from the last 2 days
     cutoff = datetime.now(timezone.utc).timestamp() - 2 * 86400
-    news = [a for a in articles if datetime.fromisoformat(a.created).timestamp() >= cutoff][:1000]
+    news = [a for a in articles if not is_thin(a) and datetime.fromisoformat(a.created).timestamp() >= cutoff][:1000]
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">',

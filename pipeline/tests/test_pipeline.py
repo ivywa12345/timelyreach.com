@@ -149,7 +149,7 @@ def test_inactive_sources_are_skipped(tmp_path, monkeypatch):
 def _article(n, title="美股大涨", board="finance"):
     return Article(key=f"{n:010x}", board=board, source_id="src", source_name="彭博社",
                    source_url=f"https://example.com/{n}", title=title, summary="导读 <b>摘要</b>",
-                   body=["第一段", "第二段 <script>alert(1)</script>"], tags=["美股"],
+                   body=["第一段" + "。" * 250, "第二段 <script>alert(1)</script>"], tags=["美股"],
                    created="2026-10-17T10:00:00+00:00")
 
 
@@ -639,7 +639,7 @@ def test_ads_are_off_without_a_publisher_id_and_wired_with_one(tmp_path, monkeyp
 
     store = Store(tmp_path / "data")
     store.save_article(Article(key="a0", board="finance", source_id="s", source_name="S", source_url="https://x/0", title="ad test",
-                               summary="s", body=["b"], rewriter="fake"))
+                               summary="s", body=["b" * 250], rewriter="fake"))
     base = load_site()
     monkeypatch.delenv("ADSENSE_CLIENT", raising=False)
     monkeypatch.setattr(build, "load_site", lambda: replace(base, adsense_client="", ad_slots={}))

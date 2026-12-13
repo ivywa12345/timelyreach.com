@@ -277,3 +277,14 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 700; line-height
 .front > .rail { align-self: start; }
 .front-latest { margin-top: 8px; }
 @media (max-width: 900px) { .front-latest .row:nth-child(n+5) { display: none; } }
+
+/* ---------- keep readers reading ---------- */
+.inline-related { margin: 1.2em 0; padding: 10px 14px; background: rgba(127,127,127,.08); border-left: 3px solid var(--accent, #b5121b); font-family: var(--sans, inherit); font-size: .95rem; line-height: 1.5; }
+.inline-related span { font-weight: 800; margin-right: 6px; font-size: .8rem; letter-spacing: .05em; color: var(--muted); }
+.more-reading { margin-top: 18px; }
+.more-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.more-list li { padding: 10px 0; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; }
+.more-list a { font-family: var(--serif); font-size: 1.05rem; font-weight: 700; line-height: 1.45; }
+.more-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.pw-login { margin-top: 18px; } .pw-login summary { cursor: pointer; color: var(--muted); font-size: .9rem; margin-bottom: 8px; }
+.btn-google { display: block; width: 100%; margin-bottom: 10px; }

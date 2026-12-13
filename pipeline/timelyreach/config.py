@@ -39,6 +39,7 @@ class SiteConfig:
     ga_measurement_id: str = ""  # Google Analytics 4 measurement id, "G-XXXXXXXXXX"; empty = no tracking
     adsense_client: str = ""  # Google AdSense publisher id, "ca-pub-1234567890123456"; empty = no ads
     ad_slots: dict = field(default_factory=dict)  # slot name -> AdSense ad unit id; empty = no manual unit
+    google_login: bool = False  # show the Google button once Supabase has the Google provider switched on
     boards: list[Board] = field(default_factory=list)
 
     @property

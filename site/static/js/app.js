@@ -383,6 +383,18 @@
     $("#github-login").onclick = function () {
       sb.auth.signInWithOAuth({ provider: "github", options: { redirectTo: location.origin + next } });
     };
+    var g = $("#google-login");
+    if (g) g.onclick = function () { sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + next } }); };
+    var mf = $("#magic-form"), mm = $("#magic-msg");
+    if (mf) mf.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var btn = $("#magic-submit"), email = mf.email.value.trim();
+      btn.disabled = true; msg(mm, "发送中…");
+      sb.auth.signInWithOtp({ email: email, options: { shouldCreateUser: true, emailRedirectTo: location.origin + next } }).then(function (r) {
+        btn.disabled = false;
+        msg(mm, r.error ? errText(r.error) : "登录链接已发到 " + email + "，打开邮件点一下就登录了（没收到请看垃圾邮件箱）。", !r.error);
+      });
+    });
     var mode = "signin", form = $("#email-form"), m = $("#auth-msg");
     $all(".tab").forEach(function (tab) {
       tab.onclick = function () {

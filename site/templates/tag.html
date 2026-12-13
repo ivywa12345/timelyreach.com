@@ -1,0 +1,15 @@
+{% set title = tag ~ " · 最新文章与观点" %}
+{% set description = "TimelyReach 华人时讯整理的“" ~ tag ~ "”相关新闻、观点与分析，共 " ~ total ~ " 篇，持续更新。" %}
+{% set keywords = tag %}
+{% extends "base.html" %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "CollectionPage", "name": tag, "url": canonical, "inLanguage": "zh-CN"}|tojson_safe }}</script>
+{% endblock %}
+{% from "_macros.html" import article_row %}
+{% block content %}
+<section class="card">
+  <div class="section-head"><h1>{{ tag }}</h1></div>
+  <p class="muted">本站关于“{{ tag }}”的文章，共 {{ total }} 篇，按时间排序。</p>
+  <ul class="rows">{% for a in items %}{{ article_row(a, board_map) }}{% endfor %}</ul>
+</section>
+{% endblock %}
