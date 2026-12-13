@@ -1,0 +1,32 @@
+{
+ "key": "92f38b6bea",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/political/prosecutor-who-went-after-letitia-james-office-gets-supreme-court-showdown",
+ "title": "曾调查纽约州总检长的检察官，这回要打到最高法院了！",
+ "summary": "美国最高法院决定受理两起涉及特朗普政府时期任命代理联邦检察官合法性的上诉案件，其中包括曾试图向纽约州总检长办公室调取记录的案件。该案核心在于联邦空缺改革法的适用范围及司法部长的任命权限。",
+ "body": [
+  "美国最高法院在12月11日宣布，将审理两起关于特朗普政府时期在内华达州和纽约州“空降”代理联邦检察官（acting U.S. attorneys）的争议案件。",
+  "这两个案件分别是涉及内华达州的“美国诉杰克逊案”（United States v. Jackson）以及涉及纽约州的“美国诉纽约州总检察长办公室案”（United States v. Office of the New York State Attorney General）。最高法院并未在未署名的命令中说明理由，也没有记录反对意见，并将两案合并审理，总计分配了一小时的口头辩论时间，具体辩论日期尚未敲定。",
+  "## 案件背景与核心争议",
+  "事件起因于拜登任命的联邦检察官辞职后，时任司法部长帕姆·邦迪（Pam Bondi）分别任命约翰·萨尔科内（John Sarcone）为纽约州北区代理联邦检察官，并任命西加尔·查塔（Sigal Chattah）为内华达州代理联邦检察官。",
+  "- 联邦政府主张：空缺出现后被指定为第一助理的人员可根据《联邦空缺改革法》（Federal Vacancies Reform Act）自动成为代理联邦检察官，且即便不能，司法部长也可以将办公室的非专属职责委派给该人员。\n- 反对者反驳：这两种做法都是在绕过该法律的限制以及美国参议院的宪法确认权。",
+  "## 纽约与内华达的诉讼风波",
+  "在纽约，萨尔科内曾试图从纽约州总检长莱蒂蒂亚·詹姆斯（Letitia James）的办公室获取有关其针对全国步枪协会（NRA）及总统唐纳德·特朗普民事诉讼的记录，并为此发出了传票。但美国第二巡回上诉法院裁定，萨尔科内不属于合法任职，他获取的传票被依法撤销。",
+  "在内华达州，查塔负责监督多起涉及抢劫、毒品贩运和车辆袭击的刑事案件。被告对她的合法性提出质疑，联邦地区法官随即将她移出了这些案件，但并未撤销针对被告的刑事指控。随后，第九巡回上诉法院维持了禁止查塔监督这些案件的裁决。最高法院此次介入，将对这一系列人事任命的合法性给出最终定论。"
+ ],
+ "tags": [
+  "美国最高法院",
+  "特朗普政府",
+  "联邦检察官",
+  "司法争议",
+  "法律新闻"
+ ],
+ "original_title": "Prosecutor Who Went After Letitia James' Office Gets Supreme Court Showdown",
+ "lang": "en",
+ "published": "2026-12-13T00:30:00+00:00",
+ "created": "2026-12-13T02:02:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

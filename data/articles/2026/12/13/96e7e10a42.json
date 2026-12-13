@@ -1,0 +1,30 @@
+{
+ "key": "96e7e10a42",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+ "title": "炒AI翻车了！韩国芯片杠杆基金暴涨暴跌惨变“过山车”",
+ "summary": "今年押注韩国SK海力士的杠杆基金经历了过山车般的暴涨暴跌，成为追逐高收益风险的典型警示案例，并促使市场重新审视高风险产品的监管规则。",
+ "body": [
+  "今年全球人工智能（AI）热潮中，最刺激的投资莫过于一只押注韩国芯片巨头SK海力士（SK Hynix Inc.）的杠杆基金产品。这只产品的惊天暴涨与惨烈崩盘，堪称一场教科书级别的风险警示，也正在逼迫市场修改高风险金融产品的游戏规则。",
+  "## 暴富神话变泡沫破灭",
+  "这只杠杆产品把追逐超高回报的投机心理展现得淋漓尽致。随着AI芯片需求爆发，SK海力士（SK Hynix Inc.）股价一路狂飙，相关杠杆基金也随之暴涨；但好景不长，随之而来的却是断崖式下跌，让不少盲目跟风的投资者血本无归。",
+  "## 敲响高风险投资警钟",
+  "彭博社分析指出，这次惨痛的崩盘不仅让散户和机构重新评估AI概念股的泡沫，也直接推动了监管层对市场上各类高风险衍生品规则的重新审视，避免类似击鼓传花的投机游戏继续野蛮生长。",
+  "对于海外华人投资者来说，这波行情再次提醒大家：AI虽然是风口，但千万别碰看不懂的高杠杆工具，**盲目追高**极易在市场反转时被无情收割，保住本金永远是第一位的。"
+ ],
+ "tags": [
+  "AI投资",
+  "杠杆基金",
+  "SK海力士",
+  "美股动态",
+  "华人理财"
+ ],
+ "original_title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+ "lang": "en",
+ "published": "2026-12-13T00:00:00+00:00",
+ "created": "2026-12-13T02:02:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

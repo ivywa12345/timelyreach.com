@@ -1,0 +1,27 @@
+{
+ "key": "bc0880b8e6",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+ "title": "塞尔维亚军工厂大爆炸！11人丧生、超1600人受伤，曾供货乌克兰",
+ "summary": "塞尔维亚首都贝尔格莱德郊外的一家军工厂发生严重爆炸事故，造成11人死亡、超过1600人受伤，并引发周边居民大规模疏散。该厂此前曾为乌克兰提供军火。",
+ "body": [
+  "塞尔维亚首都贝尔格莱德（Belgrade）郊外的一家军工厂近日发生惨烈爆炸，目前已造成 **11人死亡**，受伤人数更是超过了 **1600人**。突如其来的灾难导致工厂周边地区不得不紧急实施大规模疏散。",
+  "## 曾卷入乌克兰军火供应链",
+  "据了解，发生爆炸的这家工厂主要生产和处理高危爆炸物。值得注意的是，该厂此前一直在为乌克兰的军事行动提供弹药和武器等物资，其生产活动与当前的国际地缘政治局势密切相关。",
+  "目前，当地救援和善后工作仍在紧张进行中，爆炸的具体原因以及对周边环境和基础设施造成的后续影响仍在进一步调查评估当中。"
+ ],
+ "tags": [
+  "塞尔维亚",
+  "军工厂爆炸",
+  "乌克兰军火",
+  "海外突发"
+ ],
+ "original_title": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600",
+ "lang": "en",
+ "published": "2026-12-12T21:07:00+00:00",
+ "created": "2026-12-13T02:01:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

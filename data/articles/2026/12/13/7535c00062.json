@@ -1,0 +1,26 @@
+{
+ "key": "7535c00062",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
+ "title": "美国医疗改革难在哪？《经济学人》主编聊聊全民医保",
+ "summary": "《经济学人》执行主编John Prideaux探讨了实现美国全民医保所需要付出的代价和面临的挑战。",
+ "body": [
+  "最近，《经济学人》（The Economist）执行主编约翰·普赖多（John Prideaux）在其专栏中，探讨了一个老生常谈但又极其棘手的话题：究竟要付出什么代价，才能让所有美国人都享有医疗保障？",
+  "作为美国社会长期争论不休的焦点，医疗改革不仅牵扯到巨额的财政支出，还触及各方利益集团的蛋糕。长期以来，美国的医疗系统因费用高昂且覆盖不够全面而饱受诟病，如何借鉴其他国家的经验实现“全民医保”一直是政策制定者的难题。",
+  "对于关心美国生活成本和医疗福利的华人来说，医疗开支往往是家庭预算中的大头。这项讨论再次提醒我们，美国的医保制度改革依然任重道远，任何政策变动都可能直接影响到普通人的钱包和切身利益。"
+ ],
+ "tags": [
+  "美国医疗",
+  "全民医保",
+  "经济学人",
+  "海外生活"
+ ],
+ "original_title": "Checks and Balance newsletter: Medicare for Some",
+ "lang": "en",
+ "published": "2026-12-12T11:41:38+00:00",
+ "created": "2026-12-13T02:03:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

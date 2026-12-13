@@ -1,0 +1,26 @@
+{
+ "key": "76a8b65b76",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+ "title": "AI概念股退潮？传统价值股迎来2000年来最大跑赢周期",
+ "summary": "随着AI热潮降温，投资者纷纷将资金转向传统经济的稳健企业，导致价值股对高成长企业的超额收益创下自2000年以来的最大差距。",
+ "body": [
+  "随着AI概念股的狂热逐渐退潮，华尔街的资金风向正在发生明显转变，投资者们开始重新拥抱那些传统经济里的老牌巨头公司。",
+  "根据《华尔街日报》记者Krystal Hur的报道，目前**价值股**的表现正在以自2000年以来最大的优势大幅跑赢高成长型企业，显示出市场资金正在从高风险的科技热点撤离，寻找更具安全边际的传统板块。"
+ ],
+ "tags": [
+  "美股",
+  "价值股",
+  "AI概念股",
+  "投资理财",
+  "华尔街日报"
+ ],
+ "original_title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+ "lang": "en",
+ "published": "2026-12-13T00:00:00+00:00",
+ "created": "2026-12-13T02:01:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

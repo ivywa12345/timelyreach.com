@@ -1,0 +1,30 @@
+{
+ "key": "437b5741dd",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+ "title": "AI救得了软件行业吗？华尔街投资者现在这样下注",
+ "summary": "尽管AI浪潮冲击了部分传统软件公司，但信贷投资者开始重新审视该板块，愿意继续持有或买入看好的软件公司贷款，押注AI将带来行业大洗牌。",
+ "body": [
+  "人工智能（AI）的爆发正在重塑整个软件行业，虽然一些传统公司遭到重创，但华尔街的信用投资者心态正在悄悄发生变化，他们开始愿意买入或持有软件公司的贷款，因为大家逐渐意识到，AI会在这个板块里精准筛选出新的赢家。",
+  "## 冰火两重天的软件信贷",
+  "根据彭博社（Bloomberg）报道，随着AI技术不断颠覆传统业务，软件行业的贷款市场近期出现了明显波动。不过，信用投资者并没有选择一刀切地逃离，而是表现出更高的甄别意愿，认为不能把所有软件公司混为一谈。",
+  "## 华尔街的最新风向",
+  "这次投资者态度的转变释放了一个强烈信号：市场正在对软件公司进行“大浪淘沙”。那些能够把AI技术转化为核心竞争力的企业，依然能紧紧抓住资金，而无法适应变革的掉队者则会面临更大的融资压力和债务危机。",
+  "对于关注海外资本市场和科技股投资的华尔街观察者来说，这波AI带动的债务市场分化，意味着未来的科技投资必须更加精准，紧盯真正能靠AI赚钱的弄潮儿。"
+ ],
+ "tags": [
+  "AI",
+  "软件行业",
+  "华尔街",
+  "信贷投资",
+  "彭博社"
+ ],
+ "original_title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+ "lang": "en",
+ "published": "2026-12-12T20:00:00+00:00",
+ "created": "2026-12-13T02:04:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

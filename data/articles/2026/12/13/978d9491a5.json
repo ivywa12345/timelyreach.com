@@ -1,0 +1,36 @@
+{
+ "key": "978d9491a5",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/sacks-unloads-anthropic-has-fully-captured-washington-and-mask",
+ "title": "川普前AI沙皇掀桌子：这家大厂彻底买下了华盛顿！",
+ "summary": "川普前AI与加密货币负责人David Sacks在播客中猛烈开火，指控AI巨头Anthropic通过砸重金和雇佣前政府官员实现了对华盛顿的“监管捕获”，并试图通过极低的监管门槛来打压竞争对手和开源生态。",
+ "body": [
+  "川普前AI与加密货币沙皇、总统科学技术顾问委员会联席主席David Sacks近日在热门播客《All-In》第300期节目中公开爆料，指控AI巨头Anthropic（其CEO为Dario Amodei）通过金钱开道彻底“买下”了华盛顿，为其量身定制监管规则。",
+  "## 钞能力与游说网",
+  "Sacks直言不讳地表示，Anthropic的CEO Dario Amodei已经实现了对华盛顿的“监管捕获”。他引用研究指出，Anthropic不仅收买国会议员、智库，还通过奖学金收买记者，建立起了庞大的捐赠和游说生态系统。",
+  "- 华盛顿砸钱最多：Sacks称Anthropic在游说上花钱远超任何同行，建立了华盛顿最强大的影响力网络。",
+  "- 跨党派渗透：该公司不仅雇佣了拜登政府离任的AI政策关键幕僚，还迅速打通了共和党议员的助手。",
+  "- 撕下伪装：Sacks指出，Amodei近日发文承认自己在2025至2026年间暗中反对川普政府的政策，这证明了他们过去对游说的否认全都是谎言。",
+  "## 意在绞杀中小企业与开源",
+  "除了在华盛顿铺路，Anthropic还被指试图拉低监管门槛，将整个行业一网打尽。Sacks指出，Anthropic支持的标准（如超过10^25次浮点运算的旧门槛）过于严苛和过时，其真实目的不是为了减轻自身负担，而是“把所有人都卷进来”。",
+  "播客另一位主持人Jason Calacanis也附和称，Anthropic正在利用贩卖恐惧的策略来打压开源生态，试图彻底锁死开源，让别人永远追赶不上。Calacanis直言：“**我不相信他们，我也不信任他们。**”",
+  "> “我直接挑明了说，Dario已经实现了对华盛顿的监管捕获，底线就是如此。” —— David Sacks",
+  "## 接下来三个月的决战",
+  "随着新一届国会即将开局，微软等科技巨头也在推动全面的AI安全立法，参议院民主党人更是投票决定成立AI联合特别委员会。Sacks和另一位主持人Chamath Palihapitiya警告称，**AI监管大战将在未来三个月内迎来高潮**，相关法案很快就会摆到总统川普的桌面上，这对于身处科技圈和创业浪潮中的海外华人来说，将直接影响到未来AI创新创业环境和开源工具的生死存亡。"
+ ],
+ "tags": [
+  "Anthropic",
+  "David Sacks",
+  "AI监管",
+  "华盛顿游说",
+  "开源AI"
+ ],
+ "original_title": "Sacks Unloads: Anthropic Has \"Fully Captured Washington\" And The Mask Is Off",
+ "lang": "en",
+ "published": "2026-12-12T23:05:00+00:00",
+ "created": "2026-12-13T02:04:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "d2bd2e14dd",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+ "title": "伊拉克战争已让美国家庭人均出血2340美元！",
+ "summary": "MarketWatch报道称，自从伊朗战争爆发以来，美国家庭在加油站、杂货店等各处都感受到了通货膨胀的压力，人均额外支出达2340美元，而美联储的加息政策可能让情况雪上加霜。",
+ "body": [
+  "自从伊朗战争爆发以来，美国普通家庭的生活成本明显上升，大家在加油站、超市买东西以及日常花销时，都能真切感受到物价飞涨的压力。根据市场分析，这场地缘冲突已经给每户美国家庭造成了 **2,340美元** 的额外负担。",
+  "更让人头疼的是，面对居高不下的通胀，美联储（Federal Reserve）未来可能采取的加息举措，或许会让本就紧绷的美国经济和百姓钱包面临更大的考验。对于海外华人来说，油价和生活必需品价格的上涨直接推高了日常开销，而潜在的利率变动也可能波及大家的房贷、车贷和投资理财，建议近期合理规划家庭现金流，应对可能的经济波动。"
+ ],
+ "tags": [
+  "通货膨胀",
+  "美联储加息",
+  "海外华人",
+  "生活成本",
+  "美国经济"
+ ],
+ "original_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+ "lang": "en",
+ "published": "2026-12-12T19:50:00+00:00",
+ "created": "2026-12-13T02:02:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

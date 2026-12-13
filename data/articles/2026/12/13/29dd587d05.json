@@ -1,0 +1,27 @@
+{
+ "key": "29dd587d05",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
+ "title": "防范AI威胁？比特币铁粉竟和华尔街大鳄联手了",
+ "summary": "华尔街的大型基金经理们正意外地与比特币开发者结成同盟，共同应对人工智能带来的潜在威胁，但这群传统金融巨头的真实意图可能与加密货币的初心并不完全一致。",
+ "body": [
+  "AI时代来临，连比特币也遇到了新威胁。为了应对人工智能可能带来的风险，原本势同水火的华尔街大基金经理和比特币铁粉们，竟然意外走到了一起，结成了一个让人直呼“看不懂”的同盟。",
+  "## 传统金融与加密圈的奇妙合作",
+  "长期以来，华尔街（Wall Street）的传统资本与加密货币开发者之间总隔着一层信任危机。但面对AI技术的快速演进，双方发现彼此有着共同的防御需求。不过，这也引发了圈内人的担忧：大基金经理们的首要任务是资本回报，这未必总是和加密货币开发者的长期理想合拍。"
+ ],
+ "tags": [
+  "比特币",
+  "华尔街",
+  "人工智能",
+  "加密货币",
+  "金融投资"
+ ],
+ "original_title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+ "lang": "en",
+ "published": "2026-12-13T01:00:00+00:00",
+ "created": "2026-12-13T02:00:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

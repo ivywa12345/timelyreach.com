@@ -1,0 +1,28 @@
+{
+ "key": "4a8b1b9900",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main",
+ "title": "亚洲股市集体跳水！科技股遭抛售，大家都在担心啥？",
+ "summary": "受人工智能融资担忧及对英伟达监管审查的影响，亚洲股市近日出现下跌，投资者纷纷削减科技股持仓。",
+ "body": [
+  "受科技股遭到抛售以及美联储政策走向担忧的影响，亚洲股市近日全面下滑。投资者由于对人工智能（AI）未来融资成本的担忧，加上市场对芯片巨头英伟达（Nvidia）持续面临的审查感到不安，纷纷选择落袋为安，削减了相关的科技持仓。",
+  "这次市场的波动主要由两个核心因素驱动：",
+  "- AI融资前景不明朗，市场担心前期投入过大而回报周期拉长\n- 监管机构对英伟达等头部科技企业的持续审视引发了投资者的谨慎情绪\n- 市场对美联储（Fed）后续动向的担忧也进一步加剧了整体悲观情绪",
+  "对海外华人来说，全球资本市场的震荡往往会直接传导至大家的投资组合和退休账户（401k）。近期科技股波动较大，华人朋友在做资产配置时不妨多看一眼自己的持仓，注意防范市场回调带来的风险。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "科技股",
+  "人工智能",
+  "美联储",
+  "海外投资"
+ ],
+ "original_title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+ "lang": "en",
+ "published": "2026-12-11T06:10:00+00:00",
+ "created": "2026-12-13T02:03:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

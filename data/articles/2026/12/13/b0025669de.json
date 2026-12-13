@@ -1,0 +1,28 @@
+{
+ "key": "b0025669de",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+ "title": "OpenAI急了？年底狂推新模型GPT-6.3 Astra，能直接看懂听懂动作了！",
+ "summary": "OpenAI在年底冲刺营收之际，正式发布了全新AI模型GPT-6.3 Astra。这是该公司的首款能够直接感知运动和声音的模型，沟通和协作能力也比以往版本更强。",
+ "body": [
+  "人工智能巨头OpenAI（OpenAI）在年底营收冲刺的关键节点，突然甩出了一款重磅新品——全新AI模型GPT-6.3 Astra。根据公司的说法，这是他们家**首款能够直接感知运动和声音**的AI模型，不仅是个更厉害的沟通高手，还能在协作上给用户提供更强的支持。",
+  "## 亮点与影响",
+  "作为年底压轴登场的新产品，GPT-6.3 Astra被寄予了厚望。虽然OpenAI目前正在全力冲刺商业化和营收，但这款新模型的推出显然把AI的交互体验带到了一个新高度。",
+  "- 能直接感知运动和声音\n- 沟通和表达能力显著提升\n- 成为更强大的工作协作伙伴",
+  "对于关注科技前沿的海外华人来说，AI工具更新换代越来越快，这类多模态新功能未来无论是用在日常办公、远程协作还是创意创作上，都会带来更高效的体验。大家不妨拭目以待它在实际应用中的表现。"
+ ],
+ "tags": [
+  "OpenAI",
+  "GPT-6.3 Astra",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
+ "lang": "en",
+ "published": "2026-12-11T20:20:00+00:00",
+ "created": "2026-12-13T02:01:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

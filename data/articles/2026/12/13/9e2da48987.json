@@ -1,0 +1,25 @@
+{
+ "key": "9e2da48987",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+ "title": "秘鲁参议院动手了！一刀切取消采矿特许，给一年缓冲期",
+ "summary": "秘鲁参议院投票通过法案，决定取消一项允许非法金矿和铜矿宽松开采的争议许可证，并设置一年缓冲期，以打击日益严重的有组织犯罪。",
+ "body": [
+  "近日，秘鲁参议院通过了一项引发关注的法案，**决定彻底终结一项长期允许小型矿工宽松开采金、铜的争议许可证**。根据该法案，相关矿工将获得一年的缓冲期来调整状态。",
+  "这项原本旨在规范采矿活动的许可证，近年来却被外界指出，实际上已经沦为了掩护有组织犯罪的温床。随着非法采矿带来的暴利，犯罪集团借此不断渗透，导致当地治安和生态环境急剧恶化。参议院此次出手，正是为了堵住这一法律漏洞，打击背后的黑产链条。"
+ ],
+ "tags": [
+  "秘鲁",
+  "采矿业",
+  "有组织犯罪",
+  "国际新闻"
+ ],
+ "original_title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+ "lang": "en",
+ "published": "2026-12-12T20:45:47+00:00",
+ "created": "2026-12-13T02:03:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

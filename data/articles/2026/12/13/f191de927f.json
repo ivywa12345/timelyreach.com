@@ -1,0 +1,26 @@
+{
+ "key": "f191de927f",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+ "title": "保住医保！美国29州和特区暂缓实施Medicaid工作要求",
+ "summary": "美国至少29个州及华盛顿特区决定暂缓实施联邦医疗白卡（Medicaid）的工作要求，让数百万低收入民众暂时松了一口气，有更多时间适应行政规定。",
+ "body": [
+  "对于正在使用美国联邦医疗白卡（Medicaid）的低收入人群来说，最近迎来了一个好消息：包括华盛顿特区在内，至少有 **29个州** 决定给予一段“宽限期”，暂缓实施白卡的工作要求。这一举措让数百万民众暂时保住了医疗保险，也给各州留出更多时间来处理复杂的行政文书工作并向公众普及新规。",
+  "这项政策调整的核心是为了缓冲新规定带来的冲击。近年来，部分州开始对申请或维持白卡福利附加了“必须工作或参加培训”的门槛。然而，由于行政审批繁琐以及许多民众对新规缺乏了解，大批符合资格的人面临“因手续问题断保”的风险。此次多州选择延期，正是为了避免大面积的断保潮发生，确保真正有需要的弱势群体不会瞬间失去医疗保障。"
+ ],
+ "tags": [
+  "Medicaid",
+  "医疗白卡",
+  "美国医保",
+  "海外生活",
+  "政策变化"
+ ],
+ "original_title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+ "lang": "en",
+ "published": "2026-12-12T18:28:00+00:00",
+ "created": "2026-12-13T02:03:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

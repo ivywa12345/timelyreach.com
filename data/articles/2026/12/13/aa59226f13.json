@@ -1,0 +1,27 @@
+{
+ "key": "aa59226f13",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+ "title": "合法赌球丑闻频发，美国体育博彩这是要翻车？",
+ "summary": "近年来美国体育博彩合法化后丑闻不断，从NBA球员到棒球巨星接连卷入涉赌风波，引发社会对赌博泛滥代价的广泛担忧。",
+ "body": [
+  "近年来美国体育博彩全面合法化后，一连串丑闻接连爆发，彻底暴露了赌博热潮背后的巨大社会代价。",
+  "## 丑闻连环爆",
+  "- NBA球员因涉嫌违规投注和泄露内幕信息遭到严厉处罚\n- 棒球超级巨星（如MLB球星）也难以幸免，深陷非法博彩泥潭\n- 各种操纵比赛和违规下注的事件让公众对体育赛事的公正性产生信任危机",
+  "这些丑闻不仅毁掉了运动员的职业生涯，也让外界开始重新审视蓬勃发展的体育博彩业给普通家庭和社会带来的负面影响。对于关注美国社会治安和经济环境的华人来说，赌博产业的迅速扩张往往伴随着信用危机和潜在的社会治安隐患，值得保持警惕。"
+ ],
+ "tags": [
+  "美国体育博彩",
+  "博彩丑闻",
+  "NBA涉赌",
+  "社会成本"
+ ],
+ "original_title": "A series of sordid scandals discredits American sports betting",
+ "lang": "en",
+ "published": "2026-12-12T16:41:13+00:00",
+ "created": "2026-12-13T02:00:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
