@@ -1,0 +1,25 @@
+{
+ "key": "f999159d96",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews",
+ "title": "上海前一把手落马内幕：居然是因为AI政策闹翻了？",
+ "summary": "华尔街日报报道称，调查人员在对上海前市委书记的调查中，曾向多家人工智能公司的企业高管进行问询，背后疑涉政策分歧。",
+ "body": [
+  "近日有消息传出，有关部门在针对上海前市委书记的调查中，把目光投向了当地的人工智能领域，甚至亲自找来了不少AI企业的高管进行问询，原因竟是双方在AI政策上产生了严重分歧。",
+  "这起事件不仅牵动着国内科技圈的神经，也让外界得以窥见高层政策与地方执行之间复杂的博弈。目前，相关调查仍在持续推进中，涉事官员与科技企业之间的具体交集尚未完全浮出水面。"
+ ],
+ "tags": [
+  "人工智能",
+  "上海",
+  "政经动态",
+  "华尔街日报"
+ ],
+ "original_title": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+ "lang": "en",
+ "published": "2026-12-13T03:00:00+00:00",
+ "created": "2026-12-13T15:58:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

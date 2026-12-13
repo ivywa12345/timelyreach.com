@@ -1,0 +1,25 @@
+{
+ "key": "d291662e64",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+ "title": "华尔街传奇巨鳄急了！卡尔·伊坎面临百亿债务生死战",
+ "summary": "华尔街知名激进投资者卡尔·伊坎的商业帝国正遭遇严峻考验，其公司面临五月份巨额债务到期，债权人已摩拳擦掌准备交锋。",
+ "body": [
+  "华尔街大亨卡尔·伊坎（Carl Icahn）这回可能遇上了大麻烦。他的同名投资公司目前正面临着巨大的债务压力，一笔规模庞大的债务即将在 **5月** 到期，而各方债权人已经在排兵布阵，准备迎接一场硬仗。",
+  "这次的债务危机对伊坎的企业帝国来说是个不小的打击。作为叱咤华尔街几十年的传奇人物，伊坎过去常常通过向管理层施压、买入股份来迫使公司变革并从中获利。但现在，风水轮流转，他的公司自身成了被审视的对象，如何妥善处理这笔即将到期的巨额债务将直接决定其商业帝国的命运。"
+ ],
+ "tags": [
+  "华尔街",
+  "卡尔·伊坎",
+  "债务危机",
+  "投资"
+ ],
+ "original_title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+ "lang": "en",
+ "published": "2026-12-13T02:00:00+00:00",
+ "created": "2026-12-13T15:59:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

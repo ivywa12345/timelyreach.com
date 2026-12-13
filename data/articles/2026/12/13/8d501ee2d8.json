@@ -1,0 +1,27 @@
+{
+ "key": "8d501ee2d8",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?mod=rss_Technology",
+ "title": "哈佛“地狱级”数学课火了！AI全军覆没，学生迎来了“数学大劫难”？",
+ "summary": "哈佛大学一门以极度难学著称的数学课迎来了史上最高选课热潮，但学生们正面临着连人工智能都解不出的全新难题。",
+ "body": [
+  "哈佛大学（Harvard University）一门出了名的“地狱级”数学课最近迎来了空前的选课热潮，但选这门课的学生们现在却不得不面对一个被称为“数学大劫难”（mathocalypse）的残酷现实——这门课出了一道连顶尖人工智能都解不开的全新难题。",
+  "这门课程长期以来一直是数学天才们的试金石，以作业难度极高、过程极其虐心闻名。而随着生成式AI的爆发，今年的课程更是迎来了史无前例的超高人气，吸引了大量学生蜂拥而至。",
+  "面对这道让AI束手无策的全新硬核考题，学生们只能靠自己的大脑硬啃。这也再次证明了，在需要极致抽象思维和创造力的数学巅峰领域，机器目前还无法替代人类。",
+  "对于关注科技与教育的海外华人来说，这也给迷信AI万能的人泼了一盆冷水：无论人工智能如何发展，扎实的底层逻辑和硬核的独立思考能力，依然是未来不可替代的核心竞争力。"
+ ],
+ "tags": [
+  "哈佛大学",
+  "数学课",
+  "人工智能",
+  "海外教育"
+ ],
+ "original_title": "The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It",
+ "lang": "en",
+ "published": "2026-12-13T02:00:00+00:00",
+ "created": "2026-12-13T15:58:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

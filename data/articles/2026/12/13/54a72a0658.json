@@ -1,0 +1,25 @@
+{
+ "key": "54a72a0658",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-permitting-law-upgrades-older-resources-7447506a?mod=rss_opinion",
+ "title": "老旧基建迎利好！美国审批新法让旧设施升级大提速",
+ "summary": "美国通过了一项新的许可法律，大幅简化了现有基础设施升级改造的审批流程。",
+ "body": [
+  "近日美国出台了一项旨在优化许可流程的新法律（The Permitting Law），其核心目标是为现有基础设施的升级改造“一路绿灯”，大幅精简和加速相关审批手续。",
+  "长期以来，美国许多老旧基础设施在进行技术改造和扩容时，往往面临漫长而繁琐的行政审批。这项新法律的落地，将有效打破官僚主义的掣肘，让老旧资源焕发新机。",
+  "对于在美华人来说，基建效率的提升不仅有助于改善日常出行、能源供应等公共服务，也可能在工程建设和相关行业创造更多的工作机会。"
+ ],
+ "tags": [
+  "美国基建",
+  "法律政策",
+  "华人生存"
+ ],
+ "original_title": "The Permitting Law Upgrades Older Resources",
+ "lang": "en",
+ "published": "2026-12-11T22:36:00+00:00",
+ "created": "2026-12-13T15:57:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

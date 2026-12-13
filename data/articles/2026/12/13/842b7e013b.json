@@ -1,0 +1,27 @@
+{
+ "key": "842b7e013b",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_opinion",
+ "title": "民主党人拜倒在黄仁勋脚下？华尔街大佬：指望大选还有救，这帮政客彻底没戏",
+ "summary": "华尔街日报专栏作家批评民主党人对英伟达CEO黄仁勋的盲目追捧，认为这无助于解决真正的AI难题，并指出相比之下美国大选或许还带来了一丝希望。",
+ "body": [
+  "近日，《华尔街日报》专栏作家霍尔曼·詹金斯（Holman W. Jenkins, Jr.）发表评论文章，犀利批评了民主党政客对人工智能的热情，直言指望民主党人解决AI问题纯属妄想，甚至调侃称“选举或许还有希望，但民主党对黄仁勋（Jensen Huang）的狂热崇拜里绝无生机”。",
+  "在这篇题为《扩大AI问题规模有帮助，AOC也有用》（Enlarging the AI Problem Helps, and So Does AOC）的文章中，作者认为政客们盲目追捧科技巨头和行业领袖并不能解决根本问题。虽然文章提及扩大对人工智能问题的审视范围以及众议员AOC（亚历山大·奥卡西奥-科尔特斯）在其中能发挥一定作用，但整体基调对当前华盛顿的科技狂热泼了冷水。",
+  "对于身处海外的华人来说，美国政坛对AI政策的摇摆和科技巨头的垄断趋势，直接关系到科技行业的就业、投资回报以及未来几年的经济走向。无论是政策监管还是政客们的作秀，最终买单的还是普通纳税人和行业从业者。"
+ ],
+ "tags": [
+  "AI发展",
+  "华尔街日报",
+  "美国政客",
+  "黄仁勋",
+  "民主党"
+ ],
+ "original_title": "Enlarging the AI Problem Helps, and So Does AOC",
+ "lang": "en",
+ "published": "2026-12-11T22:29:00+00:00",
+ "created": "2026-12-13T15:58:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,33 @@
+{
+ "key": "d62b67d037",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+ "title": "AI大佬吵起来了！Anthropic CEO直言：扎克伯格和黄仁勋根本不懂AI",
+ "summary": "Anthropic CEO Dario Amodei在访谈中警告称，传统科技公司高管低估了AI的不可预测性，并呼吁英伟达和Meta等行业领袖必须对AI安全保持高度警惕。",
+ "body": [
+  "人工智能（AI）领域的巨头们对技术的理解似乎存在巨大分歧。AI独角兽企业 Anthropic 的首席执行官 Dario Amodei 近日公开表示，像英伟达（Nvidia）CEO黄仁勋（Jensen Huang）和Meta CEO马克·扎克伯格（Mark Zuckerberg）这样出身传统科技行业的巨头，根本不理解AI系统的本质特性，严重低估了这项技术的不可预测性。",
+  "## 传统高管需要转变观念",
+  "在即将播出的 CBS 电视节目《60分钟》（60 Minutes）的采访中，Dario Amodei 指出，AI 与传统的软件和硬件有着根本的不同。他强调，行业领袖们必须在AI世界中建立起一种对安全的深度关切感，并承诺以正确的方式推进技术发展。",
+  "> \"这是一项更复杂、更不可预测的技术。我一直在试图让这些来自传统科技界的人明白，这种技术在本质上是不同的。\" —— Anthropic CEO Dario Amodei",
+  "## 行业安全与合规压力剧增",
+  "近期，Anthropic 等AI公司面临着来自各方的巨大安全压力，研究人员不断警告AI可能带来的灾难性风险。为了应对这些隐患，Anthropic 上周采取了多项实质性举措：",
+  "- 扩大了网络安全防护措施，限制其 Claude AI 模型被用于破解现实系统中广泛使用的密码\n- 为精选模型增添了更多安全护栏，防止技术被滥用\n- 在11月底发布长文，提出了旨在塑造未来AI立法的五项原则",
+  "Dario Amodei 在文中呼吁，所有商业化发布的AI模型都必须进行**风险评估**，并且应该引入外部评估员，来审查公司的安全实践和风险控制是否真正落实到位。当谈到当选总统唐纳德·特朗普（Donald Trump）对AI安全的理解时，他笑着回应称，特朗普曾说“超级智能将会非常超级”，而他的看法则是**“我觉得这实在有点太超级了”**。",
+  "对于关注科技发展和未来就业的海外华人来说，AI头部企业的内部分歧和监管政策的收紧，意味着未来AI工具的使用规则可能会更加严格，相关技术的发展速度和应用边界也将迎来更多变数。"
+ ],
+ "tags": [
+  "Anthropic",
+  "人工智能安全",
+  "黄仁勋",
+  "扎克伯格",
+  "科技新闻"
+ ],
+ "original_title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+ "lang": "en",
+ "published": "2026-12-13T15:46:31+00:00",
+ "created": "2026-12-13T15:59:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

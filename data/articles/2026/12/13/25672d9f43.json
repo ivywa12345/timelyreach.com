@@ -1,0 +1,33 @@
+{
+ "key": "25672d9f43",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+ "title": "AI概念股跌惨，但这个“灾难险”基金却赚翻了！",
+ "summary": "全球最大的保险挂钩证券对冲基金Fermat今年已逆势上涨超过10%，在AI投资焦虑引发的市场动荡中展现出极强的抗风险能力。",
+ "body": [
+  "近期全球股市因为人工智能（AI）投资热潮引发了不小的焦虑和市场动荡，但华尔街的一些另类投资却在大赚特赚。据彭博社报道，全球最大的保险挂钩证券（ILS）对冲基金Fermat Capital Management今年以来的回报率已经**超过10%**，把市场的动荡远远抛在身后。",
+  "## 什么是灾难债券",
+  "Fermat主打的策略是投资所谓的“灾难债券”（Catastrophe Bonds）。这类金融产品本质上是保险公司将自然灾害风险打包出售给资本市场。如果发生地震、飓风等重大天灾，投资者可能会损失本金；但如果没有发生大灾，投资者就能获得相当可观的高额回报。",
+  "## 为何能逆势大涨",
+  "在今年大盘震荡的背景下，这类与传统股市关联度极低的资产成了避风港。分析指出，其亮眼表现主要有以下几个原因：",
+  "- 市场动荡对灾难债券的传统风险溢价没有造成实质性冲击",
+  "- 投资者对冲AI等科技股波动情绪升温，资金流入另类资产",
+  "- 全球极端天气频发但也伴随着更高的保险定价回报",
+  "对于海外华人投资者来说，这类新闻提醒我们，当科技股泡沫或大盘剧烈波动时，资产配置的多元化（比如涉足与股市走势无关的保险挂钩证券等另类投资）往往是抵御风险、保护钱包的关键所在。"
+ ],
+ "tags": [
+  "对冲基金",
+  "灾难债券",
+  "资产配置",
+  "美股市场",
+  "投资理财"
+ ],
+ "original_title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+ "lang": "en",
+ "published": "2026-12-13T12:15:00+00:00",
+ "created": "2026-12-13T15:59:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "eaace80aad",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+ "title": "华尔街大行集体看好：新兴市场还能接着涨！",
+ "summary": "根据彭博社报道，新兴市场债券有望连续第六年跑赢发达市场，华尔街大行更预测当地货币债券在2027年将迎来双位数回报。",
+ "body": [
+  "如果你还在盯着欧美股市，华尔街的资金可能已经悄悄瞄准了别处。根据彭博社（Bloomberg）报道，华尔街知名大行近期纷纷发声，认为新兴市场的投资热潮远未结束，未来几年依然潜力巨大。",
+  "## 连年跑赢发达市场",
+  "数据显示，新兴市场债券正朝着连续第六年跑赢发达市场债券的目标稳步迈进。不仅如此，华尔街的一些顶级大行更是乐观预测，到 **2027年**，当地货币（local-currency）计价的债券板块将带来 **双位数** 的回报率。",
+  "对于关注全球资产配置的海外华人来说，新兴市场资产在整体投资组合中扮演着分散风险、寻找高收益的角色。虽然这类资产伴随着汇率波动等风险，但大行持续看好的信号表明，它依然是全球资金不容忽视的重要赛道。"
+ ],
+ "tags": [
+  "华尔街",
+  "新兴市场",
+  "债券投资",
+  "资产配置",
+  "彭博社"
+ ],
+ "original_title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+ "lang": "en",
+ "published": "2026-12-13T13:00:00+00:00",
+ "created": "2026-12-13T15:58:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

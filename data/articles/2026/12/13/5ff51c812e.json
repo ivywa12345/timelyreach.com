@@ -1,0 +1,30 @@
+{
+ "key": "5ff51c812e",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+ "title": "最新民调：美国选民最操心川普政府的这件大事！",
+ "summary": "CNBC最新全美民调显示，选民对川普政府腐败问题的担忧超过了国会、媒体和司法系统等任何其他领域，其中禁止官员炒股呼声最高。",
+ "body": [
+  "根据CNBC最新的全美经济调查（CNBC All-America Economic Survey），选民对川普（Donald Trump）政府中腐败问题的担忧，超过了对两大政党、国会、媒体以及美国司法系统的担忧。",
+  "这项在12月4日至8日进行的全国性调查显示，在各种被点名的腐败担忧领域中，**43%**的受访者将川普政府排在首位，紧随其后的是民主党自身腐败（36%）、国会（32%）、媒体与司法系统（均为27%），而共和党排在最后（25%）。",
+  "## 严禁官员炒股成焦点",
+  "民众对政坛腐败的厌烦，最直接体现在对股票交易的态度上。调查发现，多达 **48%** 的受访者认为，禁止总统及其他民选官员个人拥有或交易私企股票是下一届国会的“至关重要”的任务，另有29%的人认为应作为“主要”任务。随着民主党即将掌控众议院并准备展开监督调查，川普及其家族的财务往来和前所未有的股票交易量，正成为众矢之的。",
+  "> \"选民从国会最想得到的，其实和我父母当年拆完圣诞礼物后想要的一样：不是再要一个礼物，他们只是想找人把这烂摊子收拾干净。\" 公共意见战略公司（Public Opinion Strategies）合伙人米卡·罗伯茨（Micah Roberts）说道。",
+  "对于在美华人来说，美国政坛对官员财务透明度和反腐力度的收紧，可能会对未来的经济政策走向、华盛顿的监管风向乃至整体政治环境产生深远影响。"
+ ],
+ "tags": [
+  "CNBC民调",
+  "川普政府",
+  "美国政治",
+  "官员炒股",
+  "华人关注"
+ ],
+ "original_title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+ "lang": "en",
+ "published": "2026-12-13T13:00:01+00:00",
+ "created": "2026-12-13T15:57:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

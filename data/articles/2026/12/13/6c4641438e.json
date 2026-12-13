@@ -1,0 +1,27 @@
+{
+ "key": "6c4641438e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+ "title": "普京放大招：俄罗斯“萨尔马特”洲际导弹正式进入战斗值班！",
+ "summary": "俄罗斯总统普京宣布，具备核打击能力的“萨尔马特”洲际弹道导弹已正式投入战斗值班，兑现了此前的承诺。",
+ "body": [
+  "俄罗斯总统普京（Vladimir Putin）近日对外宣布，俄军备受瞩目的“萨尔马特（Sarmat）”洲际弹道导弹在今年早些时候成功试射后，目前已经正式进入“战斗值班”状态，兑现了他此前在今年 5 月许下的承诺。",
+  "“萨尔马特”是俄罗斯新一代重型洲际弹道导弹，具备强大的核打击能力。随着这款战略武器正式上岗，俄罗斯的战略核威慑力量进一步增强。外界普遍关注其后续的实际部署情况及对国际安全局势产生的影响。",
+  "对于远在海外的华人来说，大国之间的军事动态和地缘政治博弈往往会间接牵动全球经济与供应链的神经，能源价格和通胀走势也可能随之波动，值得持续关注。"
+ ],
+ "tags": [
+  "俄罗斯",
+  "普京",
+  "萨尔马特",
+  "洲际导弹",
+  "军事动态"
+ ],
+ "original_title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+ "lang": "en",
+ "published": "2026-12-13T09:38:39+00:00",
+ "created": "2026-12-13T16:00:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

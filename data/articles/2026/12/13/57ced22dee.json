@@ -1,0 +1,28 @@
+{
+ "key": "57ced22dee",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/economics/human-assembly-line-goldman-eyes-10-cut-junior-banker-hiring-weeks-after-its-own",
+ "title": "华尔街饭碗不保？高盛传出要用AI砍掉一成初级岗位！",
+ "summary": "高盛集团高层正讨论将初级投资银行家的年度招聘人数削减至少10%，涵盖分析师和关联人员团队。这是华尔街首批在创收核心业务中利用AI节省人力并削减入门岗位的标志性事件，引发外界对年轻职场人未来的担忧。",
+ "body": [
+  "AI浪潮正真实地冲击着金融圈的顶级殿堂。据彭博社报道，高盛集团（Goldman Sachs）高管目前正在讨论，计划将初级投资银行家的年度招聘人数削减**至少10%**。这次缩减主要针对财务顾问和融资团队的传统分析师与关联人员金字塔结构，不涉及交易大厅。减员将通过两个渠道实现：减少从其他公司挖角，以及压缩2028年暑期实习生项目的名额。",
+  "这项调整的背后是AI工具大幅提升了现有员工的工作效率。高盛此前引入了来自Anthropic、OpenAI、谷歌（Alphabet）、微软（Microsoft）的技术，以及能加速财务建模的初创公司Rogo的AI代理。高盛总裁约翰·沃尔顿（John Waldron）今年5月在公开采访时曾直言：“我经常把高盛形容为一条人类流水线，我们的流水线将变得更加数字化，数字代理将成为我们的机器人。”",
+  "讽刺的是，高盛自己的经济学家团队近期才刚刚发布报告，指出AI焦虑已经冻结了职场跳槽现象，而年轻人受到的AI替代风险冲击最大。高盛在今年创下历史最忙碌的并购业务纪录（截至6月中旬已参与超过1万亿美元的并购咨询）的同时，管理层却得出了需要更少新人的结论，这在过去是不可想象的。",
+  "对于在美华人留学生和金融圈求职者来说，华尔街顶级投行对待AI的态度转变释放了一个危险信号：传统靠“熬夜加班做PPT和财务模型”起家的初级分析师岗位正在迅速贬值。当AI能几分钟内搞定IPO招股书的绝大部分内容时，初级岗位的门槛将被推得更高，未来想要通过传统路径进入顶级金融机构将变得异常艰难。"
+ ],
+ "tags": [
+  "高盛",
+  "人工智能",
+  "华尔街",
+  "职场就业",
+  "海外求职"
+ ],
+ "original_title": "\"A Human Assembly Line\": Goldman Has Bad News For Aspiring Junior Bankers Weeks After AI Revelation",
+ "lang": "en",
+ "published": "2026-12-13T14:05:00+00:00",
+ "created": "2026-12-13T16:00:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

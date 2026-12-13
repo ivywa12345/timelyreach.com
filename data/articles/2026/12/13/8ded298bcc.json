@@ -1,0 +1,25 @@
+{
+ "key": "8ded298bcc",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+ "title": "欧洲银行业急了：规模太小，到底能不能抱团取暖？",
+ "summary": "欧洲银行业面临规模不足的困境，虽然整合正在发生，但目前仅限于各个国家内部，难以形成真正的欧洲大陆级巨头。",
+ "body": [
+  "欧洲的银行最近有点坐不住了。长期以来，欧洲银行业一直被批评缺乏“欧洲大陆级别”的规模。面对美国同行的竞争，大家都在琢磨：欧洲的银行到底能不能通过兼并做大做强？",
+  "从现实情况来看，欧洲银行业的整合确实在发生，但进展并不顺利。目前的并购重组基本上都是在各个国家内部进行，跨国合并依然困难重重，这让欧洲银行很难在国际上与华尔街巨头正面较量。"
+ ],
+ "tags": [
+  "欧洲经济",
+  "银行业",
+  "金融市场",
+  "海外财经"
+ ],
+ "original_title": "European banks lack continental scale. Can they bulk up?",
+ "lang": "en",
+ "published": "2026-12-13T11:27:47+00:00",
+ "created": "2026-12-13T15:57:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "8da6e615c7",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/colombia-hunts-for-suspects-in-drone-attack-on-president-35804c02?mod=rss_worldnews",
+ "title": "哥伦比亚总统遭遇无人机袭击！美国表态全力协助",
+ "summary": "哥伦比亚总统遭遇无人机袭击导致平民伤亡，美国承诺协助追捕由毒资资助的武装团伙嫌疑人。",
+ "body": [
+  "哥伦比亚总统近日遭遇无人机袭击，造成**两名平民**不幸丧生。事件发生后，美国政府迅速作出表态，承诺将全力协助哥伦比亚当局，追捕被指控策划此次袭击的武装团伙成员。",
+  "## 毒资背景与美方表态",
+  "据《华尔街日报》报道，发动此次袭击的武装团伙主要依靠贩毒资金运作。面对这起严重的安全事件，美国官方表示将提供关键支持，帮助哥方将涉案凶手缉拿归案，维护当地政局稳定和公共安全。",
+  "> “我们将协助打击这些由毒资资助的武装分子。”——美国相关表态"
+ ],
+ "tags": [
+  "哥伦比亚",
+  "无人机袭击",
+  "国际新闻",
+  "美国"
+ ],
+ "original_title": "Colombia Hunts for Suspects in Drone Attack on President",
+ "lang": "en",
+ "published": "2026-12-10T16:15:00+00:00",
+ "created": "2026-12-13T15:59:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

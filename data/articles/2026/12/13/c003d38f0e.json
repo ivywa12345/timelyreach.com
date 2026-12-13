@@ -1,0 +1,26 @@
+{
+ "key": "c003d38f0e",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+ "title": "美光今年利润暴涨能超英伟达？本周财报迎来终极大考！",
+ "summary": "美光科技将于周四发布最新季度财报，在内存芯片持续短缺的背景下，这家公司有望成为今年标普500指数中利润增长最快的企业。",
+ "body": [
+  "说起今年美股的“当红炸子鸡”，大家可能第一反应都是英伟达（Nvidia），但接下来的财报季可能要杀出一匹黑马了。存储芯片巨头美光科技（Micron）本周四就要交出最新的季度成绩单，华尔街正盯着它能不能把“利润增长王”的宝座给抢过来。",
+  "目前内存芯片市场正经历一轮供应紧缺，这也直接推高了相关厂商的业绩预期。外界普遍预计，美光在这场“芯片荒”中赚得盆满钵满，甚至有望在今年超越英伟达，成为标普500指数中**利润增长最劲**的公司。不过，周四的这份财报就是它能不能兑现期待的硬指标，也是它本周面临的最大考验。"
+ ],
+ "tags": [
+  "美光科技",
+  "Micron",
+  "英伟达",
+  "美股财报",
+  "芯片产业"
+ ],
+ "original_title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+ "lang": "en",
+ "published": "2026-12-13T15:00:00+00:00",
+ "created": "2026-12-13T15:57:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
