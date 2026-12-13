@@ -9,6 +9,7 @@ language: "zh-CN"
 # 站长 GitHub 账号：用这个账号通过 GitHub 登录的用户自动成为站长（admin）
 admin_github: "ivywa12345"
 per_page: 40
+google_login: true  # Supabase 里启用 Google provider 后才能用
 # Cloudflare Web Analytics：Pages 项目已开启自动注入（网页里会自带一个统计脚本），
 # 再手动加一个会变成两个统计站点。想改用手动脚本时，把 token 填在这里。
 analytics_token: ""

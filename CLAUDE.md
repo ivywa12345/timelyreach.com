@@ -41,6 +41,6 @@
 - “大佬观点”版块严格按发布时间倒序，不做热度置顶。
 
 ## 引流与 SEO（2026-12）
-- 登录页主入口是“邮箱发登录链接”（无需密码，没账号自动注册）；密码登录折叠在下面。Google 登录按钮由 `site.yaml` 的 `google_login: true` 打开，前提是 Supabase 里已启用 Google provider。Supabase 自带邮件限额很低（免费版每小时几封），读者变多后要在 Supabase → Auth → SMTP 配自己的发信服务（如 Resend）。
+- 登录页主入口是“邮箱发登录链接”（无需密码，没账号自动注册）；密码登录折叠在下面。Google 登录已在 `site.yaml` 打开（`google_login: true`），前提是 Supabase 里已启用 Google provider。Supabase 自带邮件限额很低（免费版每小时几封），读者变多后要在 Supabase → Auth → SMTP 配自己的发信服务（如 Resend）。
 - 文章页：同标签相关文章（跨版块）、第 3 段后“延伸阅读”、文末“接着看”。标签链接到 `/tag/<拼音或英文>` 主题页（≥4 篇、最多 120 个，每页 60 篇）。
 - “薄内容”（`is_thin`：free-translate 机翻摘要，或正文不足 200 字）：页面保留但 noindex,follow，不进 sitemap，不放广告。
