@@ -1,0 +1,27 @@
+{
+ "key": "25b6e92a2a",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43?mod=rss_lifestyle",
+ "title": "谁来决定人工智能是否“三观正”？",
+ "summary": "华尔街日报发表评论文章指出，关于人工智能什么是“好”的辩论应该属于全人类，而不应被政府和科技巨头垄断。",
+ "body": [
+  "近期关于人工智能是否“对齐（Aligned）”即“三观正”的争论引发关注，作者 Declan J. Ganley 认为，这个定义不能只由少数科技公司和政府官员说了算。",
+  "- 关于人工智能好坏的标准应该属于全体公众\n- 不能由政府和科技巨头垄断定义权",
+  "> “关于什么是好的辩论属于我们所有人，而不仅仅是政府和技术公司。” —— Declan J. Ganley",
+  "对于在美华人来说，AI技术正在深度影响日常生活、工作和子女教育，确保AI的发展价值观多元化、不被少数人把持，关乎每个普通人的切身利益。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技监管",
+  "言论自由",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Who Decides If an AI Is ‘Aligned’?",
+ "lang": "en",
+ "published": "2026-12-13T20:57:00+00:00",
+ "created": "2026-12-14T06:27:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

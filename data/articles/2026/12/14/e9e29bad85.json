@@ -1,0 +1,26 @@
+{
+ "key": "e9e29bad85",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/astellas-employee-returns-to-japan-after-china-spying-sentence-mxmvc2dw",
+ "title": "被控间谍罪！安斯泰来中国被捕员工服刑完毕已回国",
+ "summary": "一名2023年在中国因涉嫌间谍罪被拘留的日本安斯泰来制药集团员工，在服刑期满后已顺利返回日本。",
+ "body": [
+  "据彭博社报道，日本安斯泰来制药集团（Astellas Pharma Inc.）此前在中国因涉嫌间谍活动被拘留的一名员工，在服刑结束后已经回到了日本。",
+  "这起案件发生于2023年，当时这名日本公民在华被有关部门以涉嫌间谍罪拘留并起诉。随着刑期结束，该员工目前终于得以返回日本本土。",
+  "近年来，中国持续加强对国家安全的审查和反间谍执法力度。这起事件也再次提醒在华开展业务和工作的外企员工，必须严格遵守当地法律法规，合规经营与行动。"
+ ],
+ "tags": [
+  "安斯泰来",
+  "间谍罪",
+  "中日关系",
+  "外企合规"
+ ],
+ "original_title": "Astellas Employee Returns to Japan After China Spying Sentence",
+ "lang": "en",
+ "published": "2026-12-14T06:05:13+00:00",
+ "created": "2026-12-14T06:26:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

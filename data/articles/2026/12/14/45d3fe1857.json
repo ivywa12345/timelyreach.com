@@ -1,0 +1,26 @@
+{
+ "key": "45d3fe1857",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb?mod=rss_Technology",
+ "title": "公司让员工疯狂用AI，老板们却开始急了：钱到底花哪去了？",
+ "summary": "许多行业的员工已经开始在日常工作中应用人工智能（AI），但公司管理层仍在寻找这背后的实际回报。",
+ "body": [
+  "许多行业的员工最近都在工作流程中用上了人工智能（AI），但老板们现在却开始犯嘀咕了：这笔账到底划不划算？投入了大量精力和成本后，实质性的回报究竟在哪里？",
+  "## 资本狂热遭遇回报焦虑",
+  "过去一段时间，各大企业都在积极推动员工将AI工具融入日常工作。然而，随着时间推移，高管和老板们并没有看到预期中的明显收益。员工虽然用得起劲，但实际的财务回报和效率转化率却迟迟没有显现，这让企业开始重新审视AI的实际落地效果。"
+ ],
+ "tags": [
+  "人工智能",
+  "职场动态",
+  "企业管理",
+  "科技趋势"
+ ],
+ "original_title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.",
+ "lang": "en",
+ "published": "2026-12-14T02:00:00+00:00",
+ "created": "2026-12-14T06:25:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

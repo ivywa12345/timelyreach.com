@@ -1,0 +1,26 @@
+{
+ "key": "2ad2b059ef",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3?mod=rss_worldnews",
+ "title": "欧洲弹药库接连爆炸，塞尔维亚坐不住了：难道是蓄意破坏？",
+ "summary": "塞尔维亚一家军工厂发生致命爆炸后，当局紧急收紧了所有武器制造厂的安全措施，并不排除这是蓄意破坏，此举可能对欧洲的弹药供应链造成严重影响。",
+ "body": [
+  "近日，塞尔维亚一家炸药厂发生了一起致命的爆炸事故。由于该国正值欧洲武器弹药供应链的关键节点，这起事故引发了高度警惕，当地当局目前**不排除事件涉及蓄意破坏**的可能。",
+  "作为欧洲重要军工物资的生产地之一，这类关键设施的安全直接牵动着整个地区的军工命脉。此次爆炸不仅造成了人员伤亡和工厂损毁，更引发了外界对欧洲武器弹药供应链可能遭到中断的强烈担忧。",
+  "目前，塞尔维亚官方已经迅速采取行动，全面收紧了境内各大武器和军工厂的安全防护措施，以防止类似事件再次发生并彻查事故原因。"
+ ],
+ "tags": [
+  "塞尔维亚",
+  "军工厂爆炸",
+  "欧洲弹药供应",
+  "安全警戒"
+ ],
+ "original_title": "Serbia Tightens Security at Arms Plants After Deadly Explosions",
+ "lang": "en",
+ "published": "2026-12-13T21:10:00+00:00",
+ "created": "2026-12-14T06:29:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

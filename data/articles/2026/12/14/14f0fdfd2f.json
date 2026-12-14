@@ -1,0 +1,26 @@
+{
+ "key": "14f0fdfd2f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/americans-headed-into-retirement-are-loaded-with-stocksand-rethinking-the-risks-dcaf3f5c?mod=rss_markets_main",
+ "title": "快退休了还在炒股？美国六旬老人手里的股票比例创近年新高",
+ "summary": "根据华尔街日报报道，去年60到64岁的美国投资者资产组合中有超过60%配置了股票，高于2012年的53%，显示出临近退休人群的投资偏好变化。",
+ "body": [
+  "华尔街日报近日关注到一个有趣的现象：越来越多的美国人直到快退休的时候，手里依然握着大量的股票。数据显示，在2023年，60到64岁的投资者其资产组合中，有**超过60%**的资金都投在了股市里，这个比例明显高于2012年的53%。",
+  "传统上，理财顾问通常建议人们随着年龄增长逐渐减持股票、增持债券等稳健资产，以降低市场波动带来的风险。然而，近年来由于通货膨胀压力以及对长寿的担忧，许多即将退休的人不得不承担更多风险，希望通过股市获取更高回报，来确保晚年资金足够充裕。",
+  "对于咱们海外华人来说，这也提醒大家在规划自己的退休金和投资组合时，需要根据自身的风险承受能力动态调整，平衡好收益和抗风险能力，别让自己的退休生活跟着股市“坐过山车”。"
+ ],
+ "tags": [
+  "退休理财",
+  "美国股市",
+  "资产配置",
+  "海外华人"
+ ],
+ "original_title": "Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks",
+ "lang": "en",
+ "published": "2026-12-14T02:00:00+00:00",
+ "created": "2026-12-14T06:25:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "a854ee4159",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+ "title": "AI什么时候能自己升级自己？顶会研究人员吵翻了！",
+ "summary": "在人工智能领域最大的学术会议上，研究人员对AI何时能够实现递归自我改进产生了巨大分歧，这一技术标志着AI发展的重要转折点。",
+ "body": [
+  "在近期举行的人工智能领域最大规模的学术会议上，专家们对一个至关重要的问题产生了严重分歧：人工智能究竟什么时候才能开始进行递归式的自我改进？",
+  "所谓AI的自我递归改进，是指人工智能系统能够自主编写代码、优化算法并让自己的性能变得更强，从而引发能力的爆发式增长。目前，这一技术路线的可行性与时间表在学术界和产业界引发了激烈的讨论，顶尖学者们各执一词。",
+  "对于关注科技前沿的海外华人来说，AI技术的每一次跃迁都与我们的工作和生活息息相关。如果AI真的实现了自我递归改进，它对各行各业的颠覆速度可能会远超预期，无论是职场竞争还是未来教育规划，都将面临全新的变局。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技前沿",
+  "AI发展",
+  "行业动态"
+ ],
+ "original_title": "When will AI start improving itself recursively?",
+ "lang": "en",
+ "published": "2026-12-13T15:50:43+00:00",
+ "created": "2026-12-14T06:26:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

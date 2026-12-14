@@ -1,0 +1,25 @@
+{
+ "key": "091fa7113b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=rss_markets_main",
+ "title": "G20峰会期间，迈阿密成全美财富与权力新中心？",
+ "summary": "随着世界领袖聚集在特朗普的尔夫球俱乐部，迈阿密迎来了大量富豪和演艺界名流，成为全美瞩目的财富与权力新焦点。",
+ "body": [
+  "当全球政商界大腕齐聚美国当选总统特朗普（Donald Trump）的私人高尔夫俱乐部之际，迈阿密的各大活动场馆也正被蜂拥而至的亿万富翁和娱乐明星们挤得水泄不通。",
+  "根据《华尔街日报》报道，这场在迈阿密上演的盛会吸引了全球目光，不仅让当地的经济活动和社交场面空前活跃，也进一步巩固了这座阳光之城作为美国最新财富与权力交汇点的地位。"
+ ],
+ "tags": [
+  "迈阿密",
+  "G20",
+  "富豪",
+  "美国经济"
+ ],
+ "original_title": "The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power",
+ "lang": "en",
+ "published": "2026-12-14T01:00:00+00:00",
+ "created": "2026-12-14T06:29:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "6a296699bc",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-13/democats-pick-philadelphia-to-host-2028-national-convention",
+ "title": "2028年美国大选：民主党全国代表大会将重返费城！",
+ "summary": "民主党全国委员会正式宣布，费城将成为2028年民主党全国代表大会的主办城市。",
+ "body": [
+  "美国民主党全国委员会（Democratic National Committee）近日正式敲定，将把2028年的党代会举办地定在宾夕法尼亚州的费城。这也是该党继2016年之后，再次将这一每四年一次的重头政治盛会带回这座历史名城。",
+  "作为全美大选前最关键的造势活动，民主党全国代表大会通常会吸引数万名代表、政界大咖以及全球媒体的目光，对当地的交通、酒店业和餐饮经济都会带来显著的提振。2016年费城承办该会议时，曾展现出强劲的经济拉动力。",
+  "对于居住在宾州的华人朋友来说，四年后这场政治大戏不仅会让当地再次成为全美舆论的焦点，相关的安保升级、交通管制也可能会对日常生活带来短暂影响，同时也将极大推高当地的政治热度。"
+ ],
+ "tags": [
+  "美国政治",
+  "民主党",
+  "2028大选",
+  "费城",
+  "海外华人"
+ ],
+ "original_title": "Democrats Pick Philadelphia to Host 2028 National Convention",
+ "lang": "en",
+ "published": "2026-12-13T22:56:12+00:00",
+ "created": "2026-12-14T06:27:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

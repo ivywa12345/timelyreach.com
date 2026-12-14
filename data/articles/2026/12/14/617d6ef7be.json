@@ -1,0 +1,27 @@
+{
+ "key": "617d6ef7be",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/14/us-news/metas-instagram-facebook-whatsapp-down-for-thousands-of-us-users-downdetector-shows/",
+ "title": "大面积瘫痪！Meta旗下IG、FB和WhatsApp集体宕机",
+ "summary": "Meta旗下的Instagram、Facebook和WhatsApp在周日遭遇全美大面积故障，仅Instagram就收到超过3.2万起用户报错。",
+ "body": [
+  "周日晚间，社交巨头Meta旗下的多款王牌应用突然集体“罢工”，包括Instagram、Facebook和WhatsApp在内的多个平台在美国出现大面积宕机，让大批周末熬夜的网友叫苦不迭。",
+  "根据故障追踪网站Downdetector的数据，截至美东时间周日晚上11点36分，仅**Instagram**一个平台就收到了超过 **32,900** 起用户故障报告。目前Meta官方尚未在非工作时间对此作出回应。",
+  "对于习惯了用这些软件日常联络、刷短视频的海外华人来说，这种突发断网不仅让人瞬间与亲友失联，也影响了周末的娱乐。好在类似的技术故障通常会在几个小时内修复，大家不必过分惊慌。"
+ ],
+ "tags": [
+  "Meta",
+  "Instagram",
+  "Facebook",
+  "WhatsApp",
+  "网络故障"
+ ],
+ "original_title": "Meta’s Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
+ "lang": "en",
+ "published": "2026-12-14T06:09:52+00:00",
+ "created": "2026-12-14T06:26:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

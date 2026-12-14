@@ -1,0 +1,25 @@
+{
+ "key": "3cfd3becec",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/social-security-retirement-age-67-82cf6867?mod=rss_opinion",
+ "title": "不知不觉中，美国退休年龄就要到67岁了？",
+ "summary": "华尔街日报社论指出，美国法定的退休年龄即将全面到达67岁，而很多人对此毫无察觉。",
+ "body": [
+  "说个可能你还没注意到的事：美国的退休年龄马上就要正式跨入67岁大关了。华尔街日报编辑委员会撰文指出，这场关于社会安全福利（Social Security）的变革正在悄然发生，很多人甚至都没意识到这一改变已经近在眼前。",
+  "根据此前的退休福利改革方案，退休年龄是逐步往后推迟的。对于在美打拼的华人来说，退休年龄的延长直接关系到我们什么时候能领到全额退休金，这也提醒大家在做个人财务规划和养老储蓄时，要把这个时间节点的变化算进去。"
+ ],
+ "tags": [
+  "美国退休年龄",
+  "社会安全福利",
+  "海外养老",
+  "华尔街日报"
+ ],
+ "original_title": "The Age of Social Security Reform",
+ "lang": "en",
+ "published": "2026-12-13T21:47:00+00:00",
+ "created": "2026-12-14T06:27:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

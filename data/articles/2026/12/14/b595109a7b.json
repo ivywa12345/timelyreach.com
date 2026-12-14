@@ -1,0 +1,29 @@
+{
+ "key": "b595109a7b",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+ "title": "微软全球故障大瘫痪！印度最大航司被迫疯狂取消250多架航班",
+ "summary": "受微软Azure云服务全球大故障影响，印度最大航空公司IndiGo被迫取消了周一的250多个航班。微软表示故障并非网络攻击，目前系统正在逐步恢复。",
+ "body": [
+  "微软（Microsoft）的云服务发生全球大故障，直接把印度的航空出行搅得一团糟。据印度最大航空公司靛蓝航空（IndiGo）官网显示，受系统崩溃影响，该航司周一取消了**250多架**航班。",
+  "这次大规模航班取消波及了印度国内的大量航线，涉及新德里、孟买、班加罗尔、加尔各答和海得拉巴等多个主要城市。印度民航部在社交平台X上证实，微软Azure云计算服务的故障导致靛蓝航空系统瘫痪，引发了航班取消和时刻表调整，目前该部门正全天候监控局势并协调机场帮助受影响的旅客。",
+  "微软官方表示，这起故障始于周日协调世界时下午5:30左右，影响了多个地区的Azure存储基础设施。经初步调查，故障是由近期软件或配置更改引起的，**没有任何证据表明这是一起网络安全事件**，客户数据也没有丢失的风险。微软发言人称已查明原因并控制了影响范围，部分客户的服务已经在逐步恢复中。",
+  "> \"This is not a cyberattack and customer data is not at risk of being lost.\"",
+  "靛蓝航空也在周一表示其系统已经重新上线，服务正在逐步恢复稳定，并为受影响的旅客提供全额退款或免费改签同航线服务的方案。航空部门建议近期出行的旅客在前往机场前务必先确认航班状态。"
+ ],
+ "tags": [
+  "微软故障",
+  "印度航空",
+  "IndiGo",
+  "Azure",
+  "航班取消"
+ ],
+ "original_title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+ "lang": "en",
+ "published": "2026-12-14T03:17:35+00:00",
+ "created": "2026-12-14T06:28:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "1595261e4c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
+ "title": "印度最大国防IPO要来了！这家公司下周拟募资3.69亿美元",
+ "summary": "据彭博社报道，印度防务科技企业萨加尔防务工程公司计划最早于下周启动高达3.69亿美元的首次公开募股，这将是印度国防板块自2018年以来规模最大的一次上市。",
+ "body": [
+  "据知情人士透露，印度防务科技企业萨加尔防务工程公司（Sagar Defence Engineering Ltd.）正紧锣密鼓地筹备首次公开募股（IPO），最快将于下周正式启动。",
+  "此次IPO计划募资34亿卢比，折合约为 **3.69亿美元**。如果进展顺利，这将创下印度国防板块自 **2018年** 以来规模最大的一笔上市交易，备受市场瞩目。",
+  "近年来，印度正大力推动本土国防工业发展，减少对外军购依赖，这为萨加尔防务工程等本土防务初创企业提供了巨大的市场机遇和政策红利。"
+ ],
+ "tags": [
+  "印度股市",
+  "IPO",
+  "国防板块",
+  "商业财经"
+ ],
+ "original_title": "Sagar Defence Is Said to Plan $369 Million India IPO Next Week",
+ "lang": "en",
+ "published": "2026-12-14T05:55:33+00:00",
+ "created": "2026-12-14T06:29:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

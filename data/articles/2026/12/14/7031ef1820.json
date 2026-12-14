@@ -1,0 +1,28 @@
+{
+ "key": "7031ef1820",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+ "title": "AI圈变天？Anthropic还没上市就遭抛售，OpenAI又放大招！",
+ "summary": "AI独角兽Anthropic PBC由于内部股票锁定即将解禁面临抛售压力，同时竞争对手OpenAI发布了最新旗舰模型，导致其在盘外交易中股价下跌。",
+ "body": [
+  "人工智能（AI）领域的竞争越来越卷了！据彭博社报道，备受瞩目的AI初创公司Anthropic PBC最近遇到了不小的麻烦：一方面是内部股票锁定期即将到期，市场担心会引发新一轮的抛售潮；另一方面，老对手OpenAI紧接着发布了最新一代的最先进模型，让本就激烈的市场竞争直接白热化。",
+  "## 腹背受敌的Anthropic",
+  "这次让Anthropic陷入被动主要有两个原因。首先是IPO之后的股票锁定限制即将到期，业内担心大量早期持股人选择套现，从而给股价带来巨大的下行压力。其次，死对头OpenAI在这个节骨眼上发布了最新模型，进一步分流了市场注意力和潜在客户，直接导致Anthropic在盘外交易（overnight trading）中的股价出现下跌。",
+  "对于关注科技股和AI行业发展的在美华人来说，两大巨头的神仙打架不仅关乎技术风向，也可能影响到相关的就业机会和投资风向标。我们将持续关注后续的锁定期解禁情况以及OpenAI新模型的实际表现。"
+ ],
+ "tags": [
+  "Anthropic",
+  "OpenAI",
+  "AI行业",
+  "科技股",
+  "海外快讯"
+ ],
+ "original_title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+ "lang": "en",
+ "published": "2026-12-14T05:54:44+00:00",
+ "created": "2026-12-14T06:30:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

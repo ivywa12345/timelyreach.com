@@ -1,0 +1,29 @@
+{
+ "key": "028654cba7",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/india/what-its-like-to-live-in-a-city-struggling-to-breathe-459420d8?mod=rss_worldnews",
+ "title": "世界雾霾之都的日常生活：新德里居民到底怎么活？",
+ "summary": "华尔街日报采访了多位印度新德里居民，揭示了生活在世界污染最严重城市之一的真实面貌与健康代价。",
+ "body": [
+  "生活在世界上污染最严重的城市之一究竟是种什么体验？《华尔街日报》最近采访了多位印度新德里（New Delhi）的普通居民，听他们讲述了在严重雾霾笼罩下日复一日的艰难生活。",
+  "## 挥之不去的健康威胁",
+  "新德里的空气质量常年处于危险水平，给当地居民的身体健康带来了巨大压力。",
+  "- 严重的空气污染导致许多人长期咽痛、咳嗽和胸闷\n- 户外工作者和普通市民在日常出行时不得不面对呛人的浓雾\n- 医疗资源面临巨大挤压，呼吸道疾病患者数量居高不下",
+  "面对恶劣的空气，居民们虽然无奈，但也只能在防护和出行之间艰难平衡，这场看不见的危机正深刻改变着当地人的生活方式。"
+ ],
+ "tags": [
+  "新德里",
+  "空气污染",
+  "雾霾",
+  "海外生活",
+  "印度"
+ ],
+ "original_title": "What It’s Like to Live in a City Struggling to Breathe",
+ "lang": "en",
+ "published": "2026-12-14T03:00:00+00:00",
+ "created": "2026-12-14T06:25:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

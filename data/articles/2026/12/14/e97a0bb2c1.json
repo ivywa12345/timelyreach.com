@@ -1,0 +1,25 @@
+{
+ "key": "e97a0bb2c1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/kim-jong-un-wants-north-koreans-to-use-an-app-to-send-him-donations-ad5747c4?mod=rss_worldnews",
+ "title": "朝鲜催捐新招！金正恩让6百万手机用户在线“打赏”",
+ "summary": "朝鲜政权长期通过强制捐款来筹集资金，如今他们将目光投向了国内的手机用户，推出了一款旨在方便民众向最高领导人金正恩“捐款”的手机应用程序。",
+ "body": [
+  "朝鲜政权一直靠强制捐款来推进国家重点项目，而现在，这一筹资手段迎来了“数字化”升级。根据《华尔街日报》报道，朝鲜当局推出了一款全新的移动应用程序，让国内大约**600万**手机用户能够更方便地向最高领导人金正恩贡献“捐款”。",
+  "长期以来，朝鲜政府通过各种非官方的摊派和强制性捐献，向民众和企业勒索现金及物资，以维持国家运转和政权开支。随着该国移动通信网络的普及，智能手机用户数量不断增加，这款新应用的出现意味着朝鲜官方将这种雁过拔毛的筹资行为搬上了线上，进一步收割民众的钱包。"
+ ],
+ "tags": [
+  "朝鲜",
+  "金正恩",
+  "手机应用",
+  "强制捐款"
+ ],
+ "original_title": "Kim Jong Un Wants North Koreans to Use an App to Send Him ‘Donations’",
+ "lang": "en",
+ "published": "2026-12-14T03:00:00+00:00",
+ "created": "2026-12-14T06:26:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
