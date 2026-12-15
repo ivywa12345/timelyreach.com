@@ -1,0 +1,27 @@
+{
+ "key": "c693ed670e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews",
+ "title": "哥伦比亚突然宣布：跟古巴尼加拉瓜断交！",
+ "summary": "哥伦比亚总统阿韦拉尔多·德拉埃斯普里耶拉（Abelardo de la Espriella）宣布，该国将与古巴和尼加拉瓜断绝外交关系，理由是不容许本国接待威权政府。",
+ "body": [
+  "哥伦比亚政坛近日迎来重大外交地震。总统阿韦拉尔多·德拉埃斯普里耶拉（Abelardo de la Espriella）公开宣布，哥伦比亚决定正式与古巴和尼加拉瓜断绝外交关系。",
+  "这位总统给出的断交理由非常直接：哥伦比亚绝不会成为接待威权政府的东道主。这一决定标志着该国在对待拉美地区左翼或威权政权的态度上发生了极大的转变。",
+  "目前，相关国家对这一外交突变尚未作出全面回应，后续是否会引发南美洲新一轮的外交博弈仍有待观察。"
+ ],
+ "tags": [
+  "哥伦比亚",
+  "古巴",
+  "尼加拉瓜",
+  "外交断交",
+  "拉美政治"
+ ],
+ "original_title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua",
+ "lang": "en",
+ "published": "2026-12-15T04:30:00+00:00",
+ "created": "2026-12-15T05:01:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

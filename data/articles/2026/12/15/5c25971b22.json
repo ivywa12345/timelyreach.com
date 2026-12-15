@@ -1,0 +1,27 @@
+{
+ "key": "5c25971b22",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c?mod=rss_worldnews",
+ "title": "大漠深处神秘扩建！外媒盯上中国无人机基地",
+ "summary": "根据华尔街日报报道，最新的卫星图像显示，中国在一处偏远沙漠的空军基地正在大规模扩建，并停放了多种无人飞行器，引发外界对无人机战力发展的关注。",
+ "body": [
+  "据《华尔街日报》报道，最新的卫星图像揭示了一个引人注目的动向：在一处偏远的沙漠边缘，中国正在持续扩建一个专门用于无人机作战的实验室与空军基地。",
+  "## 现身神秘大漠基地",
+  "从卫星照片中可以看到，该基地内部署了大量不同型号的无人飞行器。其中，有一款被外界和观察人士昵称为“马兰怪物”（Monster of Malan）的巨型无人机格外引人注目，显示出相关研发和测试正在该地区紧锣密鼓地推进。",
+  "目前，该基地的具体扩建规模以及“马兰怪物”的详细性能参数尚未完全公开，但这一卫星发现再次凸显了无人化作战装备在现代军事发展中的重要地位。"
+ ],
+ "tags": [
+  "无人机",
+  "军事科技",
+  "卫星图像",
+  "华尔街日报"
+ ],
+ "original_title": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
+ "lang": "en",
+ "published": "2026-12-15T03:00:00+00:00",
+ "created": "2026-12-15T05:05:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "c994ed01dc",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-smaller-diy-pension-funds-are-making-just-1-a-year",
+ "title": "自己管养老金结果只赚1%？澳洲这群人的操作亮了",
+ "summary": "根据彭博社报道，澳大利亚许多自己动手管理养老金的小型基金回报率惨淡，年收益率仅为1%左右，引发关注。",
+ "body": [
+  "对于成千上万选择自己当老板、亲自打理养老金的澳大利亚人来说，这条独立投资之路似乎并不怎么赚钱。",
+  "根据彭博社（Bloomberg）的报道，澳大利亚那些规模较小、由个人自主管理的养老金基金（DIY pension funds），近年来的年平均回报率仅仅只有 **1%** 左右，这样的收益表现实在有些拿不出手。",
+  "近年来，通货膨胀压力和复杂的金融市场环境让不少自主投资的散户感到头疼。与专业的大型养老金机构相比，这些小型基金由于资金规模受限、投资渠道相对单一，往往很难在动荡的市场中抓到高收益的机会，交出的成绩单自然也大打折扣。",
+  "对于在海外打拼、同样面临资产配置和养老规划的华人来说，这个现象也算是个提醒：虽然自己理财自由度高，但如果没有足够的专业知识和精力，盲目“DIY”投资不仅费心，还可能让辛苦攒下的资产跑输通胀。"
+ ],
+ "tags": [
+  "澳大利亚",
+  "养老金",
+  "理财投资",
+  "海外生活"
+ ],
+ "original_title": "Australia’s Smaller DIY Pension Funds Are Making Just 1% a Year",
+ "lang": "en",
+ "published": "2026-12-15T04:37:35+00:00",
+ "created": "2026-12-15T05:04:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

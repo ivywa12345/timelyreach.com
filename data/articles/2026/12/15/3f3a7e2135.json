@@ -1,0 +1,26 @@
+{
+ "key": "3f3a7e2135",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/china-coal-output-still-lagging-behind-last-year-on-safety-push",
+ "title": "保暖重要还是安全重要？中国煤炭产量连降，冬季供暖承压",
+ "summary": "尽管北京方面多次要求保障冬季供暖，但受限于严格的安全检查，中国11月份煤炭产量虽回升至半年最高，但同比仍有差距。",
+ "body": [
+  "进入冬季供暖季，煤炭供应再次成为焦点。根据彭博社消息，虽然11月份中国的煤炭产量达到了过去六个月以来的最高水平，但对比去年同期的产量，表现依然乏力。",
+  "之所以产量上不去，核心原因还是安全生产。为了防范事故，政府近期加大了矿山的检查力度，这在一定程度上限制了矿企开足马力增产的步伐。尽管官方多次发话要求务必保供，保障北方地区的冬季供暖需求，但“安全第一”的红线依然高悬，让增产这件事变得没那么简单。",
+  "目前来看，煤炭供给的缺口主要是由于监管部门对安全生产的**严厉整顿**，这一现状直接影响了矿企的开工效率。对于海外华人来说，国内能源市场的波动虽然不直接影响日常生活，但作为全球最大的煤炭消费国，其产量的波动往往会牵动国际大宗商品价格的走向，进而影响全球范围内的通胀预期和相关能源股表现。"
+ ],
+ "tags": [
+  "中国经济",
+  "煤炭供应",
+  "冬季供暖",
+  "能源市场"
+ ],
+ "original_title": "China Coal Output Still Lagging Behind Last Year on Safety Push",
+ "lang": "en",
+ "published": "2026-12-15T04:01:41+00:00",
+ "created": "2026-12-15T05:07:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

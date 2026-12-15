@@ -1,0 +1,26 @@
+{
+ "key": "7a75d7aec1",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
+ "title": "美股周一开局不利！道指大跌近500点，这是怎么了？",
+ "summary": "12月14日美股开局遭遇重挫，道琼斯指数盘中大跌近500点，不过甲骨文盘后股价逆势上涨。",
+ "body": [
+  "本周刚一开盘，美股就给投资者浇了一盆冷水。在12月14日这一天，股市整体走低，其中道琼斯工业平均指数（Dow Jones Industrial Average）盘中更是**大跌近500点**，让不少盯盘的股民直呼心惊肉跳。",
+  "不过，市场中也不是没有亮点。云计算和数据库巨头甲骨文公司（Oracle）在盘后交易中表现亮眼，股价逆势走高，吸引了部分市场资金的关注。",
+  "对于咱们海外华人来说，大盘动荡直接关系到个人的退休账户（如401k）和投资收益。年底本就是金融市场敏感期，大家在资产配置上还得系好安全带，多留心市场波动对钱包的影响。"
+ ],
+ "tags": [
+  "美股",
+  "道指大跌",
+  "甲骨文",
+  "海外理财"
+ ],
+ "original_title": "Stock Market News, Dec. 14, 2026: Stocks Drop to Start the Week",
+ "lang": "en",
+ "published": "2026-12-14T09:54:23+00:00",
+ "created": "2026-12-15T05:01:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

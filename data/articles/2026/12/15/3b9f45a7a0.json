@@ -1,0 +1,28 @@
+{
+ "key": "3b9f45a7a0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+ "title": "亚股跌到三周最低，比特币也撑不住了？",
+ "summary": "亚洲股市近期遭遇重挫，科技股和金融股领跌，主要受到全球货币政策收紧预期以及市场对人工智能热潮能否持续的担忧影响。",
+ "body": [
+  "受全球货币政策可能进一步收紧，以及市场对人工智能（AI）热潮可持续性产生怀疑的双重打击，亚洲股市近日大跌，创下了三周以来的最低水平，科技股和金融板块成为了重灾区。",
+  "彭博社（Bloomberg）报道指出，投资者目前普遍担心持续激进的货币政策会给经济降温，而此前被炒得火热的AI概念也面临着估值过高的质疑，这些不确定性因素严重打击了市场的整体情绪。",
+  "这次金融市场的波动不仅局限于传统股市，连加密货币市场也受到牵连，比特币（Bitcoin）等主流资产同样出现下跌行情，显示出投资者的风险偏好正在明显降温。",
+  "对于海外华人投资者来说，全球金融市场的动荡意味着资产配置需要更加谨慎。特别是重仓科技股或加密货币的朋友，近期要注意防范市场回调带来的钱包缩水风险，密切关注美联储等主要央行接下来的货币政策走向。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "比特币",
+  "人工智能",
+  "美联储",
+  "海外投资"
+ ],
+ "original_title": "Asian Stocks Drop to Three-Week Low, Bitcoin Falls: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-14T22:19:53+00:00",
+ "created": "2026-12-15T05:02:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

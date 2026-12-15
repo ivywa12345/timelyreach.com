@@ -1,0 +1,29 @@
+{
+ "key": "35103e0f06",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main",
+ "title": "万斯想让员工分股票，华尔街大佬们吵翻了？",
+ "summary": "美国副总统万斯提出让公司给员工发放更多股票以共享经济红利，这一想法在商业圈引发争议，支持者认为能增强员工凝聚力，但投资者则担心这会稀释他们手中的股权。",
+ "body": [
+  "美国副总统万斯（JD Vance）最近提出一个新设想：让企业把更多的股票分给员工，以此来让普通劳动者分享国家的巨额财富增长。不过，这个想法在企业高管和华尔街投资者中引起了不小的分歧。",
+  "## 赞成与反对的交锋",
+  "支持这一做法的公司认为，用股票激励员工是个好主意，能够让员工真正把心思和公司的发展绑在一起。但投资者们却有一本账要算，他们担心这种“大方送股票”的做法，最终会稀释现有股东的股权和收益。",
+  "## 对在美华人的影响",
+  "对于在美打工或创业的华人来说，如果这种趋势在政策推动下普及，身处科技公司或初创企业的员工未来可能会拿到更多的股权激励，直接影响到个人的“钱袋子”和薪酬结构。但同时，如果是作为投资者在股市买股票，也需要提防手中持股被过度稀释的潜在风险。"
+ ],
+ "tags": [
+  "万斯",
+  "股票激励",
+  "华尔街",
+  "美国经济",
+  "职场薪酬"
+ ],
+ "original_title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+ "lang": "en",
+ "published": "2026-12-15T00:30:00+00:00",
+ "created": "2026-12-15T05:03:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

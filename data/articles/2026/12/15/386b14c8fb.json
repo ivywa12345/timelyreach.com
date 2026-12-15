@@ -1,0 +1,27 @@
+{
+ "key": "386b14c8fb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main",
+ "title": "美股科技股带头下挫，大佬齐聚全球峰会",
+ "summary": "美股遭遇科技股领跌走势，与此同时世界领袖齐聚一堂，AI独角兽 Anthropic 也迎来新动态。",
+ "body": [
+  "美股近日遭遇回调，科技股成为了此轮下跌的“领头羊”，拖累整体股市走低。与此同时，全球政商领袖们正聚集在一起参加重要会议，而人工智能领域的明星企业 Anthropic 也有新的发展引人关注。",
+  "这次市场波动主要由科技板块回调引发。作为美股近年来的核心增长引擎，科技巨头们的集体走弱直接带动了主要股指的下行。虽然市场近期存在诸多不确定性，但各界焦点依然集中在科技创新和宏观政策的走向之上。",
+  "目前，世界领导人和各界精英正在共商全球重要议题。另一方面，备受瞩目的 AI 企业 Anthropic 在竞争激烈的市场中持续获得发展势头，其动态牵动着整个科技投资圈的神经。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "Anthropic",
+  "全球峰会",
+  "华尔街"
+ ],
+ "original_title": "Tech Leads Stocks Lower",
+ "lang": "en",
+ "published": "2026-12-14T21:29:00+00:00",
+ "created": "2026-12-15T05:05:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

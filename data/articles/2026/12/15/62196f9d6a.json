@@ -1,0 +1,30 @@
+{
+ "key": "62196f9d6a",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+ "title": "甲骨文梭哈OpenAI？投资者开始慌了！",
+ "summary": "甲骨文老板拉里·埃里森砸重金进军云计算领域，引发了投资者对公司财务状况的担忧。",
+ "body": [
+  "甲骨文（Oracle）掌门人拉里·埃里森（Larry Ellison）最近在大举押注云计算，这让不少投资者捏了一把汗，担心这位科技巨头是不是在“梭哈”全部身家。",
+  "## 激进的云计算扩张",
+  "作为传统数据库巨头，甲骨文近年来正全力转型为云计算服务商。为了满足市场对人工智能算力的巨大需求，该公司投入了巨额资金用于建设数据中心和相关基础设施。",
+  "## 华尔街的担忧",
+  "- 投资者普遍担心庞大的资本支出会拖累公司现金流\n- 高昂的基建成本能否带来预期的回报仍是个未知数\n- 市场在观望这种激进扩张是否会给甲骨文带来财务风险",
+  "对于关注科技股和美股市场的海外华人来说，传统巨头的这种“大跃进”式转型不仅关乎公司的股价表现，也折射出整个人工智能热潮背后巨大的资金压力。"
+ ],
+ "tags": [
+  "甲骨文",
+  "OpenAI",
+  "云计算",
+  "美股投资",
+  "人工智能"
+ ],
+ "original_title": "Is Oracle betting the house on OpenAI?",
+ "lang": "en",
+ "published": "2026-12-15T04:23:32+00:00",
+ "created": "2026-12-15T05:02:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

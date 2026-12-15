@@ -1,0 +1,26 @@
+{
+ "key": "9cf53d2318",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2?mod=rss_Technology",
+ "title": "苹果突然跳票！这两项“偷听”对话的AI功能要晚点见了",
+ "summary": "苹果公司（Apple）宣布，将推迟发布两项专为智能手表设计的、用于监听实时对话的人工智能功能。",
+ "body": [
+  "苹果（Apple）最近对自家的智能手表计划踩了急刹车，决定推迟推出两项备受关注的AI功能。这两项功能原本的作用是“实时倾听”并处理生活中的对话内容，但现在用户还得再等等才能体验到。",
+  "根据《华尔街日报》记者 Natalie Weger 的报道，苹果这次延期涉及的是专门针对智能手表（Smartwatches）开发的AI技术。虽然苹果在人工智能领域动作频频，但为了保证产品体验或出于其他考量，这两项主打实时聆听对话的功能最终没能按原计划和大家见面。",
+  "对于喜欢尝鲜科技产品的海外华人朋友来说，涉及语音监听和隐私的AI功能一向备受关注。虽然具体上线时间尚未明确，但苹果在AI功能的落地上一向谨慎，这也提醒我们在享受科技便利的同时，需要持续关注个人隐私和数据安全的相关进展。"
+ ],
+ "tags": [
+  "苹果",
+  "人工智能",
+  "智能手表",
+  "科技新闻"
+ ],
+ "original_title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
+ "lang": "en",
+ "published": "2026-12-14T20:38:00+00:00",
+ "created": "2026-12-15T05:04:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

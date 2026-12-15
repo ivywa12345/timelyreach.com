@@ -1,0 +1,28 @@
+{
+ "key": "661125e77d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes",
+ "title": "油价跌了，黄金反而涨了？华尔街正紧盯美联储下一步",
+ "summary": "由于国际油价回落，交易员们开始琢磨通胀是否会降温，这直接影响了对美联储未来加息的预期，从而推动金价上涨。",
+ "body": [
+  "最近贵金属市场又有了新动向，随着原油价格的回调，黄金价格迎来了一波上涨。市场交易员们正在密切关注能源成本的下降，能不能把高烧不退的通胀给压下去，进而减轻美联储（Federal Reserve）继续加息的压力。",
+  "在这之前，油价的持续波动一直是悬在通胀头上的达摩克利斯之剑。如果油价能稳住甚至下跌，整体物价上涨的势头就有望缓和。对盯着美联储动向的投资者来说，加息预期一旦松动，不带利息的黄金自然就成了避险和保值的好选择。",
+  "## 这事跟咱海外华人的钱包有什么关系？",
+  "虽然这只是一则宏观金融市场的日常波动，但它直接牵动着每一个海外华人的钱袋子。美联储的加息节奏，决定了大家的房贷利率、车贷利率以及存在银行里的存款收益。如果油价下跌真的能帮通胀降温，美联储离停止加息甚至降息也就不远了，高企的借贷成本有望迎来转机。"
+ ],
+ "tags": [
+  "黄金价格",
+  "美联储加息",
+  "通胀",
+  "油价波动",
+  "海外理财"
+ ],
+ "original_title": "Gold Rises as Retreat in Oil has Traders Weighing Rate-Hike Bets",
+ "lang": "en",
+ "published": "2026-12-15T00:01:40+00:00",
+ "created": "2026-12-15T05:06:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

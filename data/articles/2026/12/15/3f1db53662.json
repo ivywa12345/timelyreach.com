@@ -1,0 +1,25 @@
+{
+ "key": "3f1db53662",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e?mod=rss_Technology",
+ "title": "美军在与伊朗冲突中吃亏，这家公司要重启死神无人机生产线了！",
+ "summary": "通用原子公司（General Atomics）计划投资6.04亿美元重启“死神”无人机生产线，押注五角大楼将因中东冲突下单。",
+ "body": [
+  "美国国防与科技企业通用原子公司（General Atomics）近日宣布，由于美军在与伊朗的冲突中遭受损失，公司计划斥资 **6亿美元** 重启“死神”（Reaper）无人机的生产，显然是在押注五角大楼接下来会有源源不断的新订单。",
+  "根据《华尔街日报》记者 Marcus Weisgerber 的报道，这项投资高达 **6亿美元**。在此之前，美军在与伊朗的较量中折损了部分装备，这也直接催生了军方对这类主力察打一体无人机的急迫需求，促使军工巨头迅速做出产能调整。"
+ ],
+ "tags": [
+  "军事",
+  "无人机",
+  "美伊冲突",
+  "军工"
+ ],
+ "original_title": "General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+ "lang": "en",
+ "published": "2026-12-15T01:32:00+00:00",
+ "created": "2026-12-15T05:01:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
