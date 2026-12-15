@@ -1,0 +1,26 @@
+{
+ "key": "f59a5936b5",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/personal-tech/apple-health-app-aging-update-cedb2484?mod=rss_Technology",
+ "title": "苹果新系统能测你到底有多老？记者亲测来了",
+ "summary": "苹果在最新的iOS 27.3更新中推出了全新的健康App功能，能够将用户的生理年龄与“健康年龄”进行对比。华尔街日报记者对此进行了亲身体验。",
+ "body": [
+  "苹果公司（Apple）在最新推出的 iOS 27.3 更新中，上线了一项引人关注的全新健康功能，能直接帮用户测一测身体到底有多显老。华尔街日报（The Wall Street Journal）记者 Julie Jargon 近日亲自上手体验了这项新功能，看看它到底是怎么评估我们的身体状态的。",
+  "据了解，这项新功能的核心逻辑是通过分析各项健康数据，将用户的真实生理年龄与系统计算出来的“健康年龄”进行对比，从而让大家直观地了解自己的身体机能保养得怎么样。对于注重日常养生和健康管理的海外华人朋友来说，这无疑又是一个了解自己身体状况的新工具。"
+ ],
+ "tags": [
+  "苹果",
+  "健康App",
+  "iOS更新",
+  "科技生活",
+  "身体年龄"
+ ],
+ "original_title": "Apple’s New Health App Determines How Well We’re Aging. I Gave It a Try.",
+ "lang": "en",
+ "published": "2026-12-14T18:18:00+00:00",
+ "created": "2026-12-15T07:58:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

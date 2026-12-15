@@ -1,0 +1,27 @@
+{
+ "key": "5e9f890045",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/shipping-giant-hapag-lloyd-revises-offer-for-israeli-carrier-zim-deb8c872?mod=rss_markets_main",
+ "title": "德国航运巨头放大招！修改收购方案打消以色列安全顾虑",
+ "summary": "德国航运巨头赫伯罗特（Hapag-Lloyd）修改了对以色列以星综合航运（Zim）的收购报价，试图通过新条款缓解以色列政府对国家安全的担忧，为交易扫清障碍。",
+ "body": [
+  "德国航运巨头赫伯罗特（Hapag-Lloyd）近日对以色列以星综合航运（Zim）提出了修改后的收购要约。此举的核心目的，是希望新条款能打消以色列政府在国家安全方面的顾虑，从而为双方最终达成收购交易铺平道路。",
+  "作为全球知名的航运企业，赫伯罗特此次调整收购条件备受业界关注。以色列以星综合航运在当地具有特殊的战略地位，因此任何涉及该公司的跨国收购都会面临极为严格的安全审查。赫伯罗特希望通过优化方案，在商业利益和以色列的国家安全诉求之间找到平衡点。",
+  "目前，该交易能否顺利推进仍取决于以色列官方的最终态度。我们将持续关注事件进展，看看这份新方案能否真正打动以色列政府。"
+ ],
+ "tags": [
+  "航运",
+  "收购",
+  "以色列",
+  "赫伯罗特",
+  "以星航运"
+ ],
+ "original_title": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim",
+ "lang": "en",
+ "published": "2026-12-14T11:41:00+00:00",
+ "created": "2026-12-15T07:59:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

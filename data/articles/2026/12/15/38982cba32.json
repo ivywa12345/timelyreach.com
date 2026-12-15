@@ -1,0 +1,27 @@
+{
+ "key": "38982cba32",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes",
+ "title": "铜价跌到一年新低！AI泡沫破了？还是美联储太狠？",
+ "summary": "全球工业风向标铜价近期遭遇重挫，创下了一年来的最低水平。市场担心AI行业的热钱投入不及预期，加上美联储迟迟不松口的高利率政策，让工业金属的前景蒙上了一层阴影。",
+ "body": [
+  "如果你最近在关注投资市场，可能注意到了大宗商品领域的一个信号：作为衡量全球经济冷暖的“铜博士”，价格已经一路跌到了过去一年以来的谷底。铜价的走弱，直接反映了市场对当前经济增长动力的担忧。",
+  "市场恐慌主要来自两个方面：一是外界开始质疑AI领域的大规模投入能否持续，这直接影响了对铜这种关键工业金属的需求预期；二是美联储（Federal Reserve）在降息问题上的“鹰派”态度，居高不下的利率让企业借贷成本增加，进一步压制了工业生产的活力。",
+  "对于咱们在美华人来说，铜价下跌虽然直观上离生活有点远，但它往往是经济大环境的先行指标。如果工业金属持续低迷，后续可能连锁反应至制造业就业，甚至影响到与基建、房地产相关的行业。建议大家在做个人资产配置或职业规划时，对这类宏观经济波动保持一份警惕。"
+ ],
+ "tags": [
+  "财经",
+  "铜价",
+  "美联储",
+  "人工智能",
+  "投资理财"
+ ],
+ "original_title": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes",
+ "lang": "en",
+ "published": "2026-12-15T02:28:03+00:00",
+ "created": "2026-12-15T08:01:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "c863a1c5ab",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
+ "title": "菲律宾首富旗舰房企遭遇债务大考！能不能挺过周二",
+ "summary": "菲律宾亿万富翁曼纽尔·维拉旗下的房地产巨头Vista Land面临周二到期的债券兑付生死关头，若违约将成为亚洲金融危机以来该国房企首例。",
+ "body": [
+  "菲律宾亿万富翁曼纽尔·维拉（Manuel Villar）旗下的旗舰房地产公司 Vista Land & Lifescapes Inc. 正面临一场生死攸关的债务大考，必须在周二前偿还一笔到期债券，以避免发生亚洲金融危机以来的菲律宾房企首例违约。",
+  "> 彭博社指出，这家公司面临着“成败在此一举”的关键时刻，市场正密切关注其能否度过这场流动性危机。"
+ ],
+ "tags": [
+  "菲律宾经济",
+  "地产债",
+  "海外债市",
+  "亿万富翁"
+ ],
+ "original_title": "Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Test",
+ "lang": "en",
+ "published": "2026-12-15T02:01:32+00:00",
+ "created": "2026-12-15T07:58:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

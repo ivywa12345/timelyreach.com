@@ -1,0 +1,28 @@
+{
+ "key": "10037e1ef6",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main",
+ "title": "疯狂！创业公司要在美军基地和太空建微型核反应堆",
+ "summary": "初创公司Antares今年已筹集近10亿美元资金，计划从2028年开始为美军基地提供微型核反应堆，并将其送入太空。",
+ "body": [
+  "说到核电站，大家想到的往往是占地广阔、戒备森严的庞然大物。不过，一家名为Antares的初创公司正在把目光投向“微型化”，打算把核反应堆塞进美军基地甚至太空中。",
+  "## 疯狂吸金近10亿",
+  "根据《华尔街日报》报道，这家雄心勃勃的初创公司在今年已经筹集了 **近10亿美元** 的巨额资金。他们背后的目标非常硬核：计划从 **2028年** 开始，正式向美国军方交付并部署微型核反应堆，随后还要把技术应用到太空探索中。",
+  "对于关注科技前沿和国防动态的海外华人来说，这种将核能与军事、太空紧密结合的商业项目，不仅展示了未来能源技术的新方向，也可能在未来对全球地缘政治和太空竞赛产生深远影响。"
+ ],
+ "tags": [
+  "微型核反应堆",
+  "美军基地",
+  "太空探索",
+  "科技创新",
+  "华尔街日报"
+ ],
+ "original_title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+ "lang": "en",
+ "published": "2026-12-14T12:00:00+00:00",
+ "created": "2026-12-15T07:58:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

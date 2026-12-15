@@ -1,0 +1,25 @@
+{
+ "key": "6007cc1cf4",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews",
+ "title": "G20峰会第一天：特朗普把主场搬到了自家高尔夫俱乐部？",
+ "summary": "特朗普总统在佛罗里达州自己的一家高尔夫俱乐部主办了G20峰会的第一天活动，为这场全球论坛增添了个人色彩。",
+ "body": [
+  "美国总统特朗普（Donald Trump）将今年的G20峰会第一天活动搬到了自家位于佛罗里达州的一处高尔夫俱乐部，以东道主的身份为这场国际政要云集的全球论坛打上了独特的个人印记。",
+  "作为东道主，特朗普在自己的产业里接待各国领导人，将严肃的国际峰会与个人的商业资产紧密结合，这一不同寻常的安排迅速成为各方关注的焦点。"
+ ],
+ "tags": [
+  "G20峰会",
+  "特朗普",
+  "佛罗里达",
+  "国际政治"
+ ],
+ "original_title": "Five Takeaways From the First Day of the G-20 Summit",
+ "lang": "en",
+ "published": "2026-12-14T23:01:00+00:00",
+ "created": "2026-12-15T07:58:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

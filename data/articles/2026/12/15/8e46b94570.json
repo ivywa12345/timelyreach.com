@@ -1,0 +1,26 @@
+{
+ "key": "8e46b94570",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+ "title": "砸下112亿美元！阿斯利康大手笔收购美国罕见病药企",
+ "summary": "英国制药巨头阿斯利康同意以高达112亿美元的价格收购美国生物技术公司Rhythm Pharmaceuticals，以获得包括罕见肥胖症在内的实验性罕见病药物。",
+ "body": [
+  "近日医药界迎来一笔大买卖，英国制药巨头阿斯利康（AstraZeneca Plc）同意以高达 **112亿美元** 的价格，收购美国生物技术公司Rhythm Pharmaceuticals Inc.。",
+  "这次大手笔收购的核心目的，是为了将对方手里的一批实验性罕见病药物收入囊中，其中特别包括了一种罕见类型的肥胖症治疗药物。"
+ ],
+ "tags": [
+  "阿斯利康",
+  "收购",
+  "生物医药",
+  "罕见病",
+  "商业动态"
+ ],
+ "original_title": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion",
+ "lang": "en",
+ "published": "2026-12-15T07:08:05+00:00",
+ "created": "2026-12-15T08:00:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

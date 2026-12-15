@@ -1,0 +1,27 @@
+{
+ "key": "2ab65ed2a6",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/chinas-weary-underclass-turns-economic-bitterness-into-poetry-5c5045ef?mod=rss_worldnews",
+ "title": "“我吃够了苦头”：中国年轻人把经济压力写成诗",
+ "summary": "面对经济放缓，中国年轻一代感到疲惫与无奈，像说唱歌手夏杰（Xia Jie）这样的年轻人开始通过诗歌和音乐来表达他们的经济苦闷与现实迷茫。",
+ "body": [
+  "现在的中国年轻人可以说是伴随着经济增长放缓长大的一代，像说唱歌手夏杰（Xia Jie）等年轻人直言自己“已经吃够了苦头”，并将这份生活的重担与经济失落感融入了创作中。",
+  "《华尔街日报》作者 Jonathan Cheng 指出，曾经充满无限机遇的时代正在远去，当下的年轻人面对的是更为严峻的就业和生活现实，这种时代情绪的转变在年轻人群体中引发了强烈共鸣。",
+  "> “我吃够了苦头。”——说唱歌手夏杰（Xia Jie）"
+ ],
+ "tags": [
+  "中国经济",
+  "年轻人",
+  "职场压力",
+  "说唱文化",
+  "社会心态"
+ ],
+ "original_title": "China’s Weary Underclass Turns Economic Bitterness Into Poetry",
+ "lang": "en",
+ "published": "2026-12-14T18:50:00+00:00",
+ "created": "2026-12-15T07:59:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

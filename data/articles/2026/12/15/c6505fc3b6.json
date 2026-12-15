@@ -1,0 +1,25 @@
+{
+ "key": "c6505fc3b6",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+ "title": "谷歌出手了！全新Gemini个人AI助手硬刚OpenAI",
+ "summary": "谷歌发布了重新设计的Gemini个人AI助手，直接对标Meta、OpenAI等同类竞品。",
+ "body": [
+  "谷歌（Google）近日正式推出了重新设计的Gemini个人AI助手（Personal Agent），这次升级让谷歌在人工智能赛道上有了更直接的底气，将与市面上的同类产品展开正面交锋。",
+  "根据《华尔街日报》记者Erin Woo的报道，这款全新的个人助手发布后，将直接与Meta的Muse、OpenAI的Dot以及Instinct等热门产品在市场上展开激烈竞争。"
+ ],
+ "tags": [
+  "谷歌",
+  "Gemini",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "Google Unveils Redesigned Personal Agent for Gemini",
+ "lang": "en",
+ "published": "2026-12-14T17:00:00+00:00",
+ "created": "2026-12-15T07:59:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

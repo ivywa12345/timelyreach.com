@@ -1,0 +1,25 @@
+{
+ "key": "e1926c191c",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/congress-good-act-guidance-regulation-transparency-4f434ef7?mod=rss_opinion",
+ "title": "国会出手限制行政权力？美媒点赞这波操作",
+ "summary": "美国国会共和党人最近采取行动，试图限制行政机构的权力，引发了媒体关注与讨论。",
+ "body": [
+  "美国国会共和党人最近迈出了一步，试图对庞大的行政权力进行约束，华尔街日报编辑委员会对此发表评论，称这是国会监管方面的一个“好收尾”。",
+  "长期以来，联邦各行政机构的权力扩张引发了不少争议。此次共和党人的动作，正是朝着限制行政州（administrative state）的方向迈出的实质性一步，旨在找回国会应有的监督和立法平衡。"
+ ],
+ "tags": [
+  "美国国会",
+  "行政权力",
+  "共和党",
+  "时政"
+ ],
+ "original_title": "A Good Regulatory Last Act From Congress",
+ "lang": "en",
+ "published": "2026-12-14T22:42:00+00:00",
+ "created": "2026-12-15T07:59:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

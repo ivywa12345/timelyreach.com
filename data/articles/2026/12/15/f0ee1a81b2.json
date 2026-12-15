@@ -1,0 +1,29 @@
+{
+ "key": "f0ee1a81b2",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+ "title": "社安金要变天？有人多交税，有人多领钱，你的养老金稳了吗？",
+ "summary": "美国参议员Jeff Merkley提出一项新的社安金改革方案，通过增加高收入人群税负，旨在延长社安信托基金的寿命，并提高低收入退休人员的福利。",
+ "body": [
+  "美国参议员Jeff Merkley近期抛出了一项旨在“拯救”社安金（Social Security）的改革草案。简单来说，这项提议的核心逻辑就是：通过向高收入群体“多收点税”，来填补社安基金的缺口，并给最需要帮助的弱势群体发更多的钱。",
+  "## 养老金还能挺多久？",
+  "对于咱们在美华人来说，社安金能不能按时足额发到手，一直是个心病。根据相关机构的分析，如果Merkley的这套方案能顺利落地，理论上可以将社安信托基金的“破产倒计时”再往后推迟 **50年**。",
+  "方案中几个关键动作包括：\n- 取消社安税缴纳的收入上限，让高收入者贡献更多份额\n- 调整福利发放比例，让低收入人群退休后的保障力度更足\n- 建立更可持续的长期财务稳健机制",
+  "这项改革若通过，意味着未来高收入华人群体的税务负担可能会有所加重，但对于那些指望社安金作为主要养老支柱、或者生活水平较低的群体来说，未来的养老保障反而会更稳当。毕竟，谁都不希望到老了发现钱不够分了。"
+ ],
+ "tags": [
+  "美国养老",
+  "社安金",
+  "美国华人",
+  "税收政策",
+  "退休规划"
+ ],
+ "original_title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+ "lang": "en",
+ "published": "2026-12-14T22:12:00+00:00",
+ "created": "2026-12-15T08:01:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
