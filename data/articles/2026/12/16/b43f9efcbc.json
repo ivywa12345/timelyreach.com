@@ -1,0 +1,27 @@
+{
+ "key": "b43f9efcbc",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b?mod=rss_Technology",
+ "title": "大厂干掉岗位的不是裁员，而是这招！",
+ "summary": "华尔街日报报道指出，目前许多大型雇主正在悄悄取消空缺职位并停止招人，这种“悄悄冻结招聘”的现象才是真正的AI就业杀手。",
+ "body": [
+  "最近大厂裁员的新闻好像没那么轰轰烈烈了，但这并不代表你在找工作时会变轻松。据《华尔街日报》报道，现在很多大公司正在背地里“放大招”——它们不搞大规模裁员了，而是悄悄地把空出来的岗位直接取消，或者压根不招新人。",
+  "这种“静默冻结招聘”（Silent Hiring Freeze）的做法，正在成为职场人面临的隐形AI威胁。公司通过提升自动化和AI效率，索性把原本需要新人的活给省了，让留下来的人干更多的活。",
+  "- 雇主不再大张旗鼓地裁员\n- 悄悄撤回已经放出的招聘岗位\n- 通过自然流失和AI替代来缩减人力",
+  "对在美华人来说，这种趋势意味着找工作和跳槽的难度并没有降低。虽然没有直接丢饭碗的恐慌，但整体就业市场的“蓄水池”正在变小，无论是留学生找码农岗位，还是职场人跳槽，都得做好打持久战的准备。"
+ ],
+ "tags": [
+  "AI对就业的影响",
+  "大厂招聘",
+  "海外找工作",
+  "华尔街日报"
+ ],
+ "original_title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
+ "lang": "en",
+ "published": "2026-12-16T00:00:00+00:00",
+ "created": "2026-12-16T04:55:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

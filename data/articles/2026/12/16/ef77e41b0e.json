@@ -1,0 +1,29 @@
+{
+ "key": "ef77e41b0e",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_Technology",
+ "title": "英伟达摊上事了？纽约州总检察长突然调查老黄",
+ "summary": "纽约州总检察长正在对英伟达展开调查，重点关注公司高管和董事会是否知晓CEO黄仁勋与一家名为Megaspeed的前高管的私人关系及相关商业交易。",
+ "body": [
+  "海外华人朋友们注意了，芯片巨头英伟达（Nvidia）这回被盯上了！根据《华尔街日报》报道，纽约州总检察长办公室已经对英伟达展开了正式调查，焦点直指CEO黄仁勋（Jensen Huang）的个人事务以及公司与一家名为Megaspeed的企业的商业往来。",
+  "## 调查核心内幕",
+  "这次调查并不是关于芯片技术或者垄断问题，而是把目光对准了公司治理和内部知情权。监管机构主要想搞清楚两件事：",
+  "- 英伟达的董事会和高层领导对CEO与Megaspeed前高管的关系到底了解多少\n- 公司与Megaspeed之间的各项业务往来是否存在利益冲突或信息披露不到位的问题",
+  "目前，该调查尚处于进行中，英伟达官方和相关涉事方尚未公布更多细节。作为近年来风头最劲的科技巨头，这一风波是否会对其股价和高层稳定性造成冲击，我们将持续关注。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "纽约州总检察长",
+  "科技新闻",
+  "海外华人"
+ ],
+ "original_title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+ "lang": "en",
+ "published": "2026-12-16T03:53:00+00:00",
+ "created": "2026-12-16T04:53:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

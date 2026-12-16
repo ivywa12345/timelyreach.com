@@ -1,0 +1,26 @@
+{
+ "key": "e29eba7fa5",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/whatever-happened-to-dating-02857592?mod=rss_opinion",
+ "title": "现在年轻人怎么都不谈恋爱了？",
+ "summary": "华尔街日报探讨了当代大学生对恋爱关系的看法，揭示了为什么越来越多的年轻人不再主动追求浪漫。文章仅提供了主题摘要，未包含具体细节和数字。",
+ "body": [
+  "最近，有关“现在的年轻人为什么不谈恋爱了”的话题引发了热烈讨论。根据《华尔街日报》（Wall Street Journal）的报道，学生们纷纷吐露了他们对浪漫关系冷淡的真实想法。",
+  "在快节奏的现代生活中，年轻一代面临着学业、社交和未来的多重压力，恋爱似乎不再是他们生活中的必选项。许多人开始选择把重心放在个人成长和自我实现上。",
+  "对于在海外生活的华人年轻人来说，这种观念的转变也十分常见。面对异国他乡的学习和工作压力，大家的社交圈子和生活方式都在发生变化，恋爱和婚姻的优先级也随之降低。"
+ ],
+ "tags": [
+  "年轻人",
+  "恋爱观",
+  "大学生",
+  "社会现象"
+ ],
+ "original_title": "Whatever Happened to Dating?",
+ "lang": "en",
+ "published": "2026-12-15T22:40:00+00:00",
+ "created": "2026-12-16T04:53:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

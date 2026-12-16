@@ -1,0 +1,27 @@
+{
+ "key": "e3523fd2cb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main",
+ "title": "手头太紧？越来越多的美国人开始提前掏空 401(k) 养老金了",
+ "summary": "根据华尔街日报报道，由于生活成本上升等压力，越来越多的美国人开始违规提前提取或借用他们的 401(k) 养老金账户存款。",
+ "body": [
+  "最近，不少美国人在通货膨胀和生活压力的双重夹击下，把主意打到了自己的养老钱上。根据《华尔街日报》专栏作家 Spencer Jakab 的报道，越来越多的人开始提前掏空他们的 401(k) 养老金账户来解燃眉之急。",
+  "虽然提前动用 401(k) 往往需要缴纳罚款和税收，并且会严重影响未来的退休生活，但面对眼前的账单，许多家庭已经顾不上那么多了。这种现象反映出当前普通民众的财务状况正在承受不小的压力。",
+  "对于在美华人来说，虽然通胀有所缓解，但日常开销依然居高不下。如果在理财和储蓄规划上遇到类似捉襟见肘的情况，最好谨慎评估提前支取退休金的代价，尽量通过调整日常预算来度过难关，避免因小失大。"
+ ],
+ "tags": [
+  "401k",
+  "养老金",
+  "美国经济",
+  "通货膨胀",
+  "华人理财"
+ ],
+ "original_title": "More Americans Are Raiding 401(k) Piggy Banks",
+ "lang": "en",
+ "published": "2026-12-15T11:29:00+00:00",
+ "created": "2026-12-16T04:52:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

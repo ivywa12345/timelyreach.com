@@ -1,0 +1,27 @@
+{
+ "key": "228d570020",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
+ "title": "高盛这单生意牛了：促成410亿美元大并购，狂赚1.34亿美元中介费",
+ "summary": "高盛（Goldman Sachs）在最近的一桩医药行业并购案中创下了单行中介费的新纪录，获利高达1.34亿美元。",
+ "body": [
+  "华尔街又传出惊人战报，这次的主角是老牌投行高盛（Goldman Sachs）。在近期生物制药巨头赛诺菲（Sanofi）斥资410亿美元收购医药公司Insmed的重磅交易中，作为Insmed的首席财务顾问，高盛将入账高达**1.34亿美元**的咨询费用。",
+  "这笔费用并非小数目，据相关记录显示，这可能是迄今为止单家银行在单笔并购交易中公开披露的**最高额度中介费**。对于在美从事金融或相关行业的华人来说，这再次展示了顶级投行在大型并购案中那令人咋舌的抽佣能力，而医药板块在并购市场的活跃度也值得投资者持续关注。",
+  "目前，这笔天价交易已引发业内热议。尽管并购案的最终完成还有赖于监管部门的审核，但对于高盛而言，这无疑是今年投行业务线上的高光时刻。"
+ ],
+ "tags": [
+  "高盛",
+  "并购",
+  "华尔街",
+  "赛诺菲",
+  "医药行业"
+ ],
+ "original_title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
+ "lang": "en",
+ "published": "2026-12-14T18:42:00+00:00",
+ "created": "2026-12-16T04:57:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,35 @@
+{
+ "key": "622411cdbd",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/australians-are-second-heaviest-claude-users-world-anthropic-warns-ai-could-erode-young-minds",
+ "title": "澳洲人疯狂迷恋这款AI，大厂却警告：别让机器毁了下一代！",
+ "summary": "人工智能巨头Anthropic向南澳大利亚州人工智能皇家委员会提交报告称，澳洲人对旗下AI产品Claude的使用量在全球122个国家中高居第二。但该公司同时警告，若不加以防范，AI可能会侵蚀年轻人的独立思考能力，并建议学校切勿放弃传统学习。",
+ "body": [
+  "澳洲人对人工智能的喜爱程度超乎想象，但AI巨头却发出了警钟。根据人工智能公司Anthropic近日向南澳大利亚州人工智能皇家委员会（Royal Commission into Artificial Intelligence）提交的一份长达15页的报告显示，**澳洲人使用其AI产品Claude的活跃度在全球122个国家中高居第二位**。",
+  "## AI用得不对，成绩直接腰斩",
+  "Anthropic在报告中指出，如果不采取适当的防范措施，这项新科技可能会蚕食年轻人的思维能力。该公司强调，AI工具的初衷应该是辅助人类思考，而不是代替人类思考，且Claude本身并不适合儿童使用，学生专属的AI工具必须经过专门设计并在适当的监督下使用。",
+  "为了说明盲目依赖AI的危害，Anthropic分享了一项针对初级软件工程师的内部研究。结果显示，直接依赖AI代劳的人在后续技能测试中**平均得分仅有不到40分**，而完全不用AI的人得分达到了**67分**。不过，研究也发现使用方法至关重要：",
+  "- 那些把AI当作学习工具、要求其解释原理的参与者，测试得分达到了**65分以上**。",
+  "- 那些把任务全盘交给AI、只管直接复制结果的人，得分则惨跌至**40分以下**。",
+  "> Anthropic在报告中强调：“Anthropic认为AI工具应该帮助人类思考，而不是替人类思考。阅读、写作、推理和学科知识在有AI的世界里不仅没有变不重要，反而更加重要。”",
+  "## 守住基础教育底线",
+  "针对当地教育现状，南澳大利亚州儿童和青年专员凯莉·亨内克（Kylie Heneker）也向皇家委员会提交了意见。她指出，当前讨论往往默认AI的普及势不可挡，教育界只能被动适应，但更关键的问题在于，如何通过保护批判性思维、有意义的人际互动和学生福祉来规范AI的使用。",
+  "Anthropic建议当地政府，在AI时代更应坚守基础教育的核心，多采用监督下的作业、口头评估以及要求学生展示解题思路的方法。对于家有学龄儿童的华人父母来说，这也敲响了警钟：在日常学习中，如何引导孩子把AI当作启发思维的导师，而不是偷懒抄答案的“枪手”，将直接决定孩子的未来竞争力。"
+ ],
+ "tags": [
+  "人工智能",
+  "Anthropic",
+  "Claude",
+  "澳洲教育",
+  "青少年成长",
+  "科技与生活"
+ ],
+ "original_title": "Australians Are Second-Heaviest Claude Users In The World, As Anthropic Warns AI Could Erode Young Minds",
+ "lang": "en",
+ "published": "2026-12-16T02:40:00+00:00",
+ "created": "2026-12-16T04:56:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

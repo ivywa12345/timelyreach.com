@@ -1,0 +1,27 @@
+{
+ "key": "fde695306a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+ "title": "AI概念股退潮！全球股市眼看要把今年涨幅全吐出来了？",
+ "summary": "由于人工智能（AI）板块热潮消退，全球股市正面临抹去今年以来全部涨幅的风险，主要市场遭遇重挫。",
+ "body": [
+  "曾经火爆一时的全球股市大涨行情眼看就要走到头了，随着人工智能（AI）交易热潮的崩盘，主要市场正面临着跌回原点的尴尬境地。",
+  "## AI概念股遭遇抛售",
+  "彭博社（Bloomberg）记者Abhishek Vishnoi指出，由于投资者对AI板块的热情降温并纷纷抛售相关股票，全球股市正处于**抹去2026年全部涨幅**的边缘，多项主要市场指数也正滑向令人沮丧的里程碑。",
+  "对于海外华人来说，全球股市的剧烈波动往往会直接传导至401(k)养老金账户和日常投资组合。如果AI板块持续回调，科技股密集的投资组合可能面临缩水风险，建议近期密切关注资产配置的安全性。"
+ ],
+ "tags": [
+  "全球股市",
+  "人工智能",
+  "美股",
+  "投资理财"
+ ],
+ "original_title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+ "lang": "en",
+ "published": "2026-12-16T04:19:45+00:00",
+ "created": "2026-12-16T04:56:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

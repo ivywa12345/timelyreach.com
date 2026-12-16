@@ -1,0 +1,27 @@
+{
+ "key": "2c1df3305c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main",
+ "title": "AI一来软件公司就要凉？这类高风险贷款减记创六年来新高",
+ "summary": "华尔街日报报道，随着人工智能工具的普及，IT公司的债务减记达到六年来最高水平，这类高风险贷款正遭受重创。",
+ "body": [
+  "最近华尔街日报（The Wall Street Journal）的一篇报道引起了金融圈的关注。随着人工智能（AI）工具的迅猛普及，软件和IT公司的日子越来越不好过，与之相关的高风险贷款减记规模更是飙升到了六年来的最高水平。",
+  "简单来说，就是许多软件公司因为AI的冲击，业务前景不被看好，导致它们之前借下的债务大打折扣，债权人不得不承认这些钱可能收不回来了。这类IT公司债务的减记金额创下了六年来新高，反映出资本市场对传统软件行业的担忧正在加剧。",
+  "对于关注科技股和金融市场的海外华人来说，这也给我们敲响了警钟。AI浪潮不仅在颠覆日常生活和职场工作，还在深刻重塑金融和信贷市场。如果手里持有相关科技股、债券或者从事IT行业的华人朋友，需要多留心这背后的行业洗牌和资产风险，看紧自己的钱包。"
+ ],
+ "tags": [
+  "人工智能",
+  "软件公司",
+  "高风险贷款",
+  "华尔街日报",
+  "金融市场"
+ ],
+ "original_title": "Risky Loans to Software Companies Are Getting Battered",
+ "lang": "en",
+ "published": "2026-12-15T10:30:00+00:00",
+ "created": "2026-12-16T04:54:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

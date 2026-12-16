@@ -1,0 +1,28 @@
+{
+ "key": "babe30c0d0",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
+ "title": "甲骨文AI生意到底稳不稳？华尔街现在的态度有点微妙",
+ "summary": "甲骨文（Oracle）在AI基础设施领域的投入正处于关键节点，未来现金流的不确定性有所增加。",
+ "body": [
+  "甲骨文（Oracle）最近的日子有点“悬”，虽然大家都在追AI这波风口，但这家老牌科技巨头想要把AI计算业务变成实打实的现金流，难度似乎比几个月前预想的要大得多。",
+  "## 钱烧得快，回报还没跟上",
+  "华尔街日报（The Wall Street Journal）的最新报道指出，甲骨文在AI基础设施上投入巨大，但这段“投入期”到“获利期”的真空地带，眼下充满了不确定性。简而言之，就是钱投进去了，但市场什么时候能给出理想的投资回报，现在谁也不敢拍胸脯保证。",
+  "对于咱们在美华人来说，甲骨文是很多科技圈打工人的雇主，也是企业级云服务的风向标。如果他们的AI业务转型不如预期，不仅可能影响公司股价和员工福利，更折射出整个硅谷在AI基建布局上的‘虚火’。未来几个季度，甲骨文能否把这些AI订单变成稳定的财务增长，将是判断这一波AI热潮是真金白银还是泡沫的关键信号。"
+ ],
+ "tags": [
+  "甲骨文",
+  "Oracle",
+  "AI",
+  "美股",
+  "科技公司"
+ ],
+ "original_title": "Oracle Sits on an AI Knife-Edge",
+ "lang": "en",
+ "published": "2026-12-15T10:30:00+00:00",
+ "created": "2026-12-16T04:56:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

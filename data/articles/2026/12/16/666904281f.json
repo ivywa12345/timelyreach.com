@@ -1,0 +1,28 @@
+{
+ "key": "666904281f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews",
+ "title": "日本出口连涨15个月！AI需求火爆，加息箭在弦上？",
+ "summary": "尽管日本出口增长速度有所放缓，但已连续15个月保持上升势头。这背后主要靠人工智能（AI）相关需求的强劲支撑，也为日本央行本周决定是否加息增添了新的筹码。",
+ "body": [
+  "日本出口依旧“稳如泰山”！根据最新数据显示，受全球对人工智能领域相关技术和产品的旺盛需求拉动，日本出口额实现了连续15个月的增长。虽然同比增速相比此前有所放缓，但整体上升势头依然明显。",
+  "## 加息风声再起",
+  "这一经济数据对日本央行来说至关重要。目前市场普遍关注日本央行在本周的政策会议上是否会进一步调整利率。持续增长的出口数据，某种程度上支撑了日本经济的韧性，也让央行在考虑加息政策时有了更多的底气。",
+  "对于在日工作或有日元资产的华人来说，需要密切关注本周的政策动态。如果日本央行决定调整利率，可能会引发日元汇率波动，进而影响到大家的存款价值、汇款成本以及赴日旅游的消费支出。"
+ ],
+ "tags": [
+  "日本经济",
+  "出口增长",
+  "人工智能",
+  "日元汇率",
+  "日本央行"
+ ],
+ "original_title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+ "lang": "en",
+ "published": "2026-12-16T02:38:00+00:00",
+ "created": "2026-12-16T04:56:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

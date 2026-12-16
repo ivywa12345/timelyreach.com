@@ -1,0 +1,27 @@
+{
+ "key": "017d4bd29a",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/venezuelans-sense-a-democratic-opening-with-political-prisoner-amnesty-dd303cd6?mod=rss_worldnews",
+ "title": "委内瑞拉释放政治犯，莫非变天有戏？",
+ "summary": "在美方压力下，委内瑞拉近期释放了一批政治犯和前军官，让当地民众重新燃起了对民主的希望。",
+ "body": [
+  "委内瑞拉最近迎来了一波罕见的放人潮，多名政治活动人士和前军官陆续重获自由。这被外界视为该国在美方持续施压之下，威权管控出现松动的最新迹象，也让渴望民主的当地民众感到了久违的松动。",
+  "## 局势会彻底改变吗",
+  "过去委内瑞拉的政治环境一直非常紧张，异见人士和军方反对者频频遭遇打压。这次大批政治犯被释放，虽然让大家看到了威权统治下的一丝缝隙，但未来的政治走向依然充满变数，各方都在密切关注这种松动能持续多久。",
+  "对远在海外的华人朋友来说，南美政局的动荡虽然看似遥远，但它直接影响着该地区的能源供应、移民走向以及整体地缘政治格局，尤其是美洲整体的安全与经济稳定。"
+ ],
+ "tags": [
+  "委内瑞拉",
+  "政治犯",
+  "民主化",
+  "美国施压"
+ ],
+ "original_title": "Venezuelans Sense a Democratic Opening With Political Prisoner Amnesty",
+ "lang": "en",
+ "published": "2026-12-15T22:41:00+00:00",
+ "created": "2026-12-16T04:54:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

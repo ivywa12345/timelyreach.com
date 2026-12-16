@@ -1,0 +1,26 @@
+{
+ "key": "08d590c811",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda?mod=rss_worldnews",
+ "title": "川普在G20峰会闭幕时，为自己跟普京的关系硬气辩护",
+ "summary": "在佛罗里达举行的G20峰会闭幕之际，俄乌冲突引发的紧张气氛成为会议焦点，川普对此前与普京的关系进行了辩护。",
+ "body": [
+  "为期两天的全球领导人峰会在佛罗里达州（Florida）落下帷幕，俄乌冲突引发的紧张气氛始终笼罩着整个会场。面对外界关注，美国当选总统川普（Donald Trump）在峰会结束时，公开为自己与俄罗斯总统普京（Vladimir Putin）的关系进行了辩护。",
+  "这次在佛州举办的G20峰会汇聚了多国领导人，乌克兰局势毫无悬念地成为了核心议题。尽管地缘政治博弈激烈、各方对立情绪严重，川普依然选择在闭幕之际直面外界对他的质疑，公开回应了他与莫斯科方面的互动逻辑。"
+ ],
+ "tags": [
+  "川普",
+  "G20峰会",
+  "普京",
+  "俄乌冲突",
+  "美国政治"
+ ],
+ "original_title": "Trump Defends Putin Relationship as G-20 Summit Ends",
+ "lang": "en",
+ "published": "2026-12-16T02:32:00+00:00",
+ "created": "2026-12-16T04:52:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

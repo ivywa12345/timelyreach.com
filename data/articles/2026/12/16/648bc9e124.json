@@ -1,0 +1,25 @@
+{
+ "key": "648bc9e124",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+ "title": "401(k)账号终于能登录了！这家金融巨头遭遇网络安全危机后恢复",
+ "summary": "Principal Financial集团在遭遇网络安全事件导致数千名退休账户客户被锁门外后，目前系统已重新上线，客户可以恢复办理各项业务。",
+ "body": [
+  "对于把养老钱存在信安金融服务公司（Principal Financial）的美国打工人来说，这几天可以说是心急如焚。好消息是，该公司因为网络安全故障而瘫痪的 401(k) 退休计划系统终于在近日重新上线了。",
+  "根据 MarketWatch 的报道，此前由于这一突发网络安全事件，成千上万的退休账户客户被“锁在门外”，无法进行任何账户交易。经过紧急抢修，目前客户已经可以重新正常操作自己的账户，进行各项交易活动。"
+ ],
+ "tags": [
+  "Principal Financial",
+  "401k",
+  "网络安全",
+  "退休账户"
+ ],
+ "original_title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+ "lang": "en",
+ "published": "2026-12-15T22:30:00+00:00",
+ "created": "2026-12-16T04:54:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

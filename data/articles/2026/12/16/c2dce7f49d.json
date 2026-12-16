@@ -1,0 +1,25 @@
+{
+ "key": "c2dce7f49d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
+ "title": "历史首次！中国10年期国债收益率跌破1.5%",
+ "summary": "由于经济疲软迹象显现，投资者对央行进一步放松货币政策的预期升温，中国10年期国债收益率本周历史性地跌破1.5%的关口。",
+ "body": [
+  "本周，中国金融市场迎来了一个历史性时刻：基准的10年期国债收益率**首次跌破1.5%**这一关键关口。",
+  "彭博社（Bloomberg News）报道指出，这一现象背后的主要推手是近期出现的经济疲软新迹象，这直接促使市场投资者大幅增加了对中国人民银行（PBOC）即将实施货币宽松政策的押注。"
+ ],
+ "tags": [
+  "中国经济",
+  "国债收益率",
+  "货币政策",
+  "金融市场"
+ ],
+ "original_title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+ "lang": "en",
+ "published": "2026-12-16T02:19:30+00:00",
+ "created": "2026-12-16T04:53:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "52bc2d807e",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+ "title": "油价跌了但核心通胀还在涨？批发价格报告透露出的信号",
+ "summary": "11月批发价格指数（PPI）因汽油价格下跌环比下滑0.1%，但剔除能源和食品后的核心PPI涨幅超出预期，显示通胀压力依然存在。",
+ "body": [
+  "美国劳工统计局（BLS）周二公布的数据显示，11月批发价格指数（PPI）环比下降0.1%，这主要归功于汽油价格大跌。虽然整体数据看上去有所回落，但剔除波动较大的食品和能源后，核心PPI环比上涨了0.4%，表现远超市场预期的0.2%，说明通胀压力其实比想象中更顽固。",
+  "## 关键数据与原因",
+  "- 整体PPI环比下降0.1%，年化涨幅为5.7%。\n- 汽油价格出现大幅跳水，单月跌幅达到15.6%，贡献了超过80%的批发价格跌幅。\n- 与AI热潮相关的印刷电路组件、模组及调制解调器价格飙升了31.2%。",
+  "> “企业面临的成本压力依然存在，燃料成本的转嫁和强劲的AI需求正推高部分投入成本。虽然这轮通胀周期的顶峰可能已经过去，但能源成本上涨的连锁反应很可能会持续到2027年。” —— 全国保险公司（Nationwide）资深经济学家Ben Ayers",
+  "对于在美华人来说，PPI作为CPI的“先行指标”，直接反映了商家未来的定价空间。虽然汽油降价让大家去加油站时钱包压力减轻，但核心通胀的超预期上涨意味着物价可能在未来一段时间内难以迅速降回理想水平。在美联储依然倾向于维持高利率政策背景下，无论是房贷利率还是消费信贷，短期内恐怕都难有明显的松动。"
+ ],
+ "tags": [
+  "美国经济",
+  "通货膨胀",
+  "PPI",
+  "美联储",
+  "物价"
+ ],
+ "original_title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+ "lang": "en",
+ "published": "2026-12-15T15:45:12+00:00",
+ "created": "2026-12-16T04:57:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
