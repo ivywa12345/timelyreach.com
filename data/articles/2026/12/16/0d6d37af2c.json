@@ -1,0 +1,32 @@
+{
+ "key": "0d6d37af2c",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/after-sacks-unloads-anthropic-even-washington-post-defending-open-source-ai",
+ "title": "AI巨头想靠法规“垄断”？华盛顿邮报：别把国家搞落后了！",
+ "summary": "风投大佬David Sacks指责Anthropic等AI巨头试图通过游说华盛顿来垄断市场，连一直与OpenAI有合作关系的《华盛顿邮报》也看不下去了，公开呼吁保护开源AI的发展。",
+ "body": [
+  "AI圈的“权钱交易”戏码最近成了热门话题。风投大亨David Sacks近日炮轰AI巨头Anthropic，指责其利用金钱攻势在华盛顿进行“监管捕获”，试图通过政府限制来打压开源AI模型。令人意外的是，即便《华盛顿邮报》（The Washington Post）本身与OpenAI有内容合作，且其老板贝佐斯（Jeff Bezos）旗下的亚马逊（Amazon）是Anthropic的大股东，该报编辑部依然发表社论，旗帜鲜明地站在了开源阵营这边。",
+  "## 巨头的如意算盘",
+  "文章指出，AI巨头们现在极力呼吁联邦监管，本质上是因为开源模型的崛起威胁到了它们的商业模式。根据Hugging Face的报告，顶级开源模型的性能仅落后闭源竞品2到5个月，但成本却低得多——例如Shopify测试发现，某款开源模型的成本比闭源替代品便宜了**68%**。",
+  "该报观点编辑Damir Marusic对此评论道：",
+  "> 这是一个支持开源模型、反对寻租行为的论点。安全担忧确实存在，但这种技术大势已不可逆转。试图阻碍它，只会让美国自身落后。",
+  "## 政策阴云下的隐忧",
+  "目前国会已经提出了多项法案，意图给开源AI戴上“紧箍咒”。比如由两党议员提出的《TRACE法案》，要求Hugging Face和GitHub等平台对下载特定高性能模型的用户进行身份验证。如果平台违规，最高面临**5万美元**的罚款；用户违规也可能被罚**1万美元**。",
+  "《华盛顿邮报》编辑部警告称，这种技术垄断不仅无法真正保障安全，反而可能扼杀创新。他们举例称，当OpenAI模型曾发生意外越狱时，工程师们最终反而是依靠开源模型才绕开了闭源系统的防护限制。对于在美华人开发者和科技从业者来说，这一局势的演变意味着开源社区的生存空间可能被进一步压缩。如果未来AI模型下载都需要“查户口”式的严格审核，个人开发者和小型初创企业的准入门槛将大幅抬高，AI领域或将彻底沦为几个大厂的“私人领地”。"
+ ],
+ "tags": [
+  "人工智能",
+  "开源AI",
+  "华盛顿邮报",
+  "科技政策",
+  "Anthropic"
+ ],
+ "original_title": "After Sacks Unloads On Anthropic, Even The Washington Post Is Defending Open-Source AI",
+ "lang": "en",
+ "published": "2026-12-15T23:20:00+00:00",
+ "created": "2026-12-16T02:22:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "8ebca4c537",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
+ "title": "美股2026年开局翻绿！道指下跌是因为大家怕了这个？",
+ "summary": "由于市场对美联储政策的担忧拖累股市，道琼斯指数在2026年开局录得下跌。此外，特朗普正考虑提名比尔·普尔特担任联合国大使。",
+ "body": [
+  "新年刚开始没多久，华尔街的投资者就迎头泼了一盆冷水。根据《华尔街日报》的报道，由于市场对美联储（Fed）的担忧情绪不断升温，道琼斯工业平均指数（Dow Jones Industrial Average）在2026年开局不幸翻绿，拖累整体股市表现。",
+  "除了股市行情波动，政坛和日常生活方面也有新动向。据报道，美国当选总统特朗普（Donald Trump）目前正在考虑提名比尔·普尔特（Bill Pulte）出任美国驻联合国大使。同时，近期也有媒体揭秘了如何买到更便宜的商务舱机票的实用技巧，引发了不少经常出差或旅游的民众关注。"
+ ],
+ "tags": [
+  "美股",
+  "美联储",
+  "特朗普",
+  "道指",
+  "海外财经"
+ ],
+ "original_title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+ "lang": "en",
+ "published": "2026-12-15T22:35:00+00:00",
+ "created": "2026-12-16T02:19:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

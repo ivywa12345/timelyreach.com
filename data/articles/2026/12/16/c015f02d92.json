@@ -1,0 +1,27 @@
+{
+ "key": "c015f02d92",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/china-telecom-backed-dito-misses-debt-interest-payment",
+ "title": "中国电信背书的菲律宾DITO，怎么连利息都还不上了？",
+ "summary": "有中国电信支持的菲律宾DITO CME Holdings Corp.旗下的子公司未能按期支付高级债务设施的利息，目前各方正在协商解决方案。",
+ "body": [
+  "家里有矿也怕手头紧？背后有中国电信（China Telecom）撑腰的菲律宾电信公司 DITO CME Holdings Corp. 最近遇到了麻烦，他们承认自己**未能按时支付**周二到期的一笔高级债务设施利息。",
+  "## 债务违约正在协商",
+  "这家公司表示，目前正在和相关方积极沟通，商讨如何妥善处理这笔逾期的利息。不过截至目前，官方还没有透露具体的欠款金额以及下一步的补救措施。"
+ ],
+ "tags": [
+  "菲律宾",
+  "中国电信",
+  "DITO",
+  "海外投资",
+  "财经新闻"
+ ],
+ "original_title": "China Telecom-Backed DITO Misses Debt Interest Payment",
+ "lang": "en",
+ "published": "2026-12-16T01:57:41+00:00",
+ "created": "2026-12-16T02:20:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

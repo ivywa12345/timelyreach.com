@@ -1,0 +1,27 @@
+{
+ "key": "11cb9947be",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+ "title": "股价腰斩！英伟达不到50个交易日跌去一半，华尔街劝大家耐心",
+ "summary": "英伟达股价在不到50个交易日内正式下跌了50%，分析师建议在市场风险与业务基本面的拉锯战中保持耐心。",
+ "body": [
+  "近期，芯片巨头英伟达（Nvidia）的股价遭遇重挫，在不到50个交易日里正式**跌去50%**。MarketWatch作者Christine Ji报道称，面对市场的剧烈波动，分析师们纷纷建议投资者保持耐心。",
+  "## 市场博弈激烈",
+  "目前，英伟达的股价正处于市场风险与强劲业务基本面之间的激烈拉锯战中。分析师表示，这种复杂的局面短期内很难改变，投资者可能需要度过一段艰难的时期。",
+  "> 我们认为这种情况还会持续一段时间。（We think it will be hard for a while）—— 华尔街分析师"
+ ],
+ "tags": [
+  "英伟达",
+  "美股",
+  "半导体",
+  "财经新闻"
+ ],
+ "original_title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+ "lang": "en",
+ "published": "2026-12-16T01:35:00+00:00",
+ "created": "2026-12-16T02:18:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "01cd47b490",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-warns-against-pushing-jensen-huang-s-chip-genius-to-china",
+ "title": "川普大赞黄仁勋：芯片天才别逼急了，小心他跑去中国！",
+ "summary": "美国当选总统川普在接受彭博社采访时，高度评价英伟达CEO黄仁勋在芯片领域的领先地位，并警告称如果对待不当，可能会把他推向中国。",
+ "body": [
+  "美国当选总统川普（Donald Trump）近日在接受彭博社记者采访时，对人工智能芯片巨头英伟达（Nvidia）的掌门人黄仁勋（Jensen Huang）给出了极高的评价，称他在芯片开发上比任何竞争对手都“领先10年”。",
+  "## 别把天才推给中国",
+  "川普在采访中发出警告，如果对这位芯片天才的处理方式不当，可能会导致他离开美国，转而为中国工作。这一表态凸显了当前美中科技竞争中，顶尖人才和关键企业对国家竞争力的巨大影响力。",
+  "## 业界领头羊的地位",
+  "英伟达在黄仁勋的带领下，近年来凭借在人工智能芯片领域的绝对统治力，市值一路飙升。随着AI技术在全球范围内引发热潮，英伟达的芯片已经成为科技巨头们争夺的关键战略资源。",
+  "对于关注科技股和人工智能发展的海外华人来说，中美在半导体领域的博弈不仅关乎行业走向，也直接牵动着科技投资与相关产业链的未来格局。"
+ ],
+ "tags": [
+  "川普",
+  "黄仁勋",
+  "英伟达",
+  "芯片",
+  "中美科技战"
+ ],
+ "original_title": "Trump Warns Against Pushing Jensen Huang’s Chip Genius to China",
+ "lang": "en",
+ "published": "2026-12-16T01:09:32+00:00",
+ "created": "2026-12-16T02:20:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

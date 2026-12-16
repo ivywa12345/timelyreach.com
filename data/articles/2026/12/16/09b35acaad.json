@@ -1,0 +1,26 @@
+{
+ "key": "09b35acaad",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
+ "title": "通胀阴影重回市场！道指无奈收跌，甲骨文狂飙也带不动科技股",
+ "summary": "由于投资者对通胀的担忧加剧，道琼斯工业指数微跌收红。尽管甲骨文盘中大涨，但仍未能挽救整体科技股的颓势。",
+ "body": [
+  "近期美股市场再次嗅到了紧张气氛，由于市场对通货膨胀的担忧死灰复燃，道琼斯工业平均指数（Dow Jones Industrial Average）在盘中震荡后无奈飘绿收跌。与此同时，虽然科技巨头甲骨文（Oracle）股价出现了显著拉升，但这份亮眼的表现依然独木难支，未能成功带动整个科技板块走高。",
+  "分析指出，通胀数据和美联储接下来的利率走向依然是悬在投资者头顶的达摩克利斯之剑。对于关注宏观经济和资产配置的海外华人来说，市场波动加剧意味着理财和投资需要更加谨慎，通胀预期也可能继续影响日常生活成本与贷款利率。"
+ ],
+ "tags": [
+  "美股",
+  "通胀",
+  "道指",
+  "甲骨文",
+  "海外理财"
+ ],
+ "original_title": "Dow Drifts Into Red Amid Inflation Fears",
+ "lang": "en",
+ "published": "2026-12-15T21:27:00+00:00",
+ "created": "2026-12-16T02:21:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

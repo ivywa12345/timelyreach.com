@@ -1,0 +1,28 @@
+{
+ "key": "ffb35aca74",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
+ "title": "高科技再厉害，中国经济2027年还得头疼？",
+ "summary": "经济学人分析指出，尽管中国在高科技领域取得了不少成功，但由于贸易战和疲软的就业市场，2027年的经济增长仍将面临严峻挑战。",
+ "body": [
+  "虽然中国在高科技领域不断取得让人瞩目的成就，但权威媒体《经济学人》（The Economist）最新分析认为，到 **2027年**，中国的整体经济发展依然会举步维艰，难以摆脱下行压力。",
+  "## 贸易战与就业双重夹击",
+  "目前，不断升级的国际贸易战以及国内持续低迷的就业市场，正在进一步加剧外界对中国经济前景的悲观情绪。这两大难题相互交织，让宏观经济的复苏之路变得异常坎坷。",
+  "对于远在海外、关注国内经济走向的华人来说，国内市场的消费潜力和经济活力不仅关系到亲友的钱包和就业，也可能在无形中影响到全球供应链和投资环境的走向。"
+ ],
+ "tags": [
+  "中国经济",
+  "经济学人",
+  "贸易战",
+  "就业市场",
+  "高科技"
+ ],
+ "original_title": "Despite high-tech successes, China’s economy will struggle in 2027",
+ "lang": "en",
+ "published": "2026-12-15T21:52:53+00:00",
+ "created": "2026-12-16T02:19:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

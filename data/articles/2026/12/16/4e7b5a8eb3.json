@@ -1,0 +1,25 @@
+{
+ "key": "4e7b5a8eb3",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/cuba-pardons-more-than-700-political-prisoners-as-us-ramps-up-pressure",
+ "title": "圣诞大动作！古巴突然宣布特赦700多名政治犯",
+ "summary": "古巴政府宣布在圣诞节期间特赦709名政治犯，此举被视为在美国特朗普政府持续施压背景下，古巴向华盛顿释放的潜在缓和信号。",
+ "body": [
+  "古巴官方近日宣布了一项重大决定，将在圣诞节假期前夕特赦 **709名** 政治犯。外界普遍认为，在美方不断对这个加勒比岛国施加严厉政治与经济压力的敏感时期，古巴政府的这一举动可能是在向华盛顿方面释放缓和关系的信号。",
+  "长期以来，古巴的人权状况和政治犯问题一直是美古关系的焦点。随着美国特朗普（Trump）政府近期进一步加大对该岛国的施压步伐，古巴此次罕见集中特赦大批政治犯，迅速引发了国际社会和媒体的高度关注，被视为应对外部压力的一种外交策略。"
+ ],
+ "tags": [
+  "古巴",
+  "美国",
+  "政治犯",
+  "国际新闻"
+ ],
+ "original_title": "Cuba Pardons More Than 700 Political Prisoners as US Ramps Up Pressure",
+ "lang": "en",
+ "published": "2026-12-16T01:44:15+00:00",
+ "created": "2026-12-16T02:18:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

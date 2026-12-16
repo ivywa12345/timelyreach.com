@@ -1,0 +1,26 @@
+{
+ "key": "f8dfac36a0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand",
+ "title": "亚洲动力煤价格飙升至三年新高！中国寒潮立大功？",
+ "summary": "受中国寒潮带来的取暖需求激增以及印尼供应潜在受限的影响，亚洲动力煤价格近期创下三年来的最高纪录。",
+ "body": [
+  "近期亚洲动力煤价格一路走高，直接冲到了**三年来的最高水平**。这一波涨价背后的主要推手，一方面是作为全球头号煤炭进口国的中国遭遇寒潮天气，取暖需求大幅增加；另一方面，则是市场交易员对印尼未来的煤炭供应限制存有担忧。",
+  "彭博社（Bloomberg News）指出，随着寒冬气温持续走低，中国国内对能源的需求居高不下，直接拉动了国际市场的动力煤采购热度。与此同时，主要出口国印尼的供应端也存在变数，多重因素叠加导致价格水涨船高。",
+  "对于远在海外的华人来说，能源价格的波动往往会产生连锁反应。虽然大家不用直接囤煤取暖，但全球煤炭价格走高可能会推高整体电价和工业制造成本，进而对日常生活的通货膨胀产生微妙影响，大家近期可以多留意一下水电账单的变化。"
+ ],
+ "tags": [
+  "亚洲煤炭",
+  "中国寒潮",
+  "能源价格",
+  "海外华人生活"
+ ],
+ "original_title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand",
+ "lang": "en",
+ "published": "2026-12-16T02:06:02+00:00",
+ "created": "2026-12-16T02:18:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

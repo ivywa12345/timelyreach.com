@@ -1,0 +1,26 @@
+{
+ "key": "31063c9029",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+ "title": "去趟迪士尼怎么这么贵？其实大有讲究！",
+ "summary": "华特迪士尼世界（Disney World）不仅是带娃玩乐的好去处，其门票和消费定价策略更折射出了美国经济的一个有趣悖论。",
+ "body": [
+  "如果你最近去过华特迪士尼世界（Disney World），钱包大出血的痛感肯定记忆犹新。根据《经济学人》的报道，这个充满欢笑的乐园其实给人们上了一堂生动的“价格歧视”课。",
+  "所谓价格歧视，在经济学上并不是贬义词，而是指企业根据不同消费者的支付意愿和习惯来制定不同的价格。迪士尼把这一套玩得炉火纯青：无论是通过不同日期的浮动票价、快速通行证（Lightning Lane）的额外收费，还是针对不同人群的酒店餐饮优惠，他们总能精准掏空每个游客的口袋，同时又让大家觉得物有所值。",
+  "这种商业策略其实也是美国经济现状的一个缩影——面对通胀压力，具备强大品牌号召力的企业依然能够通过精细化定价赚得盆满钵满。对于在美华人来说，无论是日常消费还是假期出行，看懂大企业这些花式定价的套路，或许能帮咱们的钱包精打细算一番。"
+ ],
+ "tags": [
+  "迪士尼",
+  "美国经济",
+  "消费",
+  "商业策略"
+ ],
+ "original_title": "Disney World and the paradox at the heart of America’s economy",
+ "lang": "en",
+ "published": "2026-12-15T22:06:47+00:00",
+ "created": "2026-12-16T02:19:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

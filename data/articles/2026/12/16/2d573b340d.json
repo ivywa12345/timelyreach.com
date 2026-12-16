@@ -1,0 +1,27 @@
+{
+ "key": "2d573b340d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
+ "title": "烟草巨头合并黄了？英美烟草拒了日本烟草的收购邀约",
+ "summary": "近日，日本烟草公司（Japan Tobacco Inc.）计划收购帝国烟草（Imperial Brands Plc）的传闻闹得沸沸扬扬，但根据最新报道，这笔买卖还没开始就遭到了拒绝，导致日本烟草股价应声下跌。",
+ "body": [
+  "日本烟草公司（Japan Tobacco Inc.）最近想搞个大动作，联合美国烟草巨头奥驰亚集团（Altria Group Inc.）一起向帝国烟草（Imperial Brands Plc）抛出了收购橄榄枝，试图在烟草行业再下一城。不过，这个愿望很快落了空。",
+  "据《金融时报》（Financial Times）报道，帝国烟草面对这两家大佬联手提出的初步收购要约，态度非常坚决，直接予以拒绝。消息一出，市场反应迅速，日本烟草公司股价盘中一度下挫，跌幅最高达到了4.9%。",
+  "这次收购失败引发了投资者的担忧，毕竟在全球烟草市场不断萎缩、各国控烟政策日益严苛的背景下，巨头们通过合并来降本增效、巩固份额是常见的手段。对于在美华人投资者来说，烟草行业的并购动向往往会影响相关美股的波动，如果你持有了这类公司的股票，近期可能需要密切关注后续是否有进一步的溢价收购计划。"
+ ],
+ "tags": [
+  "日本烟草",
+  "帝国烟草",
+  "奥驰亚",
+  "美股动态",
+  "国际新闻"
+ ],
+ "original_title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
+ "lang": "en",
+ "published": "2026-12-16T00:50:24+00:00",
+ "created": "2026-12-16T02:22:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

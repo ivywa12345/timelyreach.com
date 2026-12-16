@@ -1,0 +1,26 @@
+{
+ "key": "c72d47848a",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_opinion",
+ "title": "AI真会毁灭人类？Anthropic CEO这么说",
+ "summary": "AI初创公司Anthropic的CEO近日接受采访，探讨了人类灭绝等热门话题，并认为这些担忧很快就会变得不再重要。",
+ "body": [
+  "近日，《华尔街日报》专栏作家霍尔曼·詹金斯（Holman W. Jenkins, Jr.）撰文，聚焦知名AI公司 Anthropic 的首席执行官（CEO），探讨了关于人工智能可能导致人类灭绝以及其他即将变得索然无味的话题。",
+  "在这篇名为《Anthropic的开端之终》（Anthropic’s End of the Beginning）的文章中，这位CEO分享了他对AI行业狂热发展的看法。外界长期以来对AI失控、甚至人类灭绝的担忧，在技术飞速迭代的现实面前，或许很快就会迎来新的视角。",
+  "对于关注科技浪潮的海外华人来说，AI的狂飙突进不仅关乎未来职场的前景，也正在深刻改变我们的生活方式。这场技术革命才刚刚拉开序幕。"
+ ],
+ "tags": [
+  "人工智能",
+  "Anthropic",
+  "科技前沿",
+  "海外华人"
+ ],
+ "original_title": "Anthropic’s End of the Beginning",
+ "lang": "en",
+ "published": "2026-12-15T23:41:00+00:00",
+ "created": "2026-12-16T02:17:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "2b5de8a5f9",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
+ "title": "扣船一时爽，养船火葬场？川普扣押油轮陷入天价账单",
+ "summary": "经济学人报道指出，美国政府扣押外国油轮虽然看似简单，但后续的高昂维护和运营成本却变成了一个荒谬的财政大洞。",
+ "body": [
+  "最近，美国政府在海上扣油轮的操作可以说是“抓船容易养船难”，这些被扣下的巨型油轮正在变成一个巨大的财政吞金兽。",
+  "## 维护成本惊人",
+  "扣押油轮只是第一步，真正的麻烦在于后续的巨额开销。要在海上和港口妥善看管、维护这些庞然大物，每天都需要烧掉大量纳税人的钱，其经济成本高得离谱。",
+  "## 棘手的后续处理",
+  "- 扣押船只涉及复杂的国际法与行政流程\n- 长期停泊和维护需要消耗大量公共资源\n- 如何妥善处置这些资产成了一道难题",
+  "对于关注美国财政状况的海外华人来说，这类看似强硬的执法行动背后，往往伴随着意想不到的高昂行政开销，最终买单的还是普通纳税人。"
+ ],
+ "tags": [
+  "美国政治",
+  "经济新闻",
+  "国际油轮",
+  "财政支出"
+ ],
+ "original_title": "Donald Trump’s seized tankers are absurdly costly",
+ "lang": "en",
+ "published": "2026-12-15T18:35:30+00:00",
+ "created": "2026-12-16T02:17:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
