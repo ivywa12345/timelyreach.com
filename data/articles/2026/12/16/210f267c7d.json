@@ -1,0 +1,27 @@
+{
+ "key": "210f267c7d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
+ "title": "估值高达2360亿美元！数据巨头Databricks再融资40亿",
+ "summary": "AI赛道再传重磅消息，数据分析独角兽Databricks完成新一轮融资，估值飙升至2360亿美元，年收入达到80亿美元。",
+ "body": [
+  "AI领域的吸金能力果然惊人！根据《华尔街日报》（The Wall Street Journal）最新消息，数据分析巨头Databricks正在进行一轮规模达40亿美元的融资，其最新估值已经触及了恐怖的2360亿美元大关。",
+  "除了估值令人咋舌，Databricks的业务增长也相当扎实。数据显示，该公司目前的年收入运行率（run rate）已达到**80亿美元**。这意味着在大模型和数据处理需求爆炸的当下，Databricks已经牢牢占据了基础设施层的关键位置。",
+  "对于在美从事科技行业的华人来说，这绝对是个值得关注的信号。像Databricks这类处理大规模数据的公司是AI产业的“卖铲人”，它们的持续火爆往往预示着企业级AI应用的落地加速，也意味着相关领域（如数据工程、云平台开发）的**人才需求依然旺盛**。如果你正在寻找科技岗位的跳槽机会，关注这类高估值独角兽的扩张动向，或许能帮你的职业赛道选得更准。"
+ ],
+ "tags": [
+  "Databricks",
+  "人工智能",
+  "融资",
+  "科技职场",
+  "美股"
+ ],
+ "original_title": "Databricks Hits $236 Billion Valuation With New Investment",
+ "lang": "en",
+ "published": "2026-12-16T13:00:00+00:00",
+ "created": "2026-12-16T13:31:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

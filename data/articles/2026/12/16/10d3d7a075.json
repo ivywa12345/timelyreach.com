@@ -1,0 +1,26 @@
+{
+ "key": "10d3d7a075",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+ "title": "参议院明天要对商务部长下手？英伟达风波恐引发大震动",
+ "summary": "美国商务部长霍华德·卢特尼克即将面临参议院的严厉质询，其核心争议点与英伟达有关，这也让市场对未来的政策走向和金融稳定产生了担忧。",
+ "body": [
+  "美国参议院预计将在明天对商务部长霍华德·卢特尼克（Howard Lutnick）展开激烈质询，焦点直指芯片巨头英伟达（Nvidia）。",
+  "目前在华盛顿的政坛和金融圈，这位商务部长正面临不小的离职压力，外界普遍担心他可能会被挤出目前的内阁职位。",
+  "市场分析指出，如果内阁核心成员因政策分歧或监管争议去职，不仅可能打乱既定的科技和贸易政策，还可能给动荡的金融市场带来新的不确定风险。对于高度关注中美科技动态和美国经济走势的海外华人来说，这一高层人事变动后续可能对相关产业链和投资产生连锁反应。"
+ ],
+ "tags": [
+  "美国政治",
+  "英伟达",
+  "华尔街",
+  "商务部"
+ ],
+ "original_title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+ "lang": "en",
+ "published": "2026-12-16T13:00:00+00:00",
+ "created": "2026-12-16T13:33:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

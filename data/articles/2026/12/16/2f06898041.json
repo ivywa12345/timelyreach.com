@@ -1,0 +1,28 @@
+{
+ "key": "2f06898041",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6?mod=rss_worldnews",
+ "title": "美国禁令成废纸？中国军方机构被曝采购英伟达AI芯片",
+ "summary": "根据《华尔街日报》报道，尽管美国政府出台了严格的出口禁令，但中国军事科研机构、大学和政府实体近期仍然通过公开招标，采购了少量的美国英伟达（Nvidia）AI芯片，用于机器人和无人机等领域。",
+ "body": [
+  "美国对华芯片出口禁令的漏洞再次引发关注。最新公开招标文件的审查结果显示，尽管美国商务部严禁向中国出口尖端人工智能硬件，但中国的军事科研机构、国有大学以及政府实体，在过去一年里依然买到了少量的美国英伟达（Nvidia）AI芯片。",
+  "## 采购细节与禁令漏洞",
+  "这些通过公开招标购买的芯片主要被用于构建**人工智能系统**，具体应用场景包括无人机和机器人等领域。虽然采购的数量相比科技巨头动辄数万张的规模而言只是冰山一角，且大部分产品在禁令出台前就已经制造，但这反映出美国想要通过出口管制彻底切断中国获取先进AI能力的企图，在实际操作中面临不小的挑战。",
+  "由于全球供应链的复杂性，加上第三方经销商和二手市场的存在，美国政府很难完全封堵每一枚高端芯片的流向。目前，英伟达（Nvidia）方面尚未对此事做出具体回应，但这一现象无疑给美国的对华科技围堵政策敲响了警钟。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI芯片",
+  "中美科技战",
+  "无人机",
+  "出口管制"
+ ],
+ "original_title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
+ "lang": "en",
+ "published": "2026-12-16T10:50:00+00:00",
+ "created": "2026-12-16T13:34:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "65000887fb",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/dangerous-gases-impede-scramble-to-save-trapped-indian-miners-be4b01cb?mod=rss_worldnews",
+ "title": "印度矿难救援陷入僵局：有毒气体弥漫，遇难人数升至18人",
+ "summary": "印度近日发生一起严重的地下矿井爆炸事故，由于井下积聚了致命的有毒气体，救援行动进展艰难，目前确认已有18人不幸遇难。",
+ "body": [
+  "印度的一场地下矿井灾难牵动人心。此前发生爆炸导致数十人被困的矿井，目前救援工作面临极大挑战，随着搜救进程，官方确认的遇难人数已经上升到了18人。",
+  "## 救援现场危机四伏",
+  "当地救援部门表示，爆炸发生后，矿井内积聚了高浓度的危险气体，这让救援人员难以深入矿道，救援行动不得不反复暂停以确保作业安全。",
+  "- 此次矿难已造成至少 **18名矿工** 失去生命\n- 危险气体是当前阻碍救援进度最大的拦路虎\n- 数十人的生命安危依然悬而未决",
+  "这次不幸事故再次引发了外界对于采矿作业安全隐患的关注，也提醒着全球能源及矿业领域在追求产出的同时，保障一线作业人员的生命安全依然是不可逾越的底线。"
+ ],
+ "tags": [
+  "印度",
+  "矿难",
+  "国际新闻",
+  "安全生产"
+ ],
+ "original_title": "Dangerous Gases Impede Scramble to Save Trapped Indian Miners",
+ "lang": "en",
+ "published": "2026-12-16T11:40:00+00:00",
+ "created": "2026-12-16T13:32:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

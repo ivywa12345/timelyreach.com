@@ -1,0 +1,26 @@
+{
+ "key": "e4004fc515",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+ "title": "美股这是要“触底反弹”？三大指数期货盘前齐涨",
+ "summary": "在经历了两天的连跌之后，周三美股盘前迎来小幅反弹，标普500、道琼斯和纳斯达克指数期货全线飘红。",
+ "body": [
+  "美股投资者终于能喘口气了。在连续两个交易日遭挫后，今天盘前市场情绪有所回暖，标普500指数（S&P 500）、道琼斯工业平均指数（Dow Jones Industrial Average）以及纳斯达克综合指数（Nasdaq Composite）的期货均呈现上涨走势。",
+  "这两天股市的下跌让不少投资者的账户缩水，主要是市场对于未来经济走向和企业盈利能力存在担忧。虽然目前的上涨只是对前两天跌幅的初步修复，但对于近期处于观望状态的资金来说，无疑是一个**积极的信号**。",
+  "对于咱们在美华人来说，股票市场的波动直接关系到养老金账户（401k）和个人投资理财的收益。虽然短期反弹不代表趋势反转，但大家在做资产配置时，依然要注意控制风险，密切关注后续的经济数据发布。"
+ ],
+ "tags": [
+  "美股",
+  "投资理财",
+  "华尔街",
+  "市场动态"
+ ],
+ "original_title": "Stock Market Today: Stock Futures Point to Positive Open After Dow Selloff",
+ "lang": "en",
+ "published": "2026-12-16T09:58:07+00:00",
+ "created": "2026-12-16T13:31:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

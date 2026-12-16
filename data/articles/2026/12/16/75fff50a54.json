@@ -1,0 +1,31 @@
+{
+ "key": "75fff50a54",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/technology/tesla-wins-eu-wide-fsd-approval-setting-stage-subscription-payday-without-selling-single",
+ "title": "特斯拉在欧洲获批“全自动驾驶”，不用卖新车也能躺赚？",
+ "summary": "特斯拉的辅助驾驶软件终于拿下了欧盟全境的“入场券”，这意味着欧洲老车主们很快就能通过软件更新解锁这一功能，特斯拉也由此开辟了一块巨大的软件订阅市场。",
+ "body": [
+  "苦等十年，特斯拉（Tesla）的“完全自动驾驶”（FSD）终于要在欧洲落地了！欧盟成员国近期投票通过了特斯拉“辅助驾驶”（Assisted Driving）在欧洲的使用许可，这意味着覆盖欧盟27个国家的特斯拉车主，很快就能通过OTA（在线升级）功能享受到这一技术。",
+  "## 欧洲车主迎利好",
+  "其实，这项技术在欧洲的审核极为严格，经过了荷兰车辆监管机构长达18个月的实地和封闭场地测试。此次获批主要得益于欧盟的一项创新技术豁免条款，即证明其安全性已达到欧盟现有标准。目前，只有搭载硬件4.0（HW4/AI4）或更新版本的特斯拉车型才具备升级资格。",
+  "## 马斯克的新财源",
+  "这波操作对特斯拉来说简直是“降维打击”。目前欧洲道路上大约有58万辆符合要求的特斯拉，如果按每辆车每月99欧元的订阅费计算，特斯拉在欧洲无需多卖出一台车，就能挖掘出一个**九位数的常态化收入增长点**。",
+  "> “感谢投票支持特斯拉辅助驾驶在欧洲落地的欧盟成员国！也要感谢特斯拉团队为此付出的多年心血。”——埃隆·马斯克（Elon Musk）",
+  "对于在欧洲的华人车主来说，这无疑是个好消息，未来开车上班或长途旅行会变得更加轻松。同时，这也进一步巩固了特斯拉在全球自动驾驶领域的地位，随着FSD功能的解锁，欧洲市场对特斯拉的需求预计也将迎来一波新的高潮。"
+ ],
+ "tags": [
+  "特斯拉",
+  "FSD",
+  "自动驾驶",
+  "欧洲市场",
+  "马斯克"
+ ],
+ "original_title": "Tesla Wins EU-Wide FSD Approval, Setting Stage For Subscription Payday Without Selling A Single New Car",
+ "lang": "en",
+ "published": "2026-12-16T10:25:00+00:00",
+ "created": "2026-12-16T13:35:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

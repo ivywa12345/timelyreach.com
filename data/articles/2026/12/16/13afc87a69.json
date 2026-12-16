@@ -1,0 +1,31 @@
+{
+ "key": "13afc87a69",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=rss_Technology",
+ "title": "科技巨头接连被罚！Meta被重罚近3亿美元，Klarna也栽了",
+ "summary": "Meta因在线广告操作问题被处以近3亿美元罚款，同时Klarna遭遇美国联邦贸易委员会罚款，DoorDash的并购案也引发民主党议员关注。",
+ "body": [
+  "科技圈最近不太平，Meta因为在线广告推广方式的问题，刚刚吃到了一笔近3亿美元的巨额罚单。与此同时，金融科技公司Klarna和外卖巨头DoorDash也分别面临监管机构的“关照”，这些大厂的一举一动正成为华盛顿监管审查的重点。",
+  "## Meta再陷广告合规风波",
+  "Meta（Meta Platforms）这次被罚，主要是因为其在投放广告时存在合规争议。据统计，这笔罚款金额高达 **近3亿美元**。作为全球最大的广告平台之一，Meta的广告算法和用户隐私合规性一直以来都是监管部门紧盯的重点。",
+  "## 多家大厂集体“中招”",
+  "除了Meta，其他科技公司也没能独善其身：",
+  "- Klarna：这家“先买后付”的支付巨头因相关合规问题，收到了来自联邦贸易委员会（FTC）的罚单。\n- DoorDash：公司计划进行的并购交易引发了多名民主党议员的警觉，他们担心这会进一步削弱市场竞争。",
+  "对于在美华人来说，这些新闻不仅仅是公司层面的纠纷。无论是日常使用的电商工具还是各类APP，背后的广告算法和金融风控机制都在经历更严格的法律审视。作为消费者，我们在享受科技便利的同时，未来可能也会看到相关平台对隐私条款和付费模式的进一步调整。"
+ ],
+ "tags": [
+  "Meta",
+  "科技新闻",
+  "监管罚款",
+  "Klarna",
+  "DoorDash"
+ ],
+ "original_title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
+ "lang": "en",
+ "published": "2026-12-16T12:36:00+00:00",
+ "created": "2026-12-16T13:32:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
