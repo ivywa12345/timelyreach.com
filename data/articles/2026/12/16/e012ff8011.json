@@ -1,0 +1,26 @@
+{
+ "key": "e012ff8011",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-16/how-the-ai-trade-became-the-ant-trade",
+ "title": "华尔街疯了？AI炒作怎么变成了“散户狂欢”？",
+ "summary": "彭博社探讨了华尔街如何看待第一只纯正的“前沿AI股票”，并将其热潮与散户投资行为进行对比。",
+ "body": [
+  "最近华尔街对AI概念股的热情可以说是达到了新高度，连一些最纯正的“前沿AI股票”都成了大家讨论的焦点。这让人不禁好奇，这股势头到底是机构在主导，还是散户们在疯狂跟风？",
+  "彭博社（Bloomberg）的主持人Joe Weisenthal和Tracy Alloway在节目中探讨了华尔街目前的真实看法。当科技圈和金融圈都在追逐下一个风口时，这种投资热潮的底层逻辑已经悄悄发生了变化。",
+  "对于咱们海外华人来说，这类资本市场的风吹草动往往直接关系到大家的**退休账户和投资组合**。不管你是跟着买了几股，还是选择作壁上观，看清华尔街的炒作套路，才能更好地守住自己的钱包。"
+ ],
+ "tags": [
+  "AI投资",
+  "华尔街",
+  "美股",
+  "财经热点"
+ ],
+ "original_title": "How the AI Trade Became the ANT Trade",
+ "lang": "en",
+ "published": "2026-12-16T21:13:28+00:00",
+ "created": "2026-12-16T22:16:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

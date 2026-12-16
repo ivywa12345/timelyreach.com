@@ -1,0 +1,34 @@
+{
+ "key": "834ad66006",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+ "title": "Uber连跌9天后终于喘口气，但机器人出租车真的要“抢饭碗”了？",
+ "summary": "Uber近日结束了罕见的9连跌，但由于Waymo和特斯拉在无人驾驶领域的快速布局，华尔街分析师纷纷调低其股票评级，市场担忧网约车双寡头时代即将终结。",
+ "body": [
+  "Uber在经历了创纪录的9连跌后，股价终于在本周三勉强回暖。不过，这背后的隐忧依然不少：受Waymo和特斯拉（Tesla）机器人出租车（Robotaxi）业务的冲击，多家机构近期下调了Uber的评级，甚至有分析认为，美国网约车市场由Uber和Lyft主导的局面可能很快会被打破。",
+  "## 机器人出租车变身“强敌”",
+  "富国银行（Wells Fargo）的分析师指出，到2028年，Waymo和特斯拉的无人驾驶服务预计将占据美国网约车市场份额的13%，而今年这一比例仅为2%。更让投资者揪心的是，MoffettNathanson的一份研究报告显示，到2028财年，Waymo和特斯拉有近50%的订单可能会“蚕食”掉传统网约车的市场份额。",
+  "- 在旧金山，Waymo目前已经拿下了16%的打车市场份额。",
+  "- 摩根大通分析师在亲身体验奥斯汀的特斯拉Cybercab后表示，其用户体验非常流畅，技术进展令人震惊。",
+  "- 尽管Uber目前试图通过与Waymo合作（部分城市接入Uber App）及联手Rivian开发机器人出租车来抵御竞争，但这种独家合作协议预计将在2028年1月到期。",
+  "## 行业洗牌对华人意味着什么",
+  "对于在美华人来说，这件事不仅是华尔街的炒作。如果你经常使用Uber或Lyft通勤，未来几年你可能会发现：",
+  "> “不仅行业结构在改变，Waymo和特斯拉提供的自动驾驶服务也是许多消费者喜爱，且传统网约车公司短期内无法大规模复制的。” —— 富国银行分析师 Ken Gawrelski",
+  "目前，Uber的CEO达拉·科斯罗萨西（Dara Khosrowshahi）依然对未来保持乐观，认为自动驾驶能增加供应并推动市场增长，甚至坚称Uber到2030年仍将是最大的网约车网络。不过，对于依赖网约车出行的用户而言，未来可能会出现更多无需司机的选择，而司机的工作岗位或许会面临**长期的职业替代压力**。"
+ ],
+ "tags": [
+  "Uber",
+  "特斯拉",
+  "Waymo",
+  "股票",
+  "网约车"
+ ],
+ "original_title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+ "lang": "en",
+ "published": "2026-12-16T21:37:47+00:00",
+ "created": "2026-12-16T22:13:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

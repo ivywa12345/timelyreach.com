@@ -1,0 +1,32 @@
+{
+ "key": "8050e1afc4",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/16/us-news/new-details-emerge-about-illegal-indians-200m-nvidia-chip-heist/",
+ "title": "加州华人注意！2亿美元英伟达芯片大劫案曝光，两名非法移民被抓",
+ "summary": "南加州发生一起震惊全美的货车大劫案，两名印度籍非法移民涉嫌盗窃载有总价值超过2亿美元英伟达芯片的货车，目前已被警方逮捕，FBI也已介入调查。",
+ "body": [
+  "南加州近日破获了一起轰动全美的大案：两名印度籍非法移民涉嫌盗窃装满高价值英伟达（Nvidia）芯片的货车，涉案芯片估值高达 **2亿美元**。这起案件不仅让物流公司损失惨重，更因可能涉及国家安全而引来了联邦调查局（FBI）的紧急介入。",
+  "## 疯狂作案与落网经过",
+  "根据圣贝纳迪诺县（San Bernardino County）检察官提交的刑事诉状，两名嫌疑人分别为25岁的阿姆林德·辛格（Amrinder Singh）和36岁的帕塔普·拉纳·巴努（Partap Rana Bhanu）。他们在作案过程中，共夺取并毁坏了价值近 **4200万美元** 的财物，受害者包括物流公司全球货运（Expeditors International of WA）和货运卡车公司SWN Trans Inc。",
+  "上周，警方雷霆出击将两人抓获：\n- 警方于12月9日发现了嫌疑人辛格，并在其驾驶被盗货车逃跑时展开追逐，最终将其截获并逮捕。\n- 警方在帕姆代尔（Palmdale）找到了第二辆被盗的半挂货车，并在锁定随行嫌疑车辆后将巴努抓获。\n- 丰塔纳（Fontana）警方证实，这两辆卡车上运载的英伟达芯片零售总额超过 **2亿美元**。",
+  "## 背后恐涉有组织犯罪",
+  "更令人吃惊的是，根据福克斯新闻（Fox News）报道，辛格和巴努分别于2023年和2018年非法越境进入美国。由于案件涉及高科技战略物资且手段老练，FBI已经介入，怀疑背后有庞大的犯罪团伙操纵。",
+  "> “根据调查人员的观察，他们认为这是一个参与犯罪的成熟犯罪集团。从监控、反监控到随行车辆等，各种手段一应俱全。”丰塔纳警察局中场内森·韦斯克（Nathan Weiske）说道。",
+  "目前，两名嫌疑人已被关押在西谷拘留中心（West Valley Detention Center），面临重大盗窃罪指控。执法部门通过深入调查，不仅成功追回了这两车赃物，还成功阻止了第三起劫车阴谋。随着AI芯片成为硬通货，这类针对高科技供应链的犯罪也给在美华人敲响了治安警钟。"
+ ],
+ "tags": [
+  "英伟达芯片",
+  "加州治安",
+  "非法移民",
+  "FBI介入",
+  "大劫案"
+ ],
+ "original_title": "New details emerge about illegal Indians’ $200M Nvidia chip heist in California that sparked national security fears",
+ "lang": "en",
+ "published": "2026-12-16T21:35:38+00:00",
+ "created": "2026-12-16T22:16:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

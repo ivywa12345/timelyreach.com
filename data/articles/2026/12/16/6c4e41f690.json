@@ -1,0 +1,25 @@
+{
+ "key": "6c4e41f690",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+ "title": "科技股终于活过来了！美股周三强势反弹",
+ "summary": "经历了几周的连续下跌后，美股科技股迎来强劲反弹，人工智能板块情绪回暖推动美股大盘周三全线走高。",
+ "body": [
+  "美股在经历了几周的科技股抛售潮之后，终于在周三迎来了强劲反弹。由于市场对人工智能（AI）板块的信心逐渐恢复，大批科技股携手走高，带动美股大盘全线大涨。",
+  "此前，科技板块经历了一段让人捏把汗的“跌跌不休”行情，投资者对AI相关概念的投资热情一度冷却。不过，周三的市场表现给关注科技股的投资者吃了一颗定心丸，市场情绪明显回暖，资金再度回流到科技巨头和AI相关产业链中。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "人工智能",
+  "股票市场"
+ ],
+ "original_title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares",
+ "lang": "en",
+ "published": "2026-12-16T12:57:58+00:00",
+ "created": "2026-12-16T22:14:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

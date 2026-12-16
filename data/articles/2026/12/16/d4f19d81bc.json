@@ -1,0 +1,28 @@
+{
+ "key": "d4f19d81bc",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+ "title": "美股科技股终于支棱起来了？这几个信号值得关注",
+ "summary": "美股科技股近期迎来反弹，美光科技股价领跑，美元指数持续走强，市场动向牵动投资者神经。",
+ "body": [
+  "美股科技股最近终于止跌回升，给了不少被套的投资者一点喘息的空间。从盘面来看，市场情绪似乎正在修复，不再是一味地恐慌抛售。",
+  "## 美光带头冲锋",
+  "这次反弹中，存储芯片巨头美光科技（Micron Technology）的表现格外亮眼，股价出现了明显的跳涨。对于关注半导体板块的朋友来说，这算是一个积极的信号，说明在AI浪潮的驱动下，硬核科技股依然有很强的造血能力。",
+  "与此同时，美元的涨势依然停不下来。强势美元通常意味着全球资金流向的改变，对于在海外持有美元资产的华人来说，这既是机遇也伴随着不确定性，建议大家在资产配置上多留意汇率波动对整体收益的影响。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "美光科技",
+  "投资理财",
+  "美元"
+ ],
+ "original_title": "Tech Stocks Bounce Back",
+ "lang": "en",
+ "published": "2026-12-16T21:13:00+00:00",
+ "created": "2026-12-16T22:13:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

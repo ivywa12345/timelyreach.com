@@ -1,0 +1,27 @@
+{
+ "key": "0785ec67a0",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/jd-vance-backs-companies-giving-workers-ownership-stakes-to-build-wealth-1e9589a6?mod=rss_markets_main",
+ "title": "万斯力挺：想让美国工人更有钱，这招最管用？",
+ "summary": "美国政坛传来新声音，政要万斯公开支持企业向员工提供股权激励，以此帮助劳动者积累财富。",
+ "body": [
+  "美国政坛近日对企业激励机制展开讨论，政要万斯（JD Vance）公开表态，支持那些向普通员工赋予公司所有权、发放股权激励的企业，认为这是帮助劳动者积累长期财富的有效途径。",
+  "长期以来，美国的财富差距和中产阶级财富积累一直是热门话题。传统薪资增长赶不上资产增值的速度，而通过股权激励让员工分享企业成长红利，被视为一种能够将劳资双方利益捆绑在一起的新思路。",
+  "对于在美华人打工人来说，如果所在的科技公司或初创企业提供股票期权或股权（Equity），不妨多关注这类激励政策。在企业发展势头良好时，股权往往能带来比单纯薪水更可观的财富增长，但也需要评估相应市场风险。"
+ ],
+ "tags": [
+  "万斯",
+  "股权激励",
+  "财富积累",
+  "美国经济",
+  "华人职场"
+ ],
+ "original_title": "JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth",
+ "lang": "en",
+ "published": "2026-12-16T11:31:00+00:00",
+ "created": "2026-12-16T22:15:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
