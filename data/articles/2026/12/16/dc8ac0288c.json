@@ -1,0 +1,30 @@
+{
+ "key": "dc8ac0288c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology",
+ "title": "谷歌被罚10亿美元！为防AI带偏未成年人，将推出无AI版搜索",
+ "summary": "谷歌与美国联邦贸易委员会（FTC）达成10亿美元的和解协议，同意限制儿童使用人工智能，并为学校和家长提供没有AI概览和AI模式的谷歌搜索版本。",
+ "body": [
+  "科技巨头谷歌（Google）最近摊上大事了，为了解决有关儿童人工智能使用安全的监管问题，他们同意支付高达 **10亿美元** 的和解金给美国联邦贸易委员会（FTC）。",
+  "## 备受关注的整改措施",
+  "根据这次达成的和解协议，谷歌做出了重大妥协。这家科技巨头表示，他们将推出一个特殊版本的谷歌搜索（Google Search）。",
+  "- 允许学校和家长使用没有AI概览的搜索版本\n- 彻底移除面向儿童的AI模式功能\n- 进一步限制未成年人在产品中接触人工智能技术",
+  "对于家有儿女的海外华人来说，孩子们的网课和日常搜索将迎来直接变化。家长们可以更好地掌控孩子在网络上接触到的技术，避免未成年人过早受到不成熟AI生成内容的影响。",
+  "这项针对谷歌的监管风暴不仅关乎科技公司的商业利益，也给所有布局AI教育和儿童科技产品的巨头敲响了警钟。如何在技术创新和未成年人保护之间找到平衡，已经成为当下最重要的社会议题。"
+ ],
+ "tags": [
+  "谷歌",
+  "人工智能",
+  "FTC",
+  "儿童安全",
+  "海外华人"
+ ],
+ "original_title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+ "lang": "en",
+ "published": "2026-12-16T18:59:00+00:00",
+ "created": "2026-12-16T20:03:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

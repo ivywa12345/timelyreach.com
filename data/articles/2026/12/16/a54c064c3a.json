@@ -1,0 +1,26 @@
+{
+ "key": "a54c064c3a",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+ "title": "科技股带头反弹！美国三大股指集体收涨",
+ "summary": "美国三大股指全面上涨，其中纳斯达克综合指数领涨，主要由于科技股迎来反弹。",
+ "body": [
+  "在科技股强劲反弹的带动下，美国三大股市迎来了集体上涨的好日子，其中纳斯达克综合指数的表现最为抢眼。",
+  "华尔街日报（Wall Street Journal）记者Amira McKee报道指出，近期受到关注的科技板块在经历调整后重新获得买盘支撑，直接推高了各大主流指数。",
+  "对于关注美股市场的海外华人投资者来说，科技板块依然是牵动大家钱包的重要风向标，这次反弹也暂时缓解了之前的市场焦虑。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "纳斯达克",
+  "财经"
+ ],
+ "original_title": "U.S. Stocks Rise as Tech Bounces Back",
+ "lang": "en",
+ "published": "2026-12-16T19:19:00+00:00",
+ "created": "2026-12-16T20:07:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

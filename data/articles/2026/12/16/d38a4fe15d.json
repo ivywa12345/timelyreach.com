@@ -1,0 +1,30 @@
+{
+ "key": "d38a4fe15d",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+ "title": "养老金没领够被罚惨了？别让几千美元冤枉钱打水漂",
+ "summary": "如果你有退休账户却忘了在期限内领取最低要求额度（RMD），美国国税局（IRS）开出的罚单可能高达上千美元。好消息是，这笔钱完全可以避免。",
+ "body": [
+  "对于很多在美国攒养老钱的朋友来说，退休账户里的钱也不是想存多久就存多久的。根据IRS的规定，当你达到一定年龄后，必须从传统的个人退休账户（IRA）或401(k)等账户中进行“最低限额提取”（RMD）。一旦错过了这个期限，罚款重到让你心疼。",
+  "## 罚款高得惊人",
+  "数据统计显示，每年因漏领RMD而产生的罚款总额竟然超过了 **10亿美元**。对于普通人来说，只要错过了截止日期，平均每人就要白白亏掉 **1,000美元** 以上的罚金。更糟糕的是，如果你不主动处理，这笔钱交得极其冤枉。",
+  "## 如何避开税务雷区",
+  "其实想要避免这笔罚款并不难，关键在于做好这三点：\n- 准确计算你的RMD金额，每年按时提取，不要抱有侥幸心理。\n- 提前设置自动转账功能，让券商帮你管理提取进度。\n- 如果发现已经漏领，应尽快咨询税务顾问申请减免罚款。",
+  "> 对于大多数纳税人来说，这些罚款其实是可以申请豁免的，只要能证明失误是由于合理的理由造成的。—— 市场观察（MarketWatch）分析建议"
+ ],
+ "tags": [
+  "美国养老",
+  "退休规划",
+  "报税指南",
+  "IRS罚款",
+  "理财知识"
+ ],
+ "original_title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+ "lang": "en",
+ "published": "2026-12-16T19:12:00+00:00",
+ "created": "2026-12-16T20:05:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "dea56746fa",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/16/the-economist-pro-newsletter-a-world-of-suffering-from-continually-updated-encryption",
+ "title": "黑客与密码学家的永恒大战，我们的隐私还保得住吗？",
+ "summary": "《经济学人》副执行总编辑肯·库基尔（Kenn Cukier）撰文指出，密码学者与黑客之间的较量正在不断升级，加密技术的更新换代给全球网络安全带来了持续的挑战。",
+ "body": [
+  "如果你平时经常上网，可能很少去想那些保护你账号密码的加密技术到底是怎么运作的。最近，《经济学人》（The Economist）副执行总编辑肯·库基尔（Kenn Cukier）在一篇专栏文章中指出，密码学者与黑客之间的军备竞赛正在全球范围内持续上演，双方你追我赶，让网络世界的安全局势时刻处于紧绷状态。",
+  "在这场技术拉锯战中，加密技术的不断更新不仅是科技公司的事，更直接关系到每一个普通网民的信息安全。无论是日常的网购支付，还是敏感的个人通信，背后都依赖于这套不断升级的加密防御系统。如果密码学落后一步，黑客的攻击就可能造成无法估量的损失。",
+  "对于海外华人来说，无论是跨境汇款、与国内亲友联络，还是处理海外工作和身份的各种线上文件，网络安全始终是重中之重。随着加密与反加密技术的持续对抗，我们在享受便利的同时，也需要时刻保持警惕，注意保护好个人的数字资产和隐私安全。"
+ ],
+ "tags": [
+  "网络安全",
+  "加密技术",
+  "黑客",
+  "隐私保护",
+  "经济学人"
+ ],
+ "original_title": "The Economist Pro newsletter: A world of suffering from continually updated encryption",
+ "lang": "en",
+ "published": "2026-12-16T18:04:35+00:00",
+ "created": "2026-12-16T20:07:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

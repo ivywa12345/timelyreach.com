@@ -1,0 +1,26 @@
+{
+ "key": "6764c377e0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/oro-argentino-enviado-a-londres-se-vuelve-un-lastre-para-milei-mxqf94ua",
+ "title": "阿根廷运到伦敦的黄金，怎么成了米莱的政治大麻烦？",
+ "summary": "彭博社报道称，阿根廷运往伦敦的金条引发了国内争议，给总统米莱带来了政治压力。",
+ "body": [
+  "阿根廷总统米莱（Javier Milei）最近遇到了烦心事，国家运往伦敦的一批黄金不仅没有带来预期的经济收益，反而成了国内政坛攻击他的把柄。",
+  "根据彭博社（Bloomberg）的报道，这批神秘的阿根廷黄金被运往英国伦敦（London），引发了反对派和民众的广泛质疑与担忧。在阿根廷经济本就动荡的背景下，贵金属的外流让外界对政府的资产安全和财务透明度打上了大大的问号。",
+  "对于在海外打拼、时刻关注故土经济风吹草动的海外华人来说，祖籍国的政经稳定同样牵动人心。资产的外运与妥善保管，往往折射出一个国家深层的信任危机与宏观调控难题。"
+ ],
+ "tags": [
+  "阿根廷",
+  "米莱",
+  "黄金外流",
+  "海外快讯"
+ ],
+ "original_title": "Oro argentino enviado a Londres se vuelve un lastre para Milei",
+ "lang": "en",
+ "published": "2026-12-16T17:46:07+00:00",
+ "created": "2026-12-16T20:07:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

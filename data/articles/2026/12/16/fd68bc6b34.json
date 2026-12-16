@@ -1,0 +1,25 @@
+{
+ "key": "fd68bc6b34",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+ "title": "打工人快撑不下去了？今年全美员工敬业度跌至13年新低",
+ "summary": "根据MarketWatch报道，今年美国员工的工作敬业度跌至29%，创下自2011年以来的最低纪录。",
+ "body": [
+  "你是不是也觉得最近上班像上刑，对工作彻底失去了热情？根据财经媒体MarketWatch的报道，今年全美员工的工作敬业度（engagement）已经跌到了**29%**，这也是自2011年以来的最低谷。",
+  "这项数据反映出当下职场人的普遍倦怠。对于在海外打拼的华人来说，顶着签证、职场竞争和通胀的压力，这种“职场心死”的感觉可能更加强烈。工作失去了往日的吸引力，每天只想摸鱼和躺平，可以说是很多人的真实写照。"
+ ],
+ "tags": [
+  "职场",
+  "海外华人",
+  "打工人",
+  "敬业度"
+ ],
+ "original_title": "Here’s how to get your spark back at work",
+ "lang": "en",
+ "published": "2026-12-16T19:04:00+00:00",
+ "created": "2026-12-16T20:06:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "d2afc5c7e8",
+ "board": "news",
+ "source_id": "uscis",
+ "source_name": "美国移民局",
+ "source_url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+ "title": "美国国土安全部宣布：将正式终止苏丹的临时保护身份（TPS）",
+ "summary": "美国国土安全部（DHS）发布公告，宣布将在2027年2月16日正式终止苏丹公民的临时保护身份（TPS）。",
+ "body": [
+  "美国国土安全部（DHS）近日在《联邦公报》上发布公告，宣布经过对苏丹国内局势的评估并与其他政府部门协商后，国土安全部部长马克韦恩·马林（Markwayne Mullin）认定苏丹已不再符合临时保护身份（TPS）的法律要求，决定正式终止该国公民的TPS资格。",
+  "根据官方公告，苏丹的TPS身份及相关福利将于 **2027年2月16日** 正式失效，这一日期在公告发布60天后生效。在过渡期间，现有的工作许可文件（EAD）将自动延期。DHS表示，相关人员在身份终止后，可以通过CBP Home应用程序报告自愿离境美国。"
+ ],
+ "tags": [
+  "美国移民",
+  "临时保护身份",
+  "苏丹",
+  "国土安全部",
+  "签证政策"
+ ],
+ "original_title": "DHS Terminates Temporary Protected Status for Sudan",
+ "lang": "en",
+ "published": "2026-12-16T17:56:23+00:00",
+ "created": "2026-12-16T20:06:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

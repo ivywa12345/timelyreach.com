@@ -1,0 +1,27 @@
+{
+ "key": "4c09a37bc9",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+ "title": "物理界大新闻：0℃下实现超导，人类离室温超导更近了吗？",
+ "summary": "科学家发现了一种新材料，能在0℃的条件下实现超导，但有一个致命前提：必须在极高的压力下才能实现。",
+ "body": [
+  "物理界最近曝出一个重磅消息，科学家发现了一种全新的材料，可以在0℃——也就是我们常说的冰点温度下实现“超导”。这意味着电流在这种材料中传输时几乎不会遇到阻力，能量损耗近乎为零。",
+  "## 高压是唯一的“拦路虎”",
+  "虽然“0℃”这个数字听起来非常诱人，似乎预示着室温超导时代即将到来，但大家先别急着高兴。这个实验结果的前提是材料必须处在“巨大的压力”之下。也就是说，实验室里的条件极其苛刻，离我们现实生活中那种“插上电就能用”的超导设备还有相当遥远的距离。",
+  "目前，这种超导现象依然被牢牢锁在实验室的高压环境下。对于咱们普通人来说，这项研究虽然是科学界的又一个**里程碑式突破**，但目前还不会对我们的电费支出、电子产品性能或者日常生活带来直接影响。不过，这种发现为未来寻找更易实现的超导材料提供了新的方向。"
+ ],
+ "tags": [
+  "科学前沿",
+  "超导",
+  "物理发现",
+  "科技新闻"
+ ],
+ "original_title": "A newly discovered material superconducts at a record-breaking 0°C",
+ "lang": "en",
+ "published": "2026-12-16T16:25:41+00:00",
+ "created": "2026-12-16T20:04:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

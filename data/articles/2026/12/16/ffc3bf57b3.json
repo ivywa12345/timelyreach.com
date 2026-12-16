@@ -1,0 +1,26 @@
+{
+ "key": "ffc3bf57b3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+ "title": "美元坐上AI火箭！创下近两年最高纪录",
+ "summary": "受人工智能（AI）热潮推动，美元汇率近期一路飙升，创下近两年来的最高水平，华尔街甚至给它起了一个新外号叫“芯片美元”。",
+ "body": [
+  "最近美国货币市场迎来了一波强劲的上涨行情，在人工智能（AI）浪潮的强势推动下，美元汇率直接飙升到了**近两年来的最高点**，华尔街甚至给这种现象起了一个十分贴切的新外号——“芯片美元”（chipdollar）。",
+  "对于咱们海外华人来说，美元变得这么强，直接关系到大家的钱包和汇率。不管是平时往国内汇钱、回国消费，还是关注留学生活费用的支出，这波美元走强都会带来不小的影响。汇率波动直接影响着大家的实际购买力，手里有美元资产的朋友不妨多关注一下后续的市场走向。"
+ ],
+ "tags": [
+  "美元",
+  "人工智能",
+  "汇率",
+  "华尔街日报",
+  "海外理财"
+ ],
+ "original_title": "The Dollar Is On an AI-Fueled Bull Run",
+ "lang": "en",
+ "published": "2026-12-16T17:55:00+00:00",
+ "created": "2026-12-16T20:02:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "306a3b9380",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+ "title": "股市跌完债市接着慌？警惕经济放缓的信号！",
+ "summary": "债券市场近期释放出强烈的经济放缓信号，信用利差不断攀升，显示市场担忧正从股市蔓延至更广泛的金融领域。",
+ "body": [
+  "如果你最近看股票账户看得心惊肉跳，那现在恐怕要更操心了。不光是股市在震荡，债券市场最近也发出了越来越响亮的“警告声”，很多专业分析师认为，这可能预示着美国经济正在走向放缓。",
+  "## 信用利差是关键指标",
+  "这次大家盯着的重点是“信用利差”（credit spreads）。简单来说，这就是公司债和国债之间的收益率差值。当利差扩大时，意味着投资者觉得借钱给企业的风险变大了，需要更高的溢价才愿意出钱。目前，这一数据正在持续攀升，这往往是经济前景不妙的先行指标。",
+  "现在的市场形势正在发生变化，这不仅仅是股市波动的问题，而是痛感正迅速从股票市场蔓延到更广阔的信用市场。如果这种情况持续恶化，借贷成本会变得更高，对于我们普通华人来说，这意味着贷款买房、车贷甚至申请商业贷款的难度和压力可能会进一步增加。",
+  "对于咱们在美华人，不管是家里有贷款的，还是正在规划投资组合的，现在都是审慎操作的时候。如果经济真的开始降温，保持充足的现金流，减少不必要的财务杠杆，或许是应对未来不确定性的上策。"
+ ],
+ "tags": [
+  "美国经济",
+  "债券市场",
+  "投资理财",
+  "信用利差",
+  "经济衰退"
+ ],
+ "original_title": "Bond-market warnings about an economic slowdown are growing louder by the day",
+ "lang": "en",
+ "published": "2026-12-16T18:49:00+00:00",
+ "created": "2026-12-16T20:08:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
