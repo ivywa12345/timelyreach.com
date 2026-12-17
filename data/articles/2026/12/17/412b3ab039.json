@@ -1,0 +1,25 @@
+{
+ "key": "412b3ab039",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews",
+ "title": "误杀联合国人员惹争议，以色列内部开始反思叙利亚战略",
+ "summary": "阿萨德政权倒台后以色列在叙利亚设立的缓冲区引发争议，一次误击导致联合国维和人员身亡后，以色列国内开始对其在叙利亚的战略定位展开辩论。",
+ "body": [
+  "阿萨德政权倒台后，以色列在叙利亚建立缓冲区的战略价值在以色列国内引发了广泛性质疑。此前，一起误击事件不幸导致联合国维和部队人员身亡，将这一军事决策推向了风口浪尖。",
+  "这起事件发生后，外界和以色列国内开始重新评估以军在叙利亚边境的实际行动与长远布局。许多声音开始质疑，这种前沿控制是否会带来更大的地缘政治风险，以及是否值得付出如此高的安全代价。"
+ ],
+ "tags": [
+  "以色列",
+  "叙利亚",
+  "中东局势",
+  "联合国"
+ ],
+ "original_title": "Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops",
+ "lang": "en",
+ "published": "2026-12-17T15:12:00+00:00",
+ "created": "2026-12-17T17:05:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

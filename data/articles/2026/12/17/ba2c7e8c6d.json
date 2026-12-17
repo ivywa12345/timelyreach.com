@@ -1,0 +1,28 @@
+{
+ "key": "ba2c7e8c6d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology",
+ "title": "谷歌放大招！全新网安AI模型登场，只挑精锐合作伙伴",
+ "summary": "谷歌（Google）推出了全新的网络安全AI模型Gemini Titanium，该模型在多项安全基准测试中表现优异，但目前仅向通过严格审核的特定合作伙伴开放。",
+ "body": [
+  "谷歌近日低调推出了专为网络安全打造的全新AI模型 Gemini Titanium，旨在帮助安全专家更好地应对复杂的网络威胁。",
+  "## 性能强悍但门槛极高",
+  "根据谷歌官方的说法，Gemini Titanium 在一系列网络安全基准测试中的表现，已经超过了其他前沿AI模型。",
+  "不过，这款强大的工具并不会向公众大规模开放。谷歌表示，该模型目前**仅发布给符合更高审核标准的精选合作伙伴**，以确保技术被安全合规地使用。",
+  "对于关注网络安全的海外华人专业人士来说，AI在网安领域的落地速度正在加快，未来相关技术和岗位的需求可能会发生新的变化。"
+ ],
+ "tags": [
+  "谷歌",
+  "人工智能",
+  "网络安全",
+  "Gemini"
+ ],
+ "original_title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+ "lang": "en",
+ "published": "2026-12-16T17:39:00+00:00",
+ "created": "2026-12-17T17:05:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

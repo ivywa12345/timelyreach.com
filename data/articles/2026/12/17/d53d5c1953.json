@@ -1,0 +1,28 @@
+{
+ "key": "d53d5c1953",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_opinion",
+ "title": "AI抢数学家饭碗？华尔街日报：人类反而更吃香了",
+ "summary": "华尔街日报文章指出，人工智能并没有淘汰数学家，反而让他们的价值更加凸显。AI负责找出人类多年来解不开的答案，而人类则负责弄清楚如何应用这些成果。",
+ "body": [
+  "人工智能（AI）的发展让不少人担心会失业，不过华尔街日报的一篇评论文章给数学界吃了一颗定心丸：AI不仅没有让数学家过时，反而让他们变得更有用了。",
+  "## 机器人找答案 人类搞应用",
+  "在这场人机协作中，机器展现出了强大的计算和搜索能力，能够找出那些困扰人类多年的复杂答案。而人类数学家的优势则在于发挥创造力，弄清楚这些新发现到底该如何应用到实际当中。",
+  "> 机器找答案，人类搞应用。—— 斯蒂芬·勒瓦恩 (Stephen Lewarne)",
+  "对于关注前沿科技和职场发展的海外华人来说，AI时代的到来并不意味着基础学科失去价值，懂得如何与AI配合、将技术转化为实际应用，才是未来最核心的竞争力。"
+ ],
+ "tags": [
+  "人工智能",
+  "数学",
+  "职场发展",
+  "科技趋势"
+ ],
+ "original_title": "AI Makes Mathematicians Useful, Not Obsolete",
+ "lang": "en",
+ "published": "2026-12-16T22:01:00+00:00",
+ "created": "2026-12-17T17:05:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

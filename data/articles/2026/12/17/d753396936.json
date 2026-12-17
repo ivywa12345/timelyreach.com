@@ -1,0 +1,22 @@
+{
+ "key": "d753396936",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
+ "title": "外国对加拿大政府债券的需求创历史新高",
+ "summary": "今年，随着总理马克·卡尼增加公共支出并寻求吸引全球资本为该国的投资雄心提供资金，外国投资者购买了创纪录数量的加拿大政府债券。",
+ "body": [
+  "今年，随着总理马克·卡尼增加公共支出并寻求吸引全球资本为该国的投资雄心提供资金，外国投资者购买了创纪录数量的加拿大政府债券。",
+  "（以上为彭博社内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "彭博社"
+ ],
+ "original_title": "Foreign Demand for Canadian Government Bonds Sets Record High",
+ "lang": "en",
+ "published": "2026-12-17T15:40:31+00:00",
+ "created": "2026-12-17T17:08:01+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

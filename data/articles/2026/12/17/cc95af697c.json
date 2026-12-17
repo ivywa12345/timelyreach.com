@@ -1,0 +1,26 @@
+{
+ "key": "cc95af697c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+ "title": "中东局势持续紧张，油价小幅微涨",
+ "summary": "由于大盘整体上涨以及中东地区冲突不断威胁原油供应，12月17日国际油价小幅收高。",
+ "body": [
+  "受广阔金融市场走势向好以及地缘政治风险的提振，国际油价在12月17日录得小幅上涨。",
+  "彭博社（Bloomberg）报道指出，中东地区的持续袭击事件，让外界对该地区原本保持韧性的原油正常输送产生了担忧，从而在一定程度上支撑了油价表现。",
+  "对于在海外生活的华人来说，国际油价的波动直接关系到日常加油和出行成本。如果中东局势进一步升级导致油价持续走高，大家的日常生活开销和通胀压力可能也会随之增加。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "财经资讯",
+  "海外生活"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 17",
+ "lang": "en",
+ "published": "2026-12-16T23:01:30+00:00",
+ "created": "2026-12-17T17:06:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

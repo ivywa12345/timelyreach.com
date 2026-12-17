@@ -1,0 +1,26 @@
+{
+ "key": "e746888480",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
+ "title": "我们是不是一直盯着错的股市指标了？",
+ "summary": "华尔街日报专栏作家Spencer Jakab指出，当前市场可能关注错了股市风向标，同时美光科技（Micron）的强劲势头能否持续也引发关注。",
+ "body": [
+  "华尔街日报（The Wall Street Journal）专栏作家Spencer Jakab近日撰文指出，大家平时在盯盘的时候，可能把目光放错了重点，关注了不该过分看重的股市目标。",
+  "与此同时，市场也在密切关注着记忆体芯片巨头美光科技（Micron）的一举一动：这家公司的股价还能继续猛涨下去吗？这也是近期投资者热议的话题。",
+  "对于咱们海外华人来说，无论是买美股当理财，还是关注大盘走向，看清市场真正的重要指标、避免被表面的波动带偏节奏，才是守护自己钱包的关键。"
+ ],
+ "tags": [
+  "美股",
+  "华尔街日报",
+  "美光科技",
+  "投资理财"
+ ],
+ "original_title": "We’re Watching the Wrong Stock Market Target",
+ "lang": "en",
+ "published": "2026-12-17T11:16:00+00:00",
+ "created": "2026-12-17T17:05:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

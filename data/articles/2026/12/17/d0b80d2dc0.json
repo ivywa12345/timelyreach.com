@@ -1,0 +1,32 @@
+{
+ "key": "d0b80d2dc0",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+ "title": "炒股神器瘫痪两天！嘉信理财紧急回应：发现可疑活动",
+ "summary": "知名交易平台Thinkorswim桌面端连续两天出现故障，嘉信理财称是出于安全考虑主动关闭，目前尚未确认具体原因。",
+ "body": [
+  "不少华人投资者常用的交易平台Thinkorswim（TOS）这两天掉链子了，其桌面应用程序连续两天出现大面积宕机。很多依赖该软件进行高频交易的散户表示非常心累，不知道自己的账户到底出了什么问题。",
+  "嘉信理财（Charles Schwab）周四对外发表声明称，他们在常规安全监测中发现了“需要进一步审查的活动”，为了保险起见，公司主动采取了下线桌面版的措施。目前，官方尚未给出具体的故障原因，也没有明确说明这究竟是软件/基础设施故障，还是遭到了网络安全攻击。",
+  "## 还有哪些交易渠道可用？",
+  "针对用户的焦虑，嘉信理财强调，客户的资产依然是**安全的**，并表示正努力逐步恢复桌面端的访问权限。对于受到影响的投资者，目前仍可通过以下渠道进行交易：",
+  "- Thinkorswim移动端 App\n- Thinkorswim网页版\n- Schwab.com官网\n- 嘉信理财官方手机 App",
+  "> 我们深知Thinkorswim桌面版对您的交易体验有多重要，对于此次中断和造成的不便，我们深表歉意。我们的首要任务始终是保护您的资产。",
+  "对于这次事件，嘉信理财在声明中如是说。这也是继近期金融行业一系列系统中断事件后，又一次引发了公众对网络安全及金融基础设施稳健性的担忧，特别是担心日益复杂的AI模型可能会被用来寻找并利用现有系统的漏洞。",
+  "这次故障之所以让很多资深炒家感到不便，是因为Thinkorswim是嘉信在以约**260亿美元**收购德美利证券（TD Ameritrade）后获得的王牌产品，其桌面端强大的专业功能是许多日内交易员的首选。希望嘉信能尽快修复，别再让咱们的钱包受影响了。"
+ ],
+ "tags": [
+  "嘉信理财",
+  "Thinkorswim",
+  "美股交易",
+  "网络安全",
+  "投资理财"
+ ],
+ "original_title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+ "lang": "en",
+ "published": "2026-12-17T16:17:21+00:00",
+ "created": "2026-12-17T17:03:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

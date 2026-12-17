@@ -1,0 +1,27 @@
+{
+ "key": "9122feed43",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/fcc-loosens-anti-consolidation-rules-for-broadcast-stations",
+ "title": "电视台能抱团取暖了？美国放宽广电媒体收购限制",
+ "summary": "美国联邦通信委员会（FCC）于周四投票决定，放宽针对广播电视和电台的媒体所有权限制，以帮助地方台在激烈的市场竞争中生存。",
+ "body": [
+  "美国联邦通信委员会（FCC）周四通过投票，正式放宽了一项长期存在的媒体所有权规定。这项规定原本旨在防止广播电视台和电台之间的过度合并，而此次松绑的目的，是为了帮助地方台在如今的媒体市场中“有效竞争”。",
+  "近年来，随着流媒体和数字广告的崛起，传统广播电视和电台的日子越来越不好过，地方小台更是面临巨大的生存压力。FCC此次调整规则，意味着未来这些传统广电媒体将有更多空间通过抱团取暖、合并收购来降低成本、维持运营。",
+  "对于海外华人来说，虽然大家现在多半看网络流媒体和社交平台，但本地新闻（如天气预报、社区突发事件等）依然高度依赖这些地方广播台。媒体所有权规则的放宽可能会带来地方新闻行业的洗牌，进而影响到大家获取社区本地资讯的方式。"
+ ],
+ "tags": [
+  "美国FCC",
+  "媒体收购",
+  "广播电视",
+  "地方新闻",
+  "海外生活"
+ ],
+ "original_title": "FCC Eases Media Ownership Rules for Broadcast TV, Radio Stations",
+ "lang": "en",
+ "published": "2026-12-17T16:43:53+00:00",
+ "created": "2026-12-17T17:06:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

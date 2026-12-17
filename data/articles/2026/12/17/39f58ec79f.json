@@ -1,0 +1,22 @@
+{
+ "key": "39f58ec79f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
+ "title": "巴西寻求将与主合同挂钩的负债从BRB的账目中移除",
+ "summary": "巴西政府将提议从Banco de Brasilia SA的资产负债表中剔除与Banco Master SA倒闭相关的负债，以期在不诉诸联邦接管的情况下拯救这家陷入困境的贷款机构。",
+ "body": [
+  "巴西政府将提议从Banco de Brasilia SA的资产负债表中剔除与Banco Master SA倒闭相关的负债，以期在不诉诸联邦接管的情况下拯救这家陷入困境的贷款机构。",
+  "（以上为彭博社内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "彭博社"
+ ],
+ "original_title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books",
+ "lang": "en",
+ "published": "2026-12-17T15:25:00+00:00",
+ "created": "2026-12-17T17:08:21+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}
