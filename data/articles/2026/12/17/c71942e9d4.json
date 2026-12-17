@@ -1,0 +1,27 @@
+{
+ "key": "c71942e9d4",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
+ "title": "炒股不仅靠看财报？连阳光和睡眠都能左右市场！",
+ "summary": "华尔街日报书评探讨了投资背后的心理学，指出音乐、缺觉甚至是阳光，都可能成为影响市场的隐形情绪推手。",
+ "body": [
+  "如果投资并不是绝对理性的，那么到底是什么在操控我们的钱包？华尔街日报近期对一本名为《市场疯狂记》（The Madness of Markets）的书籍进行了书评，探讨了投资背后的心理学奥秘，指出音乐、缺乏睡眠甚至是每日的阳光照射量，都可能悄悄影响投资者的决策并左右市场。",
+  "## 情绪如何操控市场",
+  "长期以来，传统经济学总是假设人类在金钱面前是绝对理性的。然而现实中的股市却常常上演让人跌眼镜的疯狂行情。这本书指出，投资者的情绪往往由各种看似微不足道的生理和环境因素驱动。从科学角度来看，外界环境对人类大脑神经的影响直接反映在了盘面波动上，这也解释了为什么市场有时会表现得如此“不讲道理”。",
+  "对于在美华人投资者来说，了解这些非理性因素或许能帮我们在波诡云谲的美股市场中保持冷静。下次当你想冲动买入或卖出时，不妨先问问自己：究竟是公司的基本面真的变了，还是今天的天气和心情影响了你的判断？"
+ ],
+ "tags": [
+  "美股投资",
+  "行为金融学",
+  "投资心理学",
+  "华尔街日报"
+ ],
+ "original_title": "‘The Madness of Markets’ Review: The Psychology of Investors",
+ "lang": "en",
+ "published": "2026-12-17T21:33:00+00:00",
+ "created": "2026-12-17T22:02:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

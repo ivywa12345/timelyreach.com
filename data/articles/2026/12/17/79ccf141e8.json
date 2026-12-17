@@ -1,0 +1,25 @@
+{
+ "key": "79ccf141e8",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/former-us-officials-sue-over-trump-s-move-on-security-clearances",
+ "title": "因批评特朗普被撤安全许可？前美国官员怒了，直接告上法庭",
+ "summary": "一群美国前国家安全官员起诉特朗普政府，称他们的安全许可因受宪法保护的言论而被违宪撤销。",
+ "body": [
+  "最近，一群美国前国家安全官员把特朗普政府告上了法庭，理由是他们的安全许可在没有得到正当程序的情况下被无故撤销，而这纯粹是因为他们曾公开批评过总统唐纳德·特朗普（Donald Trump），侵犯了他们受美国宪法第一修正案保护的言论自由。承办此案的彭博社（Bloomberg）指出，这是一场关于言论自由与国家安全权限的重要法律交锋。",
+  "这起诉讼的核心争议在于，白宫是否有权以政治异见为由剥夺前官员的安全许可。原告方认为，这些撤销决定带有明显的政治报复色彩，严重破坏了行政部门的程序正义，也给所有敢于发声的前政府雇员敲响了警钟。"
+ ],
+ "tags": [
+  "特朗普",
+  "美国政治",
+  "言论自由",
+  "法律诉讼"
+ ],
+ "original_title": "Ex-US Officials Sue Over Trump’s Move on Security Clearances",
+ "lang": "en",
+ "published": "2026-12-17T18:38:38+00:00",
+ "created": "2026-12-17T22:01:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

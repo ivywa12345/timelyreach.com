@@ -1,0 +1,31 @@
+{
+ "key": "fb5f8b4c2d",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/markets/bots-dont-need-chairs-iconic-office-furnisher-fumbles-slashes-outlook",
+ "title": "AI抢饭碗连卖椅子的也遭殃？大牌人体工学椅母公司股价暴跌25%",
+ "summary": "知名高端办公家具巨头MillerKnoll发布惨淡财报并大幅下调全线预期，由于房地产市场冰封、企业开支缩减以及AI导致白领失业，其股价创下上市36年来的最大单日跌幅。",
+ "body": [
+  "买房的人少了，公司开始裁员了，连大家心心念念的人体工学椅也卖不出去了。旗下拥有赫曼米勒（Herman Miller）等知名高端家具品牌的母公司 MillerKnoll 最近发布了一份让华尔街大跌眼镜的财报，不仅业绩全线逊于预期，还直接下调了全年的业绩展望，导致其股价盘中一度**暴跌近25%**，创下了36年历史上的最大单日跌幅，跌至2009年以来的最低点。",
+  "## 业绩全线哑火",
+  "根据彭博社提供的数据，MillerKnoll 在第二财季的各项关键指标均未达到市场预期。宏观经济的不确定性严重压制了全球市场的需求，具体表现为：\n- 净销售额为 9.401亿美元，同比下降 1.6%，低于市场预期的 9.868亿美元\n- 北美合同销售额为 5.022亿美元，同比下降 1.2%\n- 国际合同销售额为 1.63亿美元，同比下降 4.6%\n- 全球零售销售额为 2.749亿美元，同比下降 0.3%",
+  "> \"第二季度销售额低于我们的预期，因为宏观经济的不确定性对我们许多市场的需求造成了压力。\" —— MillerKnoll 首席执行官 Jeff Stutz",
+  "## 背后有哪些危机",
+  "这家以生产高端人体工学办公椅 Aeron 和经典家居躺椅 Eames Lounge Chair 闻名的制造商，正面临着完美的风暴。金融机构威廉·布莱尔（William Blair）的分析师菲利普·布利（Phillip Blee）警告称，家具零售需求在假日旺季出现了“明显的恶化”。",
+  "究其原因，一方面是美国房地产市场持续低迷，连知名房屋建筑商 Lennar 此前都交出了惨淡的财报，直接拖累了人们对家居等非必需品的消费；另一方面，随着企业不断缩减办公室规模，加之 **AI 浪潮导致白领失业人数加速上升**，“机器人不需要椅子”，这让依赖企业订单和高端白领办公需求的办公家具厂商雪上加霜。对于在美华人来说，房地产和就业市场的这种寒意，或许正在通过这些实体经济的毛细血管悄悄传导开来。"
+ ],
+ "tags": [
+  "MillerKnoll",
+  "赫曼米勒",
+  "美股暴跌",
+  "AI失业潮",
+  "美国房市"
+ ],
+ "original_title": "Bots Don't Need Chairs - Iconic Office Furnisher Floored After Slashing Outlook",
+ "lang": "en",
+ "published": "2026-12-17T20:50:00+00:00",
+ "created": "2026-12-17T22:01:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

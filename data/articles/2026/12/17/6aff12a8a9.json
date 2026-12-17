@@ -1,0 +1,28 @@
+{
+ "key": "6aff12a8a9",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_Technology",
+ "title": "纽约市长推新规改变亚马逊送货？官方说是为了安全，亚马逊警告要涨价",
+ "summary": "纽约市议会通过了一项由市长佐赫兰·马姆达尼（Zohran Mamdani）支持的新法案，旨在规范亚马逊等电商的包裹投递方式以提升街道安全，但亚马逊对此发出警告称可能导致商品价格上涨。",
+ "body": [
+  "纽约市议会最近通过了一项备受关注的新法案，由市长佐赫兰·马姆达尼（Zohran Mamdani）大力支持。这项立法的主要目的是规范电商巨头亚马逊（Amazon）在纽约市内的包裹投递方式，从而让城市街道变得更加安全。",
+  "## 涨价还是安全？",
+  "面对这项旨在改善交通安全的法案，亚马逊方面并没有默默接受。该公司公开警告称，新规可能会带来**价格上涨**的负面影响，最终这笔额外成本可能还是会转嫁到消费者头上。",
+  "对于平时网购频繁的纽约华人来说，如果亚马逊真的因为新规而提高运费或商品售价，大家的日常开销恐怕会受到一定影响。"
+ ],
+ "tags": [
+  "纽约",
+  "亚马逊",
+  "网购",
+  "华人生活",
+  "美国经济"
+ ],
+ "original_title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+ "lang": "en",
+ "published": "2026-12-17T21:20:00+00:00",
+ "created": "2026-12-17T22:01:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

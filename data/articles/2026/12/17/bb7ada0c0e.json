@@ -1,0 +1,25 @@
+{
+ "key": "bb7ada0c0e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main",
+ "title": "科技股集体大涨！英伟达又双叒叕飙升了",
+ "summary": "华尔街股市迎来上涨行情，科技股表现强劲，其中英伟达股价大幅跳涨，同时国际油价也一同走高。",
+ "body": [
+  "美股最新行情显示，科技股板块迎来集体飙升，市场表现相当抢眼。与此同时，国际油价也在震荡中继续往上涨，给大宗商品市场带来支撑。",
+  "在这波科技股的上涨浪潮中，芯片巨头英伟达（Nvidia）表现最为亮眼，股价迎来了大幅跳涨，再次成为投资者关注的焦点。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "英伟达",
+  "油价"
+ ],
+ "original_title": "Tech Stocks Surge",
+ "lang": "en",
+ "published": "2026-12-17T21:09:00+00:00",
+ "created": "2026-12-17T22:05:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

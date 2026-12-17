@@ -1,0 +1,29 @@
+{
+ "key": "4dd4e873af",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/geopolitical/second-hack-weeks-state-department-takes-some-systems-offline-amid-potential-security",
+ "title": "几周内第二次？美国务院突发安全事故，紧急关停部分系统！",
+ "summary": "美国国务院因潜在安全事故紧急关停部分系统，这已经是数周内的第二次疑似黑客攻击。近期全球各地黑客活动频发，从美国政府机构到企业巨头接连中招，引发外界对网络安全与混合战升级的担忧。",
+ "body": [
+  "据路透社援引内部备忘录报道，由于发生“潜在安全事故”，美国国务院（U.S. State Department）在周二下午紧急将部分系统离线，目前其网络事件响应团队正在全力调查此事。",
+  "截至目前，官方尚未透露受影响的范围，也没有说明敏感的政府数据是否遭到泄露。如果此次事件被最终证实是一起网络入侵，这将是美国国务院在短短几周内遭遇的**第二次黑客攻击**。",
+  "## 近期网络攻击频发",
+  "- 美国国务院用于全球付款的系统 SHIFTS 近期刚刚遭到黑客入侵\n- AI驱动的网络攻击导致约 **80个** 美国联邦、州和地方政府机构（包括NASA、能源部等）受影响\n- 几百万美国退休储蓄者在经历 Principal Financial 长达12天的网络瘫痪后，才恢复401(k)账户访问",
+  "除了美国本土，波兰国家能源巨头奥伦（Orlen）和澳大利亚最大连锁超市伍尔沃斯（Woolworths）近期也相继遭遇黑客袭击，导致供应链和业务受到严重冲击。美国国务卿马可·鲁比奥（Marco Rubio）此前曾警告过相关溢出风险，外界也正在密切关注这一系列攻击背后是否涉及国家级黑客团伙。"
+ ],
+ "tags": [
+  "美国国务院",
+  "网络安全",
+  "黑客攻击",
+  "海外头条",
+  "政府系统"
+ ],
+ "original_title": "Second Hack In Weeks? State Department Takes Some Systems Offline Amid \"Potential Security Incident\"",
+ "lang": "en",
+ "published": "2026-12-17T20:05:00+00:00",
+ "created": "2026-12-17T22:05:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

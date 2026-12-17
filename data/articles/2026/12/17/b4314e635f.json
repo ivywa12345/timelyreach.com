@@ -1,0 +1,27 @@
+{
+ "key": "b4314e635f",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+ "title": "美联储要改规矩了？20多个银行业门槛面临调整",
+ "summary": "美联储提议更新银行业监管中的20多个固定美元门槛，以适应经济变化，并计划每五年自动调整一次，以防止中小银行被原本针对大银行的规定过度束缚。",
+ "body": [
+  "美联储（Federal Reserve Board）在周四发布了一项新提议，准备对银行业监管中涉及的**20多个固定美元门槛**进行更新，以更好地反映整体经济的变化，并计划建立一个每五年自动调整一次的机制。",
+  "在美联储的各项监管规定中，经常会用固定的美元金额来界定银行需要满足的合规要求。随着时间推移和经济发展，通胀等因素会让这些原本清晰的界限变味。负责监管的副主席米歇尔·鲍曼（Michelle W. Bowman）指出：“随着时间推移，小型和区域性银行受到了原本为大银行设计的要求的约束。”",
+  "> “对于所有监管规定来说，定期重新审视并更新它们，以确保其符合初衷是非常重要的。”——监管副主席米歇尔·鲍曼（Michelle W. Bowman）",
+  "这项提议在联邦公报（Federal Register）发布后，公众有**60天**的时间提交意见。对于关注金融监管和经济走向的人来说，这可能会对未来中小银行的合规成本和信贷活动产生潜在影响。"
+ ],
+ "tags": [
+  "美联储",
+  "银行业监管",
+  "金融政策",
+  "经济动态"
+ ],
+ "original_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+ "lang": "en",
+ "published": "2026-12-17T20:30:00+00:00",
+ "created": "2026-12-17T22:02:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

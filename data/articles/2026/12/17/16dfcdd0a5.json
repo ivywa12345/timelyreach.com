@@ -1,0 +1,24 @@
+{
+ "key": "16dfcdd0a5",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/more-healthcare-woes-from-across-the-pond-22fac146?mod=rss_worldnews",
+ "title": "英国医疗系统给美国敲了什么警钟？",
+ "summary": "华尔街日报发表评论指出，美国应该从其他国家的医疗系统错误中吸取教训，而不是盲目重复。",
+ "body": [
+  "近日，《华尔街日报》刊发了一篇关于医疗系统的评论文章，直言不讳地指出大洋彼岸的英国医疗状况频出问题，美国在医疗改革的道路上应当引以为戒，避免重蹈覆辙。"
+ ],
+ "tags": [
+  "医疗系统",
+  "英国医疗",
+  "美国民生",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | More Healthcare Woes From Across the Pond",
+ "lang": "en",
+ "published": "2026-12-17T19:46:00+00:00",
+ "created": "2026-12-17T22:06:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

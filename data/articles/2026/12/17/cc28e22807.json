@@ -1,0 +1,27 @@
+{
+ "key": "cc28e22807",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main",
+ "title": "美股又双叒涨了！AI热潮重燃点燃投资圈",
+ "summary": "由于投资者对人工智能行业的强劲需求和监管担忧的缓解重拾信心，美国股市延续了上涨势头。",
+ "body": [
+  "受人工智能（AI）板块乐观情绪的推动，美国股市近日再度迎来大涨，延续了之前的反弹势头。",
+  "华尔街日报（The Wall Street Journal）指出，市场之所以重新兴奋起来，主要是因为投资者看到了两个积极信号：",
+  "- AI行业的市场需求依然稳健\n- 监管方面的担忧正在逐渐缓解",
+  "对于海外华人投资者来说，科技股一直是资产配置的重头戏。AI板块的回暖不仅直接关系到大家的投资钱包，也折射出整个科技大环境的走向。不过，股市有风险，投资仍需理性，切莫盲目跟风。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "华尔街",
+  "投资理财"
+ ],
+ "original_title": "U.S. Stocks Surge as AI Optimism Rekindles",
+ "lang": "en",
+ "published": "2026-12-17T21:52:00+00:00",
+ "created": "2026-12-17T22:06:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

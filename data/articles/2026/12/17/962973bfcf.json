@@ -1,0 +1,25 @@
+{
+ "key": "962973bfcf",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b?mod=rss_worldnews",
+ "title": "红海危机又扩大？沙特商船在东非外海遭袭，4名水手失踪",
+ "summary": "一艘沙特所有的商船在东非外海遭到袭击，造成至少4名水手失踪，这表明红海及周边地区的商业航运危险区域正在进一步扩大。",
+ "body": [
+  "近日，一艘沙特阿拉伯（Saudi Arabia）所有的商船在东非外海遭到袭击，这起事件导致**至少4名水手失踪**，也让外界担忧该地区的商业航运安全局势正在进一步恶化。"
+ ],
+ "tags": [
+  "商船遭袭",
+  "沙特",
+  "东非外海",
+  "航运安全",
+  "海外快讯"
+ ],
+ "original_title": "Saudi-Owned Vessel Attacked Off East Africa",
+ "lang": "en",
+ "published": "2026-12-17T21:40:00+00:00",
+ "created": "2026-12-17T22:00:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

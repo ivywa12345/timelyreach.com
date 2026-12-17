@@ -1,0 +1,26 @@
+{
+ "key": "39a6739cd4",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/ukraine-is-our-war-like-it-or-not-577ff0a8?mod=rss_worldnews",
+ "title": "俄乌冲突不管你爱不爱看，其实就是美国自己的战争？",
+ "summary": "知名人士撰文指出，普京意图瓦解欧洲，这对美国而言将是灾难性的后果，无论如何美国都必须面对这场战争。",
+ "body": [
+  "最近华尔街日报刊登了一篇备受关注的评论文章，作者伯纳德-亨利·莱维（Bernard-Henri Lévy）直言不讳地指出：不管大家愿不愿意承认，乌克兰的战争其实就是我们自己的战争。",
+  "文章核心观点指出，俄罗斯总统普京（Vladimir Putin）已经明确表态，他的目标是彻底瓦解欧洲。作者认为，如果欧洲真的被瓦解，对于美国来说将是不可承受的灾难，其地缘政治和经济后果将直接冲击到大洋彼岸。",
+  "对于在美华人来说，国际局势的动荡往往会通过通货膨胀、能源价格以及国际贸易等渠道传导到日常生活中，这场远在东欧的冲突实际上与每个海外居民的钱包和未来息息相关。"
+ ],
+ "tags": [
+  "俄乌冲突",
+  "美国外交",
+  "欧洲局势",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Ukraine Is Our War, Like It or Not",
+ "lang": "en",
+ "published": "2026-12-17T21:44:00+00:00",
+ "created": "2026-12-17T22:05:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

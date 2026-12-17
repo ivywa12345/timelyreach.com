@@ -1,0 +1,26 @@
+{
+ "key": "87ae6bbaed",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews",
+ "title": "英国准备废除上议院？这可是延续百年的老古董了！",
+ "summary": "英国政府计划废除拥有数百年历史的上议院，这个由贵族、主教和知名人士组成的机构长期以来负责审查立法。",
+ "body": [
+  "英国政府最近抛出一个震撼计划，准备彻底废除英国议会的第二院——上议院（House of Lords）。这意味着这个让贵族、主教以及各界名流审视法律长达数百年之久的机构，可能要成为历史了。",
+  "上议院在英国政治体制中扮演着重要角色，主要负责对下议院（House of Commons）通过的法案进行审查、修改和辩论。虽然它没有绝对的否决权，但长期以来一直是英国立法过程中不可或缺的关卡。",
+  "目前英国政府尚未公布具体的操作细节和时间表，但这一动向已经引发了外界对英国宪政体制未来走向的广泛讨论和关注。"
+ ],
+ "tags": [
+  "英国政治",
+  "上议院",
+  "英国政府",
+  "海外时政"
+ ],
+ "original_title": "What Is the House of Lords and What Does It Do?",
+ "lang": "en",
+ "published": "2026-12-17T19:14:00+00:00",
+ "created": "2026-12-17T22:02:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

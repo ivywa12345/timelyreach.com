@@ -1,0 +1,26 @@
+{
+ "key": "8b5ddd4dc1",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/more-healthcare-woes-from-across-the-pond-22fac146?mod=rss_opinion",
+ "title": "大洋彼岸的医疗教训，我们能学到啥？",
+ "summary": "华尔街日报评论指出，我们应当吸取其他国家在医疗体制上的教训，而不是重复他们的错误。",
+ "body": [
+  "最近有评论指出，我们在医疗体制改革上应该多看看其他国家的失败案例，吸取经验教训，而不是盲目走弯路、重复同样的错误。",
+  "长期以来，海外不少国家的医疗系统面临着效率低下、资源分配不均等各种“疑难杂症”，这些问题不仅加重了普通老百姓的看病负担，也让整个社会的医疗开支居高不下。",
+  "对于咱们海外华人来说，医疗体制的好坏直接关系到全家人的钱包和健康。了解这些跨国的医疗教训，或许能让我们在面对商业保险选择和医疗规划时，多一份清醒和警惕。"
+ ],
+ "tags": [
+  "医疗健康",
+  "海外生活",
+  "华尔街日报",
+  "生活成本"
+ ],
+ "original_title": "More Healthcare Woes From Across the Pond",
+ "lang": "en",
+ "published": "2026-12-17T19:46:00+00:00",
+ "created": "2026-12-17T22:03:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

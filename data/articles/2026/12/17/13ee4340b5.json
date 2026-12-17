@@ -1,0 +1,26 @@
+{
+ "key": "13ee4340b5",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+ "title": "Moderna股价大涨！联合默沙东膀胱癌疫苗显成效",
+ "summary": "Moderna与默沙东联合开发的实验性癌症疫苗在膀胱癌二期临床试验中取得鼓舞人心的成果，推动两家公司股价周四双双走高。",
+ "body": [
+  "受利好消息刺激，生物技术公司莫德纳（Moderna）和制药巨头默沙东（Merck）的股价在周四双双迎来上涨，原因是两家公司宣布将推进一项备受关注的合作项目。",
+  "两家公司目前正在推进一项“令人鼓舞”的二期临床试验，评估他们联合开发的实验性疫苗在治疗某种特定膀胱癌方面的效果。",
+  "这类创新癌症疫苗的研发进展，不仅让资本市场看到了生物医药板块的新增长点，未来也有望为癌症患者提供更多的治疗选择。"
+ ],
+ "tags": [
+  "Moderna",
+  "默沙东",
+  "癌症疫苗",
+  "美股"
+ ],
+ "original_title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+ "lang": "en",
+ "published": "2026-12-17T21:28:00+00:00",
+ "created": "2026-12-17T22:04:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

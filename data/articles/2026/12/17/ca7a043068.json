@@ -1,0 +1,25 @@
+{
+ "key": "ca7a043068",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/ukraine-is-our-war-like-it-or-not-577ff0a8?mod=rss_opinion",
+ "title": "乌克兰是我们的战争，不管你喜不喜欢",
+ "summary": "知名作家Bernard-Henri Lévy在华尔街日报撰文指出，普京意图瓦解欧洲，这对美国而言将是灾难性的，因此乌克兰战争与西方息息相关。",
+ "body": [
+  "知名作家伯纳德-亨利·莱维（Bernard-Henri Lévy）近日在《华尔街日报》发表评论文章，直言不讳地指出乌克兰战争实际上是“我们的战争”，无论西方民众愿不愿意承认。",
+  "俄罗斯总统普京（Putin）已经明确表示，其终极目标是彻底瓦解欧洲。作者警告称，如果让俄罗斯得逞，对于美国和整个西方世界来说都将是毁灭性的灾难。这场冲突不仅关乎乌克兰的存亡，更直接牵动着西方世界的安全格局与未来命运。"
+ ],
+ "tags": [
+  "乌克兰战争",
+  "俄罗斯",
+  "欧洲安全",
+  "美国外交"
+ ],
+ "original_title": "Ukraine Is Our War, Like It or Not",
+ "lang": "en",
+ "published": "2026-12-17T21:44:00+00:00",
+ "created": "2026-12-17T22:01:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

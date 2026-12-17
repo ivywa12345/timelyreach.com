@@ -1,0 +1,26 @@
+{
+ "key": "94fc6b030d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+ "title": "美元涨势歇菜科技股回暖，金价又开始往上冲了！",
+ "summary": "由于美元回调且科技股大涨提振了市场信心，黄金价格在三天内迎来了第二次上涨。",
+ "body": [
+  "近期黄金市场迎来了一波反弹，在三天内实现了第二次上涨。根据彭博社（Bloomberg）报道，这主要是因为此前强劲的美元涨势暂时踩了刹车，同时科技股的强势反弹重新点燃了投资者在各大金融市场的信心。",
+  "对于关注资产配置的海外华人来说，汇率和股市的波动往往直接牵动着大家的钱包。美元走软通常会推高以美元计价的黄金吸引力，而科技股的表现也一直是市场风险偏好的风向标。不管是想抗通货膨胀还是优化家庭资产组合，近期贵金属和股市的联动都值得多看一眼。"
+ ],
+ "tags": [
+  "黄金",
+  "美元",
+  "科技股",
+  "金融市场",
+  "资产配置"
+ ],
+ "original_title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
+ "lang": "en",
+ "published": "2026-12-16T23:54:50+00:00",
+ "created": "2026-12-17T22:03:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

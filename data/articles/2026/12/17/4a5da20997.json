@@ -1,0 +1,26 @@
+{
+ "key": "4a5da20997",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/shanghai-party-chiefs-handling-of-ai-policy-played-role-in-his-downfall-a89fad31?mod=rss_Technology",
+ "title": "上海市委书记落马？华尔街日报曝内幕：竟跟AI政策有关！",
+ "summary": "华尔街日报报道称，上海市委书记在人工智能政策上的处理方式，在其政治下台的过程中扮演了一定角色。",
+ "body": [
+  "近日，《华尔街日报》（Wall Street Journal）披露了一则备受关注的政坛消息，称上海市委书记在处理人工智能（AI）相关政策时的表现，在其最终的政治下台（Downfall）过程中起到了一定的作用。",
+  "这篇报道同时还关注了其他几大全球热点，包括华尔街令人闻风丧胆的知名投资人正在极力拯救他那大厦将倾的商业帝国，以及两位女性政治人物未来可能对欧洲政治格局产生深远影响。",
+  "对于远在大洋彼岸的海外华人来说，国内高层对前沿科技如AI政策的调控风向，往往折射出整个科技产业的合规要求与发展走向，值得长期关注其对相关行业投资及就业带来的连锁反应。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技政策",
+  "华尔街日报",
+  "海外华人"
+ ],
+ "original_title": "Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall",
+ "lang": "en",
+ "published": "2026-12-13T16:51:00+00:00",
+ "created": "2026-12-17T22:03:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
