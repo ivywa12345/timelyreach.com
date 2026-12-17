@@ -1,0 +1,26 @@
+{
+ "key": "ab1ab9f010",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+ "title": "通胀真的能降下来吗？这个投资宝贝现在有漏洞可钻！",
+ "summary": "华尔街日报分析指出，目前的通胀保护证券（TIPS）定价假设美联储能成功将通胀压回目标水平，这为不相信美联储能搞定通胀的投资者提供了独特的投资机会。",
+ "body": [
+  "如果你觉得美联储（Federal Reserve）这次搞不定通胀，现在的金融市场里其实藏着一个不少人忽略的投资机会。",
+  "根据《华尔街日报》专栏作家 Telis Demos 的分析，目前市场上的通胀保护证券（TIPS）在定价时，已经默认了未来的物价最终会乖乖回到美联储的目标水平。",
+  "如果你的看法相反，认为通胀接下来可能继续顽固上扬，那么这类资产可能就存在着被低估的套利空间，值得精打细算的投资者多看一眼。"
+ ],
+ "tags": [
+  "通胀",
+  "美联储",
+  "投资理财",
+  "华尔街日报"
+ ],
+ "original_title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+ "lang": "en",
+ "published": "2026-12-17T10:30:00+00:00",
+ "created": "2026-12-17T11:00:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "1fa8ec4b66",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india",
+ "title": "背后有淡马锡撑腰！这家科技巨头正考虑在印度冲刺10亿美元IPO",
+ "summary": "淡马锡支持的技术服务提供商UST Global Inc.正考虑在印度进行首次公开募股，目标筹集高达10亿美元资金。",
+ "body": [
+  "知情人士透露，背后有新加坡投资巨头淡马锡控股（Temasek Holdings Pte.）撑腰的技术服务提供商UST Global Inc.，目前正在考虑在印度进行首次公开募股（IPO），目标是筹集高达 **10亿美元** 的资金。",
+  "## 瞄准印度资本市场",
+  "这次潜在的上市计划如果成行，将成为印度科技服务板块近年来规模较大的IPO之一。知情人士表示，相关商讨目前仍处于初期阶段，关于上市的具体规模、时间表和估值等细节未来可能还会有所调整。淡马锡和UST Global目前均未对这一市场传闻发表公开评论。",
+  "## 背景与市场影响",
+  "近年来，随着印度本地资本市场持续火热，越来越多的跨国科技和IT服务企业开始将目光投向本土上市，以利用当地充沛的资金并实现更高的估值。作为一家总部位于美国、但在全球（包括印度）拥有大量交付中心的IT服务商，UST Global此举如果落地，无疑将吸引全球投资者的目光。"
+ ],
+ "tags": [
+  "IPO",
+  "淡马锡",
+  "UST Global",
+  "印度股市",
+  "科技公司"
+ ],
+ "original_title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
+ "lang": "en",
+ "published": "2026-12-17T10:34:02+00:00",
+ "created": "2026-12-17T11:00:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

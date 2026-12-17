@@ -1,0 +1,28 @@
+{
+ "key": "a69d33e155",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/17/us-news/colorado-scientists-discover-new-shrew-species-first-time-in-90-years/",
+ "title": "等了80多年！美国科学家在自家后院发现全新哺乳动物",
+ "summary": "美国科罗拉多大学博尔德分校的研究团队，在科罗拉多州山区发现了一种全新的鼩鼱物种，这是美国近80多年来首次发现新的陆地哺乳动物。",
+ "body": [
+  "在大多数人的印象里，发现新物种总是在热带雨林或者偏远的海岛，但科罗拉多大学博尔德分校（University of Colorado Boulder）的研究人员最近却在自家“后院”有了惊人发现。他们通过分析山区采集的标本，确认了一种此前从未被记录过的鼩鼱，这也是自1938年以来美国境内首次发现新的陆地哺乳动物。",
+  "这个新发现的小家伙被正式命名为“Miipʉvʉchi鼩鼱”（Sorex miipuvuchi），名字源自当地原住民犹特人（Ute）语中“微小”的意思。研究团队通过微型CT扫描和基因测序，确认了它与已知物种的显著区别。这种鼩鼱极其迷你，身长约3英寸，重量甚至不到一枚镍币，堪称世界上最小的哺乳动物之一。",
+  "目前科学家们在科罗拉多州的圣胡安山脉（San Juan Mountains）仅发现了9个标本。该研究的首席科学家克里斯蒂·麦凯恩（Christy McCain）教授表示，这种鼩鼱只生活在海拔7600到8500英尺的狭窄区域内，极有可能是科罗拉多州分布范围最窄的哺乳动物。她提到，这次发现不仅展示了科学探索的魅力，也提醒大家在我们熟悉的国家公园甚至后院里，可能还隐藏着许多未知的生命。",
+  "> “样本看起来太特别了，我一眼就知道这是一种我们从未见过的生物。” —— 首席研究员克里斯蒂·麦凯恩（Christy McCain）"
+ ],
+ "tags": [
+  "美国新闻",
+  "科学发现",
+  "动物",
+  "科罗拉多",
+  "新物种"
+ ],
+ "original_title": "Scientists uncover new land mammal species in landmark discovery nearly 90 years in the making",
+ "lang": "en",
+ "published": "2026-12-17T08:51:24+00:00",
+ "created": "2026-12-17T11:00:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "31757e79b3",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews",
+ "title": "华尔街日报：特朗普过渡团队联席主席被曝曾搁置对华芯片限制",
+ "summary": "根据《华尔街日报》报道，尽管面临多方警告，霍华德·卢特尼克（Howard Lutnick）此前仍搁置了对中国的芯片限制措施。",
+ "body": [
+  "近日据《华尔街日报》报道，特朗普过渡团队联席主席霍华德·卢特尼克（Howard Lutnick）在面对如雪片般飞来的警告时，依然选择将针对中国的芯片限制措施暂且搁置。与此同时，特朗普（Donald Trump）近期否决了新的爱泼斯坦档案法案，引发外界关注。",
+  "这件事虽然属于华盛顿的政坛博弈，但对关注中美关系和科技板块的在美华人来说，芯片供应链的变动往往直接牵动着高科技行业的饭碗和投资市场的神经。我们将持续关注相关政策的进一步落地及其对华人群体的影响。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "芯片限制",
+  "中美关系",
+  "霍华德·卢特尼克"
+ ],
+ "original_title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
+ "lang": "en",
+ "published": "2026-12-17T10:45:00+00:00",
+ "created": "2026-12-17T10:56:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

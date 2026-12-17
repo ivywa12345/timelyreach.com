@@ -1,0 +1,26 @@
+{
+ "key": "4e163c33e2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending",
+ "title": "苦日子到头了？华尔街大佬悄悄加仓美国债",
+ "summary": "美国债券市场经历了一段漫长的寒冬，但最近华尔街的基金经理们开始押注，这场“大屠杀”终于要接近尾声了。",
+ "body": [
+  "如果你最近关注投资，可能对美国债市的表现感到心寒。不过，彭博社（Bloomberg）的最新消息显示，风向似乎正在发生微妙的变化。不少大型资产管理公司的操盘手已经开始行动，押注这轮旷日持久的债市跌势可能终于快要画上句号了。",
+  "对于在美华人来说，这是一个值得留意的信号。长期以来，美债收益率的高企不仅让借贷成本居高不下，也通过房贷利率等渠道直接影响了大家的“钱袋子”。",
+  "如果债市真的迎来回暖，这不仅意味着资产组合可以喘口气，对于有置业需求、房贷压力或是依赖固定收益理财的朋友而言，宏观金融环境或许会迎来一波久违的利好调整。"
+ ],
+ "tags": [
+  "美国债市",
+  "投资理财",
+  "华尔街",
+  "宏观经济"
+ ],
+ "original_title": "The Bond Market’s Long Winter May Be Ending",
+ "lang": "en",
+ "published": "2026-12-17T10:44:49+00:00",
+ "created": "2026-12-17T10:57:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

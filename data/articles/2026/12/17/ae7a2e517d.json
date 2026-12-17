@@ -1,0 +1,27 @@
+{
+ "key": "ae7a2e517d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+ "title": "中东局势又搞事！伊朗对油轮发起“史上最大”袭击，油价却稳如泰山？",
+ "summary": "伊朗近日在中东海域对商船发起了规模空前的袭击，虽然打击频率和范围扩大，但目前区域内的石油运输并未受到实质性阻断，市场供应依旧强劲。",
+ "body": [
+  "中东海域局势近日再度升级，伊朗针对该地区商船发起了迄今为止规模最大的一场袭击。这次行动主要瞄准了那些在海上进行关键性“船对船”（ship-to-ship）转运操作的油轮，试图通过干扰这类运输方式来搅动石油航运。",
+  "尽管袭击行动频频，但从目前的航运数据来看，情况并没有想象中那么糟糕。能源市场的石油流动依然表现出惊人的韧性，并未因袭击而出现大面积停滞或供应中断。这让不少担心油价飙升的投资者长舒了一口气。",
+  "不过，这对海外华人来说依然值得关注。虽然目前油价维持在相对平稳区间，但如果中东局势进一步恶化导致航线受阻，可能会带动全球通胀压力回升，进而影响到我们的日常生活开支和投资组合。我们将继续紧盯后续航运数据的波动，看看这波动荡是否会产生连锁反应。"
+ ],
+ "tags": [
+  "中东局势",
+  "伊朗",
+  "石油市场",
+  "能源安全",
+  "全球经济"
+ ],
+ "original_title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
+ "lang": "en",
+ "published": "2026-12-16T17:26:50+00:00",
+ "created": "2026-12-17T10:58:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
