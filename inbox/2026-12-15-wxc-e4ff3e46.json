@@ -1,0 +1,22 @@
+{
+ "title": "DeepSeek新版称由英伟达与华为芯片联合训练",
+ "summary": "DeepSeek发布V4.1 Flash 1214，首次在官方说明中写明该版本由英伟达芯片和华为升腾950DT联合训练，引发关注。",
+ "body": [
+  "DeepSeek 14日晚发布DeepSeek V4.1 Flash 1214。就在三天前，OpenAI推出了GPT-6.3 Astra。DeepSeek在官方更新说明里第一次写明，这个版本是由英伟达芯片和华为升腾950DT“联合训练”的，此前从未这样表述；官方没有说明两套芯片各承担多少任务、是否在同一个训练流程里配合。",
+  "文章引述一项第三方横向实测称，在让四家模型用同样指令做同样的3D网页小游戏、再交叉盲评打分的测试中，上一版DeepSeek平均7.4分，GPT-6.3 Astra为7.2分，Gemini 4 Neon为7.6分，Claude Opus 5.5也是7.2分；单款游戏的调用成本，DeepSeek是7美分，GPT-6.3 Astra是3.49美元。文章同时指出差距仍然存在：DeepSeek自己更新日志的基准表上，科研推理和长链条自主任务一项为46.5分，OpenAI上一代为67.1分。",
+  "文章认为，DeepSeek这次更新加上国内其他大模型一轮接一轮的迭代，说明中国大模型的更新能力没有被阻断；华为升腾950DT实际用于DeepSeek V4.1 Flash 1214的训练，也为国产芯片提供了订单和应用场景。"
+ ],
+ "images": [
+  "https://cdn.wenxuecity.net/data/news/f85ee2b266bd2347f5704c1e033b0d657c42698882efa39c9cadf92fd8fd41a8.png"
+ ],
+ "source_name": "凤凰网",
+ "source_url": "https://www.wenxuecity.com/news/2026/12/14/126867220.html",
+ "board": "finance",
+ "tags": [
+  "DeepSeek",
+  "华为升腾",
+  "英伟达",
+  "AI芯片"
+ ],
+ "created": "2026-12-15T02:07:27Z"
+}
