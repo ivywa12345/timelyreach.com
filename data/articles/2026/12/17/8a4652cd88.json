@@ -1,0 +1,29 @@
+{
+ "key": "8a4652cd88",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+ "title": "英伟达又要起飞？传出重磅合作消息，股价创下历史性大涨",
+ "summary": "英伟达（Nvidia）股价近日迎来显著上涨，这背后不仅有半导体行业的整体利好，更与一则关于其与AI巨头Anthropic的新合作传闻密不可分。",
+ "body": [
+  "英伟达（Nvidia）的股价近日再次成为华尔街的焦点，创下了自公司掌门人黄仁勋（Jensen Huang）回归以来的最大单日涨幅。这次股价猛冲，直接点燃了投资者的热情，不少盯着美股账户的华人都直呼：“英伟达还是那个英伟达！”",
+  "## 合作传闻点燃市场热情",
+  "市场消息显示，这次拉升背后有两大“推手”：一是整个半导体板块再次迎来一波看涨行情，投资者对AI基础设施的需求充满信心；更重磅的是，有报道称英伟达正与AI独角兽Anthropic洽谈新的芯片合作事宜。作为目前最火的生成式AI大模型厂商之一，Anthropic如果与英伟达深度绑定，无疑将进一步巩固后者在AI芯片领域的统治地位。",
+  "## 对在美华人的影响",
+  "对于咱们在美的华人来说，英伟达的股价走势不仅是茶余饭后的谈资，更关乎不少人的“钱袋子”。很多华人的投资组合中都有英伟达作为核心资产，其波动直接影响养老金和资产增长。此外，这家巨头的强劲表现也反映了AI产业链的持续繁荣，这对于在科技行业打拼的华人工程师们来说，意味着**岗位需求和行业景气度**短期内依然有保障。"
+ ],
+ "tags": [
+  "英伟达",
+  "美股",
+  "AI",
+  "Anthropic",
+  "半导体"
+ ],
+ "original_title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+ "lang": "en",
+ "published": "2026-12-17T15:35:00+00:00",
+ "created": "2026-12-17T18:00:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "24e2662b40",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+ "title": "散户冲啊？OpenAI招兵买马准备上市了",
+ "summary": "OpenAI近日发布了一则针对散户投资者的投资者关系岗位招聘，释放出为预计2027年上市做准备的强烈信号。公司此前曾表示，上市时一定会为散户留出部分股份。",
+ "body": [
+  "人工智能（AI）巨头 OpenAI 正在招募一个专职负责散户投资者关系的职位，这一动作让人一窥这家公司对未来公开上市（IPO）的规划。根据招聘信息，新员工将向 OpenAI 的投资者关系负责人汇报，负责塑造散户对公司业务和长期战略的认知，并建立散户投资者参与计划。",
+  "## 离上市还有多远",
+  "OpenAI 已于 6 月向美国证券交易委员会（SEC）秘密提交了招股说明书，并一直在为预计在 **2027年** 的首次公开募股做准备。随着公司面临证明其营收能够覆盖巨大基础设施成本的压力，OpenAI 总裁格雷格·布罗克曼（Greg Brockman）最近敦促员工，要为成为上市公司后“日益严格的审查”做好准备。",
+  "OpenAI 首席财务官萨拉·弗里尔（Sarah Friar）曾在 4 月透露，公司在上市时“肯定”会为散户保留一部分股份。竞争对手 Anthropic 在 11 月的发行中向散户分配了约 **15%** 的股份，埃隆·马斯克（Elon Musk）旗下的 SpaceX 在 6 月纳斯达克上市时也向散户分配了约 **20%** 的份额。",
+  "> AI needs to garner trust in everything that we do. That is part of why retail particularly speaks to me. It has to be that everyone partakes, that it isn't just that a very small group, and everyone else gets left behind.\n> — OpenAI 首席财务官 Sarah Friar",
+  "对于在美华人投资者和科技爱好者来说，科技巨头 IPO 往往意味着直接参与行业红利的机会。随着 OpenAI 逐步向公开市场靠拢，未来普通散户也有望分得一杯羹，但同时也需要面对高额基建投入和监管审查带来的市场波动风险。"
+ ],
+ "tags": [
+  "OpenAI",
+  "IPO",
+  "散户投资者",
+  "美股"
+ ],
+ "original_title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+ "lang": "en",
+ "published": "2026-12-17T17:15:05+00:00",
+ "created": "2026-12-17T17:57:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

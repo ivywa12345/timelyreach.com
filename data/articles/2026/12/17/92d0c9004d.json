@@ -1,0 +1,26 @@
+{
+ "key": "92d0c9004d",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/eu-india-sign-mother-of-all-deals-to-boost-trade-f3f5fda5?mod=rss_worldnews",
+ "title": "欧盟印度放大招！签下“终极贸易协定”，准备大砍关税",
+ "summary": "欧盟与印度近日签署了一项被称为“所有交易之母”的重大贸易协定，旨在大幅削减或取消双方绝大多数贸易商品的关税，目前该协议仍有待欧洲议会批准。",
+ "body": [
+  "欧盟与印度近日正式签署了一项备受瞩目的贸易协定，被外界形容为“所有交易之母（Mother of All Deals）”，旨在通过大幅降低关税来促进双边贸易往来。",
+  "根据协议内容，该贸易协定将对双方之间运输的绝大多数产品**降低或取消关税**，覆盖范围极广。",
+  "不过，这项重磅协定目前并未最终完全落地，**仍需获得欧洲议会的同意**才能正式生效。"
+ ],
+ "tags": [
+  "欧盟",
+  "印度",
+  "贸易协定",
+  "关税"
+ ],
+ "original_title": "EU, India Sign ‘Mother of All Deals’ to Boost Trade",
+ "lang": "en",
+ "published": "2026-12-16T17:29:00+00:00",
+ "created": "2026-12-17T17:57:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

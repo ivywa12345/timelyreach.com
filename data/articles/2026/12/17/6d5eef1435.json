@@ -1,0 +1,29 @@
+{
+ "key": "6d5eef1435",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/17/us-news/howard-lutnick-scott-bessent-wrong-to-blame-me-for-chinas-ai-chip-smuggling/",
+ "title": "芯片流向中国惹争议，商务部长当众回怼财政部长：那是假新闻！",
+ "summary": "美国商务部长卢特尼克在参议院听证会上正面反击财政部长贝森特的指控，否认在限制高性能AI芯片出口方面存在拖延，并称对方的说法是错误的。",
+ "body": [
+  "美国华盛顿政坛近日火药味十足，针对此前关于“英伟达（Nvidia）AI芯片违规流入中国”的质疑，商务部长卢特尼克（Howard Lutnick）在周四的参议院听证会上直接开火。他公开反驳了财政部长贝森特（Scott Bessent）的指责，否认商务部在出口管制问题上存在不作为。",
+  "事件起因于贝森特此前在电视节目中暗示，商务部在将相关企业列入出口管制黑名单的问题上磨磨蹭蹭，导致了高性能芯片的流失。在周四的参议院银行委员会听证会上，参议员沃伦（Elizabeth Warren）就此事直接质询卢特尼克，问他是否真的如贝森特所言，拒绝将“Megaspeed”等公司列入黑名单长达数月。",
+  "面对质询，卢特尼克表现得非常强硬，他不仅一口否认，还直言贝森特的说法完全是“**错误的**”。他甚至当场指出，贝森特的言论是基于所谓的“假新闻”，并强调贝森特当时仅仅是犯了一个“事实错误”。",
+  "> “他（贝森特）在电视上说那番话时是错误的，而你引用的全是各种假新闻。”——商务部长卢特尼克",
+  "这次两位内阁成员的公开互怼，显示出华盛顿在对华科技出口管制策略上的内部张力。对于在美华人来说，随着政府加大力度审查高端芯片的流向，未来相关科技企业的合规审查将更加严苛，涉及芯片行业或跨境业务的华人从业者，后续可能会面临更复杂的政策环境和行业监管压力。"
+ ],
+ "tags": [
+  "美国政坛",
+  "对华贸易",
+  "AI芯片",
+  "商务部",
+  "内阁纷争"
+ ],
+ "original_title": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony",
+ "lang": "en",
+ "published": "2026-12-17T17:01:38+00:00",
+ "created": "2026-12-17T18:01:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

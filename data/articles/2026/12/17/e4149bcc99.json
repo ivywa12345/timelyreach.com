@@ -1,0 +1,26 @@
+{
+ "key": "e4149bcc99",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+ "title": "美元回落黄金期货反弹，金价终于喘了口气！",
+ "summary": "受美元从21个月高位回落影响，黄金期货价格迎来上涨。",
+ "body": [
+  "由于美元从周三创下的21个月高位回落，黄金期货（Gold Futures）在近日的交易中顺势走高，暂时缓解了此前的下行压力。",
+  "> \"美元走软为黄金市场提供了反弹的空间。\"",
+  "对于关注资产配置的海外华人来说，汇率和贵金属价格的波动直接关系到大家的钱包缩水或保值。近期美元走势震荡，如果打算进行黄金投资或资产对冲，不妨多留心汇率市场的最新风吹草动。"
+ ],
+ "tags": [
+  "黄金期货",
+  "美元走势",
+  "海外理财",
+  "金融市场"
+ ],
+ "original_title": "Gold Futures Gain as U.S. Dollar Pulls Back",
+ "lang": "en",
+ "published": "2026-12-17T17:02:00+00:00",
+ "created": "2026-12-17T17:55:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

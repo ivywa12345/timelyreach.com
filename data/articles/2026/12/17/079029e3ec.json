@@ -1,0 +1,30 @@
+{
+ "key": "079029e3ec",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/energy/likely-east-cyberattack-forces-major-polish-refinery-island-mode-halts-natgas-trading",
+ "title": "波兰最大炼油厂突遭黑客攻击！“来自东方”的黑手是谁？",
+ "summary": "波兰国有能源巨头Orlen遭到网络攻击，导致其全国最大的普沃克炼油厂被迫进入紧急“孤岛模式”，并打乱了天然气批发交易。官方暗示攻击“很可能来自东方”，引发外界对俄乌冲突外溢的担忧。",
+ "body": [
+  "波兰国家能源巨头奥伦集团（Orlen）近日遭遇严重网络攻击，不仅瘫痪了其炼油厂的IT系统，还导致波兰电力交易所的天然气批发交易被迫中断，部分加油站的支付系统也受到波及。",
+  "> \"Orlen基础设施遭到了攻击，很可能来自东方。\"\n> —— 奥伦集团发言人",
+  "奥伦集团发言人向路透社透露，此次攻击极有可能是一起与俄罗斯有关联的混合网络战行动。遭遇黑客袭击的普沃克（Płock）炼油厂是波兰最大的炼油厂，也是中欧最核心的炼油和石化企业之一。该厂的日产量高达 **32,6000桶**，占波兰两大炼油厂总产能的 **60%以上**，此次被迫进入紧急“孤岛模式”引发了能源供应的担忧。",
+  "## 欧洲能源安全敲响警钟",
+  "值得注意的是，这次网络攻击正值欧洲迎冬之际。目前欧盟的天然气库存水平明显低于过去5年的季节性常规标准，面临严峻考验。除了波兰的能源基础设施遭到黑客袭击外，近期欧洲多地频频发生异常事件，包括塞尔维亚军工厂爆炸以及波罗的海到巴尔干半岛多处欧洲国防设施起火。",
+  "这些接连发生的网络攻击和设施爆炸事件，再次引发了外界对俄乌冲突风险可能外溢至战场之外的严重担忧。"
+ ],
+ "tags": [
+  "波兰",
+  "网络攻击",
+  "能源安全",
+  "俄乌冲突",
+  "欧洲天然气"
+ ],
+ "original_title": "\"Likely From The East\": Cyberattack Forces Major Polish Refinery Into \"Island Mode,\" Halts NatGas Trading",
+ "lang": "en",
+ "published": "2026-12-17T15:35:00+00:00",
+ "created": "2026-12-17T17:59:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

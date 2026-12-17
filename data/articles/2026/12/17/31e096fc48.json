@@ -1,0 +1,28 @@
+{
+ "key": "31e096fc48",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/house-overrides-epstein-veto-in-major-republican-rebuke-of-trump",
+ "title": "罕见！众院压倒性表决推翻特朗普否决，逼司法部交出爱泼斯坦档案",
+ "summary": "美国众议院以压倒性票数推翻了总统特朗普对爱泼斯坦案相关立法的否决，要求司法部公开更多关于已故金融大亨杰弗里·爱泼斯坦的档案。",
+ "body": [
+  "美国国会众议院的议员们近日以压倒性的票数，成功推翻了总统唐纳德·特朗普（Donald Trump）此前对一项涉案法案的否决。这项立法旨在强迫美国司法部（Department of Justice）交出更多关于名誉扫地的金融大亨杰弗里·爱泼斯坦（Jeffrey Epstein）的机密档案。",
+  "## 两党罕见联手",
+  "这次表决展现了国会中罕见的跨党派共识。长期以来，关于爱泼斯坦案的种种谜团和未公开的档案一直备受公众关注。议员们希望通过这项立法，打破司法部对相关文件的保密限制，让公众得以窥见案件的全貌，同时也对行政权力形成了一次罕见的直接制衡。",
+  "目前该法案已进入后续流程，司法部将面临巨大的透明度压力。对于关注此案的海外华人来说，这也再次引发了对美国司法透明度以及政坛权钱交易内幕的讨论。"
+ ],
+ "tags": [
+  "爱泼斯坦",
+  "美国国会",
+  "特朗普",
+  "司法部",
+  "政治新闻"
+ ],
+ "original_title": "House Overrides Epstein Veto in Republican Rebuke of Trump",
+ "lang": "en",
+ "published": "2026-12-17T15:47:34+00:00",
+ "created": "2026-12-17T17:56:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

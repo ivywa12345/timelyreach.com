@@ -1,0 +1,24 @@
+{
+ "key": "c8c96657a1",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
+ "title": "史上最大规模！7.6万亿期权即将到期，美股这周刺激了",
+ "summary": "周五将迎来美股史上最大规模的期权到期日，总价值高达7.6万亿美元，给近期波动不断的美股市场再添变数。",
+ "body": [
+  "美股这周又要迎来大日子了！根据彭博社的报道，**史上最大规模**的期权到期日（Options Expiration）定于本周五上演，总价值高达**7.6万亿美元**。这也让近期本来就上蹿下跳的美股市场，多了一丝紧张和刺激的戏剧性氛围。"
+ ],
+ "tags": [
+  "美股",
+  "期权到期",
+  "华尔街",
+  "金融市场"
+ ],
+ "original_title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
+ "lang": "en",
+ "published": "2026-12-17T16:40:58+00:00",
+ "created": "2026-12-17T17:58:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

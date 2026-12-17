@@ -1,0 +1,30 @@
+{
+ "key": "066ef46f87",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology",
+ "title": "体验完Meta、谷歌最新AI设备，科技记者发现这三个真相",
+ "summary": "华尔街日报科技记者妮可·阮（Nicole Nguyen）在深度体验了Meta的Muse Charm、谷歌智能眼镜（Intelligent Eyewear）、苹果升级版健康应用以及OpenAI的语音控制电脑助手后，总结出了她与AI设备共同生活学到的三个道理。",
+ "body": [
+  "科技产品天天推陈出新，但真正能融入日常生活的有多少？华尔街日报记者妮可·阮（Nicole Nguyen）最近把玩了一堆最新的AI硬件和软件，包括Meta的新款设备 Muse Charm、谷歌的智能眼镜（Intelligent Eyewear），还测试了苹果（Apple）更新的健康应用（Health app）以及OpenAI那让人直呼“太快了”的语音控制电脑助手。一番折腾下来，她总结出了与AI设备朝夕相处的核心体验。",
+  "## 离不开又戒不掉",
+  "这些新设备虽然科技感十足，但在实际使用中却让人喜忧参半。OpenAI推出的语音控制电脑助手反应速度快得惊人，甚至让人觉得有点“吓人”；而苹果升级后的健康应用和手机自带的睡眠白噪音功能，则实实在在地帮人改善了日常生活。不过，面对这些不断入侵生活的AI产品，用户往往在“真香”和“隐私焦虑”之间反复横跳。",
+  "- 体验了Meta的Muse Charm与谷歌智能眼镜（Intelligent Eyewear)\n- 测试了苹果（Apple）升级版的健康应用（Health app）\n- 试用了OpenAI的超高速语音控制电脑助手",
+  "对于身在海外、习惯了尝鲜各种科技玩意的华人朋友来说，这类AI工具正变得越来越普及。无论是用来管理健康还是处理日常工作，它们确实能提高效率，但如何把握边界、保护好个人隐私，依然是每个人都需要面对的现实问题。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技产品",
+  "Meta",
+  "谷歌",
+  "OpenAI",
+  "苹果"
+ ],
+ "original_title": "Three Things I Learned Living With AI Devices",
+ "lang": "en",
+ "published": "2026-12-16T13:55:00+00:00",
+ "created": "2026-12-17T17:57:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

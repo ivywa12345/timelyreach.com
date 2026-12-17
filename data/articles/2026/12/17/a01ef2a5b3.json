@@ -1,0 +1,27 @@
+{
+ "key": "a01ef2a5b3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+ "title": "美联储又要加息？科技股大佬动作频频，亚股涨跌互现",
+ "summary": "亚洲股市今日走势震荡，投资者在评估科技行业动态的同时，也在担忧美联储进一步加息的可能性。",
+ "body": [
+  "亚洲股市今天有点“纠结”，大盘涨跌参半。市场的风向标主要被两件事左右：一个是科技圈的并购与各种动作，另一个就是悬在头顶的“加息紧箍咒”。",
+  "美联储（Federal Reserve）的利率政策依然是全球投资者的心头大石。由于市场担心利率可能进一步上调，资金操作变得格外谨慎。与此同时，科技板块的一些大动作也让投资人目不暇接，大家都在观望这些交易会如何重塑市场格局。",
+  "对于咱们在海外生活的华人来说，这种市场震荡最直接的影响就是投资账户的收益波动。如果美联储真的继续加息，不仅存款利息可能会变，房贷压力也可能随之增加，建议大家最近看紧钱包，在投资配置上保持一份清醒。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "美联储",
+  "科技股",
+  "投资理财",
+  "加息"
+ ],
+ "original_title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+ "lang": "en",
+ "published": "2026-12-17T05:42:00+00:00",
+ "created": "2026-12-17T18:00:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "167da3877d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
+ "title": "秘鲁国家石油公司砸20亿美元，找华尔街大行续命！",
+ "summary": "秘鲁国家石油公司与摩根大通、花旗等国际银行达成高达20亿美元的融资协议，以缓解流动性危机。",
+ "body": [
+  "秘鲁政府为了拉一把陷入财政泥潭的国家石油公司（Petroperu），最近可是下了血本。根据彭博社的报道，秘鲁已经成功和包括摩根大通（JPMorgan）和花旗集团（Citi）在内的国际大银行达成了一笔高达 **20亿美元** 的融资交易，希望能帮这家国企挺过眼前的资金荒。",
+  "作为秘鲁的命脉企业之一，国家石油公司近来日子并不好过，严重的流动性危机让其运营雪上加霜。通过这次由华尔街巨头牵头的融资，该公司总算获得了一口喘息的机会，暂时缓解了燃眉之急。"
+ ],
+ "tags": [
+  "秘鲁",
+  "国家石油公司",
+  "华尔街",
+  "融资"
+ ],
+ "original_title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
+ "lang": "en",
+ "published": "2026-12-17T16:42:49+00:00",
+ "created": "2026-12-17T17:56:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

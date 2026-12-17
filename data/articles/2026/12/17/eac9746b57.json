@@ -1,0 +1,31 @@
+{
+ "key": "eac9746b57",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
+ "title": "美股大涨吓坏债市？通胀担忧卷土重来，美债又跌了",
+ "summary": "由于股市反弹和油价上涨，美债市场遭遇抛售，投资者对通胀的担忧再度升温。",
+ "body": [
+  "美债市场最近有点“闹心”。随着股市行情回暖，避险资金开始撤离美国国债，导致国债价格出现下跌，而油价的持续攀升更是让市场担心通胀会再次抬头。",
+  "## 股市狂欢背后的债市寒流",
+  "简单来说，现在的市场逻辑是：大家看到股市涨得好，风险偏好上来了，就不那么急着买国债避险了。与此同时，油价上涨往往会推高消费成本，引发市场对**通胀反弹**的忧虑，这让债市的压力进一步增大。",
+  "- 投资者抛售国债，导致收益率上涨。",
+  "- 股市表现强劲，削弱了美债作为避险资产的吸引力。",
+  "- 能源价格上升，加剧了市场对通胀难以回落的担心。",
+  "对于咱们在美华人来说，债市下跌往往意味着房贷利率（Mortgage Rates）等借贷成本可能继续维持在**高位**。如果你最近打算买房或者是做商业贷款，还得继续盯着这些宏观指标，毕竟通胀这只“怪兽”一天不彻底降服，大家钱包里的钱就没那么好花。"
+ ],
+ "tags": [
+  "美股",
+  "美债",
+  "通胀",
+  "投资理财",
+  "美国经济"
+ ],
+ "original_title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
+ "lang": "en",
+ "published": "2026-12-17T05:53:45+00:00",
+ "created": "2026-12-17T18:00:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

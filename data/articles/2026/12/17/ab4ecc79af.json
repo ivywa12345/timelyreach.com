@@ -1,0 +1,26 @@
+{
+ "key": "ab4ecc79af",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+ "title": "商务部长国会遭两党围攻！为英伟达芯片处理方式辩护",
+ "summary": "美国商务部长在参议院听证会上因处理英伟达高级芯片的方式遭到两党议员的批评，同时他还透露前Megaspeed高管Alice Huang即将面临起诉。",
+ "body": [
+  "美国商务部长在近日的参议院听证会上成为焦点，他在为自己如何处理英伟达（Nvidia）高级芯片的问题辩护时，遭到来自民主、共和两党议员的联合质询与抨击。",
+  "除了芯片出口和监管问题外，商务部长还在听证会上向外界透露了一个重磅消息：前Megaspeed高管爱丽丝·黄（Alice Huang）“很快”就会面临刑事起诉。",
+  "虽然此次听证会的具体细节仍在发酵，但两党对商务部关键科技政策的质疑，折射出美国国会对高科技出口管制与供应链安全的持续高度警惕，这也可能对相关科技企业的全球业务产生进一步影响。"
+ ],
+ "tags": [
+  "商务部",
+  "英伟达",
+  "芯片管制",
+  "国会听证会"
+ ],
+ "original_title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+ "lang": "en",
+ "published": "2026-12-17T17:47:00+00:00",
+ "created": "2026-12-17T17:57:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
