@@ -1,0 +1,26 @@
+{
+ "key": "b87280608a",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/theres-goldand-violencein-balochistans-hills-a6fc0177?mod=rss_opinion",
+ "title": "手握金山却穷得叮当响？巴基斯坦的聚宝盆藏着大麻烦",
+ "summary": "巴基斯坦未来经济复兴的关键在于开发其庞大的铜金矿藏，但当地的安全问题和暴力冲突成为了最大的绊脚石。",
+ "body": [
+  "巴基斯坦要想提振经济，指望的就是地下藏着的巨额财富。据《华尔街日报》报道，巴基斯坦的经济未来在很大程度上取决于能否成功开发其广袤山区里蕴藏的丰富铜矿和金矿。",
+  "但理想很丰满，现实很骨感。这片名为俾路支省（Balochistan）的地区虽然资源极其丰富，但也伴随着持续不断的暴力冲突。想要把这些埋在地下的矿产变成实打真的经济增长，首要解决的就是当地的安全保卫问题，否则外资和大型矿企根本不敢贸然进场。",
+  "对于关注海外资源投资或地缘政治的海外华人来说，巴基斯坦这波“点石成金”的计划能否顺利推进，不仅关乎当地局势，也将影响整个南亚地区的经济走势。"
+ ],
+ "tags": [
+  "巴基斯坦",
+  "矿产资源",
+  "经济发展",
+  "安全局势"
+ ],
+ "original_title": "There’s Gold—and Violence—in Balochistan’s Hills",
+ "lang": "en",
+ "published": "2026-12-16T22:57:00+00:00",
+ "created": "2026-12-17T02:23:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

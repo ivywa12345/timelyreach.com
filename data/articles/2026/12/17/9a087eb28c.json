@@ -1,0 +1,27 @@
+{
+ "key": "9a087eb28c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
+ "title": "谷歌因儿童AI隐私问题，被罚得底朝天？",
+ "summary": "谷歌同意就一项涉及儿童人工智能（AI）的诉讼达成创纪录的10亿美元和解协议。",
+ "body": [
+  "近日有消息称，科技巨头谷歌（Google）已经同意就一项涉及儿童AI使用的争议达成一项创纪录的 **10亿美元** 协议，以了结相关的法律麻烦。",
+  "近年来，科技公司在儿童隐私和AI应用方面面临的监管压力越来越大。这起案件不仅涉及巨额资金，也再次敲响了科技巨头在收集和使用未成年人数据时的警钟。",
+  "对于关注科技股走势或家有儿女的海外华人来说，这也提醒我们，主流数字平台的儿童保护政策正在持续收紧，相关合规成本的增加或将直接影响未来的产品体验。"
+ ],
+ "tags": [
+  "谷歌",
+  "儿童隐私",
+  "人工智能",
+  "法律诉讼",
+  "海外华人"
+ ],
+ "original_title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+ "lang": "en",
+ "published": "2026-12-16T22:28:00+00:00",
+ "created": "2026-12-17T02:23:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

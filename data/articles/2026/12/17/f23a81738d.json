@@ -1,0 +1,27 @@
+{
+ "key": "f23a81738d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+ "title": "亚洲股市迎来大涨！全靠这股AI热潮？",
+ "summary": "受科技巨头之间一系列人工智能合作和芯片融资交易的推动，亚洲股市近期全面攀升，同时国际油价也连续第二个交易日上涨。",
+ "body": [
+  "受人工智能（AI）利好消息刺激，亚洲股市迎来一波明显上涨行情。近日，各大科技巨头密集开展AI合作并推进芯片融资，极大提振了市场对整个科技板块的信心。",
+  "根据彭博社（Bloomberg）报道，这波上涨主要由科技领域的密集交易驱动。除了股市走高外，国际油价也出现了连续第二天的上涨趋势。",
+  "对于关注全球市场的海外华人来说，科技板块的活跃往往带动相关美股及全球供应链的表现。投资者在布局时，仍需密切关注AI相关企业的实际落地进展与市场波动。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "人工智能",
+  "科技股",
+  "油价",
+  "海外投资"
+ ],
+ "original_title": "Asian Stocks Rally on Wave of AI Deals, Oil Climbs: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-16T22:13:27+00:00",
+ "created": "2026-12-17T02:23:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "a90b581fdd",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/theres-goldand-violencein-balochistans-hills-a6fc0177?mod=rss_worldnews",
+ "title": "巴基斯坦这片山里藏着金矿，可为啥血流成河？",
+ "summary": "华尔街日报发表评论文章指出，巴基斯坦的经济未来取决于开发其庞大的铜和黄金储量，但这需要解决严重的安全问题。",
+ "body": [
+  "巴基斯坦的经济能不能翻身，可能全看西北部那片山里的铜矿和金矿了，但前提是当地得先稳下来。",
+  "这篇来自《华尔街日报》的评论文章指出，位于巴基斯坦西南部、紧邻阿富汗和伊朗的俾路支省（Balochistan），地底下埋着让人眼红的巨大财富。然而，这些矿产资源的开发却面临着巨大的安全挑战，暴力冲突不断，严重阻碍了当地的经济发展。对于指望通过矿产开发来续命的巴基斯坦国家经济来说，如何保障项目安全成了头等难题。"
+ ],
+ "tags": [
+  "巴基斯坦",
+  "矿产资源",
+  "黄金",
+  "安全局势",
+  "海外投资"
+ ],
+ "original_title": "Opinion | There’s Gold—and Violence—in Balochistan’s Hills",
+ "lang": "en",
+ "published": "2026-12-16T22:57:00+00:00",
+ "created": "2026-12-17T02:26:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

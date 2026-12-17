@@ -1,0 +1,25 @@
+{
+ "key": "23b3811de7",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews",
+ "title": "无人机战场的艰难抉择：是去送死，还是眼睁睁看着战友丧命？",
+ "summary": "在高度依赖无人机的现代化战场上，乌克兰前线指挥官常常借助科技来掌控局势，但面对生死关头，冰冷的屏幕却无法替代人性的抉择。",
+ "body": [
+  "在如今充满机器与高科技的战场上，前线指挥官们每天都在通过各种技术设备观察战场、指挥士兵。然而，战争中最折磨人的往往不是冷冰冰的屏幕和算法，而是那些必须由人类亲自做出的艰难抉择。",
+  "华尔街日报（The Wall Street Journal）记者尼基塔·尼古拉延科（Nikita Nikolaienko）记录了一名乌克兰中尉在战场上面临的残酷两难境地：是冒着生命危险闯入枪林弹雨的“死亡地带”去救人，还是眼睁睁看着两名战友在眼前死去。"
+ ],
+ "tags": [
+  "乌克兰战争",
+  "前线指挥",
+  "无人机战场",
+  "战地抉择"
+ ],
+ "original_title": "A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die",
+ "lang": "en",
+ "published": "2026-12-17T00:00:00+00:00",
+ "created": "2026-12-17T02:23:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,24 @@
+{
+ "key": "7ef7124e45",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
+ "title": "日经指数大涨1.3%！跟着美股吃肉",
+ "summary": "受隔夜美股上涨带动，日经平均指数周二上涨1.3%，收于58777.65点。",
+ "body": [
+  "受隔夜美股上涨的乐观情绪带动，日本股市周二表现强劲，日经平均指数（Nikkei Stock Average）盘中稳步走高，最终收盘**上涨1.3%**，报收于58777.65点。"
+ ],
+ "tags": [
+  "日本股市",
+  "日经指数",
+  "美股",
+  "财经快讯"
+ ],
+ "original_title": "Nikkei Rises 1.3%, Tracking Wall Street Gains",
+ "lang": "en",
+ "published": "2026-12-17T00:19:00+00:00",
+ "created": "2026-12-17T02:25:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

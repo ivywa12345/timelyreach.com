@@ -1,0 +1,26 @@
+{
+ "key": "132134994d",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+ "title": "纽约怎么成了“科技巨头”的眼中钉？",
+ "summary": "纽约市近期针对亚马逊等科技巨头的快递系统推出了新规，这只是大苹果城与科技公司之间矛盾不断升级的最新缩影。",
+ "body": [
+  "曾经张开双臂欢迎科技公司入驻的纽约市，如今对大科技（Big Tech）的态度来了个一百八十度大转弯，甚至开始处处针对。",
+  "这次引发关注的新规主要瞄准了亚马逊（Amazon）庞大的快递和物流系统，试图对其进行更严格的限制和监管，而这不过是双方长期摩擦的最新交锋。",
+  "对于在美华人和当地居民来说，虽然网购和科技服务给生活带来了极大的便利，但伴随而来的城市交通拥堵、街区环境变化以及巨头垄断问题也日益凸显，这类监管政策未来或将直接影响到大家的日常生活和物流体验。"
+ ],
+ "tags": [
+  "纽约",
+  "亚马逊",
+  "科技巨头",
+  "海外华人"
+ ],
+ "original_title": "How the Big Apple came to loathe Big Tech",
+ "lang": "en",
+ "published": "2026-12-16T21:50:16+00:00",
+ "created": "2026-12-17T02:22:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

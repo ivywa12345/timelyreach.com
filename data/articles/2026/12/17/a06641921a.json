@@ -1,0 +1,26 @@
+{
+ "key": "a06641921a",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/tas-act-tax-preparers-regulation-congress-gop-1d861d67?mod=rss_opinion",
+ "title": "小企业主注意！一项税务法案可能带来大麻烦",
+ "summary": "华尔街日报编辑委员会指出，一项要求税务申报人员必须获得执照的法案将损害小企业和自雇人士的利益。",
+ "body": [
+  "近日，《华尔街日报》编辑委员会发表文章批评了一项关于税务申报的法案。该法案要求所有代人报税的从业人员必须强制取得特定执照，但这不仅没能简化税务，反而给普通小企业主和自由职业者带来了不必要的负担。",
+  "## 增加小企业负担",
+  "文章指出，这项旨在加强监管的法案实际上忽略了基层企业的真实需求。对于许多预算有限的小企业和自雇人士来说，找亲民、便捷的独立报税员处理账目是一贯的做法。一旦强制执照落地，市场上的合规代账服务选择将会减少，直接推高了报税成本，对小本生意的生存很不友好。"
+ ],
+ "tags": [
+  "税务法案",
+  "小企业",
+  "自雇人士",
+  "华尔街日报"
+ ],
+ "original_title": "A GOP Tax Embarrassment",
+ "lang": "en",
+ "published": "2026-12-17T00:59:00+00:00",
+ "created": "2026-12-17T02:22:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

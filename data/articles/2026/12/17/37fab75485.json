@@ -1,0 +1,30 @@
+{
+ "key": "37fab75485",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+ "title": "“两眼一抹黑”！嘉信理财桌面端突然崩了，期权交易员急哭",
+ "summary": "嘉信理财（Schwab）旗下的热门交易平台Thinkorswim桌面端突发故障，期权交易员在市场波动时无法正常管理仓位，引发用户强烈不满。",
+ "body": [
+  "近日，不少使用嘉信理财（Charles Schwab）旗下热门交易平台 Thinkorswim 桌面端的期权交易员遭遇了“噩梦”：该平台突发技术故障，导致用户在交易高峰期难以登录或管理持仓，让许多投资者急得直跺脚。",
+  "## 交易员怨声载道",
+  "这次突发故障让许多靠期权吃饭的投资者措手不及。由于无法实时查看行情和调整仓位，大家只能眼睁睁看着市场波动却无能为力。有用户在社交媒体和论坛上疯狂吐槽，直言这次宕机太坑人。",
+  "> “我们基本上就是两眼一抹黑。” —— 一位气愤的 Thinkorswim 用户",
+  "## 平台亟待改进",
+  "近年来，随着几家大型券商的整合，技术稳定性和系统承载力一直是华尔街和散户们关注的焦点。对于靠秒级速度吃饭的期权交易员来说，关键时刻掉链子不仅会带来经济损失，更会透支对平台的信任。嘉信理财后续如何交代，咱们海外华人在选择券商时也得多留个心眼，遇到极端行情还得有两手准备。"
+ ],
+ "tags": [
+  "嘉信理财",
+  "Thinkorswim",
+  "期权交易",
+  "美股行情",
+  "系统故障"
+ ],
+ "original_title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+ "lang": "en",
+ "published": "2026-12-16T23:27:00+00:00",
+ "created": "2026-12-17T02:24:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,32 @@
+{
+ "key": "4f1457e287",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+ "title": "微软亚马逊也加入啦！白宫AI安全协议再添科技巨头",
+ "summary": "微软和亚马逊近日正式加入白宫的自愿性AI安全协议，承诺加强内部审查与独立审计。此前该协议已吸引谷歌、Meta、OpenAI等六家巨头加入。",
+ "body": [
+  "在获得美国总统特朗普（Donald Trump）的绿灯后，科技巨头亚马逊（Amazon）与微软（Microsoft）正式加入了白宫的自愿性AI安全协议，承诺采取建立内部安全团队、进行独立审计和董事会监督等一系列防范措施。",
+  "特朗普在社交平台Truth Social发文称，由他和全球顶尖科技公司领导人在9月签署的这项协议取得了巨大成功。值得一提的是，特朗普在9月曾下令行政分支机构在官方交流中用“超级智能（super intelligence）”一词来代替“人工智能（artificial intelligence）”。",
+  "## 巨头集体靠拢安全监管",
+  "- 此前在9月29日，谷歌（Google）、Anthropic、Meta、OpenAI、英伟达（Nvidia）以及埃隆·马斯克旗下的SpaceX AI部门已经签署了该协议\n- 根据白宫此前公布的安排，首批六家签署公司已同意在去年12月底前建立内部安全团队、聘请外部审计师并公布内部控制实施计划\n- 这些公司还承诺在1月31日前建立最低内部控制标准，并确保独立的董事会委员会在此之前召开会议审查合规情况",
+  "对于亚马逊和微软是否会遵循相同的时间表，特朗普在周三并未明确说明。不过，微软总裁兼副主席布拉德·史密斯（Brad Smith）此前曾呼吁国会在2027年上半年通过AI安全立法，并建议赋予联邦政府权力，以延迟发布被认为过于危险的高级AI模型。",
+  "Amazon's chief global affairs and legal officer David Zapolsky",
+  "> 协议对“强大的内部控制、独立评估和监督”的关注，正是建立在我们现有工作方式的基础之上的。",
+  "对于关注科技行业发展的在美华人来说，随着政府对AI技术的监管力度逐步加码，从大厂合规到未来可能出台的联邦立法，不仅关乎AI行业的长远安全，也可能对相关从业者的工作岗位和技术研发方向产生深远影响。"
+ ],
+ "tags": [
+  "微软",
+  "亚马逊",
+  "人工智能安全",
+  "白宫",
+  "特朗普"
+ ],
+ "original_title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+ "lang": "en",
+ "published": "2026-12-17T01:22:57+00:00",
+ "created": "2026-12-17T02:25:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

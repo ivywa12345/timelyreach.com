@@ -1,0 +1,26 @@
+{
+ "key": "81e0d17bd4",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?mod=rss_Technology",
+ "title": "亚马逊送货小哥要转正？这项新法案可能全美推广！",
+ "summary": "华尔街日报分析指出，一项旨在将亚马逊与身穿蓝色背心的送货司机更紧密绑定的法律，可能会引发全美范围的效仿浪潮。",
+ "body": [
+  "亚马逊（Amazon）的送货模式可能要迎来大变天了！根据《华尔街日报》专栏作家克里斯托弗·米姆斯（Christopher Mims）的分析，一项正针对亚马逊配送服务的全新法案，未来很可能会在全美范围内产生深远影响，支持者和反对者都认为这只是个开始。",
+  "这场变革的核心，是试图把这家科技巨头和那些穿着标志性蓝色背心、在大街小巷穿梭的送货司机们更紧密地捆绑在一起。如果这项法律最终落地，不仅会彻底改变亚马逊的物流运营方式，还可能成为全美其他地区监管类似零工经济的风向标。",
+  "对于生活在海外、习惯了快捷网购的我们来说，这类政策不仅关乎大公司的合规成本，最终也可能体现在我们日常收货的运费、时效以及整个供应链的变化上。后续发展如何，值得我们持续关注。"
+ ],
+ "tags": [
+  "亚马逊",
+  "美国法律",
+  "零工经济",
+  "物流"
+ ],
+ "original_title": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
+ "lang": "en",
+ "published": "2026-12-17T01:00:00+00:00",
+ "created": "2026-12-17T02:22:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

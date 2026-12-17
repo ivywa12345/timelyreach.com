@@ -1,0 +1,33 @@
+{
+ "key": "7d8e6263ba",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+ "title": "美国参议院通过重磅法案：拟彻底封杀中国车企直到2042年！",
+ "summary": "美国参议院于周三晚间通过了一项名为《2026年联网汽车安全法案》（Connected Vehicle Security Act of 2026），拟在至少2042年之前禁止中国汽车在美进口、销售或制造。该法案目前将返回众议院重新表决。",
+ "body": [
+  "美国国会正以极快速度推进一项针对中国汽车产业的重磅保护主义法案。参议院于周三晚间通过了一项跨党派法案，计划在**至少2042年**之前，全面禁止与中国等外国敌对势力相关的联网汽车及技术进入美国市场，涵盖进口、销售和制造环节。",
+  "## 法案内容与博弈",
+  "这项被称为《2026年联网汽车安全法案》（Connected Vehicle Security Act of 2026）的议案此前已在众议院获得通过。参议院在最新版本中对涉及“受关注外国实体”的股权比例门槛进行了微调，将外国投资者允许持有的控制权比例上限放宽了 5 个百分点——即到 2029 年 12 月 31 日前允许超过 25% 的外资，2030 年 1 月 1 日起允许超过 20%。",
+  "此前，众议院通过的版本要求更为严格，曾引发外界担忧可能误伤德国车企梅赛德斯-奔驰（Mercedes-Benz）。由于中国国有车企北京汽车集团（BAIC Group）和吉利汽车董事长李书福分别持有其近 10% 的股份，奔驰的中国持股比例一度接近 20%。",
+  "在参议院的审议过程中，该法案曾面临不确定性，共和党参议员兰德·保罗（Rand Paul）一度持保留意见。他此前向媒体表示自己不喜欢禁止任何贸易，并反对为拥有来自中国等对手国被动投资的公司提供豁免权的系统。支持该法案的国会议员则认为，此举对于应对中国通过政府补贴获得的全球竞争优势至关重要。",
+  "> \"This issue is about national security and our economic security. We cannot have the communist Chinese government destroy our domestic auto industry.\" —— 来自密歇根州的众议员黛比·丁格尔（Debbie Dingell）",
+  "## 华人车主与未来影响",
+  "根据市场研究咨询公司 GlobalData 的数据，中国汽车品牌的全球市场份额在 2020 年至 2025 年间飙升了近 **70%**。支持者认为该法案能保护美国汽车工业免受不公平劳工和贸易做法的冲击，而反对者则批评其违背自由市场原则、限制国内创新。",
+  "目前，该法案在送交总统签署前仍存变数。总统唐纳德·特朗普（Donald Trump）此前虽批评过中国的某些不公平贸易做法，但也曾表示愿意允许中国车企赴美建厂以增加就业和制造业岗位。由于国会正加速推进该法案，其最终命运和走向将直接影响未来在美华人的购车选择及整体汽车市场格局。"
+ ],
+ "tags": [
+  "中国汽车",
+  "美国国会",
+  "新能源车",
+  "中美贸易",
+  "海外华人"
+ ],
+ "original_title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+ "lang": "en",
+ "published": "2026-12-17T00:52:38+00:00",
+ "created": "2026-12-17T02:24:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

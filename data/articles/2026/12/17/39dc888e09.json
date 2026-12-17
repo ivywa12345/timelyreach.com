@@ -1,0 +1,26 @@
+{
+ "key": "39dc888e09",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/pro/bankruptcy/iheartmedia-taps-restructuring-advisers-as-its-debt-prices-plunge-d87d4add?mod=rss_markets_main",
+ "title": "广播巨头iHeartMedia又悬了？债券大跌，正紧急寻找重组顾问",
+ "summary": "美国知名广播与播客巨头iHeartMedia因债券价格暴跌，时隔两年再次聘请重组顾问权衡财务选项。",
+ "body": [
+  "广播与播客巨头 iHeartMedia 近日再度面临财务压力，由于该公司债券价格大幅跳水，目前已开始聘请重组顾问（Restructuring Advisers）来评估应对策略。",
+  "值得注意的是，这距离该公司上次通过负债管理交易削减债务、延长到期期限仅仅过去 **两年** 时间。当时的操作本意是缓解资金链压力，但目前的市场表现表明，其财务状况并未彻底稳固。",
+  "对于关注美国经济和传媒行业的华人来说，传统广播媒体在面对数字广告竞争和高额债务压力时，转型之路依然充满挑战，后续发展也可能对相关行业的就业和投资风向产生影响。"
+ ],
+ "tags": [
+  "iHeartMedia",
+  "美股动态",
+  "企业重组",
+  "媒体行业"
+ ],
+ "original_title": "iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge",
+ "lang": "en",
+ "published": "2026-12-16T16:46:00+00:00",
+ "created": "2026-12-17T02:22:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
