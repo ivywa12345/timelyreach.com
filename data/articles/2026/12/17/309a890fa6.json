@@ -1,0 +1,23 @@
+{
+ "key": "309a890fa6",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Anthropic",
+ "source_url": "https://x.com/AnthropicAI/status/2133613460378243115",
+ "title": "Anthropic发布Claude猜想，提供1亿美元资助",
+ "summary": "Anthropic与Claude合作产生了数万项分子生物学候选发现，现分享首批数百项，并提供高达1亿美元资助供科学家验证。",
+ "body": [
+  "我们已与Claude合作，在分子生物学领域产生了数万项候选发现。",
+  "我们现在分享首批数百项Claude猜想（Claude Conjectures）——并提供高达1亿美元的资助资金，供科学家对它们进行验证。"
+ ],
+ "tags": [
+  "Anthropic",
+  "人工智能"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-17T17:21:04+00:00",
+ "created": "2026-12-17T18:11:05+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

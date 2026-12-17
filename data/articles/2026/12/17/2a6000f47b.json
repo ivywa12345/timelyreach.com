@@ -1,0 +1,23 @@
+{
+ "key": "2a6000f47b",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2133572171649925272",
+ "title": "中国研究者用GPT-6.3找到攻击比特币加密的新方法",
+ "summary": "据《金融时报》报道，一名中国研究者用OpenAI的GPT-6.3 Astra找到针对比特币加密的理论攻击，但速度太慢无法破解现用密钥。",
+ "body": [
+  "据《金融时报》（FT）报道，一名中国研究者使用OpenAI的新模型GPT-6.3 Astra，找到了一种针对保护比特币（BTC）及互联网大部分内容的加密技术的新理论攻击方法。",
+  "它的速度太慢，无法破解当今使用的密钥。据报，OpenAI已封禁了他的账户。"
+ ],
+ "tags": [
+  "比特币",
+  "OpenAI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-17T14:37:00+00:00",
+ "created": "2026-12-17T18:11:05+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
