@@ -1,0 +1,29 @@
+{
+ "key": "0cab2a485f",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+ "title": "美光财报“惊吓”华尔街：AI芯片热潮真的到头了？",
+ "summary": "内存巨头美光（Micron）最新财报表现未能打消市场疑虑，导致股价走低并拖累整个AI板块。分析指出，投资者正担心内存市场的爆发式增长可能已经见顶。",
+ "body": [
+  "美光（Micron）刚刚公布的财报没能给华尔街吃下定心丸，反而成了AI板块下跌的“导火索”。尽管公司在财报中展现了业务表现，但投资者显然并不买账，担心内存芯片的需求红利可能已经触及天花板。",
+  "## 内存繁荣是否已是强弩之末？",
+  "这次财报未能平息市场对于“内存周期见顶”的恐惧。作为AI算力供应链中不可或缺的一环，美光股价的下滑反映出资金对半导体行业整体增速放缓的焦虑。华尔街目前最担心的点在于，之前的疯狂抢购是否已经透支了未来的订单。",
+  "对于在美工作的华人码农或是投资美股的投资者来说，美光的表现不仅关乎一只股票的盈亏，更是AI板块风向标。如果内存芯片需求真的开始走弱，意味着下游云服务商的支出逻辑可能发生变化，相关行业的招聘和薪资增长空间或许也会随之面临**缩水风险**。",
+  "- 内存芯片需求增长放缓迹象明显\n- 投资者担心AI硬件红利期见顶\n- 科技板块短期面临估值回调压力"
+ ],
+ "tags": [
+  "美光",
+  "美股",
+  "AI产业",
+  "华尔街",
+  "科技股"
+ ],
+ "original_title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+ "lang": "en",
+ "published": "2026-12-18T15:51:00+00:00",
+ "created": "2026-12-18T16:31:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

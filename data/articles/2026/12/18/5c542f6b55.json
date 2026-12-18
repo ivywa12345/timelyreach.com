@@ -1,0 +1,29 @@
+{
+ "key": "5c542f6b55",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+ "title": "高盛前高管喊话美联储：AI红利还没影，现在别顾着谈降息",
+ "summary": "高盛前高管、达拉斯联储前行长Robert Kaplan指出，美联储当前必须优先解决通胀问题，不能指望AI带来的生产力提升来救场。",
+ "body": [
+  "美联储（Fed）现在最该操心的是什么？前达拉斯联储行长、现高盛（Goldman Sachs）高管Robert Kaplan近日在访谈中泼了一盆冷水：别盯着AI能带来多少红利了，通胀不解决，一切都是空谈。",
+  "## 别指望AI能立刻降通胀",
+  "Kaplan认为，尽管华尔街对人工智能充满期待，但目前AI在提升经济整体生产力方面的表现还远未显现。如果美联储因为预判AI能提高效率从而放松对通胀的管控，那将是非常危险的。",
+  "- 核心观点：通胀依旧是美联储必须面对的“头号大敌”\n- 时间节点：AI带来的生产力飞跃尚需时日，目前无法直接对冲通胀压力\n- 关键建议：在通胀得到真正抑制之前，美联储不应过早转向宽松政策",
+  "对于咱们在美华人来说，这意味着短期内高利率环境可能还会持续。如果你正背着高额房贷，或者计划近期贷款买房，恐怕还需要再多观察几个月，毕竟美联储的决策直接影响着房贷利率的走向。"
+ ],
+ "tags": [
+  "美联储",
+  "通胀",
+  "人工智能",
+  "高盛",
+  "美国经济"
+ ],
+ "original_title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+ "lang": "en",
+ "published": "2026-12-18T15:32:29+00:00",
+ "created": "2026-12-18T16:32:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

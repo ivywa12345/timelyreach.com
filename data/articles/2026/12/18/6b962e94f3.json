@@ -1,0 +1,29 @@
+{
+ "key": "6b962e94f3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+ "title": "英伟达财报背后有玄机？细微会计调整引发关注",
+ "summary": "华尔街日报专栏作家指出，英伟达（Nvidia）在过去两年中进行的一些细微会计调整，其实是决定其财报是“超预期”还是“不及预期”的关键所在，这也让其看似完美的利润率值得接受更多审视。",
+ "body": [
+  "华尔街日报（Wall Street Journal）专栏作家乔纳森·韦尔（Jonathan Weil）近日撰文指出，芯片巨头英伟达（Nvidia）那些看似完美无瑕的利润率，其实背后有一些值得仔细推敲的会计小动作。",
+  "## 财报超预期的秘密",
+  "过去两年间，英伟达在财务处理上进行了一些不易察觉的微调。正是这些看似细微的会计调整，在关键时刻发挥了作用，直接决定了其每个季度的财务数据究竟是能华丽地击败市场预期，还是黯然失色。",
+  "## 华尔街呼吁更多审视",
+  "虽然英伟达目前依然是全球最炙手可热的科技巨头之一，但专业财经人士认为，对于这样一家市值体量巨大的公司，其利润率的持续性和财报背后的真实细节，应该受到更多来自市场和监管的严格审视，以便投资者能看清真实的财务健康状况。"
+ ],
+ "tags": [
+  "英伟达",
+  "财报分析",
+  "华尔街日报",
+  "美股投资",
+  "会计调整"
+ ],
+ "original_title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+ "lang": "en",
+ "published": "2026-12-18T10:30:00+00:00",
+ "created": "2026-12-18T16:30:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

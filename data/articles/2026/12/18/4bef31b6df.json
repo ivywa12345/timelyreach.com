@@ -1,0 +1,28 @@
+{
+ "key": "4bef31b6df",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/18/us-news/3-9-magnitude-earthquake-rattles-central-california-early-friday/",
+ "title": "凌晨大地猛颤！加州大苏尔突发3.9级地震，幸无海啸风险",
+ "summary": "12月18日凌晨，加州大苏尔附近发生3.9级地震。虽然震感明显，但官方已确认不会引发海啸，目前暂无严重损毁报告。",
+ "body": [
+  "周三凌晨，加州著名的旅游胜地大苏尔（Big Sur）海岸线附近突然发生地震，惊醒了不少当地居民。据美国地质调查局（USGS）数据显示，这次地震发生在凌晨4点49分，震级为3.9级，震源深度约5英里。",
+  "地震震中位于加州1号公路沿线的小村庄露西亚（Lucia）附近，距离洛佩兹角（Lopez Point）东部约5.6英里。虽然这次震级不算大，但USGS的震感监测系统显示，卡梅尔（Carmel）和圣克鲁兹（Santa Cruz）等地均有数十名民众报告感受到了明显震动。",
+  "好消息是，地震发生后，国家气象局（National Weather Service）湾区办公室立即在社交媒体X上发文澄清，表示此次地震不会引发海啸威胁。目前，加州相关部门尚未通报严重的人员伤亡或基础设施损毁。",
+  "值得注意的是，这已经是加州近期内发生的又一起震动。就在12月3日，曼哈顿海滩（Manhattan Beach）刚经历了一次4.0级地震，而洛杉矶在更早些时候还遭遇过5.0级地震。对于居住在加州的朋友来说，虽然3.9级的地震级别不算高，但考虑到大苏尔地区地形复杂且1号公路常有滑坡隐患，建议平时居住在沿海地区或近期有自驾出行计划的华人朋友，依然要做好防震准备，关注道路安全。"
+ ],
+ "tags": [
+  "加州地震",
+  "大苏尔",
+  "地震预警",
+  "海外生活",
+  "突发新闻"
+ ],
+ "original_title": "Early morning earthquake rattles serene California coastline",
+ "lang": "en",
+ "published": "2026-12-18T16:08:36+00:00",
+ "created": "2026-12-18T16:35:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

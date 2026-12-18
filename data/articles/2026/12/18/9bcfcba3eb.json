@@ -1,0 +1,26 @@
+{
+ "key": "9bcfcba3eb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
+ "title": "天然气价格跌跌不休，这波降价潮能帮你省点暖气费吗？",
+ "summary": "美国天然气期货价格持续下跌，延续了此前的颓势。",
+ "body": [
+  "如果你最近觉得能源账单看着没那么心惊肉跳了，这确实是有原因的。美国天然气期货价格近日继续走低，在经历了一波大跌之后，市场上的卖压依然没有减弱的迹象，价格处于持续承压的状态。",
+  "天然气作为美国家庭取暖和发电的核心能源，其价格波动直接关系到大家的钱包。虽然目前期货价格表现疲软，但这并不意味着终端能源价格会立刻大幅跳水。对于在美华人来说，即便气价走低，在冬季用电和用气高峰期，还是建议大家密切关注自家的用量，毕竟能源市场的波动总是传导得很快。",
+  "我们会继续跟进这一轮能源市场的走势，看看这波跌势到底能持续多久，以及它是否真的能让你下个月的账单好看一点。"
+ ],
+ "tags": [
+  "美国经济",
+  "天然气",
+  "生活成本",
+  "能源市场"
+ ],
+ "original_title": "U.S. Natural Gas Futures Extend Selling",
+ "lang": "en",
+ "published": "2026-12-18T13:52:00+00:00",
+ "created": "2026-12-18T16:32:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

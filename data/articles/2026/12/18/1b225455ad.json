@@ -1,0 +1,27 @@
+{
+ "key": "1b225455ad",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks",
+ "title": "反常了！曾经最“作死”的股票，现在竟成了华尔街避风港？",
+ "summary": "AI狂潮颠覆了股市常识：过去大家觉得大公司更稳健，现在投资者却纷纷涌向那些曾经风险最高的股票。",
+ "body": [
+  "在华尔街，一直以来有个铁律：公司市值越大，股价波动就越小，毕竟大盘股稳如老狗。但今年的AI狂潮彻底打乱了这个剧本，市场逻辑发生了颠倒，让不少老股民直呼“看不懂”。",
+  "## AI热潮带来的投资反差",
+  "受到AI叙事不断更迭的影响，今年股市的表现非常诡异。那些以往被视为高波动、高风险的“妖股”，反而因为蹭上了AI概念，展现出了意想不到的避险属性。投资者不再像过去那样一味追求大盘股的稳健，而是疯狂涌入AI赛道中那些风险收益比更高、更具爆发力的标的。",
+  "简单来说，这背后反映了市场心态的巨大转变：在AI改变世界的预期下，谁能紧跟风口，谁就是当下的避风港。对于我们普通在美华人投资者来说，这也提醒大家，现在的市场环境已经不再遵循传统的市值防御逻辑，盲目持有所谓的“稳健股”可能会错过这波AI科技红利，但也需警惕追涨杀跌带来的隐形风险。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "投资理财",
+  "华尔街"
+ ],
+ "original_title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
+ "lang": "en",
+ "published": "2026-12-18T13:29:45+00:00",
+ "created": "2026-12-18T16:35:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

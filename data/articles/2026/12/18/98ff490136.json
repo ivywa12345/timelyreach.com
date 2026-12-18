@@ -1,0 +1,27 @@
+{
+ "key": "98ff490136",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
+ "title": "豪掷11亿美元！大众旗下曼恩卡车要在德国搞大动作",
+ "summary": "大众汽车旗下的曼恩商用车辆公司（MAN Truck & Bus）宣布将在德国投资11亿美元，通过引入AI技术和优化成本结构来提升市场竞争力。",
+ "body": [
+  "大众汽车（Volkswagen）旗下的卡车巨头曼恩商用车辆公司（MAN Truck & Bus）最近放了个大招：他们刚刚与工会达成了协议，准备在德国本土狂砸11亿美元进行战略升级。这笔巨额投入不仅是为了扩充业务，更是为了让这家老牌车企在未来的竞争中“更聪明”。",
+  "这次投资的核心逻辑非常清晰，公司将重点布局以下几个方面：\n- 全面引入AI（人工智能）技术来提升生产和管理效率\n- 进一步扩大产品矩阵和服务范围，以此覆盖更多细分市场\n- 持续推进成本削减计划，以确保利润率在行业内保持优势",
+  "作为Traton集团旗下的核心成员，曼恩此举意在稳固其在欧洲重卡市场的江湖地位。对于在德工作的华人朋友来说，这无疑是个好消息，意味着这家传统制造巨头短期内工作岗位的稳定性有所增强，同时也显示出德国制造业在转型压力下正通过技术投入寻求突破。"
+ ],
+ "tags": [
+  "曼恩卡车",
+  "大众汽车",
+  "德国制造",
+  "人工智能",
+  "全球经济"
+ ],
+ "original_title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
+ "lang": "en",
+ "published": "2026-12-18T11:58:00+00:00",
+ "created": "2026-12-18T16:33:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
