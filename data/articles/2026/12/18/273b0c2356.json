@@ -1,0 +1,24 @@
+{
+ "key": "273b0c2356",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Watcher Guru",
+ "source_url": "https://x.com/WatcherGuru/status/2133957072785957122",
+ "title": "德勤遭网络攻击近39万人个人数据被曝光",
+ "summary": "美国最大会计师事务所德勤遭网络攻击，近39万人数据被曝光，包括银行账户与社保号码等信息。",
+ "body": [
+  "最新消息：美国最大的会计师事务所“德勤（Deloitte）”遭到网络攻击，近390,000人的个人数据被曝光。",
+  "被盗信息包括银行账户详情、企业信用卡号码和社保号码（Social Security numbers）。",
+  "德勤于9月21日发现了这次入侵，但直到本周才披露其波及范围。"
+ ],
+ "tags": [
+  "网络安全",
+  "德勤"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-18T16:06:27+00:00",
+ "created": "2026-12-18T18:37:10+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "b78ece61c0",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2133924493647061295",
+ "title": "衰退指标再闪烁美债收益率曲线逼近倒挂",
+ "summary": "据Axios，10年期与2年期美债收益率差收窄至0.17个百分点，逼近倒挂，该曲线2022年倒挂后未现衰退。",
+ "body": [
+  "据Axios报道，一个颇具争议的衰退指标再次闪烁。",
+  "随着美联储加息，10年期与2年期国债收益率之间的差距已收窄至仅0.17个百分点，逼近倒挂。",
+  "该曲线在2022年曾倒挂，但之后没有出现衰退。"
+ ],
+ "tags": [
+  "美债",
+  "美联储",
+  "衰退指标"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-18T13:57:00+00:00",
+ "created": "2026-12-18T18:37:10+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
