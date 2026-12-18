@@ -1,0 +1,26 @@
+{
+ "key": "1b99f9db94",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+ "title": "美股这波大涨按剧本来了！专家警告：好景可能不长",
+ "summary": "美国美银证券（Bank of America）指出，美股近期出现强劲反弹是在意料之中，主要是因为此前市场超卖，且季节性支撑位开始发挥作用。不过，多位策略师警告称，这次反弹未必能持久。",
+ "body": [
+  "美股这周的强劲反弹让不少投资者松了一口气，不过专业人士提醒大家先别高兴太早。根据美银证券（Bank of America）的分析，股票此前已经出现“严重超卖”，再加上正值季节性支撑点到来，这波大涨可以说是“按计划发生”。",
+  "然而，华尔街的策略师们普遍认为，目前的市场反弹可能缺乏持续性。对于关注美股表现的海外华人来说，虽然账户近期可能有所回暖，但在波动剧烈的市场环境下，依然需要警惕资产价格反复的风险，做好风险管理和资金规划。"
+ ],
+ "tags": [
+  "美股",
+  "股市反弹",
+  "美银证券",
+  "投资理财",
+  "市场分析"
+ ],
+ "original_title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+ "lang": "en",
+ "published": "2026-12-18T12:00:00+00:00",
+ "created": "2026-12-18T15:06:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "8374876f32",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology",
+ "title": "中国研究员用AI破解加密？这事儿会威胁比特币吗",
+ "summary": "一名中国研究员声称利用人工智能取得了突破，暗示传统计算机未来可能破解保护比特币和互联网的加密算法，引发了外界对网络安全的担忧。",
+ "body": [
+  "最近，科技圈和币圈都在关注一则关于加密安全的消息。根据《华尔街日报》(The Wall Street Journal) 报道，一名中国研究员声称在人工智能领域取得突破，这一发现暗示着传统计算机有朝一日可能具备 **破解网络和比特币(Bitcoin)加密算法** 的能力，引发了外界对未来网络安全的担忧。",
+  "虽然目前这还只是理论和初步阶段，但加密算法可以说是整个互联网金融、区块链以及日常数据安全的基石。如果传统的加密方式未来真的被AI和普通计算机攻破，我们在网上的资产和隐私将面临巨大的安全挑战，这也是为什么这次的研究成果会引起这么大反响的原因。"
+ ],
+ "tags": [
+  "人工智能",
+  "网络安全",
+  "比特币",
+  "加密算法",
+  "科技新闻"
+ ],
+ "original_title": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
+ "lang": "en",
+ "published": "2026-12-18T13:44:00+00:00",
+ "created": "2026-12-18T15:00:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "b5613691af",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+ "title": "AI黑客盯上银行账户？这事儿真能掏空你的血汗钱吗？",
+ "summary": "AI技术飞速发展，但也带来了巨大的网络安全隐患。不少人担心，如果银行系统被AI入侵，我们的养老钱和存款还安全吗？",
+ "body": [
+  "最近，人工智能（AI）的进化速度让很多人感到不安。除了担心丢工作，大家开始忧心起自己的钱袋子：如果黑客利用AI攻击银行或其他金融机构，我们存进去的养老钱和血汗钱，会不会在一夜之间化为乌有？",
+  "这并非杞人忧天。有专家指出，现在的AI智能体（AI agents）具备了更强的自动化攻击能力。对此，一位网友表达了大众的心声：> “我担心的不是自己被骗，而是银行等机构遭遇大规模的网络攻击。”",
+  "虽然金融机构目前都在投入重金加固防火墙，但防守方永远处于被动。对于咱们海外华人来说，如果账户真的出现异常，资金追回的难度很大。建议大家平时多关注银行的账户安全设置，开启多重身份验证（MFA），确保自己的资产尽可能处于“离线”或多重保护之下。"
+ ],
+ "tags": [
+  "人工智能",
+  "网络安全",
+  "银行账户",
+  "海外理财"
+ ],
+ "original_title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+ "lang": "en",
+ "published": "2026-12-18T14:04:00+00:00",
+ "created": "2026-12-18T15:02:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

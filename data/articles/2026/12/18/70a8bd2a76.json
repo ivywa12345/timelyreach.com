@@ -1,0 +1,27 @@
+{
+ "key": "70a8bd2a76",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
+ "title": "暖冬来了？美国天然气价格又要跌了",
+ "summary": "由于天气预报显示全美气温将显著回升，天然气需求预期减弱，导致期货价格小幅下跌。",
+ "body": [
+  "最近准备交电费或燃气费的华人朋友可以稍微松口气了。由于最新的天气预报显示，从现在到明年1月初，全美大部分地区的气温都将高于往年平均水平，天然气期货价格在近期出现了小幅下跌。",
+  "## 暖冬行情冲击供需",
+  "这次价格波动背后的逻辑很简单：天气暖和了，家家户户开暖气的时间和强度自然就降下来了。对于天然气市场来说，这不仅意味着需求端疲软，还叠加了目前天然气储备充足的现状，双重压力下价格自然就下探了。",
+  "对于咱们在美华人的钱包来说，这算是个好消息。如果你居住在供暖支出较大的地区，今年冬天的能源账单压力可能会比预期的要小一些，尤其是在能源库存持续高位的情况下，市场供需失衡的局面短期内难以反转。"
+ ],
+ "tags": [
+  "天然气",
+  "能源价格",
+  "生活成本",
+  "美国生活"
+ ],
+ "original_title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
+ "lang": "en",
+ "published": "2026-12-18T14:42:58+00:00",
+ "created": "2026-12-18T15:02:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

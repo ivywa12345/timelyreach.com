@@ -1,0 +1,31 @@
+{
+ "key": "029680800c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+ "title": "美股涨不动了？美光财报给AI热潮浇了盆冷水",
+ "summary": "在连续两天的强劲上涨后，美股周五表现震荡。内存芯片大厂美光（Micron Technology Inc.）发布的销售展望不及市场预期，直接拖累了科技股的走势，让投资者重新审视人工智能（AI）板块的狂热程度。",
+ "body": [
+  "美股近期的“狂飙”势头在周五踩了刹车。此前市场因为一系列利好消息连续两天大涨，但作为半导体风向标的美光科技（Micron Technology Inc.）在最新财报中给出的下季度销售展望意外疲软，这让原本沉浸在AI赚钱神话中的华尔街瞬间冷静了下来。",
+  "## AI热潮开始降温？",
+  "美光这次的销售预测让不少投资者失望，直接引发了科技板块的获利回吐。尽管AI芯片的需求依然强劲，但市场开始担心除高端AI芯片以外的传统半导体市场复苏速度不及预期。目前分析师们关注的焦点是，这种所谓的“AI泡沫”是否能在业绩上支撑起高昂的股价。",
+  "- 美光财报带来的不确定性，导致大盘周五出现震荡。",
+  "- 科技股此前经历了连续两天的强劲上涨，目前面临抛售压力。",
+  "- 市场开始重新评估AI相关企业的估值是否已处于高位。",
+  "对于在美华人投资者来说，最近的震荡是一个提醒。虽然AI是长期的风口，但股市从来不会只涨不跌。在面对这类科技股剧烈波动时，大家还是要注意仓位控制，**不要过度追高**，毕竟谁的钱都不是大风刮来的。"
+ ],
+ "tags": [
+  "美股",
+  "美光科技",
+  "人工智能",
+  "科技股",
+  "投资理财"
+ ],
+ "original_title": "US Stock Rally Stalls as Micron’s Outlook Cools AI Fervor",
+ "lang": "en",
+ "published": "2026-12-18T13:04:10+00:00",
+ "created": "2026-12-18T15:01:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

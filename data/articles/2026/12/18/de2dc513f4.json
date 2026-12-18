@@ -1,0 +1,31 @@
+{
+ "key": "de2dc513f4",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology",
+ "title": "看病难有救了？顶级风投大佬押注AI能否颠覆医疗？",
+ "summary": "知名风投大佬John Doerr正试图利用AI技术彻底改善基础医疗服务，与此同时，华尔街也在关注AI在制造业的应用难题。",
+ "body": [
+  "大名鼎鼎的风投大佬John Doerr最近有了新动作，他把目光瞄准了大家最头疼的“看病难”问题，试图通过AI技术来重塑基础医疗服务。在很多人看来，这不仅是技术的创新，更是一场关于如何高效分配医疗资源的大实验。",
+  "除了医疗领域的尝试，华尔街目前也在冷眼观察AI在工业界的表现。比如，曾经热门的制造业AI转型，如今正面临着“投入高但回报不明朗”的尴尬处境，而像Lutnick这样的商界大佬也正忙着在国会山接受议员们的质询，讨论AI及其他经济政策的走向。",
+  "## 为什么这件事值得关注？",
+  "对于在美华人来说，看病贵、预约排队久一直是生活中的痛点。如果AI真的能优化初级保健流程，比如缩短问诊时间或提高诊断效率，那么未来我们的医疗体验可能会迎来**质的飞跃**。当然，在技术落地之前，我们依然要关注医疗保险政策和数字隐私的安全性。",
+  "- AI在医疗领域：能否通过自动化流程降低医疗成本，解决基础保健资源短缺的问题。",
+  "- 行业困境：制造业对AI的高昂投入目前仍未看到预期的回报。",
+  "- 政策风向：国会对商业领袖的审查正在变得更加严格。"
+ ],
+ "tags": [
+  "人工智能",
+  "医疗科技",
+  "投资",
+  "职场",
+  "美国生活"
+ ],
+ "original_title": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
+ "lang": "en",
+ "published": "2026-12-18T13:17:00+00:00",
+ "created": "2026-12-18T15:02:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

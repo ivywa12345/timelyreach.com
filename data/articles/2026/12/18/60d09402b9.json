@@ -1,0 +1,29 @@
+{
+ "key": "60d09402b9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+ "title": "美国房市冷得像冰，为什么这几只地产股却火得烫手？",
+ "summary": "虽然美国房地产市场目前表现疲软，但部分与房地产相关的股票却逆势上涨，且圣诞老人行情似乎提前到来。",
+ "body": [
+  "最近美国房地产市场（Housing）让人感觉糟透了，买房卖房都难。然而怪事发生了，那些和房地产相关的股票偏偏不买账，依然活得风生水起，甚至连股市通常年底才有的“圣诞老人行情”（Santa Claus Rally）都提前报到了。",
+  "## 房市与股市的魔幻分化",
+  "《华尔街日报》专栏作家斯潘塞·雅各布（Spencer Jakab）指出，尽管高利率和高房价让传统房市陷入冰冻期，但相关的投资标的却展现出了惊人的韧性，这也给关注美股和资产配置的海外华人提供了不一样的观察视角。",
+  "## 投资者该如何看待",
+  "- 传统房市受制于高企的贷款利率，买卖双方处于僵持状态\n- 部分建材、家装或特定地产相关上市公司反而找到了盈利的缝隙\n- 市场情绪提前回暖，资金开始寻找新的增长点"
+ ],
+ "tags": [
+  "美国房市",
+  "美股投资",
+  "地产股",
+  "华尔街日报",
+  "资产配置"
+ ],
+ "original_title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+ "lang": "en",
+ "published": "2026-12-18T11:43:00+00:00",
+ "created": "2026-12-18T15:03:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

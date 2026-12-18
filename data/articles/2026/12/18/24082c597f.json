@@ -1,0 +1,28 @@
+{
+ "key": "24082c597f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
+ "title": "还没加够？美联储高官放话：利率恐怕还得往上涨",
+ "summary": "纽约联储主席威廉姆斯最新表态称，美国经济需求依旧过旺，为了抑制通胀，利率可能需要进一步调高。",
+ "body": [
+  "美联储（Fed）的紧缩大戏还没到落幕的时候。纽约联储主席威廉姆斯（John Williams）近日公开表示，考虑到当前强劲的市场需求持续推动通胀，利率水平可能还需要进一步提高，才能让美国经济重新回到平衡状态。",
+  "## 钱袋子还得紧一紧",
+  "这次表态传递出的信号非常明确：尽管大家都在盼着加息结束，但通胀这只“拦路虎”显然没那么容易对付。威廉姆斯强调，目前的经济数据依然支撑进一步的政策收紧，以确保通胀率能回到美联储设定的目标水平。",
+  "对我们普通华人来说，这意味着短期内房贷利率、车贷以及信用卡利息恐怕难有大幅回落。如果你最近有大额消费或贷款计划，一定要把**利率可能更高**这一变数考虑进自己的财务规划里，毕竟借钱的成本短期内是降不下来了。"
+ ],
+ "tags": [
+  "美联储",
+  "加息",
+  "通胀",
+  "美国经济",
+  "房贷"
+ ],
+ "original_title": "Fed’s Williams Says Rates Likely Have to Move Higher",
+ "lang": "en",
+ "published": "2026-12-18T13:51:03+00:00",
+ "created": "2026-12-18T15:06:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

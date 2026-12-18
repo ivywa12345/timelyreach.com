@@ -1,0 +1,26 @@
+{
+ "key": "c2bba4d633",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
+ "title": "美光业绩指引泼冷水，科技股冲高势头受阻？",
+ "summary": "美光科技发布的业绩指引令市场失望，给近期的科技股上涨势头踩了刹车，不过美股三大股指中的道指开盘依然走高。",
+ "body": [
+  "美光科技（Micron Technology）最新发布的业绩指引未能达到市场预期，这给近期表现强劲的科技股带来了一定压力，让冲高的势头稍微冷静了下来。",
+  "不过从整体盘面来看，市场情绪并未完全崩盘，道琼斯工业平均指数在开盘后依然保持了上涨的态势。",
+  "对于关注美股和科技板块的华人投资者来说，近期财报季的波动较大，高位追涨风险不小，建议随时关注大盘板块轮动的节奏，护好自己的钱包。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "美光科技",
+  "华尔街"
+ ],
+ "original_title": "Stock Market Today: Micron Guidance Disappoints, Denting Tech Momentum",
+ "lang": "en",
+ "published": "2026-12-18T09:49:04+00:00",
+ "created": "2026-12-18T14:59:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
