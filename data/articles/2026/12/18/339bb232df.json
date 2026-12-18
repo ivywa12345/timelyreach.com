@@ -1,0 +1,25 @@
+{
+ "key": "339bb232df",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+ "title": "中东局势再度紧张，国际油价迎三个多月来最大两日涨幅",
+ "summary": "由于中东地区的袭击事件威胁到石油供应，国际油价保持了三个多月来的最大两日涨幅。",
+ "body": [
+  "受中东地区冲突升级影响，国际油价近日表现强劲，维持了三个多月以来最大的连续两日涨幅。",
+  "市场分析认为，中东地区的袭击事件让外界对该地区的石油正常输送产生了强烈担忧，直接推高了油价。对于海外华人来说，国际油价的波动往往会直接传导至日常生活的方方面面，特别是开车族需要多留意近期的油费支出变化。"
+ ],
+ "tags": [
+  "国际油价",
+  "中东局势",
+  "能源市场",
+  "海外生活"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 18",
+ "lang": "en",
+ "published": "2026-12-17T23:01:58+00:00",
+ "created": "2026-12-18T01:32:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

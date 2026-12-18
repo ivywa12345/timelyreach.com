@@ -1,0 +1,27 @@
+{
+ "key": "f892151cf9",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_Technology",
+ "title": "国会议员到底买了多少英伟达？最新披露数字惊人",
+ "summary": "根据华尔街日报报道，美国国会参众两院议员披露的英伟达股票持仓至少达到1400万美元，其中包括部分正在调查该芯片制造商的委员会成员。",
+ "body": [
+  "最近，美国国会议员们的“炒股账本”又引发了关注，这次的主角是目前风头正劲的AI芯片龙头英伟达（Nvidia）。",
+  "## 炒股与监管的边界在哪里",
+  "根据参众两院议员最新提交的财务披露报告，议员们持有的英伟达股票价值**至少达到1400万美元**。值得注意的是，这其中还包括了一些身处负责调查该芯片制造商的委员会成员，这也再次引发了外界对议员股票交易透明度和潜在利益冲突的讨论。",
+  "对于在美华人来说，国会议员的持股动向常常被视为风向标之一。不过这类涉及科技巨头监管和国家安全的敏感投资，也让公众对议员们的内幕交易监管提出了更多审视。"
+ ],
+ "tags": [
+  "英伟达",
+  "美国国会",
+  "股票持仓",
+  "利益冲突"
+ ],
+ "original_title": "See How Much Nvidia Stock Is Held by Members of Congress",
+ "lang": "en",
+ "published": "2026-12-17T23:21:00+00:00",
+ "created": "2026-12-18T01:32:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

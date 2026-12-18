@@ -1,0 +1,27 @@
+{
+ "key": "f72d4338a6",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_worldnews",
+ "title": "商务部长人选对华芯片手软？华尔街日报灵魂拷问来了",
+ "summary": "《华尔街日报》编辑委员会发表评论文章，质疑美国商务部长提名人霍华德·卢特尼克（Howard Lutnick）此前对英伟达芯片出口态度温和，是否意在对华妥协。",
+ "body": [
+  "近日美国政坛对华芯片出口政策再生波澜，《华尔街日报》（The Wall Street Journal）编辑委员会刊发了一篇评论文章，直指被提名为商务部长的霍华德·卢特尼克（Howard Lutnick），抛出了一个犀利的问题：这位大佬之前对英伟达（Nvidia）芯片出口表现得不够强硬，难道是为了对中国采取绥靖政策吗？",
+  "这件事的背景在于，美国政府近年来为了维护自身科技霸权，对高端半导体出口实施了层层加码的管制。作为潜在的商务部掌门人，卢特尼克的对华贸易立场和芯片监管态度自然成了各方紧盯的焦点，而他在相关问题上的微妙态度也引发了舆论的热议。",
+  "对于关心中美关系以及身处科技、外贸行业的海外华人来说，美国商务部的人事变动和出口管制政策直接关系到相关产业链的走向。后续这位新官上任后会对手中的芯片出口许可证发放采取什么动作，值得大家持续关注。"
+ ],
+ "tags": [
+  "美国商务部",
+  "芯片出口",
+  "英伟达",
+  "华尔街日报",
+  "中美科技战"
+ ],
+ "original_title": "Opinion | All Howard Lutnick’s Chip Diversions",
+ "lang": "en",
+ "published": "2026-12-17T22:59:00+00:00",
+ "created": "2026-12-18T01:33:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

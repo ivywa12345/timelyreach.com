@@ -1,0 +1,27 @@
+{
+ "key": "54c1918432",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+ "title": "美元涨势歇菜科技股回暖，金价稳稳守住近期涨幅！",
+ "summary": "由于美元走势疲软以及科技股大涨带动市场风险偏好回升，黄金价格成功守住了此前的涨幅。",
+ "body": [
+  "黄金价格在近期交易中表现稳健，成功守住了之前的涨幅。这次金价能够稳住阵脚，主要归功于两大利好因素：一是美元的强劲涨势暂时停歇，二是科技股迎来了一波大涨，成功把市场的投资信心给救活了。",
+  "根据彭博社（Bloomberg）的报道，近期金融市场的风险偏好明显回暖。随着科技股表现强劲，投资者的信心得到提振，而美元走软则在客观上为黄金提供了支撑，让金价得以在高位站稳。",
+  "对咱们海外华人来说，汇率和黄金价格的波动往往直接关系到大家的资产配置和钱包厚度。美元走软和金价持稳的动向，提醒我们在做理财规划时，可以多留意全球金融市场的风向变化，及时调整投资策略。"
+ ],
+ "tags": [
+  "黄金",
+  "美元",
+  "科技股",
+  "金融市场",
+  "海外理财"
+ ],
+ "original_title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+ "lang": "en",
+ "published": "2026-12-18T00:00:50+00:00",
+ "created": "2026-12-18T01:34:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

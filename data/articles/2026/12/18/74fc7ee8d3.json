@@ -1,0 +1,32 @@
+{
+ "key": "74fc7ee8d3",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+ "title": "减肥药又双叒升级了！诺和诺德新一代注射液获批，明年1月全美开卖",
+ "summary": "美国FDA周四正式批准了诺和诺德新一代减肥注射液Glemway，这也是首款将GLP-1与胰淀素通路化合物结合的减肥药。该药计划于明年1月在美国上市，现金支付价格为首剂149美元，后续所有剂量299美元，华尔街正密切关注它能否在激烈的减肥药市场中扳回一城。",
+ "body": [
+  "美国食品药品监督管理局（FDA）于周四正式批准了诺和诺德（Novo Nordisk）的新一代减肥注射液 **Glemway**，该药旨在进一步提升减重效果及其他健康益处。",
+  "## 新药有啥不一样",
+  "Glemway 是首款将 GLP-1（诺和诺德旗下 Wegovy 和 Ozempic 的活性成分）与靶向胰淀素通路的化合物 cagrilintide 结合在单一产品中的药物，胰淀素是参与饱腹感的第二种激素。",
+  "诺和诺德计划在 **明年1月** 初在美国市场正式推出这款新药，适用于配合低热量饮食和增加体力活动的肥胖患者。对于自费患者，Glemway 的现金支付价格为首次配药 **149美元**，随后所有剂量为 **299美元**。该药预计将通过远程医疗平台、诺和诺德直销平台 Novocare、亚马逊药房（Amazon Pharmacy）以及 Costco 和 CVS 等零售药房发售。",
+  "## 减重效果与市场挑战",
+  "在后期临床试验中，在所有患者持续用药的假设下，该药物显示成年肥胖患者在 68 周内的平均体重减轻了 **将近23%** 或 **54磅**。诺和诺德首席医疗负责人杰森·布雷特（Jason Brett）博士表示，Glemway 在试验中展现出了“临床上有意义且实质性的减重效果”，许多患者会对此产生需求并从中受益。",
+  "不过，Glemway 获批后仍将面临严峻考验。此前由于头对头三期临床试验结果显示 Glemway 的减重效果未能优于甚至等同于礼来（Eli Lilly）的 Zepbound，投资者曾将其市值蒸发数百亿美元。目前，Zepbound 在处方量和收入上仍占据美国减肥药市场的绝对主导地位。",
+  "与其它 GLP-1 产品类似，该药物也带有关于甲状腺 C 细胞肿瘤（包括癌症）的黑框警告。诺和诺德高管强调，肥胖症治疗并非“千篇一律”，目前仅有 9% 到 10% 符合条件的肥胖患者正在接受治疗，新药有望帮助那些对现有 GLP-1 产品反应不佳的患者，进一步扩大整体减肥药市场。"
+ ],
+ "tags": [
+  "诺和诺德",
+  "Glemway",
+  "减肥药",
+  "FDA",
+  "海外医疗"
+ ],
+ "original_title": "FDA approves Novo's next-generation obesity injection, Glemway",
+ "lang": "en",
+ "published": "2026-12-17T23:15:12+00:00",
+ "created": "2026-12-18T01:33:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

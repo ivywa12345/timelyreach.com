@@ -1,0 +1,29 @@
+{
+ "key": "9f7de2b60f",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
+ "title": "英伟达麻烦大了？美商务部长：客户审核不过关就得交巨罚款！",
+ "summary": "美国商务部长霍华德·卢特尼克表示，如果英伟达未能对客户进行严格审查，将面临巨额罚款，同时CEO黄仁勋的相关事件也需要接受调查。",
+ "body": [
+  "近日，美国商务部长霍华德·卢特尼克（Howard Lutnick）公开表示，如果美国政府认定英伟达公司（Nvidia Corp.）未能对客户进行适当的背景审查，这家芯片巨头将面临**显著的罚款风险**。",
+  "## 涉及芯片转运调查",
+  "卢特尼克还指出，英伟达首席执行官黄仁勋（Jensen Huang）与一家涉嫌非法向中国转运芯片的公司的前高管之间的关系，同样值得进行调查。",
+  "## 面临的合规压力",
+  "目前，随着美国对尖端芯片出口管制的不断收紧，各大科技公司在客户审核和供应链合规方面的压力正变得空前巨大。如果此次调查坐实违规，英伟达不仅可能面临财务上的损失，其出口业务也将受到进一步的严格审视。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "美国商务部",
+  "芯片出口",
+  "合规调查"
+ ],
+ "original_title": "Lutnick Says Nvidia Faces Big Fines If Vetting Fell Short",
+ "lang": "en",
+ "published": "2026-12-17T21:16:46+00:00",
+ "created": "2026-12-18T01:32:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

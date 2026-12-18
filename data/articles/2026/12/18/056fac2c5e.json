@@ -1,0 +1,28 @@
+{
+ "key": "056fac2c5e",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_opinion",
+ "title": "AI狂飙让人慌，能踩刹车的只有奥特曼自己？",
+ "summary": "华尔街日报专栏作家指出，公众对AI的担忧与日俱增，但除非行业领头羊主动带头，否则人工智能的狂飙突进永远不会按暂停键。",
+ "body": [
+  "现在大家对人工智能（AI）的发展是越来越焦虑了，但科技公司却根本停不下来。华尔街日报（Wall Street Journal）专栏作家佩吉·努南（Peggy Noonan）近日撰文指出，虽然公众对AI失控的担忧与日俱增，但在激烈的商业竞争下，除非有人带头踩刹车，否则谁也不会主动暂停研发。",
+  "## 谁能按下暂停键",
+  "作为行业领头羊，OpenAI的首席执行官萨姆·奥特曼（Sam Altman）掌握着引导行业走向的关键位置。文章认为，外界虽然对AI的安全隐患充满戒备，但指望竞争对手们自发达成暂停协议是不切实际的，只有处于风暴中心的巨头主动放慢脚步，才可能给整条赛道带来喘息和重新思考的机会。",
+  "## 科技狂飙的隐忧",
+  "对咱们海外华人来说，AI的飞速发展直接关系到工作饭碗、孩子未来学习方向以及虚假信息的泛滥。这场不受限制的技术竞赛不仅在改变就业市场，更在重塑我们获取真实信息的环境。如果连掌舵的科技大佬都不能自我约束，公众的信任危机恐怕只会越来越深。"
+ ],
+ "tags": [
+  "人工智能",
+  "Sam Altman",
+  "科技监管",
+  "海外关注"
+ ],
+ "original_title": "Sam Altman Can Save Us From Himself",
+ "lang": "en",
+ "published": "2026-12-17T23:18:00+00:00",
+ "created": "2026-12-18T01:30:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

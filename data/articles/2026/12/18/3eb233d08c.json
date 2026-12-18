@@ -1,0 +1,26 @@
+{
+ "key": "3eb233d08c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+ "title": "美国银行遭遇AI驱动网络攻击，黑客背景指向中国？",
+ "summary": "根据华尔街日报报道，知情人士透露，美国银行正面临由人工智能驱动的网络攻击，疑似来自中国等国家级黑客，攻击主要目的是搜集美国金融系统的情报。",
+ "body": [
+  "最近，美国金融圈可能不太平。据《华尔街日报》报道，有知情人士爆料称，美国的银行正在遭遇由人工智能（AI）驱动的网络攻击，而这些幕后黑手被怀疑具有中国等国家级背景。",
+  "虽然这次攻击闹得沸沸扬扬，但根据知情人士透露，黑客们目前的主要目的似乎并不是为了盗取资金或者搞瘫痪，而是为了“偷窥”——主要是搜集关于美国金融系统的各种情报。",
+  "对于在海外打拼的华人来说，金融安全和个人隐私向来息息相关。这类国家级别的网络较量虽然听起来离我们很远，但它直接关系到美国整个金融基础设施的稳健。大家平时最好多留意自己的银行账户变动，开启双重认证，防患于未然。"
+ ],
+ "tags": [
+  "网络安全",
+  "人工智能",
+  "美国银行",
+  "华尔街日报"
+ ],
+ "original_title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+ "lang": "en",
+ "published": "2026-12-18T00:16:00+00:00",
+ "created": "2026-12-18T01:29:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "c6cfcf08f7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+ "title": "亚股反弹AI概念再受追捧，美光营收预期不佳遭投资者无视？",
+ "summary": "亚洲股市周三上涨，在人工智能（AI）板块热潮再度升温的带动下，投资者选择忽略美光科技（Micron Technology）表现平平的营收前景，同时日元在日央行利率决议前小幅走高。",
+ "body": [
+  "受人工智能（AI）板块热度回升的带动，亚洲股市周三迎来上涨。尽管存储芯片巨头美光科技（Micron Technology Inc.）此前给出的营收预期有些差强人意，但亚洲地区的投资者似乎并未受到太大影响，依然选择看好相关板块。",
+  "与此同时，在亚洲外汇市场方面，随着日本央行即将公布最新的利率决议，日元出现了小幅走强。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "人工智能",
+  "美光科技",
+  "日元",
+  "财经快讯"
+ ],
+ "original_title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-17T22:19:55+00:00",
+ "created": "2026-12-18T01:30:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "9a355923d9",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/andy-burnham-house-of-lords-u-k-277a1b20?mod=rss_worldnews",
+ "title": "英国工党要砸上议院饭碗？美媒：这操作属实让人看不懂",
+ "summary": "华尔街日报发表社论，对英国工党计划废除英国上议院（House of Lords）的打算提出质疑，认为这一举动令人费解。",
+ "body": [
+  "英国工党政府最近琢磨着要彻底废除英国上议院（House of Lords），这让大洋彼岸的美国媒体直呼看不懂。",
+  "华尔街日报编辑委员会（The Editorial Board）近日撰文指出，英国工党计划取消这个具有悠久历史的参政议政机构，实在是个“让人摸不着头脑”的决定。在上议院的存废问题上，外界普遍认为它在英国政治体制中一直起着重要的制衡和把关作用，工党此举未来的走向备受关注。"
+ ],
+ "tags": [
+  "英国政治",
+  "工党",
+  "上议院",
+  "海外观察"
+ ],
+ "original_title": "Opinion | Two Cheers for the House of Lords",
+ "lang": "en",
+ "published": "2026-12-17T22:49:00+00:00",
+ "created": "2026-12-18T01:34:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
