@@ -1,0 +1,27 @@
+{
+ "key": "436d18c129",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?mod=rss_worldnews",
+ "title": "商务部长周四国会受审，芯片出口监管漏洞成焦点",
+ "summary": "美国商务部长鲁特尼克周四将出席国会听证会，就其机构在芯片出口监管和错失预警方面的失职接受质询。",
+ "body": [
+  "美国商务部长鲁特尼克（Howard Lutnick）周四将首次在国会山面临严厉质询，议员们的矛头直指其掌管的商务部在芯片出口监管上的疏忽和错失的预警信号。",
+  "这场听证会的核心议题是商务部如何处理关键技术的出口管制。此前，外界批评该机构在监督芯片流向时存在监管不严的问题，导致一些敏感技术可能流入了不该去的地方。",
+  "议员们预计将就具体的政策失误和执法漏洞向其讨说法。对于关注中美科技战和出口动态的海外华人来说，商务部的政策直接影响着相关高科技产业链的走向和合规要求。",
+  "> “商务部必须对其在芯片出口上的监管不力给出合理解释。”——国会相关议员"
+ ],
+ "tags": [
+  "商务部",
+  "芯片出口",
+  "国会听证",
+  "科技监管"
+ ],
+ "original_title": "Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat",
+ "lang": "en",
+ "published": "2026-12-17T00:00:00+00:00",
+ "created": "2026-12-18T08:15:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

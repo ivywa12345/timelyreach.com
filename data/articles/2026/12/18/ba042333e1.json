@@ -1,0 +1,27 @@
+{
+ "key": "ba042333e1",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/new-york-amazon-teamsters-zohran-mamdani-0ca35f67?mod=rss_opinion",
+ "title": "纽约市长“双标”惹众怒？放过工会却向其他人开刀",
+ "summary": "华尔街日报社论指出，纽约市长在处理劳资和商业问题时采取了双重标准，一方面对卡车司机工会网开一面，另一方面却大幅推高了其他企业和普通市民的成本，这种做法引发了争议。",
+ "body": [
+  "近日，《华尔街日报》发表社论指出，纽约市长在治理城市时似乎在效仿某种“社会主义方法”，在处理不同利益群体时标准不一，引发了外界对当地营商环境的担忧。",
+  "## 区别对待的政策",
+  "- 市长在政策上对卡车司机工会（Teamsters）网开一面，免去了许多潜在的压力和限制\n- 与此同时，通过各类行政和监管手段，实质性地提高了其他企业和市民的日常运营及生活成本",
+  "对于在纽约工作和生活的华人来说，营商成本的上升和政策的不确定性，最终都可能直接反映在大家的钱包、物价以及整体经济活力上，值得持续关注。"
+ ],
+ "tags": [
+  "纽约",
+  "经济民生",
+  "华尔街日报",
+  "工会"
+ ],
+ "original_title": "Amazon, Mamdani and the Socialist Method",
+ "lang": "en",
+ "published": "2026-12-17T22:50:00+00:00",
+ "created": "2026-12-18T08:13:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

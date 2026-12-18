@@ -1,0 +1,26 @@
+{
+ "key": "6d9ef7eceb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
+ "title": "铜价又双叒跌了！美联储加息和AI担忧拖累金属市场",
+ "summary": "由于市场担心美联储持续收紧货币政策以及人工智能发展带来的潜在影响，国际铜价及多数工业金属出现下跌，回吐了本周早些时候的涨幅。",
+ "body": [
+  "本周工业金属市场再遭打击，铜价在连涨数日后回落。主要原因在于市场对美联储（Federal Reserve）收紧货币政策的担忧持续发酵，同时各界对人工智能（AI）未来需求的种种疑虑也给整个金属市场的前景蒙上了一层阴影。",
+  "分析指出，美联储的紧缩政策往往会抑制经济活力，进而打击工业原材料需求；而近期围绕AI相关产业对大宗商品实际拉动效应的讨论，也让投资者在押注金属需求时变得更加谨慎，导致包括铜在内的多数工业金属价格承压下行。"
+ ],
+ "tags": [
+  "铜价",
+  "美联储",
+  "人工智能",
+  "工业金属",
+  "海外财经"
+ ],
+ "original_title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
+ "lang": "en",
+ "published": "2026-12-18T02:35:08+00:00",
+ "created": "2026-12-18T08:14:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "e2205f9acb",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+ "title": "减肥药又双叒叕有新选择！诺和诺德王牌替身要来？",
+ "summary": "诺和诺德推出全新减肥注射药物Glemway，同时靶向GLP-1和淀粉素（amylin），为美国减肥人群提供新选择。",
+ "body": [
+  "减肥药赛神仙又要热闹了！继Wegovy火遍全美之后，制药巨头诺和诺德（Novo Nordisk）又拿出一款全新的减肥注射药物Glemway，准备加入这场千亿级别的减脂大战。",
+  "## 双管齐下的减重黑科技",
+  "这款名为Glemway的新药可不是普通的GLP-1减肥针。根据MarketWatch的报道，它除了像前辈一样靶向GLP-1之外，还同时瞄准了另一种名为淀粉素（amylin）的肽。",
+  "这种双重机制的组合拳意味着它在控制食欲和减脂效果上可能会带来新的突破，也让那些对现有减肥药效果 plateau（瓶颈期）的患者有了更多期待。",
+  "## 钱包和健康又要面临新抉择",
+  "对于关注身材和健康的在美华人来说，减肥药的选择变多绝对是个好消息。不过大家最关心的还是上市后的价格以及保险能不能报销，毕竟之前的热门药物动辄上千美元的月开销让不少人直呼吃不消。新药入局能否带来价格战，让我们拭目以待。"
+ ],
+ "tags": [
+  "减肥药",
+  "诺和诺德",
+  "Glemway",
+  "健康生活",
+  "美国医疗"
+ ],
+ "original_title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+ "lang": "en",
+ "published": "2026-12-17T23:07:00+00:00",
+ "created": "2026-12-18T08:12:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

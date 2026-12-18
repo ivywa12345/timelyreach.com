@@ -1,0 +1,25 @@
+{
+ "key": "6d27f692a5",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
+ "title": "日本央行开会前夕，日债价格率先走跌",
+ "summary": "日本国债在东京早盘交易中价格下跌，市场正等待日本央行今日晚些时候公布的会议结果。",
+ "body": [
+  "日本央行（Bank of Japan）今天将公布最新货币政策会议结果，在此之前，日本国债（JGBs）在东京早盘交易中价格率先走跌。",
+  "市场目前正高度关注日本央行的这一举动，此次会议结果将直接影响接下来的市场走势和资金流向。"
+ ],
+ "tags": [
+  "日本央行",
+  "日本国债",
+  "金融市场",
+  "货币政策"
+ ],
+ "original_title": "JGBs Fall Ahead of BOJ Meeting Outcome",
+ "lang": "en",
+ "published": "2026-12-18T01:10:00+00:00",
+ "created": "2026-12-18T08:15:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

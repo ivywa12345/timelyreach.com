@@ -1,0 +1,28 @@
+{
+ "key": "cfa9148b56",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+ "title": "日元突然吐回涨幅！日本央行暗示：下次会议随时可能加息？",
+ "summary": "日本央行行长植田和男表示将在每次会议上评估政策调整，导致日元兑美元汇率回吐此前涨幅。",
+ "body": [
+  "近期打算换汇或者关注汇率的朋友注意了，日元兑美元在经历了一波上涨后，因为日本央行行长的一番话又把涨幅给吐回去了。",
+  "彭博社（Bloomberg）报道称，日本央行行长植田和男（Kazuo Ueda）日前公开表态，称央行将在未来的每一次货币政策会议上，都对政策调整进行评估，这其中自然也包括即将到来的下一次会议。",
+  "市场原本对日本央行的加息节奏有着各种猜测，植田和男这番“次次评估、皆有可能”的表态一出，立刻影响了外汇市场的走向，原本走强的日元迅速收窄了对美元的涨幅。",
+  "对于在海外的华人朋友来说，日元汇率的持续波动不仅影响着去日本旅游、海淘的成本，也牵动着全球外汇市场的神经。后续如果日本央行真的频繁调整货币政策，美元和日元的汇率可能还会继续“坐过山车”。"
+ ],
+ "tags": [
+  "日元汇率",
+  "日本央行",
+  "植田和男",
+  "美元",
+  "海外理财"
+ ],
+ "original_title": "Yen Pares Gains as Ueda Says Rates Assessed at Every Meeting",
+ "lang": "en",
+ "published": "2026-12-18T02:57:38+00:00",
+ "created": "2026-12-18T08:11:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

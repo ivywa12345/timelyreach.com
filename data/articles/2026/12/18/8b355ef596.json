@@ -1,0 +1,27 @@
+{
+ "key": "8b355ef596",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
+ "title": "从普通债券商到特朗普红人，这家华尔街老店凭啥通吃？",
+ "summary": "知名金融机构Cantor Fitzgerald从一家中型债券商转型为特朗普2.0时代的权力掮客，收入大幅飙升的同时也面临国会审查。",
+ "body": [
+  "华尔街老牌金融机构坎托·菲茨杰拉德（Cantor Fitzgerald）近年来完成了华丽转身，从一家普通的中型债券交易商，摇身一变成了特朗普新政府阵营里的重要权力推手。不过，伴随着业务和收入的大幅增长，这家公司也迎来了国会的高强度审视。",
+  "## 业务转型与国会审查",
+  "在首席执行官霍华德·卢特尼克（Howard Lutnick）的带领下，这家公司通过战略转型成功提升了创收能力。然而，随着他们在华盛顿政治圈的影响力与日俱增，国会议员们也开始对他们的商业运作和政治角色投去了密切关注的目光。",
+  "对于关注美国政治走向和金融监管的海外华人来说，这类华尔街巨头与新政府的深度绑定，往往会直接影响未来的税收政策、行业监管风向以及整体经济环境的走势。"
+ ],
+ "tags": [
+  "华尔街",
+  "特朗普",
+  "金融新闻",
+  "美国政治"
+ ],
+ "original_title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+ "lang": "en",
+ "published": "2026-12-18T02:08:00+00:00",
+ "created": "2026-12-18T08:11:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

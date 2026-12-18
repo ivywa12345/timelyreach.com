@@ -1,0 +1,25 @@
+{
+ "key": "d1d00e2670",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold",
+ "title": "英国央行意外按兵不动，英债市场却一点也高兴不起来？",
+ "summary": "英国央行近期意外宣布维持利率不变，但英国国债并没有迎来明显喘息机会，市场策略师同时对明年富时100指数的走势做出了预测。",
+ "body": [
+  "据彭博社（Bloomberg）报道，在英国央行（Bank of England）近期做出意外维持利率不变的决定后，英国国债（Gilts）并未获得太多实质性的缓解。尽管央行按兵不动，但投资者和市场情绪依然紧绷，显示出市场对英国整体经济和债务前景的重重担忧。",
+  "与此同时，金融市场策略师们也开始将目光投向更远的未来，并对明年英国富时100指数（FTSE 100）的走势进行了最新预测。在通胀压力和全球经济不确定性并存的背景下，英国资产的下一步走向备受瞩目。"
+ ],
+ "tags": [
+  "英国经济",
+  "英国央行",
+  "英国国债",
+  "海外投资"
+ ],
+ "original_title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
+ "lang": "en",
+ "published": "2026-12-18T07:54:06+00:00",
+ "created": "2026-12-18T08:13:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

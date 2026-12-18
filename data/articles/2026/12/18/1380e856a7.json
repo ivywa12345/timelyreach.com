@@ -1,0 +1,25 @@
+{
+ "key": "1380e856a7",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/french-police-gear-up-for-another-day-of-protests-on-saturday",
+ "title": "法国周末又双叒要游行！7万警察上街严防打砸抢",
+ "summary": "法国当局宣布周六将部署7万名警察上街，防止针对生活成本高涨的抗议活动演变成骚乱和打砸抢。",
+ "body": [
+  "法国当局正严阵以待，准备应对周六再次爆发的抗议浪潮。为了防止高生活成本游行演变成大规模骚乱和打砸抢，法国警方决定大手笔部署 **7万名** 警察上街维持秩序。",
+  "这次抗议的核心导火索是民众对生活成本不断攀升的强烈不满。面对持续的通货膨胀和经济压力，法国民众走上街头表达诉求，但也让当地安全部门捏了一把汗，不得不调集重兵严加防范。"
+ ],
+ "tags": [
+  "法国新闻",
+  "海外动态",
+  "游行示威",
+  "欧洲生活"
+ ],
+ "original_title": "French Police Gear Up for Another Day of Protests on Saturday",
+ "lang": "en",
+ "published": "2026-12-18T07:56:52+00:00",
+ "created": "2026-12-18T08:11:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "7f0c98a38e",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/ndaa-congress-republicans-national-defense-57d297cb?mod=rss_opinion",
+ "title": "连发65年的国防法案，今年卡壳了？",
+ "summary": "美国国会正艰难推进一项已连续通过65年的关键国防法案，两党博弈让这项传统立法陷入僵局。",
+ "body": [
+  "连着65年没断过的美国年度国防法案，今年居然在国会卡壳了，连《华尔街日报》编辑部都忍不住吐槽这是“国家功能失调”。",
+  "作为一项惯例，国会每年都会顺利通过国防授权法案，为美军提供资金和政策指导。但今年由于两党在各项政策和修正案上争执不下，立法进程步履维艰，暴露出美国政治极化下的治理困境。"
+ ],
+ "tags": [
+  "美国国会",
+  "国防法案",
+  "两党博弈",
+  "政治新闻"
+ ],
+ "original_title": "The National Dysfunction Authorization Act",
+ "lang": "en",
+ "published": "2026-12-17T22:56:00+00:00",
+ "created": "2026-12-18T08:11:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

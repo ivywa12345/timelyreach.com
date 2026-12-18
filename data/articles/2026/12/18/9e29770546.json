@@ -1,0 +1,27 @@
+{
+ "key": "9e29770546",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-kremlin-vs-christianity-130e393d?mod=rss_worldnews",
+ "title": "克里姆林宫为何容不下乌克兰的教堂？",
+ "summary": "华尔街日报发表评论文章指出，俄罗斯在乌克兰战事中残酷破坏当地教堂，企图以此彻底摧毁乌克兰的独特文化。",
+ "body": [
+  "最近有评论指出，莫斯科在乌克兰的军事行动不仅是领土争夺，更带有明显的文化消灭意图，其中宗教场所成了重点打击目标。",
+  "根据《华尔街日报》专栏作者安德鲁·莫罗兹（Andrew Moroz）的分析，克里姆林宫通过残酷破坏乌克兰的各类教堂，试图从根源上抹杀乌克兰的民族文化和历史认同。",
+  "对于关注海外地缘政治与文化冲突的华人来说，这场冲突展现了文化符号在现代战争中如何遭到系统性的摧毁。"
+ ],
+ "tags": [
+  "乌克兰局势",
+  "俄罗斯",
+  "文化冲突",
+  "宗教场所",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | The Kremlin vs. Christianity",
+ "lang": "en",
+ "published": "2026-12-17T22:31:00+00:00",
+ "created": "2026-12-18T08:12:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "c5e5c3a884",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+ "title": "新加坡股市最近回调，反而是个上车的好机会？",
+ "summary": "摩根大通（J.P. Morgan）分析指出，新加坡股市最近的回调可能为投资者打开了一个更好的入场点。",
+ "body": [
+  "摩根大通（J.P. Morgan）最新报告指出，新加坡股市近期经历了一波回调，但这也可能给投资者带来了难得的买入良机，提供了更好的进场位置。",
+  "对于关注东南亚市场的海外华人投资者来说，此次股市的调整或许是重新审视新加坡资产配置、寻找优质标的的一个窗口期。"
+ ],
+ "tags": [
+  "新加坡股市",
+  "摩根大通",
+  "投资理财",
+  "海外资产配置"
+ ],
+ "original_title": "Singapore Stocks’ Recent Correction Likely Offers Buying Opportunity",
+ "lang": "en",
+ "published": "2026-12-18T07:36:00+00:00",
+ "created": "2026-12-18T08:14:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
