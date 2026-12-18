@@ -1,0 +1,28 @@
+{
+ "key": "4adf1cc5f9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+ "title": "美光科技指引不及预期，亚洲科技股涨势遭遇“急刹车”",
+ "summary": "受美光科技（Micron Technology）发布的疲软业绩指引影响，此前由美股科技板块带动的亚洲市场上涨行情出现转折。",
+ "body": [
+  "美股前几日的科技热潮在亚洲市场戛然而止。受芯片巨头美光科技（Micron Technology）发布的业绩指引表现平平影响，投资者情绪迅速降温，亚洲股市周四普遍失去动力，此前积累的上涨动能被一扫而空。",
+  "## 芯片股为何成了“泄气包”",
+  "这次行情的转折点在于美光科技对未来销售预期的“不够给力”。虽然此前AI热潮推动了整个科技板块走高，但当美光科技交出了一份令市场挑剔的财务指引时，华尔街的乐观情绪瞬间被浇了一盆冷水。这种悲观情绪迅速传导至亚洲芯片产业链，导致区域内相关科技股普遍回调。",
+  "对于咱们在美华人来说，这不仅仅是股市波动的问题。如果你手头持有科技板块的股票或ETF，近期可能需要关注相关企业财报的动态调整。虽然AI浪潮是大趋势，但随着市场对科技股预期越来越高，任何细微的“不及预期”都可能导致股价剧烈震荡，大家在做资产配置时切记要多看几家券商的研报，控制好仓位。"
+ ],
+ "tags": [
+  "美光科技",
+  "美股",
+  "亚洲股市",
+  "芯片行业",
+  "投资理财"
+ ],
+ "original_title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
+ "lang": "en",
+ "published": "2026-12-18T07:48:00+00:00",
+ "created": "2026-12-18T20:32:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

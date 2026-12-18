@@ -1,0 +1,26 @@
+{
+ "key": "5b0b11ee51",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+ "title": "币安被盗63亿美元前夕，神秘初创公司竟“神预言”？",
+ "summary": "在币安遭遇创纪录的63亿美元黑客盗币事件前几周，一家名不见经传的初创公司CITA Lab曾发布防范网络攻击的建议，其背后的神秘背景引发关注。",
+ "body": [
+  "在加密货币交易所币安（Binance）遭遇高达 **63亿美元** 的黑客盗币事件发生前几周，一家名为CITA Lab的低调初创公司曾公开发布过关于企业如何加强网络安全防御的建议。",
+  "根据彭博社（Bloomberg）记者本·韦斯（Ben Weiss）的报道，这起发生在10月中旬的盗窃案创下了加密货币历史上的最高纪录，而CITA Lab在此之前发布的防御指南也让这家神秘公司浮出水面，引发了外界的种种猜测。",
+  "目前，这起巨额盗币事件的具体细节仍在调查中，这不仅给涉事交易所带来了巨大的信任与合规压力，也再次敲响了加密资产安全的警钟。"
+ ],
+ "tags": [
+  "币安",
+  "加密货币",
+  "黑客攻击",
+  "网络安全"
+ ],
+ "original_title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+ "lang": "en",
+ "published": "2026-12-18T19:00:09+00:00",
+ "created": "2026-12-18T20:34:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

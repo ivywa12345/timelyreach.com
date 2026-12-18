@@ -1,0 +1,26 @@
+{
+ "key": "a9da80cf98",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/lowering-the-fiduciary-bar-b10caa0e?mod=rss_markets_main",
+ "title": "投资顾问的责任门槛要降低？专家直呼不妥",
+ "summary": "华尔街日报发表评论文章探讨金融服务中的受托责任（Fiduciary Duty）问题，指出简单的清单无法替代真正的问责制。",
+ "body": [
+  "近日，《华尔街日报》刊登了一篇关于金融投资顾问责任的评论文章，引发了业界对投资者保护机制的讨论。文章核心指出，虽然提供业务核对清单（checklist）在日常操作中很有用，但它绝对不能等同于真正的受托责任与问责机制。",
+  "在金融理财领域，受托责任要求专业人士必须将客户的利益放在首位。然而，近期一些行业动向试图通过简化流程或使用合规清单来替代严格的法律问责，这让不少业内人士和投资者感到担忧。",
+  "对于海外华人来说，无论是找理财规划师还是管理退休账户，把好资产安全关至关重要。如果顾问的责任标准被悄悄降低，普通投资者在遭遇不当推销或利益冲突时，维权可能就会变得更加困难。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "投资理财",
+  "受托责任",
+  "华人理财"
+ ],
+ "original_title": "Opinion | Lowering the Fiduciary Bar",
+ "lang": "en",
+ "published": "2026-12-16T20:47:00+00:00",
+ "created": "2026-12-18T20:33:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

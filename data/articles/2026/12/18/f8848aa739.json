@@ -1,0 +1,25 @@
+{
+ "key": "f8848aa739",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-eyes-more-panda-bonds-in-effort-to-expand-global-presence",
+ "title": "拉美最大经济体坐不住了！巴西计划明年赴中国发“熊猫债”",
+ "summary": "巴西总统卢拉政府计划明年在中国发行更多以人民币计价的债券（熊猫债），旨在拓宽融资渠道并扩大其在国际债务市场的全球影响力。",
+ "body": [
+  "在总统路易斯·伊纳西奥·卢拉·达席尔瓦（Luiz Inácio Lula da Silva）政府的推动下，巴西正计划明年在中国发行更多以人民币计价的债券，也就是大家常说的“熊猫债”。",
+  "彭博社（Bloomberg）记者 Martha Beck 报道指出，巴西此举的核心目的是为了进一步多元化其资金来源，同时在全球债务市场上增强自身的存在感和影响力。"
+ ],
+ "tags": [
+  "巴西",
+  "熊猫债",
+  "人民币",
+  "国际金融"
+ ],
+ "original_title": "Brazil Eyes More Panda Bonds in Effort to Expand Global Presence",
+ "lang": "en",
+ "published": "2026-12-18T19:21:16+00:00",
+ "created": "2026-12-18T20:33:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
