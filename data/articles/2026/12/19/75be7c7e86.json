@@ -1,0 +1,31 @@
+{
+ "key": "75be7c7e86",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/19/us-news/three-wounded-in-bronx-homeless-shelter-knife-attack-suspect-on-the-run/",
+ "title": "纽约布朗克斯流血冲突：庇护所爆发持刀伤人，保安等3人受伤嫌犯仍在逃",
+ "summary": "周五傍晚，纽约布朗克斯区一家过渡性庇护所发生持刀伤人事件，口角升级为暴力冲突，造成一名保安在内的三人受伤入院，嫌疑人目前仍在逃。",
+ "body": [
+  "周五傍晚，纽约布朗克斯区（Bronx）的一家流血冲突震惊了当地社区——一家流星庇护所内爆发口角并升级为持刀袭击，导致包括一名保安在内的 **3名男子受伤** 送医，嫌疑人目前仍在全力追捕中。",
+  "## 冲突升级与伤情",
+  "警方表示，这起事件发生在周五晚上6点左右，地点位于南布朗克斯东165街和公园大道交汇处的“何塞·伊斯rael·洛佩斯过渡性住房计划”（Jose Israel Lopez Transitional Housing Program）内。当时现场爆发了激烈的言语争执，随后迅速演变成肢体冲突。",
+  "- 49岁的庇护所保安上前劝架时，右臂遭嫌疑人砍伤\n- 29名男子头部右侧被划伤\n- 39名男子颈部不幸中刀",
+  "紧急救援人员迅速将这三名伤者送往纽约市健康+医院/林肯分院（NYC Health + Hospitals/Lincoln），所幸经救治后伤情均保持稳定，预计能够幸存。",
+  "## 嫌犯仍在逃",
+  "袭击发生后，凶手立刻逃离了现场。好在庇护所的工作人员已经向警方指认了嫌疑人身份，目前警方正在展开搜捕。涉事的庇护所是一家全天候的过渡性住房设施，主要用于帮助无家可归的家庭寻找永久住所。"
+ ],
+ "tags": [
+  "纽约治安",
+  "布朗克斯",
+  "庇护所",
+  "持刀伤人",
+  "突发新闻"
+ ],
+ "original_title": "Knife-wielding attacker wounds three at Bronx homeless shelter, flees",
+ "lang": "en",
+ "published": "2026-12-19T22:53:10+00:00",
+ "created": "2026-12-19T23:01:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

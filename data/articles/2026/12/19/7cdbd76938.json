@@ -1,0 +1,26 @@
+{
+ "key": "7cdbd76938",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/pharma/the-biotech-company-bringing-magic-mushrooms-to-big-pharma-8f8c92c5?mod=rss_Technology",
+ "title": "迷幻蘑菇要进大药厂了？华尔街日报独家探秘神秘工厂",
+ "summary": "华尔街日报记者独家探访了一家正在为迷幻药物热潮做准备的生物科技工厂，揭秘“神奇蘑菇”走向主流医药市场的幕后进展。",
+ "body": [
+  "说到“神奇蘑菇”（magic mushrooms），很多人可能会联想到派对或是亚文化，但现在，这种能致幻的天然植物正大步迈向正规的大制药公司。最近，华尔街日报（Wall Street Journal）记者罗伯托·费尔德曼（Roberto Ferdman）获得了独家探访机会，带大家直击一家正在积极备战迷幻药物热潮的现代化工厂。",
+  "近年来，科学界对迷幻物质在精神健康治疗方面的潜力越来越感兴趣，许多初创公司和生物科技企业纷纷入局。这家被探访的工厂正是这一浪潮中的急先锋，他们正试图把传统认知中的“致幻剂”转化为能够合法治疗抑郁症、焦虑症等心理疾病的严肃药品。",
+  "随着FDA（美国食品药品监督管理局）对精神类创新药物的态度逐渐开放，大药厂们也开始闻风而动。如果这类药物未来成功获批上市，不仅会彻底改变精神医学的治疗版图，也将为相关生物科技公司带来巨大的商业机遇。"
+ ],
+ "tags": [
+  "生物科技",
+  "迷幻蘑菇",
+  "医药创新",
+  "华尔街日报"
+ ],
+ "original_title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma",
+ "lang": "en",
+ "published": "2026-12-15T19:30:00+00:00",
+ "created": "2026-12-19T23:00:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

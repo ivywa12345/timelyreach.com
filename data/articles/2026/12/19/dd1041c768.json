@@ -1,0 +1,26 @@
+{
+ "key": "dd1041c768",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
+ "title": "罕见！美军轰炸运毒船竟然还留了活口",
+ "summary": "美国军方在东太平洋对一艘涉嫌走私毒品的船只发动打击，船上三人奇迹生还。这是美军打击贩毒行动中少见的生还案例。",
+ "body": [
+  "周五，美国军方在东太平洋对一艘涉嫌走私毒品的船只发动了军事打击，但令人意外的是，**3名船员**在袭击中奇迹般获救生还。据彭博社报道，这种人员全部生还的结果在拜登政府近期的打击疑似贩毒集团行动中是非常罕见的。",
+  "长期以来，美军在南美和东太平洋海域打击海上毒品走私的行动频繁，通常这类针对高速走私船的军事打击很少有人员幸存。此次行动的具体细节以及这三名幸存者的后续处置情况，军方目前尚未披露更多信息。",
+  "对于在海外尤其是经常关注国际安全与拉美动态的华人来说，美军在周边海域的打击行动往往关系到区域安全和国际供应链。虽然这起事件暂未直接影响到普通人的日常生活，但它也再次引发了外界对美军海上反毒行动力度和效果的关注。"
+ ],
+ "tags": [
+  "美军",
+  "毒品走私",
+  "东太平洋",
+  "军事打击"
+ ],
+ "original_title": "Three People Survive US Strike on Suspected Drug-Smuggling Boat",
+ "lang": "en",
+ "published": "2026-12-19T20:55:54+00:00",
+ "created": "2026-12-19T23:01:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

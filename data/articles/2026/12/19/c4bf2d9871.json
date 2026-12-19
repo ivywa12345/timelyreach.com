@@ -1,0 +1,26 @@
+{
+ "key": "c4bf2d9871",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/bangladesh-clashes-leave-seven-dead-as-violence-spreads",
+ "title": "孟加拉国抗议冲突急剧升级：已致7死75伤",
+ "summary": "孟加拉国周六爆发安全部队与被禁政党阿拉姆联盟成员的严重冲突，造成7人死亡、至少75人受伤。",
+ "body": [
+  "孟加拉国周六（当地时间）局势骤然紧张，安全部队与被取缔的政党阿拉姆联盟（Awami League）及其附属组织的支持者爆发了激烈冲突，目前已知造成 **7人死亡**、**至少75人受伤**。",
+  "根据当地媒体《Prothom Alo》的报道，这场流血冲突是随着抗议活动不断蔓延而引发的。安全部队在维持秩序的过程中与抗议者发生正面交锋，导致伤亡人数迅速攀升。",
+  "阿拉姆联盟及其相关团体此前已被当局禁止活动，此次冲突凸显出当地政局动荡加剧，社会安全风险仍在持续扩大。"
+ ],
+ "tags": [
+  "孟加拉国",
+  "抗议冲突",
+  "国际新闻",
+  "安全局势"
+ ],
+ "original_title": "Bangladesh Clashes Leave Seven Dead as Violence Spreads",
+ "lang": "en",
+ "published": "2026-12-19T21:34:56+00:00",
+ "created": "2026-12-19T23:00:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

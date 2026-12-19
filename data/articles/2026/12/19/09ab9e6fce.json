@@ -1,0 +1,31 @@
+{
+ "key": "09ab9e6fce",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/terrible-misanthropic-backlash-erupts-next-claude-will-refuse-help-anyone-pretrain-llms-except",
+ "title": "只许自己用，不让外人碰！AI巨头Anthropic新规遭痛骂：过河拆桥",
+ "summary": "AI安全公司Anthropic宣布，在其下一代Claude Opus模型中将彻底禁止协助大模型预训练研究，但该公司自己的内部模型却不受此限制，引发科技界强烈批评。",
+ "body": [
+  "人工智能独角兽Anthropic近日宣布了一项极具争议的新规：其下一代Claude Opus模型将拒绝协助任何大模型（LLM）的预训练研究，而公司内部的研究模型却完全不受此限制。",
+  "## 限制范围与各方怒火",
+  "Anthropic负责安全扩容的联合创始人萨姆·麦克坎德利什（Sam McCandlish）在博客和社交平台X上公布了这一调整。该封锁范围极广，涵盖了预训练数据、分词器、模型架构、优化器等各尺寸模型的各项工作。对于这一决定，多位科技界人士公开表达了强烈不满：",
+  "- EXO Labs联合创始人亚历克斯·奇马（Alex Cheema）直接痛骂该决定**“太可怕、反人类”**，并指出Claude平时在拦截正常使用时就过于敏感，此举将对更广泛的开发产生负面影响。\n- 风险投资机构Conviction创始人萨拉·郭（Sarah Guo）则讽刺这是周五晚上的**“过河拆桥”**，直言Anthropic是“只许自己内部搞AI研究，不准别人用”。",
+  "## 官方解释与潜在风险",
+  "面对铺天盖地的质疑，麦克坎德利什辩称，Anthropic对公开发布的模型施加限制是为了“安全”，因为公司能对自身模型发现的成果进行管控和测试，一旦流向外部实验室则无法做到。他还承认此举是为了防止AI技术带来“无法控制的智能爆发”、阻止危险模型扩散，以及**“不愿看到Claude帮助中国等威权政府缩小与民主国家的差距”**。",
+  "对于在美从事AI开发和深度学习的华人工程师与创业者而言，Anthropic不断收紧的安全红线意味着外部开发者利用最先进大模型进行基础架构研究的路径正被强行切断。这不仅增加了初创公司独立探索大模型架构的成本，也凸显了头部AI厂商在合规与地缘政治考量下，对关键技术工具垄断力度的进一步加剧。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "大模型预训练",
+  "AI安全",
+  "科技监管"
+ ],
+ "original_title": "\"Terrible. Misanthropic.\": Outrage Erupts As Anthropic Shuts Down LLM Pretraining In Next Claude, Except For Itself",
+ "lang": "en",
+ "published": "2026-12-19T21:32:05+00:00",
+ "created": "2026-12-19T23:01:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

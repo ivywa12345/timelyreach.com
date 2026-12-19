@@ -1,0 +1,27 @@
+{
+ "key": "a44da3b0f0",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=rss_Technology",
+ "title": "砸下上百亿！阿斯利康豪赌减肥药市场",
+ "summary": "制药巨头阿斯利康宣布将以高达112亿美元的价格收购美国减肥药公司Rhythm Pharmaceuticals，正式进军罕见病肥胖治疗领域。",
+ "body": [
+  "制药巨头阿斯利康（AstraZeneca）近日宣布了一笔重磅交易，计划以最高 **112亿美元** 的价格收购美国专注于肥胖症治疗的生物制药公司 Rhythm Pharmaceuticals。",
+  "## 瞄准罕见肥胖治疗",
+  "通过这笔收购，阿斯利康将进一步扩大其在制药领域的业务版图，特别是将其产品线延伸到了罕见病肥胖治疗这一潜力巨大的全新领域。",
+  "这不仅显示出各大药企对当前火热的减肥药市场的持续看好，也标志着阿斯利康正在通过大手笔并购来寻找新的业绩增长点。"
+ ],
+ "tags": [
+  "阿斯利康",
+  "减肥药",
+  "医药收购",
+  "美股"
+ ],
+ "original_title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+ "lang": "en",
+ "published": "2026-12-15T10:09:00+00:00",
+ "created": "2026-12-19T23:01:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

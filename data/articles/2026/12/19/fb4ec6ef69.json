@@ -1,0 +1,27 @@
+{
+ "key": "fb4ec6ef69",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews",
+ "title": "美军轰炸疑似毒船：3人侥幸活下来，将成关键突破口？",
+ "summary": "美军对一艘疑似毒品的船只发动打击，救出3名幸存者。这几人将被送往哥伦比亚，可能为特朗普政府的致命船只打击行动提供罕见的一手证词。",
+ "body": [
+  "美军近日对一艘疑似运毒的船只发动了军事打击，目前已成功救出3名幸存者。这几名幸存者目前正被移交给哥伦比亚，他们的出现可能会揭开更多内幕。",
+  "## 关键证人带来新视角",
+  "这次打击行动造成了人员伤亡，而这3名幸存者的获救尤为引人注目。相关报道指出，他们未来很可能成为外界了解特朗普（Trump）政府针对海上疑似毒船开展的致命打击行动的重要知情人。",
+  "长期以来，这类军事行动的细节外界很难全面掌握，这几位幸存者的第一手证词将填补很多信息空白，引发了各方关注。"
+ ],
+ "tags": [
+  "美军打击",
+  "毒船",
+  "突发新闻",
+  "哥伦比亚"
+ ],
+ "original_title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
+ "lang": "en",
+ "published": "2026-12-19T19:19:00+00:00",
+ "created": "2026-12-19T23:00:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
