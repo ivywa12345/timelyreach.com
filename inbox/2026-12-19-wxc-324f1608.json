@@ -1,0 +1,19 @@
+{
+  "title": "法国Mistral发布新模型称可比肩中国开放模型",
+  "summary": "法国AI企业Mistral联手英伟达发布Mistral 5 Nano和Flash两款新模型，第三方评测显示其综合智能得分位列全球开放权重模型第三。",
+  "body": [
+    "法国AI企业Mistral半个月前刚把中国智谱的最新大模型搬上自己的云平台，如今高管却表示已没有充分理由再使用中国大模型。12月17日，Mistral联手英伟达发布Mistral 5 Nano和Flash两款新模型，称能以更小的参数规模实现与DeepSeek、智谱、通义千问等中国大模型相当的性能。",
+    "不过第三方评测机构Artificial Analysis的结果显示，全球开放权重大模型综合智能得分前两名仍是中国月之暗面的Kimi和DeepSeek，Mistral位列第三：Flash以40分居中国以外模型之首，仅次于Kimi K3.1 Pro的47分和DeepSeek V4.1 Flash的41分，Nano以36分位列第五。两款模型均采用混合专家架构，支持图像和文本输入，上下文窗口达100万Token。",
+    "成立于2023年的Mistral是欧洲少数能参与全球前沿大模型竞争的企业，今年9月完成30亿欧元D轮融资，创下欧洲未上市科技企业股权融资规模纪录。与中国同行相比，Mistral尚未建立明显成本优势：评测中其Flash与DeepSeek V4.1 Flash单项任务平均费用分别为0.83美元和0.86美元。"
+  ],
+  "images": [],
+  "source_name": "科工力量",
+  "source_url": "https://www.wenxuecity.com/news/2026/12/19/126871677.html",
+  "board": "finance",
+  "tags": [
+    "Mistral",
+    "人工智能",
+    "开放权重模型"
+  ],
+  "created": "2026-12-19T12:10:33Z"
+}
