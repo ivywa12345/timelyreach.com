@@ -1,0 +1,26 @@
+{
+ "key": "5c87c202f2",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=rss_Technology",
+ "title": "全球大乱！黑客突然疯狂袭击美国企业",
+ "summary": "由于网络攻击导致全球企业业务中断，美国企业界正忙于应对，同时美国将派遣海军陆战队前往关塔那摩湾进行军事演习，并关注特斯拉首批Cybercab买家。",
+ "body": [
+  "最近，全美企业界正手忙脚乱地应对一波突如其来的网络攻击。根据《华尔街日报》的报道，这场大规模的黑客袭击已经导致全球多家企业的日常业务陷入瘫痪，相关公司正在紧急排查和抢修中。",
+  "除了企业遭遇网络安全危机外，近期还有两件备受关注的动态：一是美国军方即将派遣海军陆战队前往关塔那摩湾（Guantanamo Bay）开展军事演习；二是市场正密切关注特斯拉（Tesla）首批自动驾驶出租车Cybercab的买家都是谁。",
+  "对海外华人来说，网络安全事件频发提醒我们在日常生活中要更加注意个人账户安全。无论是网银、邮箱还是工作系统，建议都开启双重认证，谨防黑客趁虚而入造成经济损失。"
+ ],
+ "tags": [
+  "网络安全",
+  "美国企业",
+  "黑客袭击",
+  "海外关注"
+ ],
+ "original_title": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
+ "lang": "en",
+ "published": "2026-12-19T11:49:00+00:00",
+ "created": "2026-12-19T14:07:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

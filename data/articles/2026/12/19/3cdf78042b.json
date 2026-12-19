@@ -1,0 +1,30 @@
+{
+ "key": "3cdf78042b",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+ "title": "华尔街热炒“芯片美元”？专家泼冷水：这理论有致命漏洞！",
+ "summary": "华尔街最近流行一个新词“芯片美元”（Chipdollar），认为人工智能和半导体正在取代石油，成为支撑美国美元霸权的新支柱。然而，有分析指出这个新理论存在致命缺陷。",
+ "body": [
+  "最近华尔街金融圈里流传着一个新概念——“芯片美元”（Chipdollar），意思是随着人工智能和半导体产业的蓬勃发展，全球围绕AI和芯片的贸易正在取代传统的石油，成为支撑美国美元强势的新引擎。",
+  "## 华尔街的新幻想",
+  "过去几十年里，美元的全球霸权很大程度上依托于“石油美元”（Petrodollar），即全球石油交易主要以美元结算。而现在，随着AI浪潮席卷全球，高盛等机构和市场分析人士开始注意到，全球科技巨头对美国芯片和AI技术的庞大需求，正在让美元绑定高科技产业。",
+  "## 致命漏洞在哪里",
+  "然而，MarketWatch专栏作家伊莎贝尔·王（Isabel Wang）指出，这种“芯片美元”理论其实站不住脚，背后隐藏着不小的风险和致命漏洞，无法真正复刻当年石油美元的持久支撑力。",
+  "对于远在海外的华人来说，美元汇率的波动直接关系到大家的钱包、海淘成本以及美元资产的配置。虽然AI概念火热，但实体经济和国际贸易的底层逻辑远比想象中复杂，后续走势仍需密切关注。"
+ ],
+ "tags": [
+  "美元",
+  "华尔街",
+  "人工智能",
+  "芯片",
+  "经济趋势"
+ ],
+ "original_title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+ "lang": "en",
+ "published": "2026-12-19T13:20:00+00:00",
+ "created": "2026-12-19T14:10:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

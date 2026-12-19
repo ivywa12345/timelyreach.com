@@ -1,0 +1,27 @@
+{
+ "key": "b5201321b7",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/japan-to-give-ukraine-3-5-billion-in-budget-aid-zelenskyy-says",
+ "title": "大手笔！泽连斯基：日本将向乌克兰提供35亿美元预算援助",
+ "summary": "乌克兰总统泽连斯基宣布，日本将通过世界银行机制向乌克兰提供35亿美元的预算援助，以帮助基辅填补不断扩大的资金缺口。",
+ "body": [
+  "乌克兰总统弗拉基米尔·泽连斯基（Volodymyr Zelenskyy）日前透露，日本政府将向乌克兰追加提供 **35亿美元** 的财政支持，这笔资金将用于填补基辅目前不断扩大的国家预算资金缺口。",
+  "据了解，这笔资金并非直接打款，而是通过世界银行（World Bank）的相关机制进行发放，主要用于支持乌克兰政府的各项国家预算项目，确保战时国家基础运转和公共开支。",
+  "随着冲突持续，乌克兰面临着巨大的财政压力，国际社会的持续资金输血对其维持政府运转至关重要。日本此次出手相助，无疑为乌克兰解了燃眉之急。"
+ ],
+ "tags": [
+  "日本",
+  "乌克兰",
+  "泽连斯基",
+  "国际援助",
+  "世界银行"
+ ],
+ "original_title": "Japan to Give Ukraine $3.5 Billion in Budget Aid, Zelenskyy Says",
+ "lang": "en",
+ "published": "2026-12-19T11:21:49+00:00",
+ "created": "2026-12-19T14:09:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

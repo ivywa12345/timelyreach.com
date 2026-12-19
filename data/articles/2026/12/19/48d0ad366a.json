@@ -1,0 +1,25 @@
+{
+ "key": "48d0ad366a",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/ilsky-refinery-in-southern-russia-may-be-on-fire-nasa-data-show",
+ "title": "乌军夜袭俄罗斯南部炼油厂，现场火光冲天！",
+ "summary": "乌克兰方面表示，其武装部队于夜间袭击了俄罗斯南部克拉斯诺达尔地区的伊尔斯基炼油厂，此前当地官员曾报告无人机袭击后发生火灾。",
+ "body": [
+  "乌克兰军方近日证实，乌军在夜间对位于俄罗斯南部克拉斯诺达尔地区（Krasnodar region）的伊尔斯基炼油厂（Ilsky refinery）发动了打击。",
+  "在此之前，俄罗斯当地官员曾对外通报称，该地区在遭遇无人机袭击后，一处未明确指明的工业设施发生了火灾，随后乌方确认了此次军事行动。"
+ ],
+ "tags": [
+  "乌克兰局势",
+  "俄罗斯炼油厂",
+  "无人机袭击",
+  "俄乌冲突"
+ ],
+ "original_title": "Ukraine Says It Struck Ilsky Refinery in Southern Russia",
+ "lang": "en",
+ "published": "2026-12-19T11:12:01+00:00",
+ "created": "2026-12-19T14:07:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

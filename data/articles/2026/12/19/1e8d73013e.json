@@ -1,0 +1,29 @@
+{
+ "key": "1e8d73013e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/regulation/attorneys-general-sue-cftc-over-sports-betting-rule-9afe046b?mod=rss_markets_main",
+ "title": "体育赛事也能当期货买？美国多州总检察长联手把监管机构告了！",
+ "summary": "美国多个州的检察长对商品期货交易委员会（CFTC）提起诉讼，抗议其允许在受联邦监管的预测市场上进行体育博彩的新规。",
+ "body": [
+  "近日，美国多个州的检察长（Attorneys General）联合将美国商品期货交易委员会（CFTC）告上法庭，起因是该机构出台了一项新规，允许在受联邦交易法管辖的预测市场（Prediction markets）上进行体育博彩。",
+  "## 争议焦点在哪",
+  "这起诉讼的核心在于体育博彩的监管权限。长期以来，体育博彩主要由各州法律进行监管，而预测市场则属于联邦商品期货交易委员会的管辖范围。州检察长们认为，将体育博彩引入预测市场并受联邦法律监管，不仅越权，还可能打破现有的博彩监管平衡。",
+  "## 对在美华人的影响",
+  "对于喜欢在美投资或关注新兴预测市场的华人来说，这起诉讼意味着相关的创新金融产品短期内将面临法律战和不确定性。无论是参与预测市场还是关注相关政策，都需要密切留意各州与联邦之间的博彩监管博弈，防范潜在的政策风险。"
+ ],
+ "tags": [
+  "体育博彩",
+  "预测市场",
+  "CFTC",
+  "美国法律",
+  "财经新闻"
+ ],
+ "original_title": "Attorneys General Sue CFTC Over Sports Betting Rule",
+ "lang": "en",
+ "published": "2026-12-14T23:13:00+00:00",
+ "created": "2026-12-19T14:10:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

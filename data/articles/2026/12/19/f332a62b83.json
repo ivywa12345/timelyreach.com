@@ -1,0 +1,26 @@
+{
+ "key": "f332a62b83",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+ "title": "美元指数本周小幅上涨，这波走势你怎么看？",
+ "summary": "华尔街日报美元指数本周上涨0.69%至100.65，其中单日上涨0.2%，在过去的五个交易日中有四天实现上涨。",
+ "body": [
+  "如果你最近关注外汇市场，可能会注意到美元正在悄悄回血。根据《华尔街日报》的数据，WSJ美元指数（WSJ Dollar Index）在本周录得了**0.69%**的涨幅，最终收于100.65点。",
+  "从具体的交易日表现来看，美元的这波上涨并不是“一日游”。在过去的五个交易日里，该指数有四个交易日都在往上涨，单日最高曾录得0.2%的涨幅，显示出近期相对稳健的上升势头。",
+  "对于身在海外的华人来说，汇率的波动直接关系到大家的钱包。不管是近期有汇款回国需求，还是打算在美国配置资产、旅游消费，美元的走强都意味着需要多关注汇率变化带来的影响。"
+ ],
+ "tags": [
+  "美元汇率",
+  "华尔街日报",
+  "外汇市场",
+  "海外理财"
+ ],
+ "original_title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+ "lang": "en",
+ "published": "2026-12-18T22:36:00+00:00",
+ "created": "2026-12-19T14:07:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

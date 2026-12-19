@@ -1,0 +1,25 @@
+{
+ "key": "060a70256f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+ "title": "津巴布韦最大银行突然自愿放弃南非牌照，到底咋回事？",
+ "summary": "津巴布韦最大商业银行CBZ控股宣布自愿交回其在南非的牌照。该牌照此前并不允许其在南非开展商业银行业务。",
+ "body": [
+  "津巴布韦最大的借贷机构 CBZ控股公司（CBZ Holdings Ltd.）近日表示，他们已经 **自愿放弃** 了在邻国南非的银行牌照。根据彭博社的报道，这家金融巨头解释说，这个南非牌照其实并不能让他们在当地开展真正的商业银行业务。",
+  "近年来，随着区域经济合作和跨境贸易的增加，不少非洲国家的金融机构都在积极布局周边市场。CBZ控股作为津巴布韦国内的龙头银行，此举引发了当地金融圈的关注。不过，从官方披露的信息来看，这次放弃牌照并非是被强制吊销，而是银行自身主动做出的商业调整。"
+ ],
+ "tags": [
+  "津巴布韦",
+  "南非银行",
+  "CBZ控股",
+  "海外金融"
+ ],
+ "original_title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+ "lang": "en",
+ "published": "2026-12-19T09:53:24+00:00",
+ "created": "2026-12-19T14:09:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "98020ec902",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+ "title": "刚果（金）疫情战乱交加，国际货币基金组织紧急砸钱5.3亿！",
+ "summary": "国际货币基金组织（IMF）近日宣布，将向刚果（金）追加约5.3亿美元的贷款，以帮助该国应对埃博拉疫情和东部的武装冲突。目前，IMF在该国的贷款总额已超过30亿美元。",
+ "body": [
+  "国际货币基金组织（IMF）近日大手一挥，给正处在水深火热中的刚果（金）民主共和国（Democratic Republic of Congo）送去了救命钱。这一次，他们直接把贷款额度调高了约 **5.3亿美元**，这也让IMF在刚果（金）的两个贷款项目总金额突破了 **30亿美元** 大关。",
+  "## 刚果（金）当前面临哪些难关",
+  "- 埃博拉疫情再度暴发，公共卫生系统面临崩溃边缘\n- 资源丰富的东部地区持续爆发武装冲突，社会动荡不安",
+  "对于远在海外的华人朋友来说，虽然这类国际宏观新闻看似遥远，但全球大宗商品的供应链、部分稀有矿产的价格，往往会受到这类动荡地区局势的直接影响。我们将持续为您关注事件的后续进展。"
+ ],
+ "tags": [
+  "刚果金",
+  "国际货币基金组织",
+  "埃博拉疫情",
+  "武装冲突",
+  "国际财经"
+ ],
+ "original_title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+ "lang": "en",
+ "published": "2026-12-19T10:57:43+00:00",
+ "created": "2026-12-19T14:07:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

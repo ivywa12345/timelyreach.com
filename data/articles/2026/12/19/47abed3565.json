@@ -1,0 +1,26 @@
+{
+ "key": "47abed3565",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/news-quiz-for-dec-19-2026-a70e5c57?mod=rss_lifestyle",
+ "title": "这周的新闻你都懂了吗？华尔街日报每周小测验来啦！",
+ "summary": "华尔街日报发布了2026年12月19日的新闻小测验，邀请读者测试自己对过去一周重大事件的了解程度。",
+ "body": [
+  "如果你觉得自己对本周国内外发生的大事小情了如指掌，不妨来挑战一下华尔街日报（Wall Street Journal）最新推出的新闻小测验（News Quiz）。",
+  "这个每周更新的互动栏目旨在帮助读者回顾和检验过去七天里，全球政治、经济和商业领域最受关注的热点新闻与核心事件。",
+  "虽然只是一份简单的测试，但对于想在茶余饭后快速复盘一周财经风向、保持信息同步的海外华人来说，也是一个轻松了解主流舆论关注焦点的不错方式。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "新闻测验",
+  "一周热点",
+  "海外生活"
+ ],
+ "original_title": "News Quiz for Dec. 19, 2026",
+ "lang": "en",
+ "published": "2026-12-19T11:00:00+00:00",
+ "created": "2026-12-19T14:07:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

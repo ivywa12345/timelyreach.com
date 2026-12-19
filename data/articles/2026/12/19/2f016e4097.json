@@ -1,0 +1,26 @@
+{
+ "key": "2f016e4097",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+ "title": "美元三连涨戛然而止！WSJ美元指数回落0.4%",
+ "summary": "受近期市场波动影响，WSJ美元指数下跌0.4%，结束了此前的连续三日上涨行情。",
+ "body": [
+  "如果你最近正准备换汇或者关注汇率走势，可能注意到了美元的小幅回调。华尔街日报美元指数（WSJ Dollar Index）最新数据显示，该指数下跌了 **0.39%**（约0.4%），最终报收于 **100.47** 点。",
+  "在此次下跌之前，该指数刚刚经历了一波不错的行情，连续三个交易日保持上涨势头。而这次小幅回落直接打破了连涨的局面，也让市场再次聚焦于汇率的短期波动。",
+  "对于海外华人来说，汇率的每一次波动都直接关系到大家的钱包。不管是给国内家里汇款、海淘消费，还是计划回国换人民币，美元走软意味着换汇成本可能会出现一些微妙的变化，建议有相关需求的读者近期多留意汇市动向。"
+ ],
+ "tags": [
+  "美元指数",
+  "汇率走势",
+  "华尔街日报",
+  "海外理财"
+ ],
+ "original_title": "WSJ Dollar Index Falls 0.39% to 100.47",
+ "lang": "en",
+ "published": "2026-12-17T22:53:00+00:00",
+ "created": "2026-12-19T14:08:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

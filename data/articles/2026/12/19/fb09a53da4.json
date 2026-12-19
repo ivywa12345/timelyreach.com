@@ -1,0 +1,30 @@
+{
+ "key": "fb09a53da4",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+ "title": "股市还要大跌？这个债市指标发出危险信号！",
+ "summary": "根据MarketWatch专栏作家Michael Kramer的分析，目前的信用利差并没有收窄到应有水平，这意味着标普500指数的抛售潮可能还没结束。",
+ "body": [
+  "如果你以为美股最近的下跌已经到底了，那可能还得再捏一把汗。知名财经专栏作家Michael Kramer指出，从债券市场的一个关键指标来看，这波股市的抛售潮恐怕还有得跌。",
+  "## 信用利差透露玄机",
+  "让市场分析师们警惕的正是“信用利差”（Credit spreads）。简单来说，这个指标衡量的是公司债和国债之间的收益率差距。当信用利差处于较窄水平时，说明市场对企业按时还钱充满信心，经济一片大好；反之，如果利差扩大，说明借贷成本上升，风险在积聚。",
+  "目前的问题在于，面对近期动荡的股市，信用利差并没有像历史上那样大幅收窄并保持在健康位置。这种债市与股市信号的背离，往往暗示着美股（特别是标普500指数）的估值泡沫还没完全挤干，后续下行压力依然山大。",
+  "## 华人投资者该怎么看",
+  "对于关注资产配置的海外华人来说，债市往往比股市更诚实地反映了宏观经济的真实温度。如果债市大佬们还在用较高的利差防范风险，说明企业盈利和宏观流动性依然面临考验。近期在调整投资组合、管理个人钱包时，面对股市反弹切忌盲目乐观，做好防守才是上策。"
+ ],
+ "tags": [
+  "美股",
+  "债市",
+  "标普500",
+  "投资理财",
+  "金融市场"
+ ],
+ "original_title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+ "lang": "en",
+ "published": "2026-12-19T13:31:00+00:00",
+ "created": "2026-12-19T14:09:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

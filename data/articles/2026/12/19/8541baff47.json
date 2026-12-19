@@ -1,0 +1,25 @@
+{
+ "key": "8541baff47",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+ "title": "官司打完了？越捷航空两周内将连迎14架新飞机",
+ "summary": "越捷航空将在未来两周内接收14架新飞机，彻底抛开长期困扰其扩张计划的租赁纠纷。",
+ "body": [
+  "越南廉价航空公司越捷航空（VietJet Aviation JSC）即将迎来大动作：他们将在未来两周内接收 **14架** 全新飞机，这意味着长期困扰该公司的飞机租赁法律纠纷终于告一段落。",
+  "在此之前，这起拖延已久的租赁纠纷一直笼罩在越捷航空头顶，严重拖慢了这家公司雄心勃勃的机队扩张步伐。随着新飞机即将到位，越捷航空终于可以甩掉包袱，全力推进其航线扩张计划了。"
+ ],
+ "tags": [
+  "越捷航空",
+  "飞机租赁",
+  "航空动态",
+  "海外速递"
+ ],
+ "original_title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+ "lang": "en",
+ "published": "2026-12-19T02:11:55+00:00",
+ "created": "2026-12-19T14:10:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

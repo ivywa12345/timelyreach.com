@@ -1,0 +1,27 @@
+{
+ "key": "52ae28c26b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/pro/bankruptcy/jpmorgans-contentious-optimum-debt-deal-pays-off-in-bankruptcy-6cea5a0c?mod=rss_markets_main",
+ "title": "华尔街神操作！摩根大通在破产案中拿回全部债权",
+ "summary": "摩根大通此前备受争议的债务交易如今在破产案中大获成功，预计将收回超3侵亿美元的全额本金，而其他债权人只能拿回约一半。",
+ "body": [
+  "华尔街巨头摩根大通（JPMorgan Chase）当年一笔备受争议的债务交易，如今在破产清算中收到了奇效，不仅全身而退，还将收回全部债权。",
+  "根据《华尔街日报》记者 Alexander Gladstone 的报道，这笔涉及 **超过3十亿**（原文为3 billion，即30亿）美元的债权，摩根大通有望全额追回，实现 **100%回收**。",
+  "相比之下，同案的其他竞争债权人就没有这么幸运了。根据目前的破产进展，他们大概只能拿回债权面值的 **一半左右**，两者的结局形成了鲜明的反差。",
+  "对于关注金融市场的海外华人来说，这类华尔街大机构在风险重组中的专业操作再次证明了资本博弈的残酷性，普通投资者在参与高风险债务或债权投资时更需要看清背后的法律和结构风险。"
+ ],
+ "tags": [
+  "摩根大通",
+  "华尔街",
+  "破产重组",
+  "债务交易"
+ ],
+ "original_title": "JPMorgan’s Contentious Optimum Debt Deal Pays Off in Bankruptcy",
+ "lang": "en",
+ "published": "2026-12-17T23:44:00+00:00",
+ "created": "2026-12-19T14:10:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
