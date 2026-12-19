@@ -1,0 +1,29 @@
+{
+ "key": "7a117932c0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+ "title": "炒股要变天？美国证监会废除几十年的“最优价格”老规矩",
+ "summary": "美国证监会（SEC）周五最终敲定了一项重大决定，废除了实行几十年的“交易贯通规则”（Trade-Through Rule），这项规则原本旨在确保投资者在股票交易中获得最优价格。",
+ "body": [
+  "美国华尔街的股票交易规则迎来数十年来最大的一次震动！美国证券交易委员会（SEC）在周五最终敲定了一项重磅决定，正式废除了实行几十年的“交易贯通规则”（Trade-Through Rule）。",
+  "## 规则取消影响深远",
+  "过去几十年来，这个老规矩一直像个“保护伞”，强制要求交易所和券商必须给投资者提供全市场**最好的买卖价格**。它的取消意味着以后股票交易的定价机制将发生重大变化，各家券商和交易所在执行订单时可能会有更大的自主空间，也让习惯了旧规则的机构和散户们需要重新适应新的市场环境。",
+  "## 对华语投资者的提示",
+  "对于平时喜欢自己炒股、关心美股市场的海外华人来说，虽然具体的交易后台机制由机构在走，但规则的变动往往伴随着市场流动性和微观定价的变化。大家在近期进行大额美股交易时，建议多留心券商的执行价格和订单成交情况，看紧自己的“钱袋子”，避免因为规则更替产生不必要的滑点损失。"
+ ],
+ "tags": [
+  "美股",
+  "SEC",
+  "华尔街",
+  "股票交易",
+  "海外理财"
+ ],
+ "original_title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+ "lang": "en",
+ "published": "2026-12-18T23:14:46+00:00",
+ "created": "2026-12-19T01:16:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

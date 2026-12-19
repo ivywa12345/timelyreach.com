@@ -1,0 +1,30 @@
+{
+ "key": "b81ff650fa",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review",
+ "title": "川普禁国际生令被退回重审，法官：行政令都过期啦！",
+ "summary": "美国上诉法院将川普试图禁止哈佛大学等国际学生的案件退回地方法院重新审理，因相关行政令已过期，目前法官裁定维持波士顿法官的阻止令。",
+ "body": [
+  "近日，美国上诉法院对川普政府时期试图禁止哈佛大学(Harvard University)国际学生的法律战做出最新处理，将该案退回波士顿法官进行重新审理。不过，法院目前维持了此前阻止该禁令的裁决，理由是相关的行政令已经过期，现阶段法院也无能为力。",
+  "## 案件背景与现状",
+  "这起法律战源于川普(Donald Trump)此前试图针对哈佛大学国际学生的行政命令。当时，一名波士顿法官裁决阻止该行政令的实施。而在最新的裁决中，上诉法院指出，由于涉事的行政令本身已经过期，这场诉讼在现阶段已经没有实际操作的空间，因此将其发回重审。",
+  "## 对留学生意味着什么",
+  "- 国际学生政策变化直接关系到大家的签证和学业稳定\n- 涉及哈佛大学(Harvard University)等名校的国际生群体普遍关注此类法律战的最终走向",
+  "这次案件的进展提醒在美华人和留学生，涉及移民和留学生政策的行政命令往往充满变数，虽然当前危机暂时解除，但未来仍需密切关注相关法律动向对身份和学业的潜在影响。"
+ ],
+ "tags": [
+  "留学生",
+  "川普",
+  "哈佛大学",
+  "美国签证",
+  "法律战"
+ ],
+ "original_title": "Trump’s Foreign Student Ban Sent Back to Judge for Fresh Review",
+ "lang": "en",
+ "published": "2026-12-18T23:35:34+00:00",
+ "created": "2026-12-19T01:16:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

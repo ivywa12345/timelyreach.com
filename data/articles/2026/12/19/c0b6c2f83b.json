@@ -1,0 +1,26 @@
+{
+ "key": "c0b6c2f83b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+ "title": "新年美股IPO第一炮？这家生物医药公司冲了！",
+ "summary": "背后有赛诺菲撑腰的生物医药公司Diagonal Therapeutics正式向美国证监会提交了IPO申请，有望成为新年首批上市的新股之一。",
+ "body": [
+  "备受关注的生物医药新星 Diagonal Therapeutics Inc. 已经正式向美国市场递交了首次公开募股（IPO）申请，这也让这家专注于药物研发的公司有望抢头香，成为新年里美股首批上市的企业之一。",
+  "作为一家背靠知名大药厂赛诺菲（Sanofi）的生物医药企业，Diagonal Therapeutics 的上市动向备受资本市场瞩目。此次冲刺美股 IPO，不仅标志着该公司迎来了发展的重要里程碑，也为新一年的生物医药板块融资开了一个好头。"
+ ],
+ "tags": [
+  "美股IPO",
+  "生物医药",
+  "Diagonal Therapeutics",
+  "赛诺菲",
+  "商业财经"
+ ],
+ "original_title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+ "lang": "en",
+ "published": "2026-12-18T23:56:31+00:00",
+ "created": "2026-12-19T01:17:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

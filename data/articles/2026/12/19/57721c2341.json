@@ -1,0 +1,25 @@
+{
+ "key": "57721c2341",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_markets_main",
+ "title": "联合健康CEO枪杀案：凶手路易吉·曼吉奥内被判刑",
+ "summary": "华尔街日报报道，涉嫌枪杀联合健康CEO的嫌疑人路易吉·曼吉奥内已被判刑。",
+ "body": [
+  "近日，备受关注的联合健康集团（UnitedHealth Group）CEO枪杀案有了最新进展，嫌疑人路易吉·曼吉奥内（Luigi Mangione）已被正式宣判。",
+  "这起案件此前在美国社会引发了巨大震动，涉及医疗保险行业的矛盾与高管安全问题，案件的审理结果也吸引了各界的大量目光。",
+  "对于身处海外的华人来说，此类涉及知名企业高管的恶性事件再次提醒大家，无论是在职场打拼还是日常出行，关注社会治安与人身安全永远是重中之重。"
+ ],
+ "tags": [
+  "联合健康",
+  "美国治安",
+  "社会新闻"
+ ],
+ "original_title": "Luigi Mangione Sentenced in CEO Killing",
+ "lang": "en",
+ "published": "2026-12-18T22:52:00+00:00",
+ "created": "2026-12-19T01:18:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

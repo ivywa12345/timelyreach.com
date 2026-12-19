@@ -1,0 +1,28 @@
+{
+ "key": "6f82148660",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+ "title": "法国政府惊险过关！470亿欧元增税降费马上来",
+ "summary": "法国政府在不信任投票中惊险过关，极右翼政党选择放行，使得总额470亿欧元的财政紧缩方案得以在年底前顺利通过。",
+ "body": [
+  "法国政坛近日经历了一场惊险博弈，玛丽娜·勒庞（Marine Le Pen）领导的极右翼政党国民联盟在关键的不信任投票中选择“放过”政府，让总理得以保住内阁，也为备受关注的预算法案扫清了道路。",
+  "## 470亿紧缩计划落地",
+  "根据通过的新预算方案，法国将在年底前实施总额高达 **470亿欧元** 的财政调整，其中包括大规模的支出削减和税收增加。这对于面临财政赤字压力的法国政府来说，是不得不咽下的苦药。",
+  "## 极右翼为何选择放手",
+  "外界原本担忧极右翼政党会联手其他反对派推翻政府，但勒庞阵营最终选择网开一面，让现政府得以继续运转，也确保了这份旨在控制债务的紧缩计划能够在年底前正式生效。"
+ ],
+ "tags": [
+  "法国政治",
+  "财政预算",
+  "欧洲经济",
+  "不信任投票"
+ ],
+ "original_title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+ "lang": "en",
+ "published": "2026-12-18T21:37:00+00:00",
+ "created": "2026-12-19T01:18:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

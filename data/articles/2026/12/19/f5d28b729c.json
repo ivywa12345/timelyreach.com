@@ -1,0 +1,25 @@
+{
+ "key": "f5d28b729c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+ "title": "美股周五收盘上涨，信心指数回暖",
+ "summary": "华尔街股市本周收盘实现上涨，同时最新数据显示消费者信心有所改善，不过美光科技股票出现了小幅下跌。",
+ "body": [
+  "美股在本周最后一个交易日迎来上涨，为这周的行情画上了不错的句号。与此同时，市场还迎来了消费者信心指数回暖的好消息。",
+  "不过，并非所有板块都一片叫好。在股市整体上涨的背景下，美光科技（Micron）的股价却逆势出现了小幅下跌。"
+ ],
+ "tags": [
+  "美股",
+  "华尔街",
+  "财经速递",
+  "消费者信心"
+ ],
+ "original_title": "Stocks Gain To Close out the Week",
+ "lang": "en",
+ "published": "2026-12-18T21:31:00+00:00",
+ "created": "2026-12-19T01:18:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

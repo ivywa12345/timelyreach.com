@@ -1,0 +1,24 @@
+{
+ "key": "745c434d82",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
+ "title": "花旗两名员工把行里坑惨了？竟卷入10亿美元俄罗斯骗局",
+ "summary": "根据华尔街日报报道，花旗银行的两名员工涉嫌引导银行向一家捷克钢厂发放贷款，而该钢厂实际上由一家俄罗斯国有贷款机构暗中控制，目前面临检察官指控。",
+ "body": [
+  "近日据《华尔街日报》报道，花旗银行（Citigroup）内部的两名员工摊上大事了，他们涉嫌把银行“忽悠”进了一场高达 **10亿美元** 的俄罗斯暗箱操作中。检察官指出，正是这两名员工的操作，让花旗最终向一家表面上是捷克企业、实际却由俄罗斯国资控制的钢厂放了贷。"
+ ],
+ "tags": [
+  "花旗银行",
+  "金融欺诈",
+  "俄罗斯",
+  "华尔街日报"
+ ],
+ "original_title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+ "lang": "en",
+ "published": "2026-12-18T21:32:00+00:00",
+ "created": "2026-12-19T01:16:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

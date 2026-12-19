@@ -1,0 +1,28 @@
+{
+ "key": "9c50ecd6da",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=rss_Technology",
+ "title": "商务部刚听完证词，一大批芯片和云服务公司就被拉黑了！",
+ "summary": "美国商务部将数十家芯片和云服务公司加入黑名单，禁止它们与美国企业做生意。此前，商务部长霍华德·卢特尼克（Howard Lutnick）刚在国会面临关于芯片走私的质询与压力。",
+ "body": [
+  "美国商务部近日采取大动作，将数十家芯片和云服务相关企业加入了黑名单，彻底切断这些公司与美国企业做生意的可能。",
+  "## 紧盯芯片走私漏洞",
+  "这次针对数十家企业的封锁行动，背景相当微妙。就在不久前，商务部长霍华德·卢特尼克（Howard Lutnick）刚刚在国会面临巨大的压力，核心议题正是如何堵住芯片走私的漏洞。",
+  "长期以来，敏感技术流向被禁地区一直是美国监管部门的心头大患。此次把一大批芯片和云服务企业一口气拉黑，显然是美国政府为了回应走私质疑、进一步收紧科技出口管制而祭出的最新狠招。"
+ ],
+ "tags": [
+  "美国商务部",
+  "芯片黑名单",
+  "霍华德·卢特尼克",
+  "芯片走私",
+  "科技出口管制"
+ ],
+ "original_title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
+ "lang": "en",
+ "published": "2026-12-18T21:41:00+00:00",
+ "created": "2026-12-19T01:17:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

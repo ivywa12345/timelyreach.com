@@ -1,0 +1,30 @@
+{
+ "key": "e68b529362",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/political/fired-feds-get-hiring-preference-trump-admin-caves-unions-and-cities",
+ "title": "被裁联邦员工迎来转机？特朗普政府妥协",
+ "summary": "特朗普政府近日与工会和地方政府达成和解协议，同意为去年在联邦政府大裁员中失去工作的员工提供优先录用权，并撤销相关备忘录和未决的裁员通知。",
+ "body": [
+  "因推进政府瘦身而引发的一系列法律官司有了新进展，特朗普政府在12月14日宣布，已与工会及非营利组织联盟达成和解，同意向去年受大裁员影响的联邦雇员提供**优先录用权**。",
+  "这场和解源于2025年4月由联邦工会、非营利组织以及多座城市和县共同发起的诉讼。原告方当时指控，总统唐纳德·特朗普（Donald Trump）在未经国会批准的情况下，通过行政命令大规模裁员，超越了法定权力。此前，在政府效率部（Department of Government Efficiency, 简称 DOGE）的推动下，各联邦机构已有数千名雇员被裁或选择离职。",
+  "## 妥协细节与赔偿",
+  "根据法院提交的文件，和解协议将持续到2028年4月30日。主要内容包括：\n- 联邦政府将撤销2025年2月实施总统行政命令的备忘录\n- **作废所有**涉及10名或以上员工的未决裁员通知\n- 规定未来若裁员10人以上，机构必须提前至少 **60天** 征求公众意见\n- 同意支付原告方近 **300万美元** 的律师费和诉讼成本",
+  "> \"这不仅给前联邦员工一个重新加入政府的机会，而且在裁员前必须先通知公众并听取意见，这保护了我们政府的完整性。\"——美国政府雇员联合会（American Federation of Government Employees）全国主席埃弗雷特·凯利（Everett Kelley）",
+  "对于在美华人来说，联邦政府政策的反复和官司的和解，反映出华盛顿在行政效率与法律程序之间的持续博弈，也可能对吃联邦饭或依赖联邦项目的相关产业链产生微妙影响。"
+ ],
+ "tags": [
+  "特朗普政府",
+  "联邦裁员",
+  "DOGE",
+  "工会官司",
+  "优先录用"
+ ],
+ "original_title": "Fired Feds Get Hiring Preference As Trump Admin Caves To Unions And Cities",
+ "lang": "en",
+ "published": "2026-12-19T00:20:00+00:00",
+ "created": "2026-12-19T01:17:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

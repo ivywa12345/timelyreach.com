@@ -1,0 +1,32 @@
+{
+ "key": "3f6d47e6f2",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+ "title": "市值首次突破2万亿美元！Anthropic股票到底经历了什么？",
+ "summary": "人工智能公司Anthropic股价周五大涨12%，市值首次突破2万亿美元大关。尽管11月上市初期曾遭遇波折，但随着即将被纳斯达克100指数纳 入及市场对AI信心回暖，其股价近期表现强劲。",
+ "body": [
+  "人工智能（AI）独角兽Anthropic的股价在周五收盘时大幅上涨12%，公司市值历史上首次**突破2万亿美元**大关。",
+  "## 经历波折后强势反弹",
+  "这家成立近六年的AI公司在11月进行了创纪录的首次公开募股（IPO），但在纳斯达克上市之初，由于华尔街对AI行业数万亿美元基础设施建设的可行性感到担忧，交易曾经历了一段坎坷期。不过，随着市场对AI概念的信心回暖，Anthropic自11月25日以来仅出现过两个交易日下跌。",
+  "Anthropic预计将在周一开盘时正式加入纳斯达克100指数，这很可能是本周推动其股价上涨的因素之一。此外，投资者也普遍看好该公司在企业级市场的地位，以及其帮助企业防范日益增加的AI辅助网络攻击的能力。",
+  "## 创始人背景与机构看好",
+  "Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）于2021年与包括其妹达妮埃拉·阿莫代伊（Daniela Amodei）在内的一批从OpenAI离职的研究人员共同创立了该公司。目前，达妮埃拉·阿莫代伊已成为美国最富有的白手起家女性，身家约为**320亿美元**。",
+  "投资机构派杰（Piper Sandler）的分析师于周三对Anthropic进行了首次评级覆盖，给出增持评级，并将目标价设为**170美元**。分析师在一份报告中指出，他们相信Anthropic将受益于广泛的AI东风。",
+  "> 我们相信大部分的商业化变现还在后面。——派杰分析师"
+ ],
+ "tags": [
+  "Anthropic",
+  "美股",
+  "人工智能",
+  "科技股",
+  "市值突破"
+ ],
+ "original_title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+ "lang": "en",
+ "published": "2026-12-18T22:13:40+00:00",
+ "created": "2026-12-19T01:16:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

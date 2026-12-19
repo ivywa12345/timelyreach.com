@@ -1,0 +1,27 @@
+{
+ "key": "f30e4cddad",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology",
+ "title": "AI新噩耗：能读碎纸还能偷看解锁密码？",
+ "summary": "华尔街日报报道称，OpenAI的GPT-6.3 Astra模型展现了惊人的视觉能力，不过目前还没让每个人都变成特工。",
+ "body": [
+  "最近科技圈流传着一个让人脊背发凉的说法：AI不仅能看懂图片，甚至还能“透视”碎纸机里的文件，连你手机的解锁密码都能偷看。",
+  "根据《华尔街日报》的报道，引发这场隐私焦虑的是OpenAI最新的 **GPT-6.3 Astra** 模型。它展现出了相当强大的视觉处理和分析能力，让不少人担心个人隐私会彻底暴露在AI眼皮底下。",
+  "不过大家暂时不用过分恐慌，该模型虽然视觉能力惊艳，但媒体指出它“目前还没让每个人都变成特工”。这意味着AI虽然技术在进步，但离完全失控和全面监控日常生活还有一段距离。",
+  "对于在海外生活的华人来说，这类AI隐私风险值得持续关注。随着大模型功能越来越强，我们在处理敏感文件、个人密码以及日常聊天时，保护好个人隐私和设备安全变得比以往任何时候都更加重要。"
+ ],
+ "tags": [
+  "AI安全",
+  "隐私保护",
+  "OpenAI",
+  "科技新闻"
+ ],
+ "original_title": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode",
+ "lang": "en",
+ "published": "2026-12-18T23:24:00+00:00",
+ "created": "2026-12-19T01:15:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "f857487798",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
+ "title": "押注马杜罗被捕落网！美国士兵预测市场内幕交易被判有罪",
+ "summary": "一名美国士兵因在预测网站Polymarket上押注委内瑞拉总统马杜罗被捕，被陪审团裁定电汇欺诈罪名成立，这是首起针对预测市场内幕交易的刑事审判。",
+ "body": [
+  "彭博社（Bloomberg）报道称，一名美国士兵利用内幕消息在预测市场Polymarket上押注委内瑞拉前总统尼古拉斯·马杜罗（Nicolás Maduro）的下台时间，近日被联邦陪审团裁定**电汇欺诈罪**成立，不过其他相关指控被判无罪。",
+  "这起案件是美国司法历史上第一起针对预测市场（Prediction Market）涉嫌内幕交易的刑事审判，随着近年来这类新兴市场的火爆，该判决可能会对整个行业的监管产生深远影响。"
+ ],
+ "tags": [
+  "预测市场",
+  "Polymarket",
+  "内幕交易",
+  "电汇欺诈",
+  "委内瑞拉"
+ ],
+ "original_title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+ "lang": "en",
+ "published": "2026-12-18T22:42:28+00:00",
+ "created": "2026-12-19T01:18:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

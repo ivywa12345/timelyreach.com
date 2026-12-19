@@ -1,0 +1,29 @@
+{
+ "key": "e8b8b23eff",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
+ "title": "体育大亨马克·沃尔特麻烦大了？旗下寿险公司信用评级遭集体下调！",
+ "summary": "知名体育大亨马克·沃尔特旗下的寿险公司因关联贷款剥离速度过慢，被信用评级机构AM Best下调了信用评级。",
+ "body": [
+  "近日，知名体育大亨马克·沃尔特（Mark Walter）旗下的几家寿险公司迎来了坏消息。由于分析师担心他剥离数十亿美元关联贷款的进度太慢，知名信用评级机构AM Best（AM Best）决定对这些保险公司进行降级处理。",
+  "## 降级背后的隐忧",
+  "事情的核心在于那些复杂的内部贷款。长期以来，这些寿险公司为其向沃尔特的其他商业帝国提供的数十亿美元贷款提供资金。虽然业务在运转，但这种深度利益绑定让评级机构捏了一把汗。",
+  "AM Best的分析师们注意到，沃尔特虽然承诺要解除这些巨额贷款，但实际行动的步伐并没有达到预期。这种“拖延”引发了市场和评级机构对公司资金安全性的担忧，最终导致了信用评级的下调。",
+  "对于在美华人特别是关注海外资产配置和保险产品的朋友来说，这提醒我们在选择金融产品时，一定要关注背后母公司的财务健康状况和监管评级，避免潜在的资本风险波及到自身的钱包。"
+ ],
+ "tags": [
+  "马克·沃尔特",
+  "信用评级",
+  "寿险公司",
+  "金融风险",
+  "AM Best"
+ ],
+ "original_title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
+ "lang": "en",
+ "published": "2026-12-18T22:19:41+00:00",
+ "created": "2026-12-19T01:19:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
