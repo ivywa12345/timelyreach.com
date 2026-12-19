@@ -1,0 +1,27 @@
+{
+ "key": "b253954175",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+ "title": "加密货币股票迎来最惨年末？黑客、AI与政治风暴横扫币圈",
+ "summary": "彭博社报道称，加密货币股票在12月初跌至多年来最低点，比特币回吐了大选后的所有涨幅，行业面临黑客攻击、AI担忧和政治等多重打击。",
+ "body": [
+  "12月初，加密货币概念股遭遇了多年罕见的暴跌，比特币（Bitcoin）更是把2024年美国大选后涨出来的收益全吐了回去，让业内人士应接不暇。",
+  "## 灾难性的一年",
+  "回看这一整年，加密货币行业可谓水深火热，不仅频繁遭到黑客攻击，还面临着人工智能（AI）带来的种种焦虑，以及复杂的政治博弈，让整个板块的投资者直呼“太难了”。",
+  "对于关注海外资产配置和投资的华人朋友来说，年底加密市场的剧烈震荡再次提醒我们，高收益永远伴随着高风险，盲目跟风容易在政策和黑客的双重风浪中踩雷。"
+ ],
+ "tags": [
+  "加密货币",
+  "比特币",
+  "美股",
+  "投资理财"
+ ],
+ "original_title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+ "lang": "en",
+ "published": "2026-12-19T15:00:00+00:00",
+ "created": "2026-12-19T18:24:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

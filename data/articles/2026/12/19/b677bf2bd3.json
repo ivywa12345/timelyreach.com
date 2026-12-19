@@ -1,0 +1,26 @@
+{
+ "key": "b677bf2bd3",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
+ "title": "美国终于要对AI出手了？国会释放强烈监管信号",
+ "summary": "华尔街日报报道称，本周国会展现出了对建立国家级人工智能监管的强烈渴望，这也让人提前窥见了民主党控制国会之下的未来走向。",
+ "body": [
+  "据《华尔街日报》专栏作家 Tim Higgins 报道，本周华盛顿释放出了一个明确信号：美国政界终于开始认真考虑对人工智能（AI）进行国家级监管了。对于一直处于狂飙突进中的AI行业来说，这或许是一个重要的转折点。",
+  "虽然具体细节还在酝酿中，但这一动向已经展现了未来在民主党控制国会的情况下，科技监管政策可能呈现的初步面貌。随着AI技术的普及和潜在风险的显现，加强联邦层面的立法和管控已经成为两党逐渐聚焦的议题。",
+  "对于关注科技发展的海外华人来说，AI监管的落地不仅关乎高科技企业的走势，也可能对相关从业者的职业发展、就业市场以及未来的技术创新环境产生深远影响。"
+ ],
+ "tags": [
+  "人工智能",
+  "美国国会",
+  "AI监管",
+  "科技政策"
+ ],
+ "original_title": "We’re Finally Seeing a Desire for National AI Regulation",
+ "lang": "en",
+ "published": "2026-12-19T15:00:00+00:00",
+ "created": "2026-12-19T18:23:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

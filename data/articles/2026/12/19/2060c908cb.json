@@ -1,0 +1,26 @@
+{
+ "key": "2060c908cb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+ "title": "华尔街迎终极拷问：AI泡沫要在2026年破了？",
+ "summary": "华尔街正在为2026年可能到来的AI板块回调做准备，这场高达4.5万亿美元的辩论将决定美股走向。",
+ "body": [
+  "据彭博社报道，华尔街或将把2026年铭记为人工智能（AI）交易出现裂痕的一年——至少会是暂时的回调。这场围绕数万亿美元市值的巨大辩论，正在成为悬在美股头顶的达摩克利斯之剑。",
+  "在这场被称为规模达 **4.5万亿美元** 的博弈中，市场分析人士和投资者对AI热潮的可持续性产生了严重分歧。一边是砸下巨资押注未来的科技巨头，另一边则是开始质疑回报率何时能兑现的理性声音。",
+  "对于关注美股和科技板块的海外华人来说，AI概念股的波动直接关系到401(k)退休账户和个人的投资组合。如果2026年AI板块真的出现震荡，不仅会冲击科技股的估值，也可能对整体经济和就业市场产生连锁反应。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "华尔街",
+  "投资理财"
+ ],
+ "original_title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+ "lang": "en",
+ "published": "2026-12-19T14:00:00+00:00",
+ "created": "2026-12-19T18:26:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

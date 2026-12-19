@@ -1,0 +1,26 @@
+{
+ "key": "c0bbb083a0",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
+ "title": "参议员去滑雪？《经济学人》主编的奇妙比喻亮了",
+ "summary": "《经济学人》美国编辑夏洛特·霍华德通过一次家庭滑雪之旅，巧妙地探讨了美国国会议员们在面对政治分歧时，究竟能从滑雪中学到什么。",
+ "body": [
+  "近日，《经济学人》（The Economist）美国编辑夏洛特·霍华德（Charlotte Howard）在她的“制衡与平衡”（Checks and Balance）专栏里，分享了一次带家人去滑雪的经历，并借此探讨了美国国会议员们在立法时应该吸取的教训。",
+  "霍华德在文章中指出，滑雪场上的初学者往往会遇到“控制恐惧”和“协调动作”的难题，而这恰恰对应了当前国会山面临的僵局。议员们在推动法案时常常各自为战，缺乏妥协和整体配合，导致许多关键议题难以推进。",
+  "对海外华人来说，美国国会的政治博弈直接关系到移民政策、税收调整和经济走向。看着政客们像滑雪新手一样在政策雪道上磕磕绊绊，大家最关心的还是政策稳定性以及自己的钱包和工作是否会受到波及。"
+ ],
+ "tags": [
+  "美国政治",
+  "经济学人",
+  "国会山",
+  "海外华人"
+ ],
+ "original_title": "Checks and Balance newsletter: Ski school for senators",
+ "lang": "en",
+ "published": "2026-12-19T15:50:18+00:00",
+ "created": "2026-12-19T18:23:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

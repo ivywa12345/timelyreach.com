@@ -1,0 +1,26 @@
+{
+ "key": "daf0b81d25",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+ "title": "智利污染水源！英美资源主力铜矿被勒令停产10天",
+ "summary": "英美资源集团旗下的智利Los Bronces铜矿因连续发生污染圣地亚哥饮用水源事件，被当地监管机构勒令停产10天。",
+ "body": [
+  "近日，矿业巨头英美资源集团（Anglo American Plc）在智利遭遇麻烦，其旗下的洛斯布朗斯（Los Bronces）铜矿被勒令停产10天，原因是该矿近期连续发生污染首都圣地亚哥饮用水源的事故。",
+  "作为全球重要的铜矿产地之一，洛斯布朗斯铜矿此次因环保问题被强制按下暂停键。监管部门指出，该矿接连不断的泄漏事故已经直接威胁到了附近数百万居民的饮水安全，因此必须采取严厉的惩罚和整改措施。",
+  "对海外华人投资者和关注全球大宗商品市场的读者来说，拉美矿山的环保合规问题一直是影响国际铜价和相关企业股价的重要风吹草动。这次为期10天的停产不仅会打乱企业的生产节奏，也再次给矿业巨头们的环保敲响了警钟。"
+ ],
+ "tags": [
+  "智利铜矿",
+  "英美资源",
+  "环保罚单",
+  "国际铜价"
+ ],
+ "original_title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+ "lang": "en",
+ "published": "2026-12-19T14:01:45+00:00",
+ "created": "2026-12-19T18:23:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

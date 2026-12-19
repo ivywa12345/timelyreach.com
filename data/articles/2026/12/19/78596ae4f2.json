@@ -1,0 +1,26 @@
+{
+ "key": "78596ae4f2",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/liberia-backs-5-7-billion-bea-mountain-deal-despite-us-warning",
+ "title": "美国警告也没用！利比里亚执意通过57亿美元矿企大单",
+ "summary": "利比里亚议会无视美国大使馆的前一天警告，执意批准了一项价值57亿美元的矿业基础设施协议。",
+ "body": [
+  "利比里亚议会近日通过了一项总额高达 **5.7亿美元** 的巨额交易，合作方为 Bea Mountain 矿业公司（Bea Mountain Mining Corp.）。根据协议，这家企业将负责当地的电厂、道路以及水利基础设施建设。",
+  "就在这项协议表决的前一天，美国驻蒙罗维亚大使馆曾公开发出警告，称这笔交易可能会危及该国与美国千年挑战公司（Millennium Challenge Corp.）未来拟议的合作协议。不过，利比里亚 lawmakers（议员）们最终还是选择向前推进，通过了这项备受争议的重大投资。",
+  "近年来非洲国家在吸引国际投资时面临多方博弈，大国之间的影响力竞争也让当地资源开发项目的审批变得更加微妙。"
+ ],
+ "tags": [
+  "利比里亚",
+  "美国外交",
+  "海外投资",
+  "基建项目"
+ ],
+ "original_title": "Liberia Backs $5.7 Billion Bea Mountain Deal Despite US Warning",
+ "lang": "en",
+ "published": "2026-12-19T10:21:36+00:00",
+ "created": "2026-12-19T18:24:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

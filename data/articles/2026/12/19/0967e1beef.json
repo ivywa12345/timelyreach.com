@@ -1,0 +1,27 @@
+{
+ "key": "0967e1beef",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/biotech/bayer-partners-with-chinas-ribo-in-up-to-1-billion-deal-for-heart-drugs-b8a6f373?mod=rss_Technology",
+ "title": "德国医药巨头拜耳砸10亿美元，牵手中国瑞博发力心脏药！",
+ "summary": "德国制药巨头拜耳（Bayer）与中国创新药企瑞博（Ribo）达成总额高达10亿美元的合作，双方将共同开发心血管疾病创新疗法。",
+ "body": [
+  "德国医药大厂拜耳（Bayer）近日宣布与中国港股上市公司瑞博（Ribo）达成重磅合作，这笔交易的潜在总金额高达 **10亿美元**。",
+  "根据双方达成的协议，这两家公司将利用瑞博的技术平台，共同推进两个心脏靶向递送项目的研发工作，把创新药物精准输送至心脏部位以治疗相关疾病。",
+  "近年来，中国生物医药企业凭借在特定技术平台上的创新实力，频频获得国际制药巨头的青睐和资金加持，这也显示出中国药企的研发能力正在走向世界舞台。"
+ ],
+ "tags": [
+  "拜耳",
+  "瑞博",
+  "医药合作",
+  "心血管药物",
+  "出海"
+ ],
+ "original_title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
+ "lang": "en",
+ "published": "2026-12-16T08:46:00+00:00",
+ "created": "2026-12-19T18:24:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

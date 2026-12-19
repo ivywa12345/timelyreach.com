@@ -1,0 +1,27 @@
+{
+ "key": "879e282496",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run",
+ "title": "泽连斯基的强劲对手？乌克兰前驻英大使辞职，被爆正筹备参选总统",
+ "summary": "据知情人士透露，乌克兰前驻英国大使瓦列里·扎卢日内（Valerii Zaluzhnyi）在辞职后，正积极筹备在时机成熟时挑战现任总统泽连斯基（Volodymyr Zelenskyy）。",
+ "body": [
+  "乌克兰政坛或将迎来大地震！据彭博社报道，知情人士透露，刚刚辞去乌克兰驻英国大使职务的瓦列里·扎卢日内（Valerii Zaluzhnyi）已经开始为将来的总统大选做准备，目标直指现任总统泽连斯基（Volodymyr Zelenskyy）。",
+  "## 两人政坛博弈备受关注",
+  "作为乌克兰前武装部队总司令，瓦列里·扎卢日内（Valerii Zaluzhnyi）在军中和民间享有极高的声望。此次卸任驻英大使并传出将竞选总统的消息，标志着乌克兰高层潜在的政治变动正在酝酿，未来政局走向引发各方高度关注。",
+  "目前乌克兰官方及瓦列里·扎卢日内（Valerii Zaluzhnyi）本人尚未对具体的参选时间表作出最终官宣，但知情人士的爆料已经让这场未来的权力角逐浮出水面。"
+ ],
+ "tags": [
+  "乌克兰政局",
+  "泽连斯基",
+  "扎卢日内",
+  "总统大选"
+ ],
+ "original_title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
+ "lang": "en",
+ "published": "2026-12-19T14:05:28+00:00",
+ "created": "2026-12-19T18:23:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
