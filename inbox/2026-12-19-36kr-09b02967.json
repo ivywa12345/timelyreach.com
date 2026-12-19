@@ -1,0 +1,20 @@
+{
+  "title": "谷歌推出Gemini Helium主打快速低价",
+  "summary": "谷歌发布Gemini Helium，接替Gemini 3 Flash，定位高频大规模生产场景，输出速度达每秒318个词元，定价明显低于旗舰模型。",
+  "body": [
+    "谷歌发布新模型Gemini Helium，接替此前的Gemini 3 Flash，定位是旗下速度最快、成本效益最高的模型，面向高频、大规模的生产型工作负载，同时称其智能水平接近旗舰级。模型上下文窗口为100万个词元，知识截止时间为2026年1月。",
+    "定价方面，每百万输入词元1.5美元，每百万输出词元9美元，音频输入每百万词元1美元，缓存输入每百万词元0.15美元。速度上，其输出可达每秒318个词元，为Gemini 3.1 Pro的4.6倍，延迟0.52秒，快约2.2倍。",
+    "基准测试中，Gemini Helium在SWE-Bench Verified上得78.0%，低于Gemini 3.1 Pro的80.6%，也低于GPT-5.5的88.7%和Claude Opus 4.8的88.6%；但在AutomationBench上以25.8%居所列模型之首，MCP Atlas得83.6%，GPQA Diamond得92.2%。",
+    "该模型已上线Google AI Studio、Gemini API、Android Studio、Gemini应用和搜索AI模式等渠道，Box成为早期企业用户，用于文档处理、数据提取与合规检查。速度与价格的优势背后，推理和编程能力相对旗舰模型仍有可测量的取舍。"
+  ],
+  "images": [],
+  "source_name": "TimelyReach",
+  "source_url": "https://36kr.com/p/4118320609660928",
+  "board": "finance",
+  "tags": [
+    "谷歌",
+    "Gemini",
+    "AI模型"
+  ],
+  "created": "2026-12-19T00:51:00Z"
+}
