@@ -1,0 +1,25 @@
+{
+ "key": "77b328becb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+ "title": "节前美债收益率稳了，欧洲国债小幅下跌",
+ "summary": "由于投资者预计假期期间交易清淡，美国国债收益率保持平稳，同时欧洲和英国的政府国债收益率小幅走低。",
+ "body": [
+  "节假日将至，金融市场也开始进入“摸鱼”模式。最新市场消息显示，由于投资者普遍预计随着假期临近，市场交易会趋于平静，美国国债收益率在近期保持了平稳，没有出现太大波动。",
+  "与此同时，大西洋彼岸的欧洲也没有掀起什么风浪。欧元区和英国的政府国债收益率在近期均出现了小幅回落的迹象。"
+ ],
+ "tags": [
+  "美债收益率",
+  "欧洲债券",
+  "金融市场",
+  "海外投资"
+ ],
+ "original_title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+ "lang": "en",
+ "published": "2026-12-18T21:34:00+00:00",
+ "created": "2026-12-19T07:51:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

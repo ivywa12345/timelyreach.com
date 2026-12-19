@@ -1,0 +1,26 @@
+{
+ "key": "99d104894f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+ "title": "中东局势再度紧张，油价本周强势收涨！",
+ "summary": "受中东地区航运袭击事件增多的影响，原油期货在周五收盘时表现虽然涨跌不一，但整体依然迎来了本周的上涨行情。",
+ "body": [
+  "受中东地区航运袭击事件不断升级的影响，国际油市在本周迎来了一波上涨行情。虽然在周五（10日）的收盘时，原油期货表现各异、互有涨跌，但从整个星期来看，油价依然成功 **录得周度涨幅**。",
+  "这波行情背后的主要推手是近期中东局势的持续动荡。随着红海及周边航道针对商船的袭击事件频繁发生，市场对原油供应链和全球能源运输安全的担忧情绪再度升温，直接推高了本周的石油期货价格。",
+  "对于海外华人来说，国际油价的波动直接关系到日常生活的方方面面。如果中东紧张局势进一步升级导致油价持续走高，不仅开车族去加油站的油费钱包会缩水，还会通过物流成本传导至物价，增加大家的日常生活开支。我们会持续为您关注油价后续走势。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "国际原油",
+  "海外生活"
+ ],
+ "original_title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
+ "lang": "en",
+ "published": "2026-12-18T20:52:00+00:00",
+ "created": "2026-12-19T07:54:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

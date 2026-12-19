@@ -1,0 +1,25 @@
+{
+ "key": "80f51eeca9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+ "title": "汽配巨头破产：律所索要1.65亿美元天价律师费被 trustees 怒怼",
+ "summary": "First Brands Group破产案中，破产托管人正式反对律所Weil, Gotshal & Manges提出的1.65亿美元高额费用和开支。",
+ "body": [
+  "汽车零部件供应商 First Brands Group 倒闭后，破产程序中的账目问题引发了关注。根据彭博社报道，该公司的第七章破产托管人（Chapter 7 trustee）已经正式提出异议，反对知名律所威嘉（Weil, Gotshal & Manges）为其破产工作索要的 **1.65亿美元** 巨额费用和开支。",
+  "这次引发争议的天价账单，源于威嘉律所（Weil, Gotshal & Manges）此前在这家已倒闭的汽车零部件供应商（auto-parts supplier）破产案中所提供的法律服务。目前，托管人站出来公开反对支付这笔高达数千万美元的报酬与相关开支，使得这起备受关注的破产案再度生变。"
+ ],
+ "tags": [
+  "First Brands",
+  "破产重组",
+  "法律费用",
+  "海外财经"
+ ],
+ "original_title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+ "lang": "en",
+ "published": "2026-12-19T03:45:46+00:00",
+ "created": "2026-12-19T07:54:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

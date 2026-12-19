@@ -1,0 +1,25 @@
+{
+ "key": "e0a7c622bc",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
+ "title": "病死猪肉流入市场？哈尔滨党政主官被国务院食安办约谈",
+ "summary": "中国有关监管部门因哈尔滨涉嫌违规屠宰和销售病死猪肉问题，正式约谈了哈尔滨市政府主要领导。",
+ "body": [
+  "据彭博社（Bloomberg News）报道，由于东北哈尔滨市被曝出涉嫌违规屠宰和销售病死、濒死猪肉的问题，中国监管部门近日正式约谈了哈尔滨市级政府的最高领导层。",
+  "根据监管机构发布的一份声明，此次约谈直指当地在生猪屠宰和肉品安全监管方面的严重漏洞。病死猪肉一旦流入市场，将对消费者的食品安全和身体健康造成极大的隐患。目前，相关事件仍在进一步调查与处理中，当地政府面临着严格的问责压力。"
+ ],
+ "tags": [
+  "哈尔滨",
+  "食品安全",
+  "病死猪肉",
+  "约谈问责"
+ ],
+ "original_title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
+ "lang": "en",
+ "published": "2026-12-19T06:20:39+00:00",
+ "created": "2026-12-19T07:53:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

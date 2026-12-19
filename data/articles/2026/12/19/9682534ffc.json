@@ -1,0 +1,27 @@
+{
+ "key": "9682534ffc",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+ "title": "金价说跌就跌？高利率让黄金反弹很吃力",
+ "summary": "受利率上升压力影响，黄金期货价格回吐了前一日的大部分涨幅，反弹势头遭到压制。",
+ "body": [
+  "黄金期货在经历前一天的上涨后，又把到手的涨幅吐出去了不少。根据《华尔街日报》（Wall Street Journal）的报道，由于市场利率不断走高，黄金近期的反弹之路走得十分艰难，始终被死死压制。",
+  "对咱们普通老百姓和关注资产配置的海外华人来说，金价的剧烈波动直接牵动着投资神经。近期打算入手黄金或者持有贵金属资产的朋友，需要密切关注美联储的利率动向，高利率环境往往会让不产生利息的黄金承压。",
+  "总的来说，在利率走向明朗之前，黄金想要迎来大行情可能还得过关斩将，投资时千万别盲目跟风。"
+ ],
+ "tags": [
+  "黄金价格",
+  "美联储",
+  "利率",
+  "投资理财",
+  "华尔街日报"
+ ],
+ "original_title": "Gold Gives Back Gains as Interest Rates Weigh",
+ "lang": "en",
+ "published": "2026-12-18T19:12:00+00:00",
+ "created": "2026-12-19T07:54:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

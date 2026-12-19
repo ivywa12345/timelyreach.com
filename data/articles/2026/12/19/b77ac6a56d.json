@@ -1,0 +1,26 @@
+{
+ "key": "b77ac6a56d",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+ "title": "美股又涨了！消费信心回暖加上AI概念发威，这周完美收官",
+ "summary": "由于消费者信心改善以及市场对人工智能（AI）的乐观情绪再度升温，美国股市在本周最后一个交易日继续上涨，为本周画上圆满句号。",
+ "body": [
+  "美股在本周结束时迎来一波上涨行情，主要动力来自两方面：一是老百姓的消费信心有所回暖，二是人工智能（AI）板块重新燃起了市场的热情，推动三大股指集体走高。",
+  "根据《华尔街日报》记者 Katherine Hamilton 的报道，这种双重利好让投资者在周末到来前吃了一颗定心丸，市场情绪显得相当积极。",
+  "对于咱们海外华人来说，美股的表现直接关系到401(k)养老金账户和个人的投资钱包。科技股尤其是AI领域的波动，不仅影响着投资收益，也常常折射出高科技行业的就业和市场风向，值得继续保持关注。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "消费信心",
+  "财经新闻"
+ ],
+ "original_title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+ "lang": "en",
+ "published": "2026-12-18T21:49:00+00:00",
+ "created": "2026-12-19T07:53:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

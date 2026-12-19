@@ -1,0 +1,27 @@
+{
+ "key": "9f8d7eb5f5",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-refers-to-china-as-top-chipmaker-in-slight-to-taiwan",
+ "title": "特朗普公开称中国为芯片一哥，台媒这回坐不住了？",
+ "summary": "美国总统特朗普在最新讲话中将中国称为全球半导体制造中心，此举引发外界关注，也对台湾作为全球芯片枢纽的地位带来微妙影响。",
+ "body": [
+  "美国总统唐纳德·特朗普（Donald Trump）最近公开把中国称作全球半导体制造的中心，这个说法引起了不小的关注。外界普遍认为，这番话对台湾地区长期以来引以为傲的全球芯片制造枢纽地位，以及其自诩的民主形象，构成了一种微妙的贬低。",
+  "长期以来，台湾地区凭借台积电等龙头企业，在全球芯片供应链中占据着不可替代的关键位置。而特朗普这次的公开表态，直接将中国推到了全球芯片制造头号交椅的位置上，自然引发了各界对未来地缘政治和科技格局走向的各种猜测。",
+  "对于在美华人来说，芯片产业不仅关乎科技股的走势和大家的钱包，也直接影响到高科技领域的工作机会。后续美国对华及对台的科技政策会怎么走，咱们还得继续搬小板凳拭目以待。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片",
+  "半导体",
+  "中国",
+  "台湾"
+ ],
+ "original_title": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
+ "lang": "en",
+ "published": "2026-12-18T22:19:43+00:00",
+ "created": "2026-12-19T07:52:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

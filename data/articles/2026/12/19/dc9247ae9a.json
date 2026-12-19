@@ -1,0 +1,28 @@
+{
+ "key": "dc9247ae9a",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?mod=rss_Technology",
+ "title": "亚马逊发新大招？派送员戴上这种眼镜能快多少",
+ "summary": "亚马逊为应对节日季快递高峰，正在测试一款高科技智能眼镜，帮助派送员提高效率并减少配送时间。",
+ "body": [
+  "为了在节日购物季加快包裹派送速度，亚马逊（Amazon）正让部分派送员测试一款全新的高科技智能眼镜，希望从细节处帮司机们“偷出”宝贵的时间。",
+  "## 智能眼镜能干啥",
+  "- 拍摄门前照片\n- 帮助司机规划路线\n- 提醒附近是否有狗出没",
+  "亚马逊希望通过这些功能，在每一次配送中节省哪怕几秒钟的时间，从而在整体上大幅提升假期高峰期的物流效率。目前该项目仍在测试阶段，未来是否会全面普及还有待观察。",
+  "对于网购族和海外华人来说，物流时效直接影响节日的购物体验。如果这项新技术能真正减少派送失误和延误，大家网购的年货和礼物或许能更快送到家门口了。"
+ ],
+ "tags": [
+  "亚马逊",
+  "智能眼镜",
+  "快递物流",
+  "科技创新"
+ ],
+ "original_title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
+ "lang": "en",
+ "published": "2026-12-19T02:00:00+00:00",
+ "created": "2026-12-19T07:51:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

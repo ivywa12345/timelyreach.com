@@ -1,0 +1,26 @@
+{
+ "key": "7e474b74c5",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology",
+ "title": "AI安全团队又地震！OpenAI悄悄撤回夏天的组织架构调整",
+ "summary": "OpenAI撤回了今年夏天的安全团队架构调整，此前该团队负责人与研究人员在模型安全防护和第三方评估上爆发了激烈冲突。",
+ "body": [
+  "人工智能巨头OpenAI（OpenAI）最近又双叒叕调整内部架构了！据知情人士透露，公司决定撤回今年夏天对安全团队做出的一系列人事和组织变动。",
+  "这背后的直接导火索，是之前负责监管安全团队的前高管与研究人员之间矛盾激化。双方在人工智能模型的安全防护措施（safeguards）以及如何进行第三方评估（third-party assessments）等核心问题上分歧严重，互不相让。",
+  "对于天天关注AI技术发展的海外华人来说，大模型背后的安全治理直接关系到未来AI产品的可靠性。OpenAI作为行业领头羊，其内部在安全与发展速度之间的博弈从未停歇，这也给整个AI赛道的走向埋下了不确定性。"
+ ],
+ "tags": [
+  "OpenAI",
+  "人工智能",
+  "科技新闻",
+  "行业动态"
+ ],
+ "original_title": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+ "lang": "en",
+ "published": "2026-12-18T21:31:00+00:00",
+ "created": "2026-12-19T07:53:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

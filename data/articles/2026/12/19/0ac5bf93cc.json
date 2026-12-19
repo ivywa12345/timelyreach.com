@@ -1,0 +1,25 @@
+{
+ "key": "0ac5bf93cc",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+ "title": "中国11月用电量大增，创下半年最快增速！",
+ "summary": "根据国家能源局数据，中国11月份全社会用电量同比增长4.3%，达到8720亿千瓦时，创下今年下半年以来的最快月度增速。",
+ "body": [
+  "国家能源局最新公布的数据显示，中国11月的用电量迎来了一波加速增长。11月全社会用电量达到 **8,720亿千瓦时**，比去年同期增长了 **4.3%**。",
+  "这个增速不仅亮眼，也是今年下半年以来的最快月度增长纪录，显示出近期经济活动可能正在回暖，能源需求十分旺盛。"
+ ],
+ "tags": [
+  "中国经济",
+  "用电量",
+  "能源局",
+  "经济数据"
+ ],
+ "original_title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+ "lang": "en",
+ "published": "2026-12-19T07:40:51+00:00",
+ "created": "2026-12-19T07:52:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

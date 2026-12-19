@@ -1,0 +1,25 @@
+{
+ "key": "b2c71e1346",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+ "title": "华尔街今年最大的危机：不是挤兑银行，而是“挤兑大牛”？",
+ "summary": "精品投行佩雷拉·温伯格合伙公司股价暴跌，折射出2026年华尔街面临的新威胁——顶尖业务骨干（rainmaker）集体出走的“挤兑”风险。",
+ "body": [
+  "听说过挤兑银行，你听说过“挤兑金牌业务员”吗？",
+  "MarketWatch专栏作家约瑟夫·阿迪诺菲（Joseph Adinolfi）指出，精品投行佩雷拉·温伯格合伙公司（Perella Weinberg Partners）最近的股价暴跌，将华尔街在2026年面临的一个隐蔽但巨大的威胁彻底暴露在聚光灯下：当那些能带来巨额业务的顶尖大牛（rainmaker）纷纷跳槽或离职时，对公司造成的打击不亚于一场金融风暴。"
+ ],
+ "tags": [
+  "华尔街",
+  "美股",
+  "投资银行",
+  "职场风向"
+ ],
+ "original_title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+ "lang": "en",
+ "published": "2026-12-18T20:47:00+00:00",
+ "created": "2026-12-19T07:53:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
