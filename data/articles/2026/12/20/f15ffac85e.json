@@ -1,0 +1,29 @@
+{
+ "key": "f15ffac85e",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=rss_Technology",
+ "title": "本想帮公司抓漏洞，结果全被黑客拿去偷家了？",
+ "summary": "安全研究员开发的开源工具Artex本意是帮助企业发现网络漏洞，如今却被全球黑客广泛用于攻击银行和保险公司。",
+ "body": [
+  "网络安全圈最近出了个让人哭笑不得的事：一位化名为Autumn-27的研究员原本开发了一款名为Artex的开源工具，初衷是帮企业检测网络漏洞，结果现在倒好，全成了全球黑客攻破各大机构的趁手兵器。",
+  "## 好心工具怎么成了黑客帮凶",
+  "根据《华尔街日报》报道，这款开源软件在设计上原本是为了防御测试，但由于其高效的渗透能力，很快被不法分子盯上。目前，已经有黑客利用它成功入侵了多家银行和保险公司。",
+  "这类开源安全工具的“双刃剑”属性再次引发争议。一方面，安全人员需要它们来提前发现隐患；另一方面，开源的特性也让攻击者能够毫无门槛地拿来即用，给金融机构的信息安全带来了巨大挑战。",
+  "对于在美华人来说，这类网络安全事件频发意味着我们日常使用的银行账户、保险等金融服务的底层安全正在面临严峻考验。各大金融机构如果不能及时堵住这些安全漏洞，用户的个人隐私和资金安全都可能受到威胁。"
+ ],
+ "tags": [
+  "网络安全",
+  "黑客攻击",
+  "开源工具",
+  "金融安全",
+  "华尔街日报"
+ ],
+ "original_title": "How Artex Became the Open-Source Weapon for Global Hackers",
+ "lang": "en",
+ "published": "2026-12-20T10:30:00+00:00",
+ "created": "2026-12-20T12:08:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

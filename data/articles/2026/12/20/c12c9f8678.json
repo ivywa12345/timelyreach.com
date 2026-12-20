@@ -1,0 +1,25 @@
+{
+ "key": "c12c9f8678",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/destroyed-serbian-tnt-maker-was-among-russia-s-potential-targets",
+ "title": "塞黑火药厂连环爆炸，竟上了俄罗斯情报黑名单？",
+ "summary": "塞尔维亚一家炸药厂周末发生连环大爆炸，造成16人死亡、超1700人受伤。知情人士透露，该厂此前曾出现在俄罗斯情报部门的潜在目标名单上。",
+ "body": [
+  "上周末，塞尔维亚一家TNT火药制造厂发生了一系列惨烈的大爆炸，导致 **16人死亡**、超过 **1700人受伤**。根据彭博社援引知情人士消息，这家被炸毁的工厂此前曾被列入俄罗斯情报机构的潜在目标名单中。",
+  "目前，相关调查仍在进行中，各方正在密切关注这起特大爆炸事故背后的具体原因以及潜在的地缘政治影响。"
+ ],
+ "tags": [
+  "塞尔维亚",
+  "俄罗斯",
+  "爆炸事故",
+  "国际新闻"
+ ],
+ "original_title": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets",
+ "lang": "en",
+ "published": "2026-12-20T11:08:08+00:00",
+ "created": "2026-12-20T12:07:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

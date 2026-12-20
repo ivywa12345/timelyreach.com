@@ -1,0 +1,27 @@
+{
+ "key": "7feb8af23d",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/a-new-era-in-american-nuclear-power-64444971?mod=rss_opinion",
+ "title": "核电迎来大变天？美国核管会终于肯松手了！",
+ "summary": "美国核管理委员会（NRC）同意停止阻碍模块化核反应堆的发展，为美国核能开启新时代。",
+ "body": [
+  "美国核管理委员会（NRC）最近态度大变，同意不再阻挠模块化核反应堆的发展，这意味着美国核能产业可能要迎来新一轮的爆发了。",
+  "长期以来，核电在美国的发展一直被繁琐的审批和监管死死按住。作者克里斯托弗·科普曼（Christopher Koopman）指出，模块化核反应堆本来是清洁能源和解决用电荒的好路子，但以前光是走审批流程就能把企业拖垮。这次核管会愿意放手，可以说是给整个行业松了绑。",
+  "对于在美华人来说，电力供应和能源价格直接关系到日常生活开支。如果新型核反应堆能够顺利推进，未来不仅能缓解电荒，还有望帮老百姓把居高不下的电费打下来，对整个科技和经济发展也是个利好消息。"
+ ],
+ "tags": [
+  "美国核能",
+  "模块化核反应堆",
+  "核管会NRC",
+  "能源政策",
+  "华尔街日报"
+ ],
+ "original_title": "A New Era in American Nuclear Power",
+ "lang": "en",
+ "published": "2026-12-17T22:30:00+00:00",
+ "created": "2026-12-20T12:08:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

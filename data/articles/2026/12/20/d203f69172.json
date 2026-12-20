@@ -1,0 +1,25 @@
+{
+ "key": "d203f69172",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=rss_worldnews",
+ "title": "去争议地区买房？美国办起了犹太定居点房产推介会，引发抗议",
+ "summary": "美国国内近期频繁出现针对以色列定居点房产推介会的客厅讲座，这类活动为买家提供了进入定居点的途径，但也引发了美国多地民众的抗议与禁令呼吁。",
+ "body": [
+  "最近在美国的一些城市，出现了一种特殊的“客厅推介会”。这些经过筛选的活动旨在向美国人推销以色列最具争议土地上的房屋，为买家提供了一条进入定居点社区的便捷途径。",
+  "这类房产推介会在美国社会引发了强烈反响。由于涉及敏感的中东土地争议，这些活动在多个美国城市招致了抗议者的强烈反对，甚至有人呼吁全面禁止此类推介会的举办。"
+ ],
+ "tags": [
+  "以色列",
+  "定居点",
+  "房产",
+  "美国抗议"
+ ],
+ "original_title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
+ "lang": "en",
+ "published": "2026-12-20T10:30:00+00:00",
+ "created": "2026-12-20T12:08:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

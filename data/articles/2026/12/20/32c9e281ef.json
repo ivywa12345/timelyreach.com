@@ -1,0 +1,29 @@
+{
+ "key": "32c9e281ef",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+ "title": "特朗普的和平大棋？外媒担忧俄国势力范围卷土重来",
+ "summary": "华尔街日报最新报道指出，特朗普的外交政策引发外界对俄罗斯势力范围可能扩大的担忧，同时科技版块关注AI代理理财实验，商业版块则聚焦肉类加工商为何错过美国的蛋白质热潮。",
+ "body": [
+  "美国大选后，国际社会对特朗普未来的外交动作高度关注。根据《华尔街日报》主编 Emma Tucker 的报道，特朗普近期试图推动的乌克兰和平方案，引发了外界对是否会变相承认俄罗斯势力范围的深切担忧。",
+  "## 科技与商业动态",
+  "除了地缘政治博弈，当期的热门财经话题还涵盖了以下几个看点：",
+  "- AI代理理财：记者亲自让AI代理接管自己的投资组合，探索人工智能在华尔街的实际应用潜力\n- 蛋白质热潮：分析美国肉类加工商为何未能在这波消费热潮中赚得盆满钵满的原因",
+  "对于海外华人而言，国际政经局势的动荡往往会通过汇率、通胀以及供应链传导至日常生活。后续美俄关系的走向，值得持续关注。"
+ ],
+ "tags": [
+  "特朗普",
+  "俄罗斯",
+  "乌克兰局势",
+  "华尔街日报",
+  "AI理财"
+ ],
+ "original_title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
+ "lang": "en",
+ "published": "2026-12-20T12:02:00+00:00",
+ "created": "2026-12-20T12:07:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
