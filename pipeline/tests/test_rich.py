@@ -78,3 +78,15 @@ def test_tags_related_and_thin_pages(tmp_path):
     assert 'content="noindex,follow"' in thin
     full = next(p for p in (out / "t").rglob("nvidia-story-1-*.html")).read_text(encoding="utf-8")
     assert 'href="/tag/nvidia"' in full and "more-reading" in full
+
+
+def test_robots_blocks_scrapers_but_not_search_engines(tmp_path):
+    from timelyreach import build
+    from timelyreach.store import Store
+
+    out = build.build_site(tmp_path / "site", store=Store(tmp_path / "data"), user_threads=[], stats={})
+    robots = (out / "robots.txt").read_text(encoding="utf-8")
+    assert "Disallow: /search" in robots and "Disallow: /login" in robots
+    assert "User-agent: AhrefsBot" in robots and "User-agent: Bytespider" in robots
+    for good in ("Googlebot", "Bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot"):
+        assert f"User-agent: {good}" not in robots

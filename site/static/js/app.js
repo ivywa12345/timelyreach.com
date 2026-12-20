@@ -97,11 +97,18 @@
   }
 
   // ---------- header ----------
+  // Where to come back to after login. On the login page itself keep its own ?next= instead of nesting
+  // /login?next=/login?next=...
+  function loginUrl() {
+    var back = location.pathname + location.search;
+    if (/^\/login\/?/.test(location.pathname)) back = param("next") || "/";
+    return "/login?next=" + encodeURIComponent(back);
+  }
   function renderUserbox() {
     var box = $("#userbox");
     if (!box) return;
     if (!me) {
-      box.innerHTML = '<a href="/login?next=' + encodeURIComponent(location.pathname + location.search) + '">登录 / 注册</a>';
+      box.innerHTML = '<a href="' + loginUrl() + '">登录 / 注册</a>';
       return;
     }
     var p = myProfile || { username: "", display_name: me.email };
@@ -275,7 +282,7 @@
     var locked = $("#comments").getAttribute("data-locked") === "1";
     if (locked) { slot.innerHTML = '<p class="notice">本帖已被锁定，不能再跟帖。</p>'; return; }
     if (!me) {
-      slot.innerHTML = '<p class="notice"><a href="/login?next=' + encodeURIComponent(location.pathname + location.search) + '">登录或注册</a>后参与讨论（跟帖 +1 积分）。</p>';
+      slot.innerHTML = '<p class="notice"><a href="' + loginUrl() + '">登录或注册</a>后参与讨论（跟帖 +1 积分）。</p>';
       return;
     }
     slot.innerHTML = '<form class="form" id="comment-form"><div id="replying" class="muted small" hidden></div>' +

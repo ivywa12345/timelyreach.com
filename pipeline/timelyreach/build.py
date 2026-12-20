@@ -57,6 +57,10 @@ def rich_text(block: str) -> Markup:
     return Markup("<p>" + "<br>".join(_inline(ln) for ln in lines) + "</p>")
 
 
+# Crawlers that only cost bandwidth and send no readers (SEO-tool and bulk-scraper bots). Search engines,
+# AI search bots (OAI-SearchBot, Claude-SearchBot, PerplexityBot) and link-preview bots stay allowed.
+# robots.txt only stops polite bots; the rest needs Cloudflare rules.
+BLOCKED_BOTS = ("AhrefsBot", "SemrushBot", "MJ12bot", "DotBot", "Bytespider", "CCBot", "BLEXBot", "DataForSeoBot", "serpstatbot", "ZoominfoBot")
 TAG_MIN_ARTICLES = 4   # a tag gets its own hub page once this many articles carry it
 TAG_MAX_PAGES = 120    # ...and only the most used ones (Cloudflare Pages file limit)
 TAG_PAGE_ITEMS = 60
@@ -417,7 +421,8 @@ def _write_seo_files(out: Path, site: SiteConfig, articles: list[Article], user_
         _write(out / "ads.txt", f"google.com, {ads['client'].replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
     _write(
         out / "robots.txt",
-        "User-agent: *\nAllow: /\nDisallow: /login\nDisallow: /new\nDisallow: /admin\nDisallow: /analytics\n\n"
+        "User-agent: *\nAllow: /\nDisallow: /login\nDisallow: /search\nDisallow: /new\nDisallow: /admin\nDisallow: /analytics\nDisallow: /api/\n\n"
+        + "".join(f"User-agent: {bot}\n" for bot in BLOCKED_BOTS) + "Disallow: /\n\n"
         f"Sitemap: {base}/sitemap.xml\nSitemap: {base}/sitemap-news.xml\n",
     )
 

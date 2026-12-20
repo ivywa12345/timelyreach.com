@@ -31,6 +31,8 @@
 (function () {
   // The owner's own browser (logged in to the admin page) is not counted.
   try { if (localStorage.getItem("tr_admin_pw")) return; } catch (e) {}
+  // Headless/automated browsers announce themselves with navigator.webdriver; don't count them as readers.
+  if (navigator.webdriver) return;
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   window.gtag = gtag;
