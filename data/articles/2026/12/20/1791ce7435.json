@@ -1,0 +1,26 @@
+{
+ "key": "1791ce7435",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/senate-blocks-trump-ftc-nominee-in-push-for-bipartisan-agency",
+ "title": "参议院紧急踩刹车！特朗普FTC提名人选遭否决",
+ "summary": "美国参议院在周日凌晨投票否决了总统特朗普对联邦贸易委员会（FTC）的提名人选，为民主党明年恢复该反垄断与消费者保护机构的两党平衡提供了机会。",
+ "body": [
+  "美国国会参议院在周日凌晨采取罕见行动，直接否决了总统特朗普（Donald Trump）提名的联邦贸易委员会（FTC，Federal Trade Commission）委员人选。这一结果让民主党人抓住了一个契机，能够确保该反垄断和消费者保护机构在明年继续维持两党共同参与的委员会结构。",
+  "长期以来，联邦贸易委员会在执法和监管上需要平衡两党声音。此次提名遭拒，意味着参议院在推动跨党派合作、防止单一党派过度把持监管机构权力方面，迈出了关键的一步。"
+ ],
+ "tags": [
+  "美国参议院",
+  "特朗普",
+  "联邦贸易委员会",
+  "反垄断",
+  "政治动态"
+ ],
+ "original_title": "Senate Blocks Trump FTC Nominee in Push for Bipartisanship",
+ "lang": "en",
+ "published": "2026-12-20T14:32:45+00:00",
+ "created": "2026-12-20T17:18:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

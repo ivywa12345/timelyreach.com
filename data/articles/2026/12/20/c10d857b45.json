@@ -1,0 +1,25 @@
+{
+ "key": "c10d857b45",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=rss_worldnews",
+ "title": "内塔尼亚胡支持者的抗议变混乱，以色列局势会失控吗？",
+ "summary": "周六以色列爆发了加迪·艾森科特（Gadi Eisenkot）新政府上台以来规模最大的抗议活动，由内塔尼亚胡支持者发起的示威演变成混乱，数十名警察受伤，引发外界对暴力升级的担忧。",
+ "body": [
+  "周六，以色列街头爆发了新政府上台以来规模最大的一场抗议活动。这场由总理内塔尼亚胡（Benjamin Netanyahu）支持者发起的示威游行最终失去了控制，现场一片混乱，导致**数十名警察受伤**，让外界对当地局势是否会陷入暴力螺旋深感担忧。",
+  "根据《华尔街日报》报道，这次大规模示威活动直指加迪·艾森科特（Gadi Eisenkot）刚刚宣誓就职的新政府。随着抗议现场冲突不断升级，执法人员与示威者发生激烈对抗，治安状况急剧恶化，也让以色列本就紧张的社会裂痕再次暴露在聚光灯下。"
+ ],
+ "tags": [
+  "以色列",
+  "内塔尼亚胡",
+  "抗议冲突",
+  "海外热点"
+ ],
+ "original_title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
+ "lang": "en",
+ "published": "2026-12-20T16:32:00+00:00",
+ "created": "2026-12-20T17:17:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "1fcec399f2",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+ "title": "美股能迎来18年罕见的圣诞奇迹吗？",
+ "summary": "华尔街投资者们对年底的股市表现充满期待，希望能摆脱12月往往表现平平的魔咒，迎来一场罕见的圣诞行情。",
+ "body": [
+  "所有的股票投资者在这个圣诞节只有一个心愿：那就是希望能在12月份实现收支平衡，别再亏钱了。",
+  "根据MarketWatch的报道，今年美股能否在年底上演一出18年来罕见的“圣诞奇迹”，成了当前华尔街最受关注的话题。对于盯紧投资账户的海外华人来说，大家都盼着节前这波行情能给钱包加点油。"
+ ],
+ "tags": [
+  "美股",
+  "圣诞奇迹",
+  "投资理财",
+  "华尔街"
+ ],
+ "original_title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+ "lang": "en",
+ "published": "2026-12-20T14:59:00+00:00",
+ "created": "2026-12-20T17:20:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

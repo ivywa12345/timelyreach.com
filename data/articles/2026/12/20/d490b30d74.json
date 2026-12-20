@@ -1,0 +1,27 @@
+{
+ "key": "d490b30d74",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
+ "title": "美国参议院一口气通过多名华尔街监管高官，CFPB新掌门就位！",
+ "summary": "美国参议院近日确认了消费者金融保护局（CFPB）新局长，以及证券交易委员会（SEC）和商品期货交易委员会（CFTC）的新成员，填补了此前一直空缺或由代理官员领导的重要监管职位。",
+ "body": [
+  "美国参议院近日通过了一系列重要人事任命，一口气为消费者金融保护局（CFPB）、证券交易委员会（SEC）以及商品期货交易委员会（CFTC）等核心金融监管机构迎来了新的掌门人和关键成员。",
+  "在此次人事调整之前，华尔街的这些重要监管机构长期面临职位空缺或者由临时领导层代理的局面。这次参议院的集体确认，终于让这些关键部门恢复了完整的领导架构，为后续的市场监管提供了稳定性。",
+  "对于在美华人来说，金融监管机构的人事变动直接关系到大家的钱袋子安全。作为保护消费者权益的重镇，CFPB新局长的上任意味着未来在房贷、信用卡、消费信贷等领域的监管力度可能会保持高压，华人朋友在处理日常金融业务时，更需要留意相关合规与权益保护。"
+ ],
+ "tags": [
+  "美国参议院",
+  "华尔街监管",
+  "CFPB",
+  "SEC",
+  "财经快讯"
+ ],
+ "original_title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+ "lang": "en",
+ "published": "2026-12-20T14:33:51+00:00",
+ "created": "2026-12-20T17:19:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "a1d61655e1",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+ "title": "AI芯片出口要变天？参议院通过新法案，众议院接棒",
+ "summary": "美国参议院通过了针对高级AI芯片和设备的全新出口管制立法，旨在限制中国获取相关技术，法案接下来将送交众议院投票表决。",
+ "body": [
+  "美国参议院近日通过了一项全新的出口管制立法，矛头直指高级人工智能（AI）芯片及相关制造设备。这项法案的主要目的，是为了进一步限制中国获取这些前沿技术。",
+  "## 堵住漏洞还是层层加码",
+  "此次立法的出台，有着明显的行业背景。此前，英伟达公司（Nvidia Corp.）首席执行官黄仁勋（Jensen Huang）的相关风波引发了广泛关注与争议，也直接推动了国会在芯片出口监管上的进一步行动。",
+  "在这项参议院通过的新法案中，核心监管方向主要包括：",
+  "- 严格限制高级AI芯片的跨境出口\n- 加强对芯片制造设备的管控力度\n- 堵住现有监管政策中可能存在的漏洞",
+  "接下来，该法案将移交给众议院进行投票。如果最终顺利通过并签署生效，对于身处海外、关注科技行业及AI发展的华人来说，不仅可能影响相关科技巨头的业务布局，也会在整体上对全球科技供应链的走向产生深远影响。"
+ ],
+ "tags": [
+  "美国国会",
+  "芯片出口管制",
+  "人工智能",
+  "英伟达",
+  "科技战"
+ ],
+ "original_title": "Chips Export Controls Pass Senate, Head to House for Votes",
+ "lang": "en",
+ "published": "2026-12-20T13:31:00+00:00",
+ "created": "2026-12-20T17:20:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

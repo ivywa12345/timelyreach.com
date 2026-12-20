@@ -1,0 +1,26 @@
+{
+ "key": "c6550a3729",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+ "title": "太猛了！这家芯片巨头利润即将飙升，把一众科技股甩在身后",
+ "summary": "美光科技（Micron Technology）凭借惊人的盈利表现，即将在标普500指数中成为仅次于英伟达的利润大户。",
+ "body": [
+  "在标准普尔500指数（S&P 500）成分股中，明年除了英伟达（Nvidia）之外，**只有美光科技（Micron Technology）一家的营业利润能超过它**，这让这家芯片巨头一跃成为全美最赚钱的公司之一。",
+  "根据MarketWatch的报道，美光近期的财务表现极为亮眼，其在内存芯片领域的强劲势头推动了利润的爆发式增长，引发了市场和投资者的广泛关注。"
+ ],
+ "tags": [
+  "美光科技",
+  "英伟达",
+  "标普500",
+  "芯片股",
+  "美股动态"
+ ],
+ "original_title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+ "lang": "en",
+ "published": "2026-12-20T15:01:00+00:00",
+ "created": "2026-12-20T17:19:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

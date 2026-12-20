@@ -1,0 +1,28 @@
+{
+ "key": "7042f3e2f2",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+ "title": "2026年全球哪国经济最牛？经济学人榜单出炉",
+ "summary": "经济学人杂志通过GDP增长、股市回报、通胀和就业等多项核心指标，评选出2026年表现最好的经济体。",
+ "body": [
+  "说到每年谁家的日子最好过，权威媒体总会拿出一套硬核指标来打分。知名媒体《经济学人》（The Economist）最近公布了他们备受瞩目的年度经济盘点，看看过去一年里，究竟是哪个国家的经济表现最让人眼红。",
+  "## 核心考核指标",
+  "- 整体经济增速（GDP）表现\n- 股市回报率高低\n- 通货膨胀控制情况\n- 就业市场健康程度",
+  "对于咱们海外华人来说，这些宏观指标最终都会传导到大家的钱包、投资回报以及找工作的难易程度上。虽然具体的冠军得主需要看最终各项数据对比，但这套评估体系无疑为我们观察全球经济走向提供了一个好风向标。"
+ ],
+ "tags": [
+  "经济学人",
+  "全球经济",
+  "2026",
+  "GDP",
+  "海外投资"
+ ],
+ "original_title": "Which economy did best in 2026?",
+ "lang": "en",
+ "published": "2026-12-20T15:56:00+00:00",
+ "created": "2026-12-20T17:18:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

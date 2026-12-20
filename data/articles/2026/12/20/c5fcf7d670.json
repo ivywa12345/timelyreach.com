@@ -1,0 +1,27 @@
+{
+ "key": "c5fcf7d670",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/groks-gambling-tragedy-f3eb21ad?mod=rss_Technology",
+ "title": "马斯克的AI也爱赌？这篇华尔街日报专栏有话说",
+ "summary": "华尔街日报最新专栏关注了多项科技热点，包括Grok涉及的赌博相关内容、苹果健康App改版、亚马逊账单引发的头疼问题，以及企业对AI投资回报率的焦虑。",
+ "body": [
+  "最近科技圈又发生了一堆让人头疼的事，从人工智能到苹果的新动作，哪一件戳中了你的痛点？",
+  "## 科技圈的烦心事有哪些",
+  "- 马斯克的AI工具Grok卷入了赌博相关的争议话题中\n- 苹果（Apple）正在对其健康App（Health app）进行大改版\n- Mamdani的亚马逊账单引发了巨大的管理麻烦\n- 许多公司开始集体焦虑，纳闷自己砸下去的 **AI投资回报率（ROI）** 到底在哪里",
+  "对于在海外打拼的我们来说，看着各大公司疯狂内卷AI和各种新产品，最关心的还是这股技术浪潮到底能不能真正提高效率，还是只是多花冤枉钱。"
+ ],
+ "tags": [
+  "科技热点",
+  "人工智能",
+  "苹果",
+  "华尔街日报"
+ ],
+ "original_title": "Grok’s Gambling Tragedy",
+ "lang": "en",
+ "published": "2026-12-20T15:55:00+00:00",
+ "created": "2026-12-20T17:19:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

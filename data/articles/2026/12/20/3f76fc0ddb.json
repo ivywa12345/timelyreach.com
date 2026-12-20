@@ -1,0 +1,26 @@
+{
+ "key": "3f76fc0ddb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
+ "title": "标普500冲向9000点？华尔街预测2027年见",
+ "summary": "杰富瑞集团分析师Jane Gibbons预测，在强劲盈利的推动下，标普500指数有望在2027年底前飙升至9000点。",
+ "body": [
+  "美股今年以来一路走高，华尔街的预测也越来越大胆。根据彭博社报道，杰富瑞集团（Jefferies LLC）的分析师简·吉本斯（Jane Gibbons）在9月中旬曾预测，随着企业盈利的强劲增长，标普500指数（S&P 500 Index）有望在**2027年底前冲上9000点**的高位。",
+  "当时标普500指数正朝着突破7800点的历史高位迈进。虽然冲刺过程可能不会一帆风顺，但华尔街对中长期的企业基本面依然抱有信心，认为强劲的盈利能力将是支撑美股继续走牛的核心动力。",
+  "对于关注美股和退休账户（401k）的海外华人来说，长线机构对大盘的乐观看法意味着定投和长期持有科技股及大盘指数基金依然有基本面支撑，但同时也需要做好中途震荡的心理准备。"
+ ],
+ "tags": [
+  "美股",
+  "标普500",
+  "华尔街预测",
+  "投资理财"
+ ],
+ "original_title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
+ "lang": "en",
+ "published": "2026-12-20T14:00:01+00:00",
+ "created": "2026-12-20T17:20:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
