@@ -1,0 +1,27 @@
+{
+ "key": "8d9d675acd",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+ "title": "我让AI代理帮我炒股几周，结果钱都亏哪儿去了？",
+ "summary": "华尔街日报记者让AI代理团队管理自己的投资组合数周，结果发现许多交易都以失败告终。",
+ "body": [
+  "最近，华尔街日报记者Gunjan Banerji进行了一项有趣的实验：他让一个人工智能(AI)代理团队接管并管理自己的投资组合长达数周时间，看看AI究竟能不能在瞬息万变的金融市场里帮人赚钱。",
+  "## 结果并不理想",
+  "- **许多交易都以失败告终**，AI的表现并没有想象中那么神勇。\n- 这场实验持续了数周时间，AI团队全权负责投资决策。",
+  "对于关注美股投资和人工智能应用的海外华人来说，这个实验给热衷于用高科技理财的人泼了一盆冷水，提醒大家目前全自动AI炒股仍存在巨大风险，切勿盲目交出自己的钱包。"
+ ],
+ "tags": [
+  "人工智能",
+  "美股投资",
+  "华尔街日报",
+  "理财风险"
+ ],
+ "original_title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+ "lang": "en",
+ "published": "2026-12-20T00:00:00+00:00",
+ "created": "2026-12-20T04:54:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "c108bbdcf4",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+ "title": "日本这次要下血本，把冷清的期权市场盘活了？",
+ "summary": "日本正积极采取措施，试图拯救其规模微小且长期冷清的上市期权市场，相关努力或将迎来转机。",
+ "body": [
+  "说到日本的金融市场，大家可能只想到股票，但其实它们的期权市场一直存在感很低。最近，日本正悄悄为复兴这个“迷你”期权市场（options market）铺路，这些努力终于开始看到成效了。",
+  "长期以来，日本的上市期权市场规模一直非常小，投资者参与度也不高。为了改变这一现状，相关机构和市场参与者近期采取了一系列推动措施，试图吸引更多资金和人气重返该市场。",
+  "虽然这只是日本金融改革中的一步，但对于关注全球资本市场走向、特别是喜欢涉足衍生品投资的海外华人来说，日本市场的这些新变化也值得多看一眼，说不定能带来新的投资动向。"
+ ],
+ "tags": [
+  "日本金融",
+  "期权市场",
+  "海外投资",
+  "彭博社"
+ ],
+ "original_title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+ "lang": "en",
+ "published": "2026-12-20T00:00:00+00:00",
+ "created": "2026-12-20T04:55:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

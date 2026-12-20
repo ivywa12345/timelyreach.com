@@ -1,0 +1,26 @@
+{
+ "key": "10bc9b266c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/pharma/genmab-abbvie-say-experimental-therapy-cuts-risk-of-death-in-lymphoma-patients-c647a357?mod=rss_Technology",
+ "title": "两家药企联手！新癌症疗法让淋巴瘤患者死亡风险大降",
+ "summary": "Genmab与艾伯维（AbbVie）联合宣布，他们合作开发的一款实验性癌症抗体疗法在后期临床试验中取得积极成果，成功降低了淋巴瘤患者的病情恶化与死亡风险。",
+ "body": [
+  "如果你或者身边的亲友在关注癌症治疗的最新进展，这绝对是个好消息。近日，生物医药公司Genmab和艾伯维（AbbVie）共同宣布，双方合作开发的一款实验性癌症治疗抗体，在一项后期临床试验中表现亮眼，成功**降低了淋巴瘤患者的病情恶化和死亡风险**。",
+  "根据两家公司发布的消息，这项晚期试验主要评估了这种创新靶向疗法在对抗特定血液淋巴瘤时的效果。试验结果表明，该疗法能够有效帮助患者控制癌细胞扩散，在提升生存率方面取得了实质性突破。",
+  "作为全球医药行业的重头戏，这类靶向药的研发往往备受华尔街和患者群体的关注。虽然目前该疗法仍处于临床试验阶段，但它为那些传统治疗手段效果不佳的淋巴瘤患者带来了新的生存希望。未来该药如果顺利获批上市，有望进一步改变相关血液肿瘤的临床治疗格局。"
+ ],
+ "tags": [
+  "医疗健康",
+  "癌症治疗",
+  "新药研发",
+  "海外医药"
+ ],
+ "original_title": "Genmab, AbbVie Say Experimental Therapy Cuts Risk of Death in Lymphoma Patients",
+ "lang": "en",
+ "published": "2026-12-14T08:37:00+00:00",
+ "created": "2026-12-20T04:54:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

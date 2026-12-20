@@ -1,0 +1,29 @@
+{
+ "key": "efb284fee1",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_Technology",
+ "title": "AI狂飙太吓人，OpenAI CEO山姆·奥特曼能踩刹车吗？",
+ "summary": "华尔街日报专栏作家指出，公众对AI的担忧与日俱增，但如果不靠行业领头羊带头按下暂停键，这场狂飙就永远不会停下来。",
+ "body": [
+  "公众对人工智能（AI）发展的担忧正变得越来越深，但如果没有人带头按下暂停键，人类可能永远无法迎来喘息的机会。",
+  "## 谁来踩下刹车",
+  "《华尔街日报》专栏作家佩吉·诺南（Peggy Noonan）近日撰文指出，虽然社会各界对AI失控的焦虑情绪与日俱增，科技巨头们却依然在全速前进。面对这种狂飙突进的局面，如果领头羊不主动站出来，技术发展的步伐就绝对不会慢下来。",
+  "## 行业反思与未来",
+  "作为OpenAI的掌门人，山姆·奥特曼（Sam Altman）一方面在不断推进技术边界，另一方面也多次表达了对AI潜在风险的警惕。文章认为，只有像他这样处于风暴核心的行业关键人物，才有可能真正引领这场关于“踩刹车”的讨论，避免技术发展跑得太快而带来无法挽回的后果。"
+ ],
+ "tags": [
+  "人工智能",
+  "OpenAI",
+  "山姆奥特曼",
+  "科技监管",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Sam Altman Can Save Us From Himself",
+ "lang": "en",
+ "published": "2026-12-17T23:18:00+00:00",
+ "created": "2026-12-20T04:55:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

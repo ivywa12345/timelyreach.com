@@ -1,0 +1,30 @@
+{
+ "key": "bbabd7c0f2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+ "title": "香港IPO热潮突然急刹车？600家企业排队却遇冷",
+ "summary": "香港近年来最大规模的募资热潮正在失去动能，随着人工智能板块热度降温和监管审查趋严，香港作为全球上市枢纽的复苏势头面临挑战。",
+ "body": [
+  "曾让市场振奋的香港新股（IPO）募资热潮最近踩了急刹车，目前有多达 **600家** 企业正排队等待上市，但这场复苏能否持续引发了外界的担忧。",
+  "## 资本热潮为何降温",
+  "彭博社（Bloomberg）记者Sangmi Cha和Julia Fioretti指出，这波热潮降温主要受到两个因素影响：",
+  "- 人工智能（AI）相关交易的热度开始走弱\n- 监管部门对上市申请的审查力度明显加码",
+  "作为曾经的全球顶尖募资中心，香港市场能否顶住这波压力，再次证明自己作为全球上市枢纽的实力，目前正打上了一个问号。",
+  "对于关注全球资本市场和港股走向的海外华人投资者来说，这或许意味着短期内需要对相关板块的投资保持更多谨慎。"
+ ],
+ "tags": [
+  "香港IPO",
+  "股市",
+  "募资",
+  "财经新闻",
+  "港股"
+ ],
+ "original_title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+ "lang": "en",
+ "published": "2026-12-20T01:00:00+00:00",
+ "created": "2026-12-20T04:55:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
