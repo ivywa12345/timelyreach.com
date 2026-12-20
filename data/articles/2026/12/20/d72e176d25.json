@@ -1,0 +1,27 @@
+{
+ "key": "d72e176d25",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-next-president-cant-escape-social-security-reform-26e7506c?mod=rss_opinion",
+ "title": "社安金撑不到2032年？不管谁当选下届总统都躲不过这道坎",
+ "summary": "华尔街日报经济学家撰文指出，美国社安信托基金将在2032年耗尽，若不提前改革，退休人员将面临22%的福利削减，这也成了摆在下届总统面前的棘手难题。",
+ "body": [
+  "不管今年美国大选谁能入主白宫，都有一个极其现实的财务危机在等着新总统——根据华尔街日报（Wall Street Journal）专栏文章指出，美国的社安信托基金（Social Security trust fund）预计将在 **2032年** 见底。",
+  "## 迫在眉睫的22%削减危机",
+  "经济学家Alan S. Blinder在文章中警告，如果国会和未来的白宫在此之前无法达成改革共识、及时采取开源节流的措施，等到信托基金耗尽的那一天，所有退休人员的每月支票将不得不面临 **22%** 的直接削减。",
+  "对于把社安金视为退休生活主要经济来源的广大民众来说，这无疑是一个巨大的打击。这意味着无论是通过调整退休年龄、提高税收上限，还是削减部分福利，下届总统都必须硬着头皮接下这个烫手山芋，寻找两党都能接受的解方。"
+ ],
+ "tags": [
+  "美国大选",
+  "社安金",
+  "退休规划",
+  "经济政策"
+ ],
+ "original_title": "The Next President Can’t Escape Social Security Reform",
+ "lang": "en",
+ "published": "2026-12-20T21:08:00+00:00",
+ "created": "2026-12-20T21:34:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

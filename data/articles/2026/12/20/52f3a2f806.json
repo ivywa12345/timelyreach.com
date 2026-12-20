@@ -1,0 +1,27 @@
+{
+ "key": "52f3a2f806",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+ "title": "美联储降息引爆全球淘金热：新兴市场债券迎来狂欢",
+ "summary": "随着美联储降息和美元走弱，全球投资者纷纷涌入新兴市场寻找更高回报，导致当地债券和货币一路飙升，分析甚至戏称“新兴市场空头已经绝迹”。",
+ "body": [
+  "从品浩（Pimco）到贝莱德（BlackRock），全球顶尖资管机构正密切关注新兴市场的投资机会。随着美联储（Federal Reserve）的降息周期推进以及美元持续走软，全球投资者正疯狂涌入新兴市场寻找更高的投资回报。",
+  "> “新兴市场空头已经绝迹。”\n> ——美国银行（Bank of America Corp.）策略师 戴维·豪纳（David Hauner）",
+  "到了2025年底，这种乐观情绪已在市场上达成高度共识，推动新兴市场的债券和货币出现全线大涨。对于关注全球宏观经济和资产配置的海外华人来说，美元走弱和海外高收益资产的走势，也将直接影响到大家的投资组合与资产配置策略。"
+ ],
+ "tags": [
+  "美联储",
+  "新兴市场",
+  "投资理财",
+  "美元走势",
+  "资产配置"
+ ],
+ "original_title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+ "lang": "en",
+ "published": "2026-12-20T13:30:00+00:00",
+ "created": "2026-12-20T21:35:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

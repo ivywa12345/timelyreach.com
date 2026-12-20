@@ -1,0 +1,27 @@
+{
+ "key": "fa3265edd5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+ "title": "美债收益率逼近5%！1月关键数据将决定市场走向",
+ "summary": "美国国债市场正紧盯明年1月的通胀与就业数据，这不仅关乎10年期美债收益率是否会稳在5%的高位，更将直接影响美联储到2027年的降息预期。",
+ "body": [
+  "随着年底假期临近，美国国债市场的目光已经投向了明年1月即将发布的通胀和就业数据。这些关键经济指标将决定10年期美债收益率是否会继续锚定在 **5%** 这一接近几十年来最高点的水平附近。",
+  "> \"市场正密切关注明年初的经济数据，以厘清美联储未来的政策路径。\" ——彭博社报道",
+  "对于关注宏观经济和资产配置的海外华人来说，美债收益率的高位运行直接关系到房贷利率、车贷成本以及各类投资产品的回报率。接下来的经济数据不仅牵动华尔街交易员的神经，也将在很大程度上影响大家的钱包厚度。"
+ ],
+ "tags": [
+  "美债收益率",
+  "美联储",
+  "通胀数据",
+  "金融市场",
+  "海外理财"
+ ],
+ "original_title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+ "lang": "en",
+ "published": "2026-12-20T20:00:00+00:00",
+ "created": "2026-12-20T21:34:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

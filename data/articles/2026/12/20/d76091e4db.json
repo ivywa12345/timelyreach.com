@@ -1,0 +1,26 @@
+{
+ "key": "d76091e4db",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+ "title": "限期3个月！以色列向哈马斯下最后通牒",
+ "summary": "以色列国防部长阿维格多·利伯曼向哈马斯发出最后通牒，要求其在三个月内解除武装，否则将面临军事行动。",
+ "body": [
+  "据彭博社报道，以色列国防部长阿维格多·利伯曼（Avigdor Liberman）近日向巴勒斯坦激进组织哈马斯（Hamas）发出强硬警告，给对方 **3个月** 的最后期限，要求其必须彻底解除武装，否则将面临以色列的军事打击。",
+  "长期以来，以色列与哈马斯的冲突不断升级，加沙地带的安全局势一直是中东地区的核心痛点。此次以色列国防部直接设定明确的时间期限，标志着两国边界及周边的紧张局势可能迎来新的转折点或大规模冲突。",
+  "截至目前，哈马斯方面尚未对此最后通牒作出最终回应。对于关注中东局势的海外华人来说，当地的安全风险正持续走高，相关区域的局势变化值得密切关注。"
+ ],
+ "tags": [
+  "以色列",
+  "哈马斯",
+  "中东局势",
+  "军事行动"
+ ],
+ "original_title": "Israel Gives Hamas Three Months to Disarm or Face Action",
+ "lang": "en",
+ "published": "2026-12-20T20:23:06+00:00",
+ "created": "2026-12-20T21:34:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

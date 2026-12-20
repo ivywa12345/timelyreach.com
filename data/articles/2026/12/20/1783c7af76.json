@@ -1,0 +1,25 @@
+{
+ "key": "1783c7af76",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc?mod=rss_Technology",
+ "title": "AI公司高管聊人类灭绝？华尔街日报：这话题快没人关心了",
+ "summary": "华尔街日报专栏文章指出，Anthropic首席执行官近期热衷于探讨人类灭绝等宏大议题，但随着人工智能技术的普及，这些科幻感十足的讨论很快就会变得索然无味。",
+ "body": [
+  "近日，《华尔街日报》刊发了一篇由霍尔曼·W·詹金斯（Holman W. Jenkins, Jr.）撰写的评论文章，关注了人工智能独角兽Anthropic公司的最新动向。文章指出，该公司CEO在大谈特谈人类灭绝等宏大话题，而这些曾经引发轰动的讨论，可能很快就会变得无人问津。",
+  "对于身处海外、时刻关注科技浪潮的华人来说，AI的发展不仅关乎硅谷的风向，更直接影响着我们的工作机会和职业规划。当科技巨头们还在争论遥远的“生存危机”时，如何把AI变成提高工作效率的工具，才是大家眼下最关心的事。"
+ ],
+ "tags": [
+  "人工智能",
+  "Anthropic",
+  "华尔街日报",
+  "科技评论"
+ ],
+ "original_title": "Opinion | Anthropic’s End of the Beginning",
+ "lang": "en",
+ "published": "2026-12-15T23:41:00+00:00",
+ "created": "2026-12-20T21:33:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

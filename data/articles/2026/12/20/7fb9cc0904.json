@@ -1,0 +1,31 @@
+{
+ "key": "7fb9cc0904",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/military/cars-cruise-missiles-gm-tapped-ramp-americas-tomahawk-missile-production",
+ "title": "底特律不造车了？美国车企巨头通用汽车被拉去生产战斧导弹",
+ "summary": "美国国防巨头雷神（Raytheon）宣布将向通用汽车（GM）的防务部门发放分包合同，为其制造战斧巡航导弹的精密零部件。此举旨在配合美国军方加速导弹生产的大规模计划，应对此前因军事行动消耗的大量库存。",
+ "body": [
+  "造汽车的底特律巨头，现在开始接单造巡航导弹了！近日，美国防务巨头雷神（Raytheon）宣布，已将一份制造战斧（Tomahawk）巡航导弹精密零部件的分包合同，交给了通用汽车（General Motors，简称GM）的防务部门。",
+  "## 战斧导弹库存告急",
+  "雷神表示，这项合作是为了支持美国战争部（Department of War）最近授予的一项为期七年、总额高达 **22.9亿美元** 的巨额合同，用于加速战斧导弹的生产，并改善供应链紧张的局面。",
+  "今年美军针对伊朗的军事行动中，消耗的战斧导弹数量几乎相当于过去**13年**的历史采购总量。这导致美军远程常规打击核心武器的库存极度空虚，迫切需要补充。",
+  "## 车企跨界军工成趋势",
+  "其实车企跨界早有迹象。上个月，美国战争部就曾与通用汽车及其他车企探讨，计划将民用制造产能转化为军用无人机生产。在各大车企中，通用汽车表现得最为积极，甚至在今年9月仅用几周时间就生产出了爱国者导弹（PAC-3 MSE）拦截弹的第一批导弹外壳组件。",
+  "华尔街分析认为，随着美国推动战时制造业复苏，控制防务供应链中的关键瓶颈和原材料已成为重要投资主题，而摆脱对外部供应链的依赖也将成为军工扩产的关键一环。"
+ ],
+ "tags": [
+  "通用汽车",
+  "战斧导弹",
+  "雷神",
+  "美国军工",
+  "供应链"
+ ],
+ "original_title": "From Cars To Cruise Missiles: GM Tapped To Ramp Up America's Tomahawk Missile Production",
+ "lang": "en",
+ "published": "2026-12-20T19:10:00+00:00",
+ "created": "2026-12-20T21:35:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

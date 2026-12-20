@@ -1,0 +1,34 @@
+{
+ "key": "05d5dee5c7",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/markets/sacks-mocks-god-emperor-dario-nvidia-musk-join-revolt-against-anthropic",
+ "title": "“神皇”达里奥太狂？马斯克、英伟达带头向Anthropic宣战！",
+ "summary": "AI巨头Anthropic因限制用户进行大模型预训练研究引发科技圈众怒。不仅英伟达、马斯克公开吐槽，白宫官员萨克斯更是发文讽刺，大批企业和科学家也纷纷选择取消订单或弃用Claude。",
+ "body": [
+  "AI大厂Anthropic最近惹众怒了！由于他们宣布新版Claude将禁止所有人（除了Anthropic自己）利用其进行大模型预训练相关研究，这场“封锁科研”的风波在这个周末彻底闹大，连英伟达（Nvidia）、马斯克（Elon Musk）和白宫AI顾问都亲自下场开炮。",
+  "## 科技大佬齐声开火",
+  "事情起因于Anthropic联合创始人兼负责任扩展官萨姆·麦坎德利什（Sam McCandlish）的官宣，称未来的Opus模型将屏蔽所有尺寸模型在预训练数据、分词器、模型架构等方面的研究工作，但**“我们内部的研究模型没有这些限制”**。这一双标操作瞬间点燃了科技圈。",
+  "英伟达官方账号迅速转发了CEO黄仁勋的采访视频并配文“限制研究让我们感到困惑”。作为Anthropic的投资方，英伟达刚刚还给向其寻求高达**17亿美元**融资的Anthropic提供支持，但这并不妨碍双方在开放性问题上产生巨大分歧。",
+  "马斯克也第一时间在推特上补刀，指出Anthropic的安全网“杀伤半径太大”，不仅普通数学研究被误伤，甚至连Epic Games CEO蒂姆·斯威尼（Tim Sweeney）都因为做集合论研究而被封号。曾任白宫AI沙皇的戴维·萨克斯（David Sacks）更是火力全开，不仅讽刺Anthropic已经完全控制了华盛顿，还写了一段模仿邪教的“效忠宣誓”，嘲讽Anthropic的监视和限制行为。",
+  "## 科研人员集体倒戈",
+  "除了大佬们的公开嘲讽，愤怒的开发者和科学家们正用实际行动进行抵制：",
+  "- 商业客户开始解约：有公司老板直接宣布取消刚刚准备签的100人年度订阅合同。\n- 开源抵制风潮兴起：GitHub上出现了一个“MIT + NO CLAUDE”开源许可证，明确将Anthropic及其员工排除在外；还有开发者直接把自己的大模型预训练方法库全部开源。\n- 科研工作惨遭误伤：花钱购买“Claude科学版”的生物医学博士后吐槽，模型现在连正常的健康捐赠者稳态数据分析和通用生物信息学工具代码都不碰，动不动就弹出生物安全警告。",
+  "面对铺天盖地的批评，开源平台Hugging Face CEO克莱芒·德朗格（Clement Delangue）直言这是一个极其糟糕的决定，只会把极端的权力和能力集中在少数人手中。对于在美华人科技从业者和创业者来说，这种头部大厂借“安全”之名垄断技术、甚至可能借机审查竞争对手项目的做法，也让大家对未来AI工具的稳定性和公平性捏了一把汗。",
+  "Anthropic则辩称，这是为了防止计算乘数效应带来的风险——即那些无法被收回的高效技巧通过论文和跳槽扩散。不过，随着越来越多商业合同的丢失和开源社区的背离，这场闭源与开源之争显然才刚刚开始。"
+ ],
+ "tags": [
+  "Anthropic",
+  "马斯克",
+  "英伟达",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "Sacks Mocks \"God Emperor Dario\" As Nvidia, Musk Join Revolt Against Anthropic",
+ "lang": "en",
+ "published": "2026-12-20T20:10:00+00:00",
+ "created": "2026-12-20T21:34:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

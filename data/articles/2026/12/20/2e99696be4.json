@@ -1,0 +1,29 @@
+{
+ "key": "2e99696be4",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
+ "title": "商务部长难过关？英伟达芯片流向中国惹怒共和党参议员",
+ "summary": "美国商务部长卢特尼克因处理芯片出口管制不力，特别是先进英伟达芯片流入中国一事，周日遭到共和党参议员的持续批评与质疑。",
+ "body": [
+  "美国商务部长霍华德·卢特尼克（Howard Lutnick）最近日子不好过，他因为部门处理芯片出口管制的方式，周日再次遭到党内同僚的猛烈抨击，焦点全在先进的英伟达（Nvidia Corp.）芯片究竟是怎么流进中国去的。",
+  "## 芯片去哪了成焦点",
+  "事情的起因是共和党参议员们对商务部现行的出口管制政策越来越不满。他们公开质疑卢特尼克对于“先进英伟达芯片如何落入中国手中”的解释，认为现有的监管漏洞百出，根本没有真正卡住关键技术的外流。",
+  "## 对在美华人的影响",
+  "这类针对出口管制的政治博弈和政策收紧，往往会波及高科技供应链、相关企业的合规审查，甚至影响华人工程师和科技从业者的工作环境与签证背景调查。大家平时在涉及敏感技术的行业工作时，需要格外注意合规风险。",
+  "> “我们必须对技术出口采取更严格的立场。”——参议员们在周日的批评中强调。"
+ ],
+ "tags": [
+  "美国商务部",
+  "英伟达",
+  "芯片出口管制",
+  "科技新闻"
+ ],
+ "original_title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+ "lang": "en",
+ "published": "2026-12-20T17:07:31+00:00",
+ "created": "2026-12-20T21:33:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

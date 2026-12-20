@@ -1,0 +1,32 @@
+{
+ "key": "9de37dbeb2",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+ "title": "突发！SpaceX巨型火箭试飞因漏气叫停，马斯克直言麻烦不少",
+ "summary": "SpaceX在得州星舰基地取消了星舰第16次试飞，原因是地面推进剂系统发现泄漏。埃隆·马斯克还提到了天气和附近船只等问题，后续发射窗口可能在12月21日和22日。",
+ "body": [
+  "原定于周日进行的人类史上最大火箭——SpaceX“星舰”（Starship）第16次试飞在最后关头紧急叫停。SpaceX（SpaceX）代表在直播中透露，发射取消是因为火箭的**地面推进剂系统发现了泄漏**。",
+  "## 发射风波与后续安排",
+  "SpaceX官方随后在社交平台X上发文确认：“由于地面端的问题，今天取消发射尝试。”该公司官网显示，未来的发射尝试可能会在**12月21日和22日**进行。",
+  "> “由于地面端的问题，今天取消发射尝试。”\n> —— SpaceX官方",
+  "除了系统泄漏，SpaceX首席执行官埃隆·马斯克（Elon Musk）也在X上指出，导致延期的其他原因还包括“天气状况存疑、有船只离飞行路径太近以及发射台故障”。",
+  "## 备受瞩目的技术挑战",
+  "这次原本是SpaceX第二次尝试同时回收“星舰”的上半部分和“超级重型”助推器（Super Heavy booster）。就在36天前的第15次试飞中，SpaceX历史上首次成功用发射塔的机械臂（俗称“筷子”）夹住了星舰的上级。不过当时未能回收超级重型助推器，它在墨西哥湾上空触发自毁并爆炸。",
+  "实现两级火箭的快速回收和重复使用，是SpaceX的核心宏伟目标。他们不仅用星舰来发射星链（Starlink）卫星以扩容网络，还正为美国宇航局（NASA）的阿尔忒密斯（Artemis）登月计划开发专用版本，远期目标更是直指移民火星。"
+ ],
+ "tags": [
+  "SpaceX",
+  "星舰",
+  "马斯克",
+  "航天发射",
+  "科技新闻"
+ ],
+ "original_title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+ "lang": "en",
+ "published": "2026-12-20T21:30:01+00:00",
+ "created": "2026-12-20T21:35:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

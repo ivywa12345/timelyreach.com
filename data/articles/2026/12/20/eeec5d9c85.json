@@ -1,0 +1,34 @@
+{
+ "key": "eeec5d9c85",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+ "title": "太狠了！AI巨头Anthropic出手：全面禁止Claude帮忙造新AI！",
+ "summary": "人工智能独角兽Anthropic宣布，其旗舰AI模型Claude将禁止被用于预训练新的AI大模型。此举旨在防止AI失控及安全风险，但也引发了埃隆·马斯克及英伟达等行业巨头的强烈批评。",
+ "body": [
+  "人工智能独角兽企业Anthropic本周五宣布了一项重大限制：旗下的AI助手Claude将不再被允许用来预训练新的AI大模型，以此防止出现无法控制的AI技术爆发。",
+  "Anthropic联合创始人萨姆·麦坎德利什（Sam McCandlish）在博客中透露，即将在下一个Opus模型中全面阻止其参与任何规模的大语言模型预训练数据、分词器、模型架构、优化器及规模扩展等工作。所谓预训练，是通过处理大量数据来构建通用AI模型的核心过程。这意味着Claude将不再帮研究人员推导构建基础模型的数学和算法。",
+  "## 防范失控与“计算乘数”",
+  "- 限制范围：Anthropic表示，该禁令不包括金融模型、推荐系统或防欺诈工具的研发。\n- 核心担忧：公司认为，相比控制芯片流通，控制被称为“计算乘数”的算法改进更为困难。\n- 潜在风险：这种算法改进可能让中国等海外企业或恶意分子绕过算力限制，甚至诞生能自我迭代、不受人类控制的危险模型。",
+  "> “我不想让Claude在没有安全保障的情况下帮助构建危险模型，或者助长人类无法控制的智能爆发。”——萨姆·麦坎德利什（Sam McCandlish）",
+  "## 行业大佬集体炮轰",
+  "这一决定公布后，立刻在科技圈引发轩然大波，多位行业领袖公开表示反对，认为这会阻碍正常的技术创新并导致权力垄断。",
+  "> “过去这些‘安全保障’的波及范围太广了，甚至给与Anthropic没有直接竞争关系的AI工作也带来了麻烦。”——埃隆·马斯克（Elon Musk）",
+  "- 埃隆·马斯克（Elon Musk）：在社交平台X上发文批评其限制范围过大。\n- 克莱门特·德兰格（Clement Delangue）：Hugging Face首席执行官直言这是一个“非常糟糕的决定”，会让极少数人垄断绝对权力，反而使世界更不安全。\n- 黄仁勋（Jensen Huang）：英伟达（Nvidia）官方账号也转发了其CEO黄仁勋的采访视频，直言限制研究令人困惑，全盘闭源将不利于创新。",
+  "Anthropic对此早有心理准备，坦言这项政策并不会受欢迎，目前已经引发了一些客户的不满。对于在美华人及关注科技发展的群体而言，这场大厂之间的“AI安全与开源之争”，未来或将深刻影响整个AI行业的创新速度和技术格局。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "AI安全",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "Anthropic to block Claude from being used to pretrain new AI models",
+ "lang": "en",
+ "published": "2026-12-20T19:30:58+00:00",
+ "created": "2026-12-20T21:34:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

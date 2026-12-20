@@ -1,0 +1,26 @@
+{
+ "key": "03af91907d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_Technology",
+ "title": "我们到底该不该怕AI？华尔街日报：连危险长啥样都不知道，怎么怕",
+ "summary": "针对人工智能（AI）带来的威胁，华尔街日报发表评论文章指出，如果连具体危险长什么样都搞不清楚，人们其实很难真正对AI产生恐惧。",
+ "body": [
+  "人工智能（AI）这几年火得不行，但大家对它的担忧也越来越多。不过最近《华尔街日报》（The Wall Street Journal）在一篇评论文章中指出，其实很难去真正害怕一个连具体危险是什么都说不清的事物。",
+  "目前社会各界对AI的讨论铺天盖地，但大多数恐惧都还停留在抽象的科幻想象层面。文章认为，在缺乏具体的威胁细节和明确的风险场景之前，大众很难对这种新技术产生实质性的戒备或有效的防范。",
+  "对于关注科技发展的海外华人来说，AI正在深刻改变我们的工作和生活。虽然各种新技术层出不穷，但在看清它究竟会带来哪些具体风险和机遇之前，保持理性和持续关注才是最稳妥的应对方式。"
+ ],
+ "tags": [
+  "人工智能",
+  "华尔街日报",
+  "科技趋势",
+  "海外生活"
+ ],
+ "original_title": "Opinion | How Much Should Americans Really Fear AI?",
+ "lang": "en",
+ "published": "2026-12-15T18:27:00+00:00",
+ "created": "2026-12-20T21:34:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "02fb902915",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+ "title": "中东局势持续紧张！两艘油轮在伊拉克水域遭无人机袭击",
+ "summary": "周日，两艘油轮在伊拉克领海内遭遇无人机袭击，这是针对欧佩克（OPEC）第二大产油国附近商船的最新一起攻击事件。",
+ "body": [
+  "周日，两艘油轮在伊拉克领海内遭遇无人机袭击，这是近期中东地区针对商船的袭击不断升级的最新一起事件。事发地点位于欧佩克（OPEC）第二大产油国伊拉克附近水域，引发了外界对该地区航运安全的担忧。",
+  "近年来，中东紧张局势频频波及海上运输线。商船和油轮在这一战略要地频频遭到袭击，不仅威胁到船员的生命安全，也对全球能源供应链的稳定造成了潜在冲击。目前相关各方正在密切关注事态发展，以评估对国际油价和区域安全的具体影响。"
+ ],
+ "tags": [
+  "中东局势",
+  "油轮袭击",
+  "伊拉克",
+  "国际油价",
+  "航运安全"
+ ],
+ "original_title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+ "lang": "en",
+ "published": "2026-12-20T20:36:26+00:00",
+ "created": "2026-12-20T21:33:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
