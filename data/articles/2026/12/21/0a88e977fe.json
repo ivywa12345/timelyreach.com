@@ -1,0 +1,26 @@
+{
+ "key": "0a88e977fe",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
+ "title": "华尔街日报精选：投资者如何看懂变化莫测的市场？",
+ "summary": "华尔街日报带来关于投资与财富管理领域的深度分析与真知灼见，帮助投资者在复杂的市场环境中寻找方向。",
+ "body": [
+  "最近的金融市场真是让人直呼看不懂，华尔街日报（Wall Street Journal）近日推出了一系列专题内容，专门探讨投资者该如何在各种不确定性中理清头绪。",
+  "据了解，这些精选内容涵盖了当前最受关注的投资动向以及财富管理（wealth-management business）行业的最新洞察，为普通人和专业投资者提供了不少值得参考的角度。",
+  "对于咱们海外华人来说，管好自己的钱袋子历来是头等大事。面对变化多端的市场环境，多看看专业分析，保持资产配置的稳健，或许能少走不少弯路。"
+ ],
+ "tags": [
+  "投资理财",
+  "华尔街日报",
+  "财富管理",
+  "市场分析"
+ ],
+ "original_title": "When Investors Try To Make Sense of the Unpredictable",
+ "lang": "en",
+ "published": "2026-12-21T11:25:00+00:00",
+ "created": "2026-12-21T20:03:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

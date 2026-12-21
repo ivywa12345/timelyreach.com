@@ -1,0 +1,27 @@
+{
+ "key": "81a9229046",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
+ "title": "欧盟准备对委内瑞拉商品降关税？南美这国要重回国际贸易圈了",
+ "summary": "欧盟计划大幅降低或取消对委内瑞拉多种商品的关税，这是该国在经历多年孤立后，向重新融入全球经济迈出的又一步。",
+ "body": [
+  "经历多年国际孤立后，委内瑞拉的经济似乎要迎来转机。彭博社（Bloomberg）报道称，欧盟正准备对委内瑞拉的大量商品削减或彻底取消关税，此举旨在推动该国重新融入国际贸易体系。",
+  "近年来，委内瑞拉因为政治和经济问题受到多方制裁，对外贸易大幅萎缩。随着近期贸易额出现回升迹象，欧盟这次主动释放善意，调整关税政策，无疑给委内瑞拉的经济复苏注入了一针强心剂。",
+  "目前欧盟尚未公布具体的降税商品清单和实施时间表。不过，对于关注南美市场走向的人来说，委内瑞拉贸易环境的逐渐松动，或许会带来新的商业和投资机会。"
+ ],
+ "tags": [
+  "欧盟",
+  "委内瑞拉",
+  "关税",
+  "国际贸易",
+  "南美经济"
+ ],
+ "original_title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
+ "lang": "en",
+ "published": "2026-12-21T17:49:26+00:00",
+ "created": "2026-12-21T20:02:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

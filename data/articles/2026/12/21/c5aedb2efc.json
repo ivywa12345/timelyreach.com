@@ -1,0 +1,25 @@
+{
+ "key": "c5aedb2efc",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/canadian-patients-pay-twice-for-healthcare-34dc0e35?mod=rss_worldnews",
+ "title": "加拿大医疗系统崩了？超百万急诊患者没看上病就走了",
+ "summary": "根据《华尔街日报》评论文章，去年加拿大有超过120万急诊患者在没见到医生前就无奈离开，凸显出该国医疗系统的严重困境。",
+ "body": [
+  "如果你觉得美国的医疗看不起，那隔壁加拿大的免费医疗可能更让人头大——根据《华尔街日报》最近的一篇评论文章，去年加拿大竟然有**超过 120 万**的急诊患者，在苦等数小时后连医生的面都没见着，就直接气得离开医院了。",
+  "虽然加拿大号称全民公费医疗，不用当场掏巨额医药费，但天下没有免费的午餐。这种体制的代价就是无休止的排队和极度紧张的医疗资源。对在海外谋生的华人来说，无论是面对美国的高昂保费，还是加拿大漫长的等待，看病难、看病贵始终是海外生活绕不开的一大痛点。"
+ ],
+ "tags": [
+  "加拿大医疗",
+  "急诊室",
+  "海外生活",
+  "医疗体制"
+ ],
+ "original_title": "Opinion | Canadian Patients Pay Twice for Healthcare",
+ "lang": "en",
+ "published": "2026-12-21T14:17:00+00:00",
+ "created": "2026-12-21T20:03:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

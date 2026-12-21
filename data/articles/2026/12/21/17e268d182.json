@@ -1,0 +1,28 @@
+{
+ "key": "17e268d182",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
+ "title": "华尔街日报：美国药企为什么就是“戒不掉”中国？",
+ "summary": "美国制药行业依赖中国来更便宜、更快地研发药物，而华盛顿正试图加大这一难度。",
+ "body": [
+  "美国制药巨头们发现了一条又快又省钱的药物研发捷径，而华盛顿政客们却正打算把这条路给堵上。",
+  "## 离不开的中国供应链",
+  "多年来，美国的医药行业一直在利用中国的外包服务来降低成本、加速新药研发。对药企来说，中国的研发能力和供应链效率具有难以替代的优势。",
+  "## 华盛顿的干预与阻力",
+  "目前，美国政府对这种深度依赖感到不安，并试图通过立法和政策手段，让美企与中国医药供应链“脱钩”或保持距离。不过，要在短期内找到替代方案并不容易，制药行业正面临着巨大的现实阻力。"
+ ],
+ "tags": [
+  "制药行业",
+  "中美关系",
+  "供应链",
+  "华尔街日报"
+ ],
+ "original_title": "America’s Drugmakers Can’t Quit China",
+ "lang": "en",
+ "published": "2026-12-21T10:30:00+00:00",
+ "created": "2026-12-21T19:57:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

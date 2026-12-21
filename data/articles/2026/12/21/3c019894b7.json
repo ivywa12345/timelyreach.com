@@ -1,0 +1,26 @@
+{
+ "key": "3c019894b7",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/cio-journal/businesses-race-to-get-ahead-of-encryption-cracking-ai-9eec10b7?mod=rss_Technology",
+ "title": "量子破译AI要来？企业正疯狂升级加密",
+ "summary": "根据《华尔街日报》报道，企业正忙于应对未来可能通过人工智能破解加密技术的威胁，同时行业内也出现了新的AI驱动黑客工具和最新的隐私隐患。",
+ "body": [
+  "近日，华尔街日报（Wall Street Journal）记者贝儿·林（Belle Lin）报道称，企业界正在展开一场与时间的赛跑，争相在能够破解现有加密技术的人工智能（AI）全面爆发之前做好防范准备。",
+  "除了量子破译威胁的逼近，近期科技界还涌现出了多重安全警报，反映出AI技术在安全和隐私领域的双刃剑效应：\n- 出现了一种全新的AI驱动黑客工具，让网络攻击更加自动化和隐蔽\n- AI技术的快速迭代也带来了最新的隐私噩梦，引发外界对数据安全的极度担忧",
+  "对于海外华人来说，无论是日常使用的金融账户、公司的商业机密，还是个人隐私数据，未来都可能受到这些新型AI网络威胁的冲击。网络安全正变得前所未有地重要，相关企业和个人都需要提高警惕。"
+ ],
+ "tags": [
+  "人工智能",
+  "网络安全",
+  "加密技术",
+  "科技新闻"
+ ],
+ "original_title": "Businesses Race to Get Ahead of Encryption-Cracking AI",
+ "lang": "en",
+ "published": "2026-12-21T13:36:00+00:00",
+ "created": "2026-12-21T19:58:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

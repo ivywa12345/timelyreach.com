@@ -1,0 +1,29 @@
+{
+ "key": "cda9cf8974",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2?mod=rss_worldnews",
+ "title": "中东打仗，怎么我们的菜篮子也要遭殃？",
+ "summary": "华尔街日报专栏文章指出，伊朗局势引发的战争将严重扰乱柴油和化肥供应，预计从2027年底开始，普通人的杂货账单将明显上涨。",
+ "body": [
+  "最近中东的紧张局势不仅牵动着地缘政治的神经，还可能实实在在地掏空海外华人的钱包。华尔街日报（Wall Street Journal）专栏作家Shankari Srinivasan近日撰文指出，这场冲突引发的连锁反应，最终会让每个人的买菜成本显著增加。",
+  "## 柴油化肥成重灾区",
+  "根据文章分析，这场伊朗战事（The Iran War）已经对全球的能源和农业供应链造成了冲击，最直接的影响就是导致柴油和化肥供应出现短缺。由于农业生产高度依赖这些基础物资，供应受阻将直接推高农作物的种植和运输成本。",
+  "虽然目前的供应链缓冲还能支撑一段时间，但专家预测，这些潜在的成本压力不会立刻显现，而是会在 **2027年后期** 开始集中爆发，到时候大家去超市采购时就会有切身的痛感。",
+  "对于生活在海外的华人来说，食品价格上涨意味着日常开销的增加。在通胀压力本就存在的背景下，提前关注供应链动向、合理规划家庭预算，或许是应对未来杂货账单上涨的有效方式。"
+ ],
+ "tags": [
+  "通货膨胀",
+  "食品价格",
+  "中东局势",
+  "海外生活",
+  "供应链"
+ ],
+ "original_title": "Opinion | The Iran War Will Raise Your Grocery Bill",
+ "lang": "en",
+ "published": "2026-12-21T17:47:00+00:00",
+ "created": "2026-12-21T19:59:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

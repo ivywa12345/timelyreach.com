@@ -1,0 +1,26 @@
+{
+ "key": "dff159dc47",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-china-boom-relied-on-compliance-shortcuts-lax-oversight-5b88f901?mod=rss_Technology",
+ "title": "英伟达中国业务靠打合规擦边球？华尔街日报曝内幕",
+ "summary": "华尔街日报最新报道指出，英伟达（Nvidia）在中国的业务增长曾依赖于合规捷径和宽松的监管监督，同时AI技术也展现出能复原碎纸机碎纸的惊人能力，让许多企业CEO感到恐慌。",
+ "body": [
+  "近日，《华尔街日报》在一份晨间风险报告中爆料，芯片巨头英伟达（Nvidia）此前在中国的业务爆发，很大程度上依赖于一些合规上的“捷径”以及相对宽松的监管监督。这引发了外界对科技巨头在海外合规操作的进一步审视。",
+  "除了英伟达的中国业务风波，报告还关注了其他两项让商界大佬们坐立不安的风险。首先是网络安全问题，许多公司首席执行官（CEO）正面临愈发严重的网络攻击威胁，感到压力山大；其次是人工智能（AI）技术的迅猛发展，已经解锁了令人毛骨悚然的新技能——AI现在竟然能够通过高精度算法，把被碎纸机处理过的机密文件重新“拼”回来看得一清二楚，这也让各路高管直呼防不胜防。"
+ ],
+ "tags": [
+  "英伟达",
+  "人工智能",
+  "网络安全",
+  "华尔街日报",
+  "海外商业"
+ ],
+ "original_title": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
+ "lang": "en",
+ "published": "2026-12-21T12:39:00+00:00",
+ "created": "2026-12-21T20:00:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

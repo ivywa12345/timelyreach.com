@@ -1,0 +1,27 @@
+{
+ "key": "52ef26d19f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-companies-drive-record-private-placement-sales-wider-spreads",
+ "title": "AI烧钱太猛！百年传统借贷市场3年翻倍",
+ "summary": "由于科技公司对AI资金的需求激增，原本低调的优质私募配售市场在三年内规模翻倍，能够容纳复杂的交易。",
+ "body": [
+  "平时一向低调的优质私募配售（Private Placement）市场最近彻底火了。随着大批科技公司为了搞AI开发到处找钱，这个拥有百年历史的传统借贷市场在短短 **三年内规模翻倍**，展现出消化复杂大额交易的超强实力。",
+  "## 资本狂欢背后的AI热潮",
+  "这次市场井喷的背后，主要是因为科技巨头们对资金的胃口实在太大。无论是买芯片、建数据中心还是搞研发，传统银行贷款已经不够用了。这个百年来一直默默无闻的私募市场，因为能提供灵活的融资方案，成了科技企业争相涌入的“聚宝盆”。",
+  "对于海外华人特别是关注美股科技股和金融市场的投资者来说，这说明AI产业链的资金链条正在向更深、更广的非银金融领域延伸。这不仅推高了科技股的估值泡沫，也可能给整个宏观金融市场带来新的变数和机遇。"
+ ],
+ "tags": [
+  "AI",
+  "私募债",
+  "华尔街",
+  "科技股"
+ ],
+ "original_title": "Century-Old Private Debt Market Doubles in Three Years on AI",
+ "lang": "en",
+ "published": "2026-12-21T16:42:33+00:00",
+ "created": "2026-12-21T20:03:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

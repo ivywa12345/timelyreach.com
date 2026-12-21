@@ -1,0 +1,26 @@
+{
+ "key": "9c6eafd989",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/us-moves-to-boost-refining-by-40-000-barrels-per-day-amid-crunch",
+ "title": "美国出手了！砸数百万美元给炼油厂增产",
+ "summary": "特朗普政府正向美国七家炼油厂注入数百万美元联邦资金，旨在应对全球能源市场压力，使燃料产量每天增加4万桶。",
+ "body": [
+  "受全球战乱和供应链中断影响，国际能源市场持续承压，美国政府坐不住了。特朗普（Trump）政府近日决定向美国国内的七家炼油厂提供数百万美元的联邦资金，以缓解燃料供应紧张的问题。",
+  "根据彭博社（Bloomberg）记者詹妮弗·A·德卢希（Jennifer A. Dlouhy）的报道，这笔资金的核心目标非常明确：**每天为全美增加4万桶**的燃料产量，以此来提振国内的能源供应能力。",
+  "对于在美华人来说，能源供应和油价变动直接关系到日常出行的生活成本。此次美国政府通过财政补贴推动炼油厂增产，能否在短期内把油价打下来，进而减轻大家的钱包压力，还有待观察。"
+ ],
+ "tags": [
+  "美国能源",
+  "油价",
+  "炼油厂",
+  "海外华人生活"
+ ],
+ "original_title": "US Moves to Boost Refining by 40,000 Barrels Per Day Amid Crunch",
+ "lang": "en",
+ "published": "2026-12-21T19:43:05+00:00",
+ "created": "2026-12-21T19:58:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

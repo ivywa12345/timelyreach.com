@@ -1,0 +1,26 @@
+{
+ "key": "9bb96ac8bf",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/xi-fully-affirms-hong-kong-leader-s-work-after-fire-probe",
+ "title": "香港特首李家超获力挺！习近平首度公开表态",
+ "summary": "中国国家主席习近平对香港特首李家超及其施政工作给予充分肯定，这也是在一场独立调查委员会指出政府在数十年来最致命火灾中负有责任后，习近平首次对香港公开表态。",
+ "body": [
+  "中国国家主席习近平近期对香港行政长官李家超（John Lee）及特区政府的工作给予了“充分肯定”，这也是在香港经历了几十年中最致命的一场大火、且独立调查委员会批评政府在其中负有责任后，习近平首次就此事进行公开表态。",
+  "## 罕见表态引发关注",
+  "此次表态的背景是，香港此前发生了一起造成重大人员伤亡的严重火灾，这也是该金融中心几十年来遭遇的最致命火灾。随后，一个独立调查委员会对事故进行了调查，并公开指出了特区政府在应对和管理中存在的问题和责任。在这样的舆论与政治压力下，最高领导人对特首及现届政府工作的肯定，传递出支持特区政府稳定施政的明确信号。"
+ ],
+ "tags": [
+  "习近平",
+  "李家超",
+  "香港新闻",
+  "特区政府"
+ ],
+ "original_title": "Xi ‘Fully Affirms’ Hong Kong Leader’s Work After Fire Probe",
+ "lang": "en",
+ "published": "2026-12-21T10:59:24+00:00",
+ "created": "2026-12-21T20:02:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

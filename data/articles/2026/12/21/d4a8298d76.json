@@ -1,0 +1,24 @@
+{
+ "key": "d4a8298d76",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+ "title": "圣诞节前中东再生变故，油价稳稳守住上周涨幅！",
+ "summary": "由于交易员正密切关注中东地区对原油供应构成威胁的最新袭击事件，加之圣诞节假期前市场交易清淡，国际油价保持了上周的涨幅。",
+ "body": [
+  "受中东紧张局势影响，国际油市在圣诞节假期前表现坚挺，成功守住了上周的涨幅。彭博社（Bloomberg）记者Kanoko Matsuyama和Will Kubzansky报道称，尽管市场整体交易清淡，但中东地区接连发生的袭击事件，正不断威胁着原本表现顽强的原油供应流畅度，成为推动油价的关键因素。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "原油市场",
+  "海外快讯"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 21",
+ "lang": "en",
+ "published": "2026-12-20T23:05:12+00:00",
+ "created": "2026-12-21T19:58:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

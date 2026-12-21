@@ -1,0 +1,25 @@
+{
+ "key": "0459f7c339",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/notable-quotable-chevalier-1b7ee39c?mod=rss_worldnews",
+ "title": "华尔街日报摘录：谈政治竞选与反抗运动",
+ "summary": "华尔街日报刊登了一则简短的引言摘要，涉及佐兰·马姆达尼（Zohran Mamdani）等人的竞选活动及其被赋予的政治含义。",
+ "body": [
+  "近日，《华尔街日报》（The Wall Street Journal）在其“值得关注与引用”（Notable & Quotable）专栏中，摘录了一段关于政治竞选的尖锐评论。",
+  "> ‘Her campaign, just like that of the zionist tool Zohran Mamdani, is a means of containing a rebellion.’",
+  "这段言论将相关竞选活动形容为平息和控制民众反抗情绪的一种手段，在当前的政治讨论中引发了不同的解读与关注。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "佐兰·马姆达尼",
+  "政治评论"
+ ],
+ "original_title": "Opinion | Notable & Quotable: Chevalier",
+ "lang": "en",
+ "published": "2026-12-21T19:01:00+00:00",
+ "created": "2026-12-21T19:57:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
