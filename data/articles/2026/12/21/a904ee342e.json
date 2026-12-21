@@ -1,0 +1,25 @@
+{
+ "key": "a904ee342e",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/primary-voting-reform-anyone-8a626972?mod=rss_opinion",
+ "title": "想选出好候选人？华尔街日报：得改改初选投票规则了！",
+ "summary": "华尔街日报专栏作家安迪·凯斯勒（Andy Kessler）撰文指出，想要选出更好的政治候选人，关键在于改变政党挑选提名人的方式。",
+ "body": [
+  "最近大家都在吐槽政治人物越来越不靠谱，但根源可能出在初选制度上。华尔街日报（Wall Street Journal）专栏作家安迪·凯斯勒（Andy Kessler）撰文指出，要解决候选人质量问题，不能光看大选，得从各党派如何挑选提名人的“初选”环节入手。",
+  "长期以来，两党初选往往被立场最极端的少数选民绑架，导致最终提出来的候选人常常无法代表大多数民意。作者认为，通过改革初选投票机制，才能打破这种僵局，把真正务实、有能力的人推到前台，给选民提供更好的选择。"
+ ],
+ "tags": [
+  "美国政治",
+  "初选改革",
+  "大选",
+  "华尔街日报"
+ ],
+ "original_title": "Primary Voting Reform, Anyone?",
+ "lang": "en",
+ "published": "2026-12-20T21:47:00+00:00",
+ "created": "2026-12-21T01:14:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

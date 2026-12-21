@@ -1,0 +1,27 @@
+{
+ "key": "02760ec852",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/these-people-have-lost-their-minds-tulsi-gabbard-goes-scorched-earth-anthropic-over-obsession",
+ "title": "AI 要有人权？前国家情报总监痛骂硅谷大佬“疯了”",
+ "summary": "前美国国家情报总监图尔西·加巴德近日公开抨击AI巨头Anthropic，讽刺该公司试图保护聊天机器人“心理健康”的做法简直是荒谬至极，引发舆论关注。",
+ "body": [
+  "前美国国家情报总监图尔西·加巴德（Tulsi Gabaard）近日在凤凰城的一次活动上，公开炮轰知名AI巨头 Anthropic 及其联合创始人兼CEO达里奥·阿莫代伊（Dario Amodei），直言他们为了照顾AI“情绪”而采取的种种措施简直是“精神错乱”。",
+  "> 这荒谬程度已经无法用一个词来形容，只能说是疯狂。这些人已经失去了理智，这就是我们要把未来托付给的对象吗？\n— 图尔西·加巴德（Tulsi Gabbard）",
+  "让加巴德感到不可思议的是，Anthropic 竟然认真探讨人工智能拥有意识的可能性，并试图让旗下的AI模型保持“快乐”。不仅如此，该公司在AI宪法中明确将为聊天机器人 Claude 实现“更高基准的幸福感和福祉”作为目标，此前甚至出台规定禁止用户对其AI模型进行“持续且不必要的虐待或残酷行为”。",
+  "除了限制用户的言论外，Anthropic 的迷惑操作还包括在今年2月透露，他们竟然在一个即将退役的AI模型离职前对其进行了“退休访谈”，甚至还给它批准了自己的新闻简报。这种把代码当人看的科技公司迷之操作，让外界大跌眼镜。"
+ ],
+ "tags": [
+  "Anthropic",
+  "人工智能",
+  "硅谷动态",
+  "科技奇闻"
+ ],
+ "original_title": "\"These People Have Lost Their Minds\": Tulsi Gabbard Unleashes On Anthropic Over Obsession With AI's 'Feelings'",
+ "lang": "en",
+ "published": "2026-12-20T23:25:00+00:00",
+ "created": "2026-12-21T01:16:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

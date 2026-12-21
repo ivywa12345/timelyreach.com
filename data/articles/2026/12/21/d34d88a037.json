@@ -1,0 +1,26 @@
+{
+ "key": "d34d88a037",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+ "title": "美股科技股大涨带飞！日经指数早盘高开高走涨1.2%",
+ "summary": "受美国消费者信心改善及科技股周五大涨的带动，日本股市在早盘交易中高开高走，上涨1.2%。",
+ "body": [
+  "受美国市场利好消息提振，日本股市今天迎来不错开局。日经指数早盘上涨 1.2%，其中电子和科技板块表现最为亮眼。",
+  "这次日股上涨主要沾了美股的光。上周五（Friday），美国消费者信心指数有所改善，加上美国科技股集体走强，直接带动了亚太市场的投资情绪。对海外华人投资者来说，跨市场联动效应再次显现，美股的风吹草动依然是全球股市的风向标。"
+ ],
+ "tags": [
+  "日本股市",
+  "日经指数",
+  "美股行情",
+  "科技股",
+  "财经快讯"
+ ],
+ "original_title": "Nikkei Rises 1.2%, Led by Electronics, Technology Stocks",
+ "lang": "en",
+ "published": "2026-12-21T00:58:00+00:00",
+ "created": "2026-12-21T01:15:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

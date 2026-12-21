@@ -1,0 +1,26 @@
+{
+ "key": "47077fb3d9",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/vladimir-putin-takes-questions-5a5c65f9?mod=rss_opinion",
+ "title": "普京年度电视连线：乌克兰战争究竟让俄罗斯付出了多大代价？",
+ "summary": "俄罗斯总统普京近日举行了年度电视直播问答秀，这场备受关注的活动意外暴露了俄罗斯国内因对乌战争而承受的沉重经济与社会代价。",
+ "body": [
+  "俄罗斯总统普京（Vladimir Putin）近日举行了年度电视连线问答秀，这场活动不仅是政治秀，更意外向外界揭示了俄罗斯国内因对乌克兰战争而付出的沉重代价。",
+  "这场年度活动将民众的关切直接摆上台面，让外界得以一窥战时俄罗斯普通百姓的真实生活状态与国内经济压力。",
+  "对于关注国际局势和全球经济走向的海外华人来说，俄罗斯持续的战事不仅牵动着地缘政治的神经，也直接影响着全球能源市场的波动以及相关的经济制裁走向。"
+ ],
+ "tags": [
+  "普京",
+  "俄罗斯",
+  "乌克兰战争",
+  "国际新闻"
+ ],
+ "original_title": "Vladimir Putin Takes Questions",
+ "lang": "en",
+ "published": "2026-12-20T21:46:00+00:00",
+ "created": "2026-12-21T01:15:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

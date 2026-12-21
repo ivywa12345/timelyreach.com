@@ -1,0 +1,26 @@
+{
+ "key": "2a3f4de272",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_Technology",
+ "title": "冰岛总统：绝不让我们的语言在AI时代消亡！",
+ "summary": "冰岛总统哈拉·托马斯多蒂尔（Halla Tómasdóttir）在《华尔街日报》撰文指出，冰岛正通过大力投资人工智能技术，来保护和延续冰岛语，防止小语种在科技浪潮中消失。",
+ "body": [
+  "在这个人工智能飞速发展的时代，许多小语种正面临着被边缘化甚至消亡的危险，但冰岛选择主动出击，利用科技手段来守护自己的母语。",
+  "冰岛总统哈拉·托马斯多蒂尔（Halla Tómasdóttir）近日撰文表示，冰岛政府和相关机构正在积极投资前沿科技，确保冰岛语（Icelandic）能够在数字世界里继续存活并大声说出来，不让它成为AI时代的“失落语言”。",
+  "对于海外华人来说，这也是一个值得深思的现象。无论是哪种母语，如何在海外和数字时代保持文化的根脉，都需要社群和技术的共同努力。"
+ ],
+ "tags": [
+  "冰岛语",
+  "人工智能",
+  "语言保护",
+  "文化传承"
+ ],
+ "original_title": "Opinion | How to Preserve a Language in the AI Age",
+ "lang": "en",
+ "published": "2026-12-14T22:17:00+00:00",
+ "created": "2026-12-21T01:15:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

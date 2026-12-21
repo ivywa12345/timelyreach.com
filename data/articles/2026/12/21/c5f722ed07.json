@@ -1,0 +1,25 @@
+{
+ "key": "c5f722ed07",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/one-shot-dead-in-lebanon-s-beirut-as-hezbollah-protests-continue",
+ "title": "黎巴嫩贝鲁特抗议活动流血，1人遭枪击身亡",
+ "summary": "黎巴嫩首都贝鲁特发生抗议活动冲突，亲伊朗的真主党支持者连续多日示威演变成暴力事件，导致1人死亡、多人受伤。",
+ "body": [
+  "黎巴嫩首都贝鲁特近日爆发抗议活动引发流血冲突，亲伊朗的武装组织真主党（Hezbollah）近几周几乎每天都在当地举行反政府示威，并在最新的一场集会中发生枪击事件，造成**1人死亡**、多人受伤。",
+  "据彭博社报道，此次冲突发生前，真主党已经在贝鲁特持续发起了数周的几乎每日抗议。随着示威活动的长期化和局势升级，当地的紧张气氛不断加剧，最终导致了此次人员伤亡的枪击惨剧发生。"
+ ],
+ "tags": [
+  "黎巴嫩",
+  "贝鲁特",
+  "真主党",
+  "国际新闻"
+ ],
+ "original_title": "One Shot Dead in Lebanon’s Beirut as Hezbollah Protests Continue",
+ "lang": "en",
+ "published": "2026-12-20T22:19:03+00:00",
+ "created": "2026-12-21T01:15:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

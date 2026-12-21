@@ -1,0 +1,24 @@
+{
+ "key": "ce91de890e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+ "title": "金价亚洲早盘回升，市场情绪在改善？",
+ "summary": "亚洲早盘黄金价格出现上涨，市场整体情绪的改善可能对行情起到了支撑作用。",
+ "body": [
+  "在周一早盘的亚洲交易时段，黄金价格迎来了上涨。这次贵金属价格的小幅回升，主要得益于市场情绪的整体好转，从而对各类市场起到了支撑作用。"
+ ],
+ "tags": [
+  "黄金",
+  "贵金属",
+  "市场动态",
+  "财经"
+ ],
+ "original_title": "Gold Rises on Improving Sentiment",
+ "lang": "en",
+ "published": "2026-12-21T01:05:00+00:00",
+ "created": "2026-12-21T01:16:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

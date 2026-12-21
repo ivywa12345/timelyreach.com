@@ -1,0 +1,27 @@
+{
+ "key": "3bc3f72247",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+ "title": "澳洲经济已经陷入“温和衰退”？专家点出三大痛点",
+ "summary": "根据金融机构AMP的分析，受高通胀、高利率及房地产市场降温影响，澳大利亚经济已经开始萎缩，并已处于“温和衰退”之中。",
+ "body": [
+  "澳洲的小伙伴们注意了，你们的钱包可能正在经历真正的考验。根据金融服务公司 AMP 有限公司（AMP Ltd.）的专家说法，澳洲经济其实已经悄悄陷入了“温和衰退”。",
+  "AMP 的经济学家戴安娜·穆西娜（Diana Mousina）指出，由于物价和利率不断攀升，再加上房地产业明显放缓，直接重创了当地的消费和经济增长，导致经济已经开始出现萎缩。",
+  "这件事对在海外生活的华人朋友来说，意味着生活成本压力在短期内很难彻底缓解。无论是房贷支出、日常买菜还是外出消费，都得精打细算、捂紧钱包过日子了。"
+ ],
+ "tags": [
+  "澳洲经济",
+  "经济衰退",
+  "通货膨胀",
+  "房地产业",
+  "海外生活"
+ ],
+ "original_title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+ "lang": "en",
+ "published": "2026-12-21T00:54:38+00:00",
+ "created": "2026-12-21T01:16:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "01c81d643a",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+ "title": "华尔街想让美联储兜底？别做梦了！",
+ "summary": "华尔街期盼美联储随时出手救市，但被提名人凯文·沃什对此并不感冒，这其实是个好消息。",
+ "body": [
+  "华尔街最近一直在向美联储（Federal Reserve）抛媚眼，希望能得到所谓的“美联储看跌期权（Fed put）”——也就是一遇风吹草动就降息兜底。好在《华尔街日报》（The Wall Street Journal）编辑委员会指出，凯文·沃什（Kevin Warsh）对华尔街的这种苦求根本不为所动。",
+  "长期以来，华尔街习惯了只要股市下跌、经济有点风吹草动，就指望央行放水救市。这种心态不仅扭曲了市场风险，也让普通民众承担了通胀等潜在后果。",
+  "对于在美华人来说，美联储的政策直接关系到大家的钱包、贷款利率和就业市场。如果央行不再无条件惯着华尔街，或许能让金融市场回归理性，对实体经济和普通人的生活来说更加健康。"
+ ],
+ "tags": [
+  "美联储",
+  "华尔街",
+  "经济政策",
+  "凯文·沃什"
+ ],
+ "original_title": "Opinion | A Federal Reserve for Main Street",
+ "lang": "en",
+ "published": "2026-12-20T21:44:00+00:00",
+ "created": "2026-12-21T01:16:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

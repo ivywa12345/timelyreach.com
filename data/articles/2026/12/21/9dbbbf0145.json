@@ -1,0 +1,26 @@
+{
+ "key": "9dbbbf0145",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+ "title": "美股大涨带动！亚洲股市今天也跟着嗨了",
+ "summary": "亚洲股市跟随上周五华尔街的涨势走高，上周关于人工智能项目的积极消息提振了市场情绪，投资者对美国旨在限制中国获取AI技术的新立法反应平淡。",
+ "body": [
+  "受上周五华尔街股市大涨的带动，亚洲股市今天集体走高，主要得益于上周人工智能（AI）项目传出的乐观消息，让市场信心大振。面对美国最新出台的旨在限制中国获取AI技术的相关立法，投资者选择直接“忽略”，并未引起市场恐慌。",
+  "与此同时，原油价格在今天的交易中也出现了上涨，显示出整体市场风险偏好有所回暖。",
+  "对于关注海外资本市场的华人投资者来说，科技股尤其是AI板块依然是当前全球市场的风向标。尽管中美科技博弈持续升级，但资本市场目前更看重的是眼前的技术落地和业绩表现。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "人工智能",
+  "美股",
+  "财经快讯"
+ ],
+ "original_title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-20T22:04:44+00:00",
+ "created": "2026-12-21T01:15:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
