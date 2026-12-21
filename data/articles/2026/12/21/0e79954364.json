@@ -1,0 +1,26 @@
+{
+ "key": "0e79954364",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake",
+ "title": "花巨资买下却业绩大跌？开云集团对华伦天奴减值12亿欧元",
+ "summary": "法国奢侈品巨头开云集团宣布，由于意大利时尚品牌华伦天奴业绩下滑，决定对其30%的股份进行12亿欧元的减值处理。",
+ "body": [
+  "法国奢侈品巨头开云集团（Kering SA）最近遇到了一笔不小的账面损失。由于旗下意大利时尚品牌华伦天奴（Valentino）的业绩出现恶化，开云集团决定对持有的该品牌30%股份进行 **12亿欧元（约合13亿美元）**的减值处理。",
+  "开云集团此前斥巨资收购了华伦天奴的少数股权，本希望借此提振奢侈品板块的业务。但现实情况是，这家老牌时装屋近期的市场表现不达预期，导致其资产估值大幅缩水，这也直接反映在了开云集团最新的财务账面上。",
+  "近年来全球奢侈品市场整体降温，各大品牌的日子都不算太好过。对海外华人消费者和时尚爱好者来说，这也折射出传统奢侈品大牌在面对消费趋于保守的市场时，正面临着不小的转型和增长压力。"
+ ],
+ "tags": [
+  "开云集团",
+  "华伦天奴",
+  "奢侈品市场",
+  "商业财经"
+ ],
+ "original_title": "Kering Takes €1.2 Billion Impairment on 30% Valentino Stake",
+ "lang": "en",
+ "published": "2026-12-21T07:02:14+00:00",
+ "created": "2026-12-21T08:53:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

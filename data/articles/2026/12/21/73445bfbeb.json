@@ -1,0 +1,24 @@
+{
+ "key": "73445bfbeb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+ "title": "假期将至交易清淡，欧债美债收益率暂时“按兵不动”",
+ "summary": "由于即将迎来假期，市场交易开始放缓，欧洲各国政府债券收益率在开盘交易中几乎没有变化，走势与美国国债相似。",
+ "body": [
+  "随着年底假期临近，全球金融市场的交易节奏明显慢了下来。在最新的开盘交易中，欧洲政府债券收益率几乎没有什么波动，整体走势和美国国债（Treasury peers）差不多，呈现出一种“过节前的平静”状态。"
+ ],
+ "tags": [
+  "欧洲债券",
+  "美债",
+  "金融市场",
+  "海外财经"
+ ],
+ "original_title": "Eurozone Bond Yields Little Changed",
+ "lang": "en",
+ "published": "2026-12-21T08:00:00+00:00",
+ "created": "2026-12-21T08:50:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

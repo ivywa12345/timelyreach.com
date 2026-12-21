@@ -1,0 +1,30 @@
+{
+ "key": "8a5f0c544e",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/20/sports/protect-college-sports-act-explained-nil-transfers-international-players/",
+ "title": "美国大学体育要变天？国会深夜突袭通过新法案",
+ "summary": "美国参议院深夜突袭通过《保护大学体育法》（Protect College Sports Act），为混乱的大学体育界引入联邦监管，允许运动员参与分成并限制转学，但其中关于国际球员的限制引发了争议。",
+ "body": [
+  "近日美国国会两党罕见联手，在凌晨以 71 对 27 的投票结果通过了《保护大学体育法》（Protect College Sports Act），预计总统特朗普（Donald Trump）很快将签署将其正式立法。这项由民主党参议员玛丽亚·坎特韦尔（Maria Cantwell）和共和党参议员泰德·克鲁兹（Ted Cruz）共同起草的法案，被视为 NCAA（美国大学体育协会）和四大联盟的重大胜利。",
+  "自 2021 年最高法院裁决以来，大学体育界长期陷入转学和资金疯狂涌入的混乱状态。新法案的出台旨在为各高校和运动员提供秩序，其中最引人注目的改变是将学校的总薪资帽设定在 **4900 万美元**，并首次在联邦法律中确立了运动员分享媒体版权、赞助和门票收入的权利。",
+  "## 新法案的核心改变",
+  "- 允许运动员在无惩罚的情况下仅能转学一次，并将球员资格限制在 **5 年** 窗口期内。\n- 禁止经纪人在学生大一结束前进行拉拢，教练在赛季结束前不得跳槽。\n- 对国际球员设限，规定自 2029 年起，球队大名单中国际球员比例不得超过 **20%**。",
+  "> “这可以被解释为对一群从未做错事、且长期为 NCAA 做出巨大价值贡献的学生的歧视。”——亚利桑那州篮球队主教练汤姆·劳埃德（Tommy Lloyd）",
+  "对于有子女准备走体育特长生道路的华人家长来说，新法案带来的薪资帽规范和转学限制将让高校体育生态更加规范，但针对国际生比例的限制，未来可能会对部分依赖国际特长生的项目产生深远影响。目前该法案仍可能面临潜在的法律挑战。"
+ ],
+ "tags": [
+  "美国大学体育",
+  "NCAA",
+  "留学生",
+  "华人家长",
+  "体育法案"
+ ],
+ "original_title": "What the Protect College Sports Act really changes in chaotic NCAA landscape",
+ "lang": "en",
+ "published": "2026-12-21T02:53:12+00:00",
+ "created": "2026-12-21T08:54:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

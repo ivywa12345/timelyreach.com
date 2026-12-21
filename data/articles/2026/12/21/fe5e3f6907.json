@@ -1,0 +1,29 @@
+{
+ "key": "fe5e3f6907",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_opinion",
+ "title": "华尔街这次慌了？美联储热门人选对华尔街“求救”无动于衷",
+ "summary": "华尔街日报社论指出，美联储潜在关键人物凯文·沃什（Kevin Warsh）对华尔街希望美联储出手救市的“期权底（Fed put）”诉求不为所动，这其实是一件好事。",
+ "body": [
+  "近日，《华尔街日报》发表社论指出，被视为美联储重要人选的凯文·沃什（Kevin Warsh）面对华尔街希望央行兜底的呼声表现得非常淡定，根本不买账。在金融圈天天盼着降息和放水的背景下，这种态度可以说是给习惯了“躺赢”的资本泼了一盆冷水。",
+  "## 什么是华尔街的底牌",
+  "长期以来，华尔街只要一遇到风吹草动，就指望美联储立刻出手降息或注入流动性来托底，这种心态在金融圈被称为“美联储期权（Fed put）”。",
+  "> “凯文·沃什（Kevin Warsh）对华尔街的‘期权底’诉求无动于衷，这很好。” —— 华尔街日报编辑委员会 (The Editorial Board)",
+  "## 对在美华人的影响",
+  "对于咱们普通海外华人来说，华尔街和美联储神仙打架，直接关系到咱们的钱包和经济大环境。如果美联储不再盲目迁就华尔街的贪婪，虽然短期内资本市场可能会经历震荡，但从长远来看，更有纪律的货币政策有助于真正遏制通胀，保护大家的购买力，让经济回归健康。"
+ ],
+ "tags": [
+  "美联储",
+  "华尔街",
+  "经济政策",
+  "通货膨胀"
+ ],
+ "original_title": "A Federal Reserve for Main Street",
+ "lang": "en",
+ "published": "2026-12-20T21:44:00+00:00",
+ "created": "2026-12-21T08:53:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

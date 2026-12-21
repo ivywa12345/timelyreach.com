@@ -1,0 +1,25 @@
+{
+ "key": "ca99987941",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
+ "title": "铜价从一年低位反弹！美元走软加上智利矿场停产引关注",
+ "summary": "由于美元走弱提振需求，加之智利矿场停产引发全球供应担忧，铜价延续了从一年低位开始的反弹势头。",
+ "body": [
+  "近期铜价迎来一波反弹，从之前触及的一年低位回升。这背后的主要推手，一方面是美元走弱刺激了市场需求，另一方面则是智利矿场的停产加剧了全球对铜供应短缺的焦虑。",
+  "据彭博社（Bloomberg News）报道，此次供应担忧的关键导火索是矿业巨头英美资源集团（Anglo American Plc）位于智利的一座矿场被迫关闭。这让原本就紧张的全球铜矿供应雪上加霜，进一步推高了市场预期。"
+ ],
+ "tags": [
+  "铜价反弹",
+  "美元走弱",
+  "供应短缺",
+  "国际财经"
+ ],
+ "original_title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+ "lang": "en",
+ "published": "2026-12-21T02:35:38+00:00",
+ "created": "2026-12-21T08:54:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

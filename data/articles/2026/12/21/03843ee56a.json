@@ -1,0 +1,24 @@
+{
+ "key": "03843ee56a",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec?mod=rss_Technology",
+ "title": "AI到底该怎么管？硅谷大佬吵翻天，全社会都在焦虑！",
+ "summary": "从周六夜现场到硅谷科技圈，各界对给人工智能（AI）戴上“紧箍咒”的呼声越来越高，但科技巨头们对于如何防范新型风险始终无法达成一致。",
+ "body": [
+  "从电视喜剧到硅谷核心区，要求对人工智能进行监管的呼声此起彼伏，这凸显出公众对AI新风险的普遍焦虑，而各大科技巨头正为如何防范这些风险争论不休。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技监管",
+  "硅谷动态",
+  "海外热点"
+ ],
+ "original_title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
+ "lang": "en",
+ "published": "2026-12-21T02:58:00+00:00",
+ "created": "2026-12-21T08:50:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

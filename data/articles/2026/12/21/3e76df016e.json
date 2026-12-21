@@ -1,0 +1,27 @@
+{
+ "key": "3e76df016e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+ "title": "丹斯克银行预测：未来一年欧元恐将对美元走软",
+ "summary": "根据丹斯克银行的最新预测，尽管欧元近期小幅走高，但预计在未来12个月内将对美元逐渐走弱。",
+ "body": [
+  "外汇市场又有新风向了！根据华尔街日报报道，虽然欧元最近稍微涨了一点，但丹斯克银行（Danske Bank）预测，在未来12个月里，**欧元对美元将会走弱**。",
+  "对于经常需要把美元换成欧元回国旅游、探亲，或者有海淘、欧洲投资需求的海外华人来说，这意味着未来换汇时可能会更有优势，用美元能买到更多的欧元。",
+  "目前外汇分析机构普遍在密切关注欧洲与美国经济走势的差异，这也将直接决定未来一年里这两个主流货币的汇率走向。"
+ ],
+ "tags": [
+  "欧元",
+  "美元",
+  "汇率",
+  "丹斯克银行",
+  "海外理财"
+ ],
+ "original_title": "Euro Expected to Weaken Vs Dollar in 2027",
+ "lang": "en",
+ "published": "2026-12-21T07:27:00+00:00",
+ "created": "2026-12-21T08:54:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

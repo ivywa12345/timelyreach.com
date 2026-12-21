@@ -1,0 +1,27 @@
+{
+ "key": "d2846d34bf",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/21/us-news/19-year-old-shot-and-killed-inside-nyc-apartment-building/",
+ "title": "纽约布朗克斯公寓惊传枪声，19岁小伙胸部中弹身亡",
+ "summary": "纽约布朗克斯区一处公寓楼周日傍晚发生枪击案，一名19岁青年胸部中弹送医后不治身亡。这已经是该公寓小区今年发生的第二起命案，目前警方仍在搜捕嫌疑人。",
+ "body": [
+  "纽约市警方表示，周日傍晚刚过6点，19岁的拉什安·尼斯（Rashean Ennis）在布朗克斯莫里斯海茨（Morris Heights）里弗帕克大厦（River Park Towers）小区的里奇曼广场10号（10 Richman Plaza）公寓楼内被发现胸部中弹。警方用警车将伤势危重的年轻人紧急送往附近的圣巴纳巴斯医院（St. Barnabas Hospital），但他最终抢救无效身亡。警方透露，尼斯生前住在距离案发地约2.5英里外的韦斯特法姆斯（West Farms）。",
+  "## 治安堪忧，该小区今年已发两起命案",
+  "这起枪击案标志着该布朗克斯公寓小区今年至少发生了**第二起凶杀案**。就在今年4月，该小区的另一栋楼内曾发生过命案，21岁的贾斯汀·查特菲尔德（Justin Chatfield）被76岁的邻居吉尔伯特·斯莫斯（Gilbert Smalls）枪杀。据警方和消息人士透露，这起案件源于两人长达多年的邻里纠纷。",
+  "目前，针对尼斯遇害一案，警方尚未逮捕任何人，案件仍在进一步调查中。"
+ ],
+ "tags": [
+  "纽约治安",
+  "布朗克斯枪击案",
+  "海外安全",
+  "突发新闻"
+ ],
+ "original_title": "19-year-old shot and killed inside NYC apartment building",
+ "lang": "en",
+ "published": "2026-12-21T05:21:35+00:00",
+ "created": "2026-12-21T08:51:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "d41d277da9",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/burnham-says-key-street-homelessness-goal-to-be-met-by-christmas",
+ "title": "英国首相安迪·伯恩罕放话：圣诞节前让流浪汉都有地方住！",
+ "summary": "英国首相安迪·伯恩罕表示，英国政府有望在圣诞节前向全英所有露宿者提供庇护所，实现他上任以来的首个关键承诺。",
+ "body": [
+  "英国首相安迪·伯恩罕（Andy Burnham）近日表示，英国政府目前进展顺利，预计能在圣诞节前兑现承诺，向全英所有露宿街头的人提供庇护所。这也是他今年早些时候上任以来，首次宣称兑现其核心政治承诺。",
+  "根据彭博社报道，安迪·伯恩罕（Andy Burnham）在谈到这项无家可归者救助计划时信心十足，认为政府有能力在圣诞节这个关键节点前达成目标，让流浪人员彻底告别露天过夜的生活。"
+ ],
+ "tags": [
+  "英国新闻",
+  "社会民生",
+  "流浪汉救助",
+  "安迪·伯恩罕"
+ ],
+ "original_title": "Burnham Says Key Homelessness Goal to Be Met by Christmas",
+ "lang": "en",
+ "published": "2026-12-21T07:29:58+00:00",
+ "created": "2026-12-21T08:51:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

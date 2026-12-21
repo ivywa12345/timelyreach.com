@@ -1,0 +1,28 @@
+{
+ "key": "61385bfd16",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab?mod=rss_worldnews",
+ "title": "矿浆泄漏威胁首都饮用水！智利大铜矿被勒令停工10天",
+ "summary": "英美资源集团因智利铜矿发生泄漏事故，被环保监管机构叫停运营10天，因其可能影响圣地亚哥的饮用水源。",
+ "body": [
+  "英美资源集团（Anglo American）旗下一座位于智利的铜矿近日遭遇重大环保危机，由于发生泄漏事故，该矿已被迫暂停运营10天。",
+  "## 饮用水源受到威胁",
+  "这次停产是智利环境监管机构介入后作出的决定。监管部门指出，该矿场的径流可能已经对首都圣地亚哥（Santiago）的饮用水集水区造成了影响，出于安全考虑，必须立刻叫停矿山作业以排查风险。",
+  "对于依赖该地区水资源和关注矿业动态的海外华人来说，这类环保事件不仅关乎当地居民的健康安全，也可能对国际铜价产生一定波动影响，值得持续关注。"
+ ],
+ "tags": [
+  "智利",
+  "铜矿",
+  "英美资源集团",
+  "环保危机",
+  "海外快讯"
+ ],
+ "original_title": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill",
+ "lang": "en",
+ "published": "2026-12-21T07:49:00+00:00",
+ "created": "2026-12-21T08:52:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

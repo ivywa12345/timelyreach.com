@@ -1,0 +1,26 @@
+{
+ "key": "8244e403fe",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
+ "title": "亚洲股市周一集体上涨！AI热度回暖成最大推手",
+ "summary": "周一亚洲股市普遍走高，主要受到投资者对人工智能（AI）板块情绪改善的推动。",
+ "body": [
+  "周一（当地时间），亚洲股市全线走高，投资者对人工智能（AI）板块的信心明显回暖，带动了整体市场氛围。",
+  "受华尔街近期科技股表现的积极影响，亚洲多国股市在周一的交易中迎来反弹。市场分析指出，投资者此前对AI产业的观望情绪有所缓和，资金重新回流到相关科技板块。",
+  "对于关注全球市场的海外华人来说，科技股和AI板块的波动直接牵动着不少人的投资钱包。随着亚洲市场对AI情绪的好转，全球科技供应链有望迎来新一轮的关注度。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "人工智能",
+  "华尔街日报",
+  "股市行情"
+ ],
+ "original_title": "Asian Equities Rise Amid Improved AI Sentiment",
+ "lang": "en",
+ "published": "2026-12-21T04:45:00+00:00",
+ "created": "2026-12-21T08:52:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

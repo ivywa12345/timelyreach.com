@@ -1,0 +1,26 @@
+{
+ "key": "ca06828491",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+ "title": "中东局势让人捏把汗，油价亚洲早盘又涨了！",
+ "summary": "由于担心地缘政治导致中东原油供应受阻，国际油价在亚洲早盘交易中出现上涨。",
+ "body": [
+  "亚洲市场早盘开盘后，国际油价迎来了上涨，主要原因还是市场担忧中东地区的紧张局势可能会引发供应中断。",
+  "近期中东局势的持续动荡让能源市场神经紧绷，投资者普遍担心原油产地和运输通道的安全，这直接推高了早盘的油价走势。",
+  "对于海外华人来说，油价波动通常会直接传导到日常生活成本中。如果国际油价持续走高，大家近期开车出行、加满油箱的支出可能又要增加，日常生活的通胀压力或将进一步抬头。"
+ ],
+ "tags": [
+  "国际油价",
+  "中东局势",
+  "能源供应",
+  "海外生活"
+ ],
+ "original_title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
+ "lang": "en",
+ "published": "2026-12-21T01:19:00+00:00",
+ "created": "2026-12-21T08:53:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

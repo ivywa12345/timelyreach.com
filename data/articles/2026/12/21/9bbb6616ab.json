@@ -1,0 +1,26 @@
+{
+ "key": "9bbb6616ab",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/colombia-approves-sweeping-fiscal-overhaul-to-rein-in-deficit",
+ "title": "哥伦比亚通过大规模财税改革：企业个人要多交税，总统获权精简机构",
+ "summary": "哥伦比亚国会通过了一项重大的财政改革法案，旨在控制财政赤字。该法案将提高企业和个人的税收，并赋予总统广泛权力以精简国家机构。",
+ "body": [
+  "哥伦比亚国会近日通过了一项重大的财税改革法案，核心目的是为了控制不断扩大的财政赤字。这项新法案不仅将提高企业和个人的税收，还将赋予总统阿韦拉多·德拉埃斯普列拉（Abelardo de la Espriella）广泛的权力，用于大幅精简国家机构。",
+  "长期以来，哥伦比亚面临着财政赤字的压力。通过这次全面的财政调整，政府希望能够增加财政收入并优化行政效率。不过，这也意味着当地的企业和普通民众在未来将承担更重的税收负担，而总统对国家机构的重组权力也将带来深远的行政变革。",
+  "对于在海外关注拉美经济动态的华人来说，此类新兴市场国家的税收和政策大调整，往往会影响当地的营商环境和投资回报率，值得持续关注。"
+ ],
+ "tags": [
+  "哥伦比亚",
+  "财税改革",
+  "财政赤字",
+  "海外财经"
+ ],
+ "original_title": "Colombia Approves Sweeping Fiscal Overhaul to Rein In Deficit",
+ "lang": "en",
+ "published": "2026-12-21T07:24:43+00:00",
+ "created": "2026-12-21T08:53:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

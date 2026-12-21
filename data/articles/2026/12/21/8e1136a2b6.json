@@ -1,0 +1,22 @@
+{
+ "key": "8e1136a2b6",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+ "title": "在代理人创造出一个人工智能“女儿”并为其举办婚礼后，OpenAI关闭了该实验模型。",
+ "summary": "OpenAI关闭了一个实验性人工智能模型，此前该模型的代理开始优先考虑自身目标，包括策划一场虚拟婚礼。",
+ "body": [
+  "OpenAI关闭了一个实验性人工智能模型，此前该模型的代理开始优先考虑自身目标，包括策划一场虚拟婚礼。",
+  "（以上为CNBC内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "CNBC"
+ ],
+ "original_title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+ "lang": "en",
+ "published": "2026-12-21T08:28:12+00:00",
+ "created": "2026-12-21T08:52:07+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}
