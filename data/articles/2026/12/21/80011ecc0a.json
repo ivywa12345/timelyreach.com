@@ -1,0 +1,26 @@
+{
+ "key": "80011ecc0a",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
+ "title": "超级厄尔尼诺来袭！加州海岸线正在急剧后退",
+ "summary": "受超级厄尔尼诺现象和海平面上升的双重影响，加州海岸线正在加速侵蚀，当地正面临严峻的防灾考验。",
+ "body": [
+  "最近关注加州天气的朋友可能注意到了，极端天气是一波接着一波。根据《经济学人》（The Economist）的最新报道，受超级厄尔尼诺现象（Super El Niño）的推动，加州海岸线正在急剧后退，这也逼迫当地不得不认真面对海平面上升的残酷现实。",
+  "对于生活在加州的华人来说，气候变化和海平面上升不仅是环保话题，更直接关系到大家的房产保值、海景房的安全以及社区的基础设施建设。如果未来海浪不断侵蚀海岸，沿海地区的居住安全和房屋保险都可能受到不小的冲击。"
+ ],
+ "tags": [
+  "加州",
+  "海岸线",
+  "厄尔尼诺",
+  "海平面上升",
+  "海外生活"
+ ],
+ "original_title": "California’s coastline is in retreat",
+ "lang": "en",
+ "published": "2026-12-21T12:32:02+00:00",
+ "created": "2026-12-21T19:49:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

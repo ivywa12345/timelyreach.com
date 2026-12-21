@@ -1,0 +1,29 @@
+{
+ "key": "ef3f9bfab8",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+ "title": "华尔街看走眼了？人寿保险公司交易黄了，科技股牛市也悬了",
+ "summary": "华尔街对人寿保险公司的收购热情遭遇质疑，同时由于信贷市场表现冷淡，外界对科技股的乐观情绪也开始产生怀疑。",
+ "body": [
+  "最近华尔街的风向有点变了，大家不仅开始怀疑大热的科技股还能涨多久，连资本对人寿保险公司的收购热情也画上了问号。",
+  "## 资本热情降温",
+  "根据《华尔街日报》专栏作家 Jodi Xu Klein 的报道，近期一宗人寿保险公司的收购交易宣告失败，这让市场开始重新审视华尔街对这一传统金融板块的真实胃口。",
+  "## 科技股遭遇信任危机",
+  "与此同时，近期势头正猛的科技股反弹也面领着不小的压力。最让人担忧的信号来自于信贷市场，由于信贷市场的表现并没有跟上股票市场的乐观情绪，许多业内人士开始对这轮科技股的涨势打上了问号。"
+ ],
+ "tags": [
+  "华尔街",
+  "人寿保险",
+  "科技股",
+  "信贷市场",
+  "美股动态"
+ ],
+ "original_title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+ "lang": "en",
+ "published": "2026-12-21T12:06:00+00:00",
+ "created": "2026-12-21T19:51:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

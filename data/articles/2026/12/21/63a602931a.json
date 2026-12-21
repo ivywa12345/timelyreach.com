@@ -1,0 +1,25 @@
+{
+ "key": "63a602931a",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3?mod=rss_worldnews",
+ "title": "英男子下药迷晕妻子邀陌生人性侵，被判终身监禁",
+ "summary": "英国男子菲利普·杨因给妻子下药并邀请其他男性实施性侵犯，被法院判处终身监禁。英国警方表示，这类涉药性侵案呈现出上升趋势。",
+ "body": [
+  "近日，英国发生了一起令人发指的恶性案件。一名男子菲利普·杨（Philip Young）因为长期给自己的妻子下迷药，并在线上邀请陌生男子到家中对妻子实施性侵，被法院依法判处**终身监禁**。",
+  "英国警方在调查此案时指出，菲利普·杨的所作所为并非孤立事件，而是反映出近年来当地涉药性侵犯（drug-facilitated sexual assaults）案件呈现出一种令人担忧的增长趋势。",
+  "这起案件曝光后，在当地社会引发了轩然大波，人们对网络社交平台的安全隐患以及新型犯罪手段感到震惊，同时也再次敲响了关于保护女性人身安全的警钟。"
+ ],
+ "tags": [
+  "英国新闻",
+  "刑事案件",
+  "社会治安"
+ ],
+ "original_title": "U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her",
+ "lang": "en",
+ "published": "2026-12-21T17:31:00+00:00",
+ "created": "2026-12-21T19:49:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

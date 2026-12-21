@@ -1,0 +1,26 @@
+{
+ "key": "149946986b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+ "title": "美股这是要起飞？科技股发力冲向四天连涨",
+ "summary": "由于大型科技股走强，标普500指数周一在假期缩短的交易周之初小幅走高，有望创下自2025年4月以来最佳的四天连涨表现。",
+ "body": [
+  "周一，美股迎来了一个安静但劲头不错的开局。由于正值假期缩短的交易周，市场交易量虽然不大，但在大型科技股的带领下，标普500指数（S&P 500 Index）一路小幅飘红。",
+  "如果接下来的交易日能保持这个势头，该指数将创下自 **2025年4月** 以来最强劲的 **四天连涨** 记录。彭博社（Bloomberg）分析指出，这波反弹的主力军依然是盘子巨大的科技巨头，它们的亮眼表现直接撑起了大盘的底气。对于关注退休金账户和投资理财的海外华人来说，科技股近期这波拉升无疑让大家的钱包跟着暖和了一把。不过分析人士也提醒，假期前市场交投清淡，后续波动仍需保持关注。"
+ ],
+ "tags": [
+  "美股",
+  "标普500",
+  "科技股",
+  "华尔街",
+  "理财"
+ ],
+ "original_title": "S&P 500 Eyes Best Four-Day Rally Since 2025 as Tech Fuels Gains",
+ "lang": "en",
+ "published": "2026-12-21T13:48:08+00:00",
+ "created": "2026-12-21T19:54:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

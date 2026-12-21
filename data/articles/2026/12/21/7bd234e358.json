@@ -1,0 +1,26 @@
+{
+ "key": "7bd234e358",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=rss_Technology",
+ "title": "马斯克大手笔！超900万特朗普账户获赠SpaceX股份",
+ "summary": "白宫最新消息显示，亿万富翁马斯克捐赠的两股SpaceX股份已被存入超过900万个特朗普账户中。",
+ "body": [
+  "据《华尔街日报》报道，白宫方面近日透露了一项令人瞩目的资产划转：由埃隆·马斯克（Elon Musk）捐赠的两股太空探索技术公司（SpaceX）股份，目前已经正式存入了超过 **900万** 个特朗普账户（Trump Accounts）之中。",
+  "此次事件的核心是马斯克向特定账户持有人进行了股份捐赠。虽然具体的账户细节和背景在摘要中未做过多展开，但这一跨界操作迅速引发了外界的关注。",
+  "作为近年来备受瞩目的商业巨头和科技创新代表，马斯克旗下的SpaceX估值一直居高不下，此次将其股份注入特定账户的举动，也让外界对这些账户的后续价值和运作充满了好奇。"
+ ],
+ "tags": [
+  "马斯克",
+  "SpaceX",
+  "特朗普账户",
+  "华尔街日报"
+ ],
+ "original_title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
+ "lang": "en",
+ "published": "2026-12-21T19:25:00+00:00",
+ "created": "2026-12-21T19:49:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "95a6164be5",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
+ "title": "美股还在涨，但大家心里却开始犯嘀咕了？",
+ "summary": "纳斯达克指数继续上涨延长连涨纪录，但与此同时，不少人工智能（AI）相关股票却出现了下跌，市场对AI板块的焦虑情绪依然挥之不去。",
+ "body": [
+  "美股近期的连涨势头还在继续，纳斯达克指数（Nasdaq）也再度向前推进，不过表面风光的背后，华尔街对人工智能板块的担忧却开始浮出水面，不少AI概念股反而在逆势下跌。",
+  "虽然大盘整体表现坚挺，但投资者的心态明显变得谨慎。近期市场热炒的AI相关股票出现了分化甚至回落，说明大家开始重新审视这股狂热背后的实际回报和潜在风险，不再盲目跟风。",
+  "对于咱们海外华人来说，美股的波动直接关乎大家的退休账户和投资钱包。虽然大盘连涨让人开心，但AI板块的这种焦虑情绪提醒我们，科技股投资风险正在积聚，资产配置还是得注意分散，别把鸡蛋全放在一个篮子里。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "纳斯达克",
+  "投资理财",
+  "华尔街日报"
+ ],
+ "original_title": "Stock Market Today: Stocks Extend Winning Streak, but AI Jitters Persist",
+ "lang": "en",
+ "published": "2026-12-21T10:02:57+00:00",
+ "created": "2026-12-21T19:49:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

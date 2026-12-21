@@ -1,0 +1,27 @@
+{
+ "key": "6a766535cb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
+ "title": "中国正在洽谈资助阿根廷200亿美元巨型液化天然气项目",
+ "summary": "中国出口信用保险公司（China Export & Credit Insurance Corp.）目前正与相关方进行洽谈，拟为阿根廷一项规模达200亿美元的液化天然气出口设施项目提供资金支持。该项目计划在阿根廷海岸附近建造，建成后将成为全球最大的浮动燃料终端之一。",
+ "body": [
+  "据彭博社报道，中国出口信用保险公司（China Export & Credit Insurance Corp.）正参与一项备受关注的南美能源合作洽谈。该机构正在讨论为阿根廷一处拟议中的液化天然气（LNG）出口设施提供资金支持，项目总投资高达 **200亿美元**。",
+  "这个雄心勃勃的项目计划建在阿根廷海岸附近，如果顺利落成，将成为世界上规模最大的浮动燃料终端之一，对阿根廷的能源出口和经济发展具有重要战略意义。",
+  "近年来，中国在拉美地区的能源和基础设施投资持续受到关注。此次洽谈若能达成，不仅将进一步推动阿根廷的天然气资源开发，也将深化中阿两国的经贸合作。"
+ ],
+ "tags": [
+  "阿根廷",
+  "天然气",
+  "中国信保",
+  "海外投资",
+  "能源合作"
+ ],
+ "original_title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
+ "lang": "en",
+ "published": "2026-12-21T19:35:08+00:00",
+ "created": "2026-12-21T19:49:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

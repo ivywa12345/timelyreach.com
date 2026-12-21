@@ -1,0 +1,32 @@
+{
+ "key": "ce1caf3b02",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+ "title": "英伟达CEO风波后，美国会火速打包表决AI芯片出口禁令！",
+ "summary": "美国国会两党正加速推进一项针对中国的高级AI芯片出口管制法案打包表决，此前英伟达CEO黄仁勋卷入涉华情报风波，直接推动了这一进程。",
+ "body": [
+  "在英伟达（Nvidia）CEO黄仁勋（Jensen Huang）卷入风波的背景下，美国国会两党正全力推动一项旨在收紧对华AI芯片出口的新法案，预计众议院将在周一进行最终表决。",
+  "参议院已于周日全票通过了这一包含多项提案的法案包。众议院计划通过“暂停规则”流程进行快速审议，但该流程需要三分之二的多数支持才能通过。",
+  "## 三大核心法案内容",
+  "- AI监管法案（AI Overwatch Act）：将对华及其他对手国家的顶级AI芯片禁令法律化，并赋予国会审查和阻止特定出口许可的权力\n- 匹配法案（MATCH Act）：禁止向“敌对国家”的公司出售芯片制造设备\n- 芯片安全法案（Chip Security Act）：要求芯片具备检测非法转移的安全机制",
+  "## 丑闻引发的政策加速",
+  "此次立法提速源于去年10月底曝光的一起丑闻：英伟达CEO黄仁勋被曝与涉嫌中国间谍、新加坡麦格斯比（Megaspeed）公司前高管黄爱丽（Alice Huang）有染。麦格斯比此前正因向中国转移芯片而接受调查。",
+  "> “我们期待周一投票通过该法案，并将其送交特朗普总统签署为法律，确保美国在与中国共产党的超级智能军备竞赛中获胜。”\n> —— 众议院外交事务委员会主席布莱恩·马斯特（Brian Mast）",
+  "对于关注科技股和中美贸易的在美华人来说，这项即将成为法律的重磅法案意味着美国对华半导体封锁将进一步制度化和严苛化，相关科技企业的合规压力也将水涨船高。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI芯片",
+  "出口管制",
+  "美国国会",
+  "中美科技战"
+ ],
+ "original_title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+ "lang": "en",
+ "published": "2026-12-21T19:15:23+00:00",
+ "created": "2026-12-21T19:50:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

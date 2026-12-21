@@ -1,0 +1,27 @@
+{
+ "key": "144c429f44",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/trump-plan-expands-childcare-subsidies-for-stay-at-home-parents",
+ "title": "全职妈妈也能领育儿补贴了？特朗普政府推新政",
+ "summary": "特朗普政府周一宣布了一项新提议，计划允许有全职在家父母的家庭，也能申请原本面向低收入双职工家庭的育儿补贴。",
+ "body": [
+  "美国卫生与公众服务部（Department of Health and Human Services）在周一宣布了一项新提议，计划让家里有全职父母照顾孩子的家庭，也能拿到原本只发给低收入双职工家庭的育儿补贴。",
+  "在此之前，这类联邦育儿补助主要旨在帮助那些需要边工作边带娃的低收入父母。新政策一旦落地，将大大放宽申请门槛，让全职在家带娃的父母也能享受到政策红利。",
+  "对于咱们海外华人家庭来说，不管是选择双职工拼事业，还是留一个人在家全职带娃，育儿成本一直都是一笔大开销。这项新提议如果后续顺利推进，或许能实实在在地帮家里减轻一点奶粉钱和日常开销的负担。我们将持续关注该政策的后续进展及具体申请细则。"
+ ],
+ "tags": [
+  "特朗普",
+  "育儿补贴",
+  "全职父母",
+  "美国政策",
+  "华人生活"
+ ],
+ "original_title": "Trump Plan Expands Childcare Subsidies for Stay-at-Home Parents",
+ "lang": "en",
+ "published": "2026-12-21T18:35:57+00:00",
+ "created": "2026-12-21T19:50:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,32 @@
+{
+ "key": "0f259d1c34",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+ "title": "Anthropic搞事情！发布Claude 5.6新模型，但背后争议不小",
+ "summary": "AI圈又地震了，Anthropic推出了Claude Opus 5.6和Sonnet 5.6，试图通过产品升级赢回口碑，但其关于禁止协助预训练的“安全新规”却遭到了埃隆·马斯克等科技大佬的猛烈抨击。",
+ "body": [
+  "AI巨头Anthropic周一正式发布了最新的Claude Opus 5.6和Claude Sonnet 5.6模型，并宣布假期期间的使用额度将翻倍，这对于经常用AI干活的华人职场人和留学生来说算是个好消息。",
+  "## 效率提升，但风波不断",
+  "这次更新中，Opus 5.6在编程、医疗和法律任务上表现更强，而作为免费用户默认模型的Sonnet 5.6，则在处理电子表格和邮件等重复性工作上效率更高。不过，新模型的发布正值公司风口浪尖——因为上周Anthropic刚宣布要限制用户进行AI“预训练”相关的技术咨询，此举引发了行业内的激烈讨论。",
+  "## 科技大佬为何开撕？",
+  "Anthropic联合创始人Sam McCandlish承认，这项限制措施可能会让用户感到沮丧，但为了防止技术滥用，他们必须坚持安全优先。对此，包括SpaceX CEO埃隆·马斯克（Elon Musk）和Hugging Face CEO Clément Delangue在内的科技大佬纷纷表示反对，认为这种“一刀切”的安全限制可能会阻碍正常的科技研发。",
+  "> “过去这些所谓‘安全防护’的波及范围太广，甚至影响到了与Anthropic没有直接竞争关系的工作。” ——埃隆·马斯克",
+  "## 对在美华人的影响",
+  "随着美国政界在明年1月国会换届后将AI监管列为优先事项，Anthropic的这种“激进安全路线”其实也是在向监管靠拢。对普通用户而言，这意味着未来使用这些AI工具时，可能会遇到更多触发安全拦截的情况。目前，**安全防护主要集中在Opus 5.6版本上**，如果你是从事深度开发或AI研究的用户，未来在申请相关权限时可能需要经过更严格的验证流程。"
+ ],
+ "tags": [
+  "人工智能",
+  "Anthropic",
+  "Claude",
+  "科技新闻",
+  "AI监管"
+ ],
+ "original_title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+ "lang": "en",
+ "published": "2026-12-21T19:31:01+00:00",
+ "created": "2026-12-21T19:53:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

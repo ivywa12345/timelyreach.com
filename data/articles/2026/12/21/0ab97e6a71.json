@@ -1,0 +1,26 @@
+{
+ "key": "0ab97e6a71",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+ "title": "撑过水逆期的私募信贷，接下来要迎来违约潮了吗？",
+ "summary": "被称为“可怕一年”的私募信贷市场刚刚挺过来，但不断上升的违约率又给这个行业敲响了警钟，续集可能并不好过。",
+ "body": [
+  "近期有媒体分析指出，尽管私募信贷（Private Credit）刚刚熬过了艰难的一年，但随着市场违约率的不断上升，投资者可能需要警惕潜在的续集危机。",
+  "作为传统银行贷款的重要替代品，私募信贷近年来发展迅速，吸引了大量资本。然而，随着全球经济环境的变化和高利率的持续影响，借款企业的还款压力日益增大，市场开始担忧坏账风险的集中爆发。",
+  "对于关注海外资产配置和金融市场的华人投资者来说，私募信贷风险的上升可能会传导至更广泛的金融体系，进而影响投资回报和市场稳定性，建议在资产配置时保持谨慎。"
+ ],
+ "tags": [
+  "私募信贷",
+  "金融市场",
+  "违约风险",
+  "海外投资"
+ ],
+ "original_title": "How private credit toughed out its annus horribilis",
+ "lang": "en",
+ "published": "2026-12-21T13:45:56+00:00",
+ "created": "2026-12-21T19:49:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

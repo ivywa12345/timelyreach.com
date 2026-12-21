@@ -1,0 +1,26 @@
+{
+ "key": "6e6e137c42",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=rss_Technology",
+ "title": "OpenAI 2027年要上市？华尔街和投资者吵翻了",
+ "summary": "据华尔街日报报道，银行家们预计人工智能巨头 OpenAI 将于 2027 年第二季度首次公开募股（IPO），但部分投资者却有不同看法。",
+ "body": [
+  "人工智能（AI）行业领头羊 OpenAI 离资本市场又近了一步。根据华尔街银行家的普遍预期，这家 ChatGPT 的制造者最快将于 **2027年第二季度** 正式登陆美股市场，完成备受瞩目的 IPO。",
+  "不过，这并不意味着上市之路会一帆风顺。虽然华尔街对 OpenAI 的热度抱有极大期待，但部分内部和外部的投资者对这一时间表和上市计划持有不同看法，认为其中仍存在不少变数。",
+  "作为全球最受关注的科技独角兽，OpenAI 的资本动向不仅牵动着华尔街投资人的神经，也可能对整个科技板块的估值逻辑产生深远影响。未来几年，这家公司如何在保持技术狂飙的同时满足资本市场的盈利期待，将成为市场焦点。"
+ ],
+ "tags": [
+  "OpenAI",
+  "IPO",
+  "华尔街",
+  "科技股"
+ ],
+ "original_title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+ "lang": "en",
+ "published": "2026-12-21T15:13:00+00:00",
+ "created": "2026-12-21T19:52:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
