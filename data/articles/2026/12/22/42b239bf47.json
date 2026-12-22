@@ -1,0 +1,26 @@
+{
+ "key": "42b239bf47",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+ "title": "高房贷利率压垮需求！美国知名房企KB Home开年遇冷",
+ "summary": "受持续高企的房贷利率和疲软的市场需求拖累，美国知名住宅建筑商 KB Home 预计其第一季度营收将出现萎缩，表现不及市场预期。",
+ "body": [
+  "美国房地产市场开年并不轻松。知名住宅建筑商 KB Home 近期表示，由于购房者面临高昂的借贷成本导致需求疲软，公司在经历了一年来的大幅下滑后，预计今年第一季度的营业收入将继续萎缩，整体表现低于外界预期。",
+  "背景资料显示，由于美联储长期维持较高利率水平，美国抵押贷款利率居高不下，这不仅让许多潜在买家望而却步，也给各大房屋建筑商的业绩带来了不小的压力。对于关注美国经济和房地产市场的海外华人来说，房贷成本的居高不下意味着买房门槛依然很高，市场观望情绪浓厚。",
+  "总体而言，KB Home 的业绩预警再次表明，高利率正在对实体经济和房地产行业产生深远影响。如果您近期有在美国置业或投资房产的打算，建议密切关注贷款利率的走势，合理评估资金成本。"
+ ],
+ "tags": [
+  "KB Home",
+  "美国房市",
+  "房贷利率",
+  "海外置业"
+ ],
+ "original_title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+ "lang": "en",
+ "published": "2026-12-22T22:39:05+00:00",
+ "created": "2026-12-22T23:01:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

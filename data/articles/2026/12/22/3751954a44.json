@@ -1,0 +1,31 @@
+{
+ "key": "3751954a44",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+ "title": "太牛了！SpaceX首次在同一试飞中同时回收星舰箭体与飞船",
+ "summary": "SpaceX在最新一次试飞中成功用机械臂捕获了星舰火箭的上级飞船，并与此前回收的助炸器一起，实现了首次在同一场测试中完整回收整套发射系统，标志着火箭重复使用技术取得重大突破。",
+ "body": [
+  "埃隆·马斯克（Elon Musk）的太空探索技术公司（SpaceX）在周二迎来了历史性时刻，他们首次在同一次试飞中成功回收了星舰（Starship）火箭的助推器和上级飞船，向新一代火箭的完全可重复使用迈出了关键一步。",
+  "这次飞行测试于周一从德州星舰基地（Starbase）发射。经过约22小时的飞行，编号为Ship 43的上级飞船于当地时间周二下午1点45分左右，成功精准降落并落入发射塔的机械臂怀抱中。此前，助推器已经在起飞约六分钟后被发射塔成功回收。",
+  "## 技术突破与商业影响",
+  "实现助推器与上级飞船的双双回收、翻新和快速重复使用，是SpaceX核心商业野心的基石。马斯克此前在社交媒体上表示，这种颠覆性的可重复使用技术是让人类迈向多星球生存的根本突破，因为消耗型火箭在实际操作中根本无法承担如此庞大的成本。",
+  "- 此次试飞中，SpaceX还顺便部署了**24颗**Starlink V3卫星以提升网络容量和网速。\n- 公司目前正在逐步减少对上一代猎鹰9号（Falcon 9）火箭的依赖。\n- 随着星舰技术的成熟，SpaceX未来计划将工程和生产资源全面倾斜至星舰，最终实现日均多次发射的目标。",
+  "> \"Both ship and booster are in good shape and will be reflown.\" —— 埃隆·马斯克（Elon Musk）",
+  "对于关注科技与商业发展的海外华人来说，SpaceX高频次的发射与星舰的成熟，不仅将继续扩容Starlink卫星互联网服务，也将进一步重塑全球商业航天格局。未来太空运输成本的骤降，或许会更快把人类推向火星移民的新纪元。"
+ ],
+ "tags": [
+  "SpaceX",
+  "星舰",
+  "埃隆马斯克",
+  "科技新闻",
+  "航天探索"
+ ],
+ "original_title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+ "lang": "en",
+ "published": "2026-12-22T21:20:44+00:00",
+ "created": "2026-12-22T23:03:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

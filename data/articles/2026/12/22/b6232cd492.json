@@ -1,0 +1,28 @@
+{
+ "key": "b6232cd492",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/allies-and-rivals-unite-against-u-s-chip-crackdown-28b6a83c?mod=rss_worldnews",
+ "title": "美国芯片禁令惹众怒？盟友和对手居然联手了！",
+ "summary": "华尔街日报报道指出，美国针对芯片行业的打击行动促使盟友和竞争对手罕见地联合起来，同时加拿大正成为美国数据中心开发商的新避风港，捷蓝航空38亿美元收购精神航空的计划也遭遇惨败。",
+ "body": [
+  "美国对半导体行业的持续打压不仅没有孤立对手，反而引发了意想不到的连锁反应。据《华尔街日报》报道，美国的盟友和竞争对手们正在罕见地联合起来，共同应对美国的高压芯片封锁政策。",
+  "与此同时，由于美国的种种限制和运营考量，大批美国数据中心开发商开始把目光投向北方，将加拿大视为理想的“逃生路线”和新阵地。",
+  "在商业领域，航空业也频现重大挫折。捷蓝航空（JetBlue Airways）此前斥资 **38亿美元** 强攻精神航空（Spirit Airlines）的收购计划最终彻底翻车，引发市场广泛关注。",
+  "对于关注科技、经贸和跨境投资的海外华人来说，这些动向不仅牵动着全球供应链的神经，也直接影响着北美高科技产业的布局和相关企业的投资风向。"
+ ],
+ "tags": [
+  "芯片禁令",
+  "华尔街日报",
+  "数据中心",
+  "捷蓝航空",
+  "美国经济"
+ ],
+ "original_title": "Allies and Rivals Unite Against U.S. Chip Crackdown",
+ "lang": "en",
+ "published": "2026-12-22T22:19:00+00:00",
+ "created": "2026-12-22T23:01:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

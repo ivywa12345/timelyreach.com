@@ -1,0 +1,27 @@
+{
+ "key": "0602e65312",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/event-contracts-and-the-authority-to-regulate-455522c7?mod=rss_markets_main",
+ "title": "押注大选和天气违法的吗？华尔街日报呼吁保住事件合约！",
+ "summary": "华尔街日报发表评论文章，探讨了美国全国性衍生品市场与监管权力的冲突，呼吁不能轻易扼杀事件合约及其社会价值。",
+ "body": [
+  "最近围绕衍生品市场的监管权争夺引发了关注。《华尔街日报》发表了一篇评论文章直言，我们不能接受那种会关闭全国性衍生品市场、摧毁其社会价值的监管体制。",
+  "事件合约（Event Contracts）近年来逐渐走进大众视野，不仅让普通人能对选举结果、经济数据甚至天气变化进行预测和押注，也被认为具有一定的价格发现功能。然而，随着这类市场规模的扩大，监管机构的权限边界在哪里，成了各方争论的焦点。",
+  "对于身在海外的华人来说，无论是关心美国政治走向还是热衷金融投资，这类新型衍生品市场的去留都直接关系到大家的投资渠道和金融创新环境。如果监管过严导致市场被关停，许多有用的风险管理和预测工具也将不复存在。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "衍生品市场",
+  "事件合约",
+  "金融监管",
+  "投资理财"
+ ],
+ "original_title": "Opinion | Event Contracts and the Authority to Regulate",
+ "lang": "en",
+ "published": "2026-12-22T20:18:00+00:00",
+ "created": "2026-12-22T23:04:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

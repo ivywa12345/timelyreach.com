@@ -1,0 +1,28 @@
+{
+ "key": "b54b831a02",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+ "title": "华尔街最怕的黑天鹅：2027年AI黑客要大爆发？",
+ "summary": "近期频发的网络安全漏洞引发市场警告，华尔街开始担忧最坏的情况尚未到来，这股焦虑情绪也对相关股票价格造成了压力。",
+ "body": [
+  "最近一系列网络安全漏洞让华尔街捏了一把汗，业内专家警告称，更可怕的威胁还在后面，而这种担忧已经开始拖累相关公司的股价表现。",
+  "## 华尔街的新噩梦",
+  "根据《华尔街日报》记者杰克·皮彻（Jack Pitcher）的报道，近期频繁曝光的安全漏洞给市场敲响了警钟。金融巨头和各大企业不仅要应付当前的攻击，更在为未来可能出现的更大规模威胁做准备。",
+  "## 科技股承压",
+  "这场由网络安全担忧引发的焦虑情绪，已经直接反映在了资本市场上。分析指出，投资者对潜在风险的恐惧正在对相关股票价格形成明显的下行压力，网络安全的防线正在成为资本市场最敏感的神经。"
+ ],
+ "tags": [
+  "华尔街",
+  "人工智能",
+  "网络安全",
+  "股票市场"
+ ],
+ "original_title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+ "lang": "en",
+ "published": "2026-12-22T22:01:00+00:00",
+ "created": "2026-12-22T23:01:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

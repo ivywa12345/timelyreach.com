@@ -1,0 +1,25 @@
+{
+ "key": "3ef7f65f88",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
+ "title": "球王马拉多纳离奇死亡案宣判：主治医生被判10年监禁",
+ "summary": "阿根廷球王马拉多纳离奇死亡案终于有了法律结果，他的主治医生被判处10年监禁，另有5名医护人员也被定罪。",
+ "body": [
+  "阿根廷传奇球星马拉多纳（Diego Maradona）离奇离世一案迎来关键判决，他的主治医生因涉嫌医疗过失被判处10年监禁。",
+  "这起震惊阿根廷全国的案件备受关注，除了主治医生之外，当时负责照顾这位体育巨星的医疗团队中，还有另外**5名医护人员**也被法院定罪。"
+ ],
+ "tags": [
+  "马拉多纳",
+  "阿根廷",
+  "体育新闻",
+  "医疗事故"
+ ],
+ "original_title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+ "lang": "en",
+ "published": "2026-12-22T18:55:00+00:00",
+ "created": "2026-12-22T23:02:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

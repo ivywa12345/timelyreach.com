@@ -1,0 +1,26 @@
+{
+ "key": "b9f113f81a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+ "title": "美国芯片新规吓崩市场？亚洲股市开盘迎来下跌",
+ "summary": "受美国可能收紧芯片出口限制的消息影响，亚洲股市开盘面临下跌压力，科技股遭到抛售，市场同时担忧中国可能采取反制措施。",
+ "body": [
+  "由于美国可能进一步收紧对华芯片出口管制，引发了科技板块的抛售潮，并加剧了市场对中国可能实施反制措施的担忧，亚洲股市开盘普遍走低。",
+  "彭博社（Bloomberg）报道指出，这波由芯片限制引发的悲观情绪迅速蔓延，不仅让半导体板块承压，也让整体市场情绪变得谨慎。",
+  "对于关注全球供应链和科技股的海外华人来说，中美科技博弈的持续升级可能会直接波及相关企业的股价表现，进而影响到投资者的钱包和投资组合安全。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "芯片出口限制",
+  "中美关系",
+  "科技股"
+ ],
+ "original_title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-22T22:05:38+00:00",
+ "created": "2026-12-22T23:03:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

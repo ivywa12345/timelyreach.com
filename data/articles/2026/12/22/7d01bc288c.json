@@ -1,0 +1,31 @@
+{
+ "key": "7d01bc288c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3?mod=rss_Technology",
+ "title": "美国电力不够用？科技巨头集体跑去加拿大建数据中心！",
+ "summary": "由于美国本土面临土地和电力短缺，Anthropic、Meta和微软等科技巨头纷纷将目光投向加拿大，寻求更充足的资源来建设数据中心，但也面临当地居民的反对。",
+ "body": [
+  "美国本土的土地和电力资源越来越紧张，科技巨头们坐不住了，开始把目光转向北方邻居加拿大。Anthropic、Meta和微软（Microsoft）等公司最近纷纷选择在加拿大建设数据中心，主要是看中了当地丰富的土地和电力供应。",
+  "## 科技巨头北上寻路",
+  "在美国，随着人工智能和云计算的高速发展，数据中心对电力的需求呈爆炸式增长，许多地方的电网已经不堪重负。相比之下，加拿大地广人稀，在电力和土地供应上有着明显的优势，吸引了这些美国科技公司纷纷“出海”布局。",
+  "## 当地反对声音渐起",
+  "不过，科技巨头的到来并非一帆风顺。随着这些耗电大户的涌入，加拿大当地居民的反对声音也在不断升高，主要担忧数据中心可能带来的环境影响以及对本地电力资源的挤占。",
+  "对于在海外发展的华人来说，科技巨头在美加两国的基建扩张不仅关乎AI技术的未来发展，也可能对当地的能源价格和社区环境产生深远影响。"
+ ],
+ "tags": [
+  "科技新闻",
+  "数据中心",
+  "微软",
+  "Meta",
+  "Anthropic",
+  "加拿大"
+ ],
+ "original_title": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada",
+ "lang": "en",
+ "published": "2026-12-22T21:00:00+00:00",
+ "created": "2026-12-22T23:02:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

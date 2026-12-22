@@ -1,0 +1,28 @@
+{
+ "key": "457cdbb6db",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies",
+ "title": "特朗普这回真被逼到墙角了！芯片出口新规签还是不签？",
+ "summary": "美国当选总统特朗普面临两难抉择：是要么签署旨在打击中国的严厉AI芯片出口限制，冒着重创美国本土产业的风险；要么否决国会全票通过的法案，眼睁睁看着两党联手推翻他的否决。",
+ "body": [
+  "本来正打算好好过个节的美国当选总统特朗普（Donald Trump），这下子被逼到了墙角。国会全票通过了一项针对中国的人工智能芯片出口限制法案，现在把皮球踢到了他脚下，让他面临一个极其艰难的二选一。",
+  "## 进退两难的痛苦抉择",
+  "- 如果选择签署法案，将实施范围极广的AI芯片出口限制，但这可能引发全球反弹，甚至反向重创美国自己的科技产业\n- 如果选择否决国会通过的法案，则要面对国会两党罕见地团结起来，直接推翻他的否决权的政治尴尬",
+  "目前，这项让华盛顿头疼的芯片法案已经送交到特朗普手中，这位新总统将如何在国家安全和本土经济利益之间权衡，正受到全球科技界和政坛的高度关注。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片出口",
+  "中美关系",
+  "美国国会",
+  "人工智能"
+ ],
+ "original_title": "Trump Cornered Over Chip Curbs That Risk Global Blowback",
+ "lang": "en",
+ "published": "2026-12-22T20:17:44+00:00",
+ "created": "2026-12-22T23:01:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

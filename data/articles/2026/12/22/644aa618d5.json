@@ -1,0 +1,26 @@
+{
+ "key": "644aa618d5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
+ "title": "壳牌拿下委内瑞拉海上气田，在南美动作不断！",
+ "summary": "委内瑞拉已向壳牌公司授予了一处大型海上天然气田的勘探权，进一步扩大了这家能源巨头在该国的业务版图。",
+ "body": [
+  "据彭博社报道，委内瑞拉近日正式向壳牌公司（Shell Plc）颁发了一处大型海上天然气田的勘探许可证，这标志着该能源巨头在南美洲国家的业务布局进一步扩大。",
+  "近年来，委内瑞拉正试图通过吸引国际能源巨头来开发其丰富的油气资源，以提振国内经济和能源产业。壳牌此次获得勘探权，也体现了国际能源公司对该地区资源的持续关注。",
+  "对于关注全球能源市场和地缘政治的海外华人来说，南美能源供应的变化可能会对国际油气价格产生潜在影响，进而间接影响到日常生活中的能源开支。"
+ ],
+ "tags": [
+  "委内瑞拉",
+  "壳牌",
+  "天然气",
+  "能源"
+ ],
+ "original_title": "Venezuela Grants Shell Exploration License for Offshore Field",
+ "lang": "en",
+ "published": "2026-12-22T21:59:22+00:00",
+ "created": "2026-12-22T23:04:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

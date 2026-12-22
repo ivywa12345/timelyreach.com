@@ -1,0 +1,25 @@
+{
+ "key": "575786bb32",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
+ "title": "特朗普将与以色列总理会面，军援成焦点",
+ "summary": "美国总统特朗普在与到访的以色列总理加迪·艾森科特会面时表示，双方将讨论对以军事援助问题。",
+ "body": [
+  "美国总统特朗普（Donald Trump）周三迎来了以色列总理加迪·艾森科特（Gadi Eisenkot）的来访。这是自内塔尼亚胡下台后，两人首次进行面对面会谈，而对以军事援助将成为此次会面的核心议题。",
+  "这次会面备受关注，不仅因为这是以方领导层变动后的首次高层接触，也牵动着中东局势的最新走向。特朗普在会谈开始前明确表示，他将与艾森科特就双方的军事援助问题展开深入讨论。"
+ ],
+ "tags": [
+  "特朗普",
+  "以色列",
+  "军事援助",
+  "中东局势"
+ ],
+ "original_title": "Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot",
+ "lang": "en",
+ "published": "2026-12-22T22:34:22+00:00",
+ "created": "2026-12-22T23:03:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

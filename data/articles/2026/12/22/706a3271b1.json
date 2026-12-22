@@ -1,0 +1,25 @@
+{
+ "key": "706a3271b1",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
+ "title": "谷歌概念水电站被抛售？私募巨头30亿美元大甩卖",
+ "summary": "资管巨头布鲁克菲尔德资产管理公司（Brookfield Asset Management Ltd.）正以约30亿美元的价格，出售其在宾夕法尼亚州主要为谷歌（Google）提供电力支持的水力发电设施的大部分股权。",
+ "body": [
+  "如果你关注新能源和科技巨头的动向，最近有一笔大买卖值得注意。资管巨头布鲁克菲尔德资产管理公司（Brookfield Asset Management Ltd.）正准备出手其在宾夕法尼亚州的水电资产，交易规模达到 **30亿美元** 左右。",
+  "这笔交易可不是普通的水电站转让。这些水力发电设施有着极高的含金量，它们是支持谷歌（Google）数据中心等业务的重要清洁能源来源。近年来科技大厂为了维持庞大的算力消耗，纷纷锁定清洁电力，这类项目在市场上一直很抢手。"
+ ],
+ "tags": [
+  "谷歌",
+  "清洁能源",
+  "商业投资",
+  "水电站"
+ ],
+ "original_title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+ "lang": "en",
+ "published": "2026-12-22T21:01:21+00:00",
+ "created": "2026-12-22T23:05:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

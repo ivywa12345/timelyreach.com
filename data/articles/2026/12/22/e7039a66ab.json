@@ -1,0 +1,26 @@
+{
+ "key": "e7039a66ab",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=rss_Technology",
+ "title": "英伟达信用评级遭标普下调，到底发生了啥？",
+ "summary": "标普全球评级因芯片巨头英伟达内部控制调查，将其信用评级进行了下调。",
+ "body": [
+  "芯片巨头英伟达 (Nvidia) 近期遇到了麻烦，国际评级机构标普全球评级 (S&P Global Ratings) 宣布将其信用评级进行了下调。标普做出这一决定的主要原因，是指向了目前正在进行的针对该芯片制造商内部控制情况的调查。",
+  "作为全球人工智能浪潮中的最大赢家，英伟达的市值和财务状况一直备受华尔街瞩目。虽然具体的内部控制调查细节和最终影响尚未完全明朗，但评级机构的这一举动表明，他们对该公司当前的内控合规风险保持了谨慎态度。",
+  "对在美华人和投资者来说，如果持有相关股票或关注科技股动向，这类监管与内控风险可能会短期内引发股价波动。我们将持续关注后续的官方调查结果和公司的应对措施。"
+ ],
+ "tags": [
+  "英伟达",
+  "标普",
+  "信用评级",
+  "美股"
+ ],
+ "original_title": "S&P Lowers Nvidia’s Credit Rating",
+ "lang": "en",
+ "published": "2026-12-22T21:45:00+00:00",
+ "created": "2026-12-22T23:01:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "afc01a4073",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
+ "title": "美股突然熄火！AI泡沫担忧再起，霍尔木兹海峡局势让市场慌了",
+ "summary": "受人工智能板块担忧和霍尔木兹海峡地缘政治紧张局势影响，美股近期涨势放缓并出现回落。",
+ "body": [
+  "美股近期的一波上涨势头近日戛然而止，主要股指纷纷回落。华尔街日报（Wall Street Journal）记者Rob Curran报道称，这次回调主要是因为市场对人工智能（AI）板块的热情降温，同时投资者开始担忧霍尔木兹海峡（Strait of Hormuz）的紧张局势，多重焦虑让之前的市场乐观情绪有所收敛。",
+  "作为全球原油运输的关键咽喉，霍尔木兹海峡的局势一向牵动着能源市场的神经。与此同时，高歌猛进的AI相关股票也开始面临投资者的重新审视，市场开始担心高昂的投入能否带来对等的回报。这两大不确定因素交织在一起，直接给火热的美股泼了一盆冷水。",
+  "对于咱们在海外的华人来说，股市震荡最直接的影响就是账户里的投资收益可能会坐“过山车”。尤其是喜欢投资科技股和能源板块的朋友，最近盯盘时得多留个心眼，做好资产配置，防范市场短期波动的风险。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "霍尔木兹海峡",
+  "股市行情",
+  "海外华人"
+ ],
+ "original_title": "U.S. Stocks Fall as AI, War Worries Return",
+ "lang": "en",
+ "published": "2026-12-22T21:39:00+00:00",
+ "created": "2026-12-22T23:02:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

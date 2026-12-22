@@ -1,0 +1,31 @@
+{
+ "key": "ccf250d579",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/markets/pjm-power-auction-misses-record-163-gigawatts-generators-walk-out-better-offers-real-cost",
+ "title": "电网又要撑不住了？美国最大电网电力拍卖创下163吉瓦的创纪录缺口！",
+ "summary": "美国最大电网运营商 PJM 刚刚结束的电力拍卖遭遇了史上最大规模的 16.3 吉瓦供电缺口。由于发电厂转投利润更高的外部买家（如数据中心），导致电网供应严重不足，这也给未来居民电费埋下了上涨隐患。",
+ "body": [
+  "美国最大电网 PJM Interconnection（负责从芝加哥到弗吉尼亚州共 6700 万人的供电）近日完成了 2029 年 6 月开始年度的电力拍卖。结果显示，电网供应量比其可靠性标准要求低了 **16,313 兆瓦**（相当于约 16 座核反应堆），这是该电网连续第三次出现拍卖缺口，且规模比前两次翻倍还多。",
+  "## 拍卖全线告急",
+  "这次拍卖反映出的电力供需形势十分严峻，核心关键数据如下：\n- 价格直接飙升至每年的上限 **$337.83 美元**\n- 供电缺口达到创纪录的 **16.3 吉瓦**，远超市场预期\n- 随着数据中心等大负载激增，电网面临的保供压力空前巨大",
+  "> “这种可靠性缺口是非常严重的。”\n> —— PJM 首席执行官 David Mills",
+  "## 为什么发电厂跑了",
+  "除了数据中心用电需求飙升外，更大的问题出在供应端。PJM 首席运营官 Stu Bresler（Stu Bresler）直言不讳地指出，许多现有的发电资源选择绕过拍卖，直接与外部的大型电力客户（如科技巨头的数据中心等）签约，因为这些私下合同的条件“更加丰厚”。",
+  "对于在美华人来说，电力供应持续短缺且发电厂被高价私下挖走，意味着电网可靠性将面临严峻考验。未来不仅可能增加大面积停电的风险，各大电力公司转嫁成本也势必会导致居民和商业电费账单进一步水涨船高，大家的日常生活开销又要变重了。"
+ ],
+ "tags": [
+  "美国电网",
+  "PJM",
+  "电力短缺",
+  "数据中心",
+  "海外生活"
+ ],
+ "original_title": "PJM Power Auction Misses By A Record 16.3 Gigawatts As Generators Walk Out For Better Offers; Real Cost Would Be Double",
+ "lang": "en",
+ "published": "2026-12-22T21:49:10+00:00",
+ "created": "2026-12-22T23:03:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

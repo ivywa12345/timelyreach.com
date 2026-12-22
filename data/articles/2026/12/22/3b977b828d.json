@@ -1,0 +1,26 @@
+{
+ "key": "3b977b828d",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-biggest-news-events-of-2026-e1cbd232?mod=rss_opinion",
+ "title": "2026年到底发生了啥？学生眼中的年度大事件",
+ "summary": "华尔街日报报道，学生们最近在一起探讨并总结了定义今年的一些关键时刻与重大新闻事件。",
+ "body": [
+  "最近，学生们聚在一起，认真讨论了那些定义今年、让人印象深刻的重大新闻事件。",
+  "虽然具体的事件细节还在梳理中，但这类年度回顾往往能折射出年轻人对当下社会热点、科技变革以及国际局势的真实看法。",
+  "对于身在海外的华人朋友来说，关注年轻一代眼中的焦点，不仅能更好地理解未来的社会风向，也能从中捕捉到可能影响日常生活和职业发展的趋势。"
+ ],
+ "tags": [
+  "年度盘点",
+  "新闻回顾",
+  "社会热点",
+  "海外观察"
+ ],
+ "original_title": "The Biggest News Events of 2026",
+ "lang": "en",
+ "published": "2026-12-22T22:51:00+00:00",
+ "created": "2026-12-22T23:01:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

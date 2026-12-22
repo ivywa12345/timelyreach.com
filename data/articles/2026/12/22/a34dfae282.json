@@ -1,0 +1,27 @@
+{
+ "key": "a34dfae282",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main",
+ "title": "给每个美国娃发伯克希尔股票？这脑洞可以的！",
+ "summary": "《华尔街日报》专栏作家提议，将巴菲特的伯克希尔·哈撒韦公司股票放入美国符合条件儿童的特朗普账户中，为年轻一代积累财富提供新思路。",
+ "body": [
+  "近日《华尔街日报》发表了一篇颇有新意的评论文章，作者 Kristina Rasmussen 提出一个脑洞大开的想法：为什么不把股神巴菲特（Warren Buffett）旗下的伯克希尔·哈撒韦公司（Berkshire Hathaway）股票，直接放进所有符合条件的美国儿童的特朗普账户（Trump Accounts）里呢？",
+  "这个提议的背景涉及美国近年针对年轻一代的资产储蓄计划讨论。通过将表现稳健的优质企业股票作为基础资产，能够为孩子们的未来提供一份长期保障，同时也为企业参与社会财富积累树立了一个好榜样。",
+  "对于关注美国经济政策和下一代财务规划的在美华人来说，这类关于儿童账户和税收、资产配置的讨论值得持续关注，它可能关系到未来孩子们的教育基金和起步资金。"
+ ],
+ "tags": [
+  "巴菲特",
+  "伯克希尔哈撒韦",
+  "特朗普账户",
+  "美国理财",
+  "下一代教育"
+ ],
+ "original_title": "Opinion | Musk Sets an Example for the Buffetts",
+ "lang": "en",
+ "published": "2026-12-22T20:58:00+00:00",
+ "created": "2026-12-22T23:04:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
