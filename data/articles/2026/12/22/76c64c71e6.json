@@ -1,0 +1,25 @@
+{
+ "key": "76c64c71e6",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-says-us-air-defenses-to-arrive-soon-after-trump-call",
+ "title": "泽连斯基：刚同特朗普通话，美国防空导弹马上到！",
+ "summary": "乌克兰总统泽连斯基透露，在周二与美国前总统特朗普通话后，乌克兰很快将获得来自美国的防空拦截导弹。",
+ "body": [
+  "乌克兰总统弗拉基米尔·泽连斯基（Volodymyr Zelenskyy）周二表示，在与美国前总统唐纳德·特朗普（Donald Trump）通完电话后，乌克兰很快就会收到来自美国的防空拦截弹，这将为乌克兰的上空提供急需的保护。"
+ ],
+ "tags": [
+  "乌克兰",
+  "泽连斯基",
+  "特朗普",
+  "美国",
+  "防空系统"
+ ],
+ "original_title": "Zelenskyy Says US Air Defenses to Arrive Soon After Trump Call",
+ "lang": "en",
+ "published": "2026-12-22T16:34:54+00:00",
+ "created": "2026-12-22T17:43:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

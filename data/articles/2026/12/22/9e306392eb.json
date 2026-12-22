@@ -1,0 +1,24 @@
+{
+ "key": "9e306392eb",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+ "title": "百亿富豪出手！Access Industries 买下 Versant 股份",
+ "summary": "由亿万富翁莱昂纳德·布拉瓦特尼克创立的投资公司 Access Industries 已同意收购布莱恩·罗伯茨在 Versant Media Group 的股份。",
+ "body": [
+  "由亿万富翁莱昂纳德·布拉瓦特尼克（Leonard Blavatnik）创立的投资公司 Access Industries 已经达成协议，将收购布莱恩·罗伯茨（Brian Roberts）在 Versant Media Group 的股份。",
+  "通过这笔交易，Access Industries 将获得该公司全部的 B 类股份以及三分之一的投票权，进一步巩固其在公司中的重要地位。"
+ ],
+ "tags": [
+  "商业动态",
+  "投资收购",
+  "海外新闻"
+ ],
+ "original_title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+ "lang": "en",
+ "published": "2026-12-22T14:29:00+00:00",
+ "created": "2026-12-22T17:42:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

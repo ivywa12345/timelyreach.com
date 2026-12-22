@@ -1,0 +1,30 @@
+{
+ "key": "64a9e55dd3",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_Technology",
+ "title": "美国国会通过芯片出口管制，还有这些大新闻",
+ "summary": "国会通过芯片出口管制法案，同时飞利浦与美国司法部达成和解，美国最大电网发出停电警告。",
+ "body": [
+  "最近美国政商界动作不断，国会刚刚通过了针对芯片的出口管制措施，与此同时，医疗巨头飞利浦（Royal Philips）也与司法部就医疗设备风险问题达成和解，而美国最大的电网则向公众发出了可能停电的警告。",
+  "## 芯片出口再收紧",
+  "根据《华尔街日报》报道，美国国会最新通过了芯片出口管制相关法案，这一举措将对全球半导体产业供应链产生深远影响，相关企业的合规成本和出口审查预计将进一步增加。",
+  "## 医疗与电网现隐患",
+  "除了芯片领域的博弈，其他民生和商业领域也迎来了重要动态：",
+  "- 医疗器械大厂飞利浦（Royal Philips）已与美国司法部（DOJ）就医疗设备风险问题达成和解\n- 美国最大的电网公开警告称，未来可能面临停电风险，引发外界对基础设施稳定性的担忧",
+  "对于身在海外的华人来说，这些宏观政策和基础设施的变动，未来或许会直接或间接地影响到大家的日常工作、投资布局甚至是生活便利性，值得保持关注。"
+ ],
+ "tags": [
+  "芯片出口",
+  "飞利浦",
+  "美国电网",
+  "海外华人"
+ ],
+ "original_title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+ "lang": "en",
+ "published": "2026-12-22T12:34:00+00:00",
+ "created": "2026-12-22T17:43:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "0786229fd8",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/how-trump-fed-the-nvidia-scandal-5dbcbec0?mod=rss_worldnews",
+ "title": "英伟达卷入风波？特朗普政府当年这操作被翻出来了",
+ "summary": "华尔街日报发表评论文章指出，特朗普政府时期曾不顾国家安全担忧，放松了对芯片的出口管制，这也为后来的英伟达风波埋下了伏笔。",
+ "body": [
+  "最近有评论指出，现在闹得沸沸扬扬的英伟达(Nvidia)相关风波，其实在特朗普(Donald Trump)执政时期就能看出端倪——当时他的政府顶着国家安全的各种担忧，执意放松了相关的出口管制。",
+  "## 宽松政策埋下隐患",
+  "根据《华尔街日报》专栏作家威廉·加尔斯顿(William A. Galston)的分析，虽然当时已经有人对技术外流和国家安全提出警告，但特朗普政府依然选择放松对敏感技术的出口限制。这一政策转向直接影响了相关企业在全球市场的布局，也为后来的争议埋下了伏笔。",
+  "对于咱们在海外关心的科技走向和中美关系来说，这类政策的摇摆往往会直接波及相关企业的股价，甚至影响到高科技行业的整体走向和就业市场。"
+ ],
+ "tags": [
+  "英伟达",
+  "特朗普",
+  "芯片出口",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | How Trump Fed the Nvidia Scandal",
+ "lang": "en",
+ "published": "2026-12-22T17:35:00+00:00",
+ "created": "2026-12-22T17:42:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

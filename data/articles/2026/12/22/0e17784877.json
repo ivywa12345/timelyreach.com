@@ -1,0 +1,30 @@
+{
+ "key": "0e17784877",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+ "title": "黄仁勋身陷丑闻与走私风波，英伟达信用评级突遭标普下调！",
+ "summary": "标普全球评级周二将英伟达公司的信用评级下调一级，原因是该公司首席执行官黄仁勋的婚外情丑闻以及涉嫌未能阻止芯片走私。",
+ "body": [
+  "英伟达 (Nvidia) 的日子最近不太平。周二，标普全球评级（S&P Global Ratings）宣布将英伟达公司的信用评级**下调一级**，这也是继近期一系列负面风波后的最新打击。",
+  "## 丑闻与走私双重打击",
+  "标普这次降级并非空穴来风。此前，英伟达首席执行官黄仁勋（Jensen Huang）卷入了婚外情丑闻，与此同时，公司还面临着未能有效防止芯片走私的指控。这些事件在公司内部治理和合规方面引发了外界的担忧，最终促使评级机构出手调整了其信用评估。",
+  "## 华尔街如何看待",
+  "作为全球AI浪潮的最大赢家，英伟达一直备受资本市场瞩目。标普此次下调信用评级，不仅反映了市场对公司高管层稳定性的担忧，也给这家科技巨头的合规风险敲响了警钟。",
+  "对于关注美股和科技板块的海外华人投资者来说，高管个人风波和监管合规问题可能会对公司的长期股价和市场信心产生微妙影响，大家在配置资产时不妨多留意后续进展。"
+ ],
+ "tags": [
+  "英伟达",
+  "黄仁勋",
+  "标普评级",
+  "美股",
+  "芯片走私"
+ ],
+ "original_title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+ "lang": "en",
+ "published": "2026-12-22T17:29:40+00:00",
+ "created": "2026-12-22T17:43:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

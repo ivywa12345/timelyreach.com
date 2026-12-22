@@ -1,0 +1,28 @@
+{
+ "key": "129c8cb6bc",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/pharma/abbvie-in-exclusive-licensing-pact-with-raynovent-for-potential-obesity-drug-044222ff?mod=rss_Technology",
+ "title": "减肥药界又有大动作！艾伯维（AbbVie）联手广东药企开发新药",
+ "summary": "美国制药巨头艾伯维（AbbVie）宣布与广东瑞诺医药（Raynovent Biotech）达成独家许可协议，将共同开发其研发中的GLP-1减肥药。",
+ "body": [
+  "减肥药赛道最近又热闹了！美国制药巨头艾伯维（AbbVie）刚宣布了一项重磅合作，与广东瑞诺医药（Raynovent Biotech）签下独家授权协议。双方将强强联手，重点开发一种处于在研阶段的GLP-1双受体激动剂，目标直指庞大的减肥药市场。",
+  "## 这次合作意味着什么",
+  "简单来说，艾伯维看中了瑞诺医药在多肽类药物上的研发成果。目前这种药还在研发阶段，主要功能是通过模拟人体激素来调节食欲和血糖。对于想在减肥药领域分一杯羹的艾伯维来说，这是一个关键的布局，希望能通过引入外部技术来追赶目前市面上大火的减重疗法。",
+  "这件事对我们普通人，尤其是生活在美国的华人有什么影响呢？目前市面上像Ozempic或Wegovy这种减肥药，价格昂贵且供应常常吃紧。如果有更多药企加入竞争，未来不仅可能缓解药物短缺的情况，更重要的是，激烈的市场竞争有望**降低未来的治疗成本**，让想通过医疗手段减肥的人有更多、性价比更高的选择。"
+ ],
+ "tags": [
+  "艾伯维",
+  "减肥药",
+  "生物医药",
+  "瑞诺医药",
+  "GLP-1"
+ ],
+ "original_title": "AbbVie in Exclusive Licensing Pact With Raynovent for Potential Obesity Drug",
+ "lang": "en",
+ "published": "2026-12-21T13:48:00+00:00",
+ "created": "2026-12-22T17:45:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
