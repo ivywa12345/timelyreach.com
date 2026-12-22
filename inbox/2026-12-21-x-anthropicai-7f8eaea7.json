@@ -1,0 +1,17 @@
+{
+  "title": "Anthropic试点AI自我改进14天限速",
+  "summary": "Anthropic表示曾试点对AI自我改进限速：14天内一款新的内部前沿模型可用于安全等工作，但不能用于构建更强大的模型。",
+  "body": [
+    "我们最近试点对AI自我改进设置速度限制。在14天里，一款新的内部前沿模型可用于安全和其他工作，但不能用于构建能力更强的模型。",
+    "我们分享所学到的经验，以为其他实验室和政策制定者提供参考。"
+  ],
+  "images": [],
+  "source_name": "Anthropic",
+  "source_url": "https://x.com/AnthropicAI/status/2135163825662177436",
+  "board": "finance",
+  "tags": [
+    "Anthropic",
+    "AI安全"
+  ],
+  "created": "2026-12-22T00:01:40Z"
+}
