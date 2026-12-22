@@ -1,0 +1,26 @@
+{
+ "key": "d531088ef6",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+ "title": "美联储出手：大银行资本金要求将保持不变",
+ "summary": "美联储宣布，规模最大、最复杂的银行的额外资本要求将维持2026年水平不变，直至2027年底，以避免不必要的波动。",
+ "body": [
+  "美联储（Federal Reserve Board）于周一宣布，针对规模最大、最复杂银行的额外资本要求，将继续维持2026年的水平不变，一直持续到 **2027年12月31日**，直到相关规则的最终修订版正式生效。",
+  "虽然针对这一额外资本要求的变动已在今年早些时候敲定，但其实际生效时间被安排在了 **2028年1月1日**。美联储表示，此举是为了防止资本要求出现不必要的波动。",
+  "对于在美华人来说，大银行资本要求的稳定有助于维护整体金融市场的平稳运行，间接关系到大家的日常银行服务和经济环境的稳定。"
+ ],
+ "tags": [
+  "美联储",
+  "银行资本金",
+  "金融政策",
+  "美国经济"
+ ],
+ "original_title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+ "lang": "en",
+ "published": "2026-12-21T21:00:00+00:00",
+ "created": "2026-12-22T02:10:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

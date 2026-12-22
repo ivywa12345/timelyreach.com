@@ -1,0 +1,25 @@
+{
+ "key": "a946f87449",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+ "title": "油价稳了？中东局势紧绷，特朗普会见以色列新领导人",
+ "summary": "由于中东局势持续紧张以及以色列领导人与美国总统特朗普会晤，国际油价近期保持涨势。",
+ "body": [
+  "近期国际油价保持了一波上涨势头，核心导火索依然是中东地区的动荡局势。市场目光主要聚焦在两件大事上：一是中东水域频繁发生的船只遇袭事件，二是以色列新领导人与美国总统特朗普（Donald Trump）的会面。",
+  "目前，供应链的安全担忧和地缘政治博弈正持续对能源市场产生扰动。对于海外华人而言，国际油价的波动往往会直接传导至当地的燃油价格和日常出行成本，大家的钱包可能又要面临新一波压力了。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "特朗普",
+  "国际能源"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 22",
+ "lang": "en",
+ "published": "2026-12-21T23:02:32+00:00",
+ "created": "2026-12-22T02:11:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

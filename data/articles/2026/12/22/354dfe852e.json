@@ -1,0 +1,28 @@
+{
+ "key": "354dfe852e",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-bar-exam-and-the-arkansas-scandal-a2a48acf?mod=rss_opinion",
+ "title": "律考到底在卡谁？阿肯色州丑闻引发全美反思",
+ "summary": "华尔街日报评论指出，阿肯色州最近爆出的丑闻不仅是个别现象，更让人质疑美国律考（Bar Exam）本身是否成了阻碍法律人才的绊脚石。",
+ "body": [
+  "最近阿肯色州（Arkansas）的一桩丑闻把法律界给震动了，也让大家把目光重新投向了那个让无数法学院毕业生头疼的考试——律考（Bar Exam）。",
+  "著名学者克利福德·温斯顿（Clifford Winston）在《华尔街日报》撰文指出，这起事件背后暴露出一个更深层的问题：**传统的律考机制可能根本无法有效评估一个律师的真实能力**，反而成了一道不合理的门槛。",
+  "长期以来，美国各州的律考被视为确保法律服务质量的标准，但批评者认为，它不仅费用高昂、准备过程折磨人，还可能无法真正筛选出优秀的人才，甚至涉嫌限制行业竞争。",
+  "对于关注子女教育和职业发展的海外华人来说，如果美国各州未来对律师资格考试进行改革，可能会直接影响到想要进入法律行业的年轻一代，降低不必要的准入门槛。"
+ ],
+ "tags": [
+  "律考",
+  "阿肯色州",
+  "法律行业",
+  "美国教育",
+  "职场发展"
+ ],
+ "original_title": "The Bar Exam and the Arkansas Scandal",
+ "lang": "en",
+ "published": "2026-12-21T22:34:00+00:00",
+ "created": "2026-12-22T02:08:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "01180b42b8",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
+ "title": "美国商务部放大招：准备彻底断掉中国企业用美国云算力的念想！",
+ "summary": "美国商务部即将敲定一项新规，禁止中国企业远程访问美国数据中心里的AI计算能力，此举旨在堵住此前芯片出口管制的漏洞。",
+ "body": [
+  "根据彭博社报道，美国商务部正准备推出一项新规，彻底堵住中国企业远程访问美国本土数据中心人工智能算力的通道。商务部长霍华德·卢特尼克（Howard Lutnick）以及政府网站的一则最新公告证实了这一消息。",
+  "## 堵住云端漏洞",
+  "此前，美国政府通过出口管制限制了高端AI芯片直接出口到中国，但不少中国企业通过租用美国数据中心的云服务，依然能够间接地使用这些强大的算力来进行AI模型训练。最新出台的这项规则就是为了封堵这种“曲线救国”的远程访问方式。",
+  "## 影响在美华人",
+  "对于身处海外的华人科技从业者和创业者来说，这一动向意味着中美在科技领域的脱钩正在从硬件层面加速向云端和软件服务蔓延。未来在美华人企业在选择云服务、开展AI相关合作时，合规风险和审查将进一步加大。"
+ ],
+ "tags": [
+  "美国商务部",
+  "人工智能",
+  "云服务",
+  "中美科技战",
+  "海外华人"
+ ],
+ "original_title": "Commerce Readies Rule to Bar Chinese Firms From US Cloud Access",
+ "lang": "en",
+ "published": "2026-12-22T00:16:14+00:00",
+ "created": "2026-12-22T02:09:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

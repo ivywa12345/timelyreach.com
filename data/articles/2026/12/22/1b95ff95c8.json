@@ -1,0 +1,29 @@
+{
+ "key": "1b95ff95c8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+ "title": "油价暴涨挑动通胀神经，金价跌幅企稳为哪般？",
+ "summary": "由于近期能源价格上涨重新点燃通胀担忧，美债收益率上升，市场对美联储进一步加息的预期增强，导致金价保持跌势。",
+ "body": [
+  "近期国际原油价格的强势反弹再次挑动了市场的通胀神经，这也直接压制了黄金的表现，让金价保持了之前的跌幅。",
+  "## 连带反应与市场预期",
+  "能源价格的抬头迅速传导至金融市场，不仅推高了美国国债收益率，也让外界对美联储（Federal Reserve）未来继续加息的预期明显升温。在这样的宏观背景下，作为传统避险资产的黄金自然承压。",
+  "## 海外华人投资提醒",
+  "对于关注资产配置的海外华人来说，能源价格和通胀预期的变动将直接影响美联储的货币政策走向。加息预期升温意味着借贷成本可能长期居高不下，大家的房贷、车贷压力以及整体投资组合都需要根据这一宏观环境及时做出调整。"
+ ],
+ "tags": [
+  "黄金价格",
+  "通货膨胀",
+  "美联储加息",
+  "原油价格",
+  "美债收益率"
+ ],
+ "original_title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+ "lang": "en",
+ "published": "2026-12-21T23:45:50+00:00",
+ "created": "2026-12-22T02:15:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

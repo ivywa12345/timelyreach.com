@@ -1,0 +1,29 @@
+{
+ "key": "d34bd12336",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+ "title": "美国出手收紧AI芯片出口！对英伟达和中美贸易意味着啥？",
+ "summary": "美国国会通过了一项旨在限制外国获取人工智能芯片的出口管制一揽子法案，该法案在参议院周末放行后，目前已在众议院获得批准。",
+ "body": [
+  "美国国会近日通过了一项全新的出口管制法案，旨在进一步限制海外对人工智能芯片的获取。此前，该法案已在参议院获得通过，并在众议院顺利过关，目前正等待进一步程序。",
+  "## 紧盯AI芯片流向",
+  "这项备受瞩目的法案核心是收紧出口管制，重点防范外国势力获取关键的AI硬件。近年来，以英伟达（Nvidia）为代表的美国芯片巨头在全球AI浪潮中赚得盆满钵满，但也成为了大国博弈的焦点。随着这项立法的推进，相关科技巨头在海外市场的布局和合规要求将面临更严格的审查。",
+  "## 对华贸易与华人影响",
+  "作为中美科技战的关键一环，芯片出口限制的每一次加码都牵动着市场的神经，也直接关乎刚刚缓和的贸易关系走向。对于身处海外的华人从业者和投资者来说，这不仅意味着半导体供应链将持续震荡，更可能对高科技行业的就业、薪资以及投资回报产生深远影响。"
+ ],
+ "tags": [
+  "人工智能",
+  "芯片",
+  "美国政治",
+  "英伟达",
+  "中美贸易"
+ ],
+ "original_title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+ "lang": "en",
+ "published": "2026-12-21T22:07:00+00:00",
+ "created": "2026-12-22T02:14:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "2ecee2b103",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_worldnews",
+ "title": "英伟达130亿美元收购案，欧盟要查了！",
+ "summary": "欧盟委员会周一表示，英伟达（Nvidia）对人工智能初创企业Hugging Face价值130亿美元的收购交易，需要获得欧盟的正式批准才能完成。",
+ "body": [
+  "欧盟反垄断监管机构近日确认，英伟达（Nvidia）计划斥资 **130亿美元** 收购人工智能初创公司Hugging Face的交易，必须通过欧盟委员会（European Commission）的正式审查才能尘埃落定。",
+  "作为欧盟的执行机构，欧盟委员会将对这起备受瞩目的AI巨头并购案进行深入评估，以判断其是否会垄断市场或对行业竞争造成不利影响。"
+ ],
+ "tags": [
+  "英伟达",
+  "欧盟",
+  "Hugging Face",
+  "人工智能",
+  "海外科技"
+ ],
+ "original_title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+ "lang": "en",
+ "published": "2026-12-21T13:36:00+00:00",
+ "created": "2026-12-22T02:14:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "e38430cac4",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/21/us-news/mammoth-mountain-gets-nearly-5-inches-of-fresh-snow-in-24-hours/",
+ "title": "盼了好久终于下雪！加州滑雪胜地迎来降雪，但这几天去得注意安全",
+ "summary": "加州东锡尔斯（Eastern Sierra）的著名滑雪胜地猛犸山（Mammoth Mountain）终于迎来新雪，打破了之前的干燥期。度假村在过去24小时内降雪量接近5到10英寸，目前正提醒滑雪爱好者注意防范雪崩和隐藏的早期障碍。",
+ "body": [
+  "加州人总算盼来雪了！东锡尔斯（Eastern Sierra）热门滑雪胜地猛犸山（Mammoth Mountain）在经历了一阵干燥期后，终于迎来了**近5到10英寸**的新雪，让滑雪爱好者们兴奋不已。",
+  "根据OpenSnow的数据，猛犸山自10月1日以来的积雪量约为正常水平的84%，目前季节总降雪量估计在 **74英寸** 左右。周一早上，该山开放了92%的区域，181条雪道中有167条开放，25个缆车中有18个在运行。度假村在官网上表示：“我们在过去24小时内迎来了5到10英寸的新雪，今天还会有更多积雪。”不过，由于大雪积压，度假村周二将暂停部分缆车运行，集中精力进行雪崩防范和雪情评估。",
+  "面对新雪，度假村也向滑雪和单板滑雪爱好者发出了安全警告。气象部门预计周二当地将放晴，但由于新雪可能带来隐患，游客出行务必小心。度假村提醒：\n- 新雪可能会掩盖早期的障碍物，请放慢速度并谨慎滑行\n- 注意深雪区域，避开树井，切勿独自一人滑雪\n- 目前度假村内不允许任何形式的登山滑雪（uphill skiing or skinning access）"
+ ],
+ "tags": [
+  "加州旅游",
+  "猛犸山",
+  "滑雪",
+  "天气新闻",
+  "户外安全"
+ ],
+ "original_title": "Mammoth Mountain gets dumped on with fresh snow, ending dry spell",
+ "lang": "en",
+ "published": "2026-12-22T01:30:00+00:00",
+ "created": "2026-12-22T02:12:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "5b974d694d",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/lifestyle/do-you-own-something-built-to-last-tell-us-about-it-83405d5c?mod=rss_lifestyle",
+ "title": "你家里有什么用了几十年的老物件吗？华尔街日报想听听你的故事",
+ "summary": "华尔街日报生活版正在做一个关于“经久耐用物品”的专题项目，寻找那些被人们买下并使用数十年之久的耐用好物。",
+ "body": [
+  "如果你家里也藏着什么怎么用都坏不了、甚至能传给下一代的老物件，华尔街日报 (The Wall Street Journal) 现在正寻找这样的故事。",
+  "据了解，该报的专题报道团队目前正在筹备一个全新的项目，专门聚焦那些被人们长年累月买下、保留并使用了几十年的日常物品。",
+  "无论是老式厨房电器、经久耐用的工具，还是陪伴了你大半辈子的家具，只要它们经受住了时间的考验，都可以把它们背后的故事分享给媒体。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "耐用物品",
+  "生活方式",
+  "老物件"
+ ],
+ "original_title": "Do You Own Something Built To Last? Tell Us About It",
+ "lang": "en",
+ "published": "2026-12-21T22:11:00+00:00",
+ "created": "2026-12-22T02:08:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

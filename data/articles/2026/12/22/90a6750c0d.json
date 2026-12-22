@@ -1,0 +1,32 @@
+{
+ "key": "90a6750c0d",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/political/california-democrats-proposed-2000-rent-checks-come-one-shocking-eligibility-rule",
+ "title": "加州拟推2000美元房租补助，这门槛把人看呆了！",
+ "summary": "加州民主党议员近日提交了一项名为AB 6的新法案，计划为面临流离失所的低收入群体提供每月最高2000美元的房租补贴。然而最引发争议的是，该法案明确规定非法移民将享有与其他人完全相同的申请资格，引发了外界对州财政赤字和资金去向的强烈关注。",
+ "body": [
+  "加州民主党人最近又盯上了住房补助这块蛋糕，这次他们提出的新法案不仅金额诱人，还带有一个让人大跌眼镜的资格条款——非法移民也能同等申请高达**2000美元**的月度房租补贴。",
+  "## 谁能拿补贴与具体规则",
+  "这项被称为《加州住房安全法》（California Housing Security Act，简称AB 6）的法案由来自好莱坞的州众议院民主党党团主席里克·查韦斯·兹伯（Rick Chavez Zbur）等人在12月7日正式提出。法案计划在最多9个县开展为期两年的试点项目，由州住房和社区发展部（Department of Housing and Community Development）负责运营。",
+  "要想拿到这份房租大礼包，申请者除了需要满足当地中位收入的80%以下之外，还必须符合以下至少一种特殊情况：\n- 年满55岁或以上\n- 身有残疾或处于失业状态\n- 退伍军人或目前无家可归\n- 前寄养儿童或即将刑满释放人员\n- 居住在住房危机严重的社区",
+  "## 巨额财政赤字下的隐患",
+  "虽然法案写得挺美，但钱从哪来成了最大的问号。根据加州立法分析办公室（Legislative Analyst's Office）11月发布的财政展望，预计到2027-28财年末，加州财政将出现 **20亿美元** 的赤字，此后的年度赤字更是将超过150亿美元。此前有媒体估算，加州纳税人上一财年花在补贴非法移民身上的各项开支已经高达数十亿美元。",
+  "> “解决加州无家可归危机最省钱、最有人情味的方式，就是从一开始就防止人们失去家园。”\n> —— 州众议员 里克·查韦斯·兹伯（Rick Chavez Zbur）",
+  "这已经是兹伯第三次尝试推动类似法案了。虽然支持者认为此举能有效缓解无家可归危机，但在州府财政本身就千疮百孔的背景下，这项法案能否在明年1月顺利通过委员会审议，并在资金上落地，依然充满了巨大的未知数。"
+ ],
+ "tags": [
+  "加州房租补贴",
+  "AB6法案",
+  "非法移民福利",
+  "加州财政赤字",
+  "无家可归危机"
+ ],
+ "original_title": "California Democrats' Proposed $2,000 Rent Checks Come With One Shocking Eligibility Rule",
+ "lang": "en",
+ "published": "2026-12-22T00:00:00+00:00",
+ "created": "2026-12-22T02:15:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "0d6e6a52d3",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/china-dune-costumes-dalai-lama-timothee-chalamet-1c029cf4?mod=rss_worldnews",
+ "title": "中共审查连《沙丘》服装都不放过？达赖喇嘛与好莱坞的微妙博弈",
+ "summary": "《华尔街日报》编辑委员会发表评论指出，中国共产党的内容审查机构连电影《沙丘》里的服装细节都不放过，这也折射出北京对达赖喇嘛及相关敏感话题的长期高度警惕。",
+ "body": [
+  "近日，《华尔街日报》(The Wall Street Journal)编辑委员会发文爆料，中共的审查机构连热门科幻电影《沙丘》(Dune)里的服装造型都看不顺眼，下手进行了干预。",
+  "这篇文章指出，好莱坞电影在进军中国市场时，常常不得不面对极其严苛的审查标准。从宗教、政治敏感话题到影片中的服装细节，都在北京监管部门的显微镜下运作，这也让好莱坞在创作和商业利益之间面临两难选择。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "沙丘",
+  "电影审查",
+  "好莱坞",
+  "达赖喇嘛"
+ ],
+ "original_title": "Opinion | China, the Dalai Lama and ‘Dune’",
+ "lang": "en",
+ "published": "2026-12-21T22:32:00+00:00",
+ "created": "2026-12-22T02:12:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

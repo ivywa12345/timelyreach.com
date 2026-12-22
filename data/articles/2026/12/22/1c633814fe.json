@@ -1,0 +1,28 @@
+{
+ "key": "1c633814fe",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
+ "title": "谷歌AI搜索大改版，金字招牌广告业务要凉？",
+ "summary": "谷歌正在测试全新的广告产品，试图在其核心搜索引擎全面转向AI驱动的同时，找到新的盈利模式，但这对其传统的广告现金牛业务带来了不小的挤压。",
+ "body": [
+  "最近，科技巨头谷歌（Google）正在对核心搜索功能进行全面的人工智能（AI）升级，不过这也带来了一个新烦恼——AI生成的直接答案，正在挤压他们最赚钱的广告业务。",
+  "## 摸索新的变现方式",
+  "作为回应，谷歌目前正在测试一系列全新的广告产品。由于AI直接给用户总结好了答案，用户点击传统广告的概率受到了影响，这让这家搜索巨头不得不赶紧寻找办法，把大模型带来的流量重新变成真金白银。",
+  "对于关注科技股和数字营销的海外华人来说，搜索引擎展示形态的改变，不仅会影响广告主的投放策略，也将直接关系到谷歌这家科技巨头的长期盈利能力与股票表现。"
+ ],
+ "tags": [
+  "谷歌",
+  "人工智能",
+  "搜索引擎",
+  "广告业务",
+  "科技财经"
+ ],
+ "original_title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+ "lang": "en",
+ "published": "2026-12-22T01:00:00+00:00",
+ "created": "2026-12-22T02:11:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

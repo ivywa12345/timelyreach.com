@@ -1,0 +1,25 @@
+{
+ "key": "481560d4ac",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
+ "title": "日经指数微跌0.3%！芯片股成最大“拖油瓶”",
+ "summary": "日本日经平均指数近日下跌0.3%，主要受到芯片相关股票下跌的拖累，抵消了汽车和建筑股上涨带来的收益。",
+ "body": [
+  "日本股市近日出现小幅回调，日经平均指数（Nikkei Stock Average）收盘下跌了 **0.3%**。",
+  "从盘面来看，尽管汽车股和建筑股表现不错、有所上涨，但奈何芯片相关股票集体走弱，直接把大盘整体表现给拖累了，最终导致指数微跌。"
+ ],
+ "tags": [
+  "日本股市",
+  "日经指数",
+  "芯片股",
+  "财经快讯"
+ ],
+ "original_title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
+ "lang": "en",
+ "published": "2026-12-22T00:56:00+00:00",
+ "created": "2026-12-22T02:13:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

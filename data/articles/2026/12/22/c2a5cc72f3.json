@@ -1,0 +1,26 @@
+{
+ "key": "c2a5cc72f3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+ "title": "股市大涨但科技股分化，川普账户买入SpaceX股票",
+ "summary": "美股整体上涨，但科技股表现分化。同时，人工智能公司Anthropic估值或遭遇下跌，而SpaceX的股票被纳入了川普相关账户中。",
+ "body": [
+  "美股近期迎来上涨，但科技板块内部却出现了分化走势，几家欢喜几家愁。",
+  "与此同时，人工智能领域传出新消息，AI初创公司Anthropic近期遭遇下跌。另一方面，太空探索技术公司 SpaceX (SpaceX) 的股票有了新动向，被纳入了川普账户（Trump Accounts）之中。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "SpaceX",
+  "Anthropic",
+  "财经速递"
+ ],
+ "original_title": "Stocks Climb but Tech Is Mixed",
+ "lang": "en",
+ "published": "2026-12-21T21:24:00+00:00",
+ "created": "2026-12-22T02:08:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

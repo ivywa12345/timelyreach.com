@@ -1,0 +1,26 @@
+{
+ "key": "a534410f5d",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/ndaa-congress-national-defense-donald-trump-pete-hegseth-f4e2f9e4?mod=rss_opinion",
+ "title": "两党又闹僵！美国国防授权法案在国会被卡",
+ "summary": "华尔街日报社论指出，由于民主党人阻挠国防授权法案（NDAA），加上共和党人在军费开支上未能达标，这一重要法案遭遇搁浅，引发外界对美国国防安全的担忧。",
+ "body": [
+  "近日，美国国会两党在国防议题上再次陷入僵局，导致关键的国防授权法案（NDAA）遭遇阻碍。华尔街日报社论直言，这是对美国防务的一种危险疏忽。",
+  "在这场政治博弈中，民主党人选择阻止该法案的推进，而共和党人则被批评在军费开支的落实上未能达到预期要求。两党各执一词，让关乎国家安全的重大立法沦为了党争的牺牲品。对于关注美国军力及地缘政治走向的海外华人来说，这也折射出华盛顿日益严重的政治撕裂，可能对未来的国家安全战略和相关预算产生深远影响。"
+ ],
+ "tags": [
+  "美国国防授权法案",
+  "美国国会",
+  "两党博弈",
+  "军费开支",
+  "华尔街日报"
+ ],
+ "original_title": "A Dangerous Dereliction on U.S. Defenses",
+ "lang": "en",
+ "published": "2026-12-21T22:33:00+00:00",
+ "created": "2026-12-22T02:11:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

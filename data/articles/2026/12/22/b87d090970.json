@@ -1,0 +1,25 @@
+{
+ "key": "b87d090970",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/economy/south-korea-raises-growth-inflation-forecasts-for-2026-2027-e711cf84?mod=rss_worldnews",
+ "title": "韩国对未来经济底气十足，上调2026和2027年增长预期",
+ "summary": "韩国政府由于强劲的半导体出口、人工智能投资以及AI热潮对整体经济的带动作用，上调了2026年和2027年的经济增长及通胀预期。",
+ "body": [
+  "韩国政府近日宣布，上调对2026年和2027年的经济增长与通胀预期，这背后主要得益于持续火热的半导体出口和人工智能（AI）领域的强劲投资。",
+  "据韩国官方指出，随着全球AI热潮不断深化，其带来的外溢效应和经济红利正在逐渐惠及韩国更广泛的实体经济。"
+ ],
+ "tags": [
+  "韩国经济",
+  "半导体",
+  "人工智能",
+  "经济预期"
+ ],
+ "original_title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027",
+ "lang": "en",
+ "published": "2026-12-22T02:04:00+00:00",
+ "created": "2026-12-22T02:11:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

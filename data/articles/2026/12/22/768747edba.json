@@ -1,0 +1,29 @@
+{
+ "key": "768747edba",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
+ "title": "美国刚通过对华芯片新规，欧盟立刻坐不住了！",
+ "summary": "欧盟对美国国会通过的新半导体设备出口限制表示不满，并将向美方争取豁免权，这可能会引发新一轮跨大西洋贸易摩擦。",
+ "body": [
+  "美国国会最近通过了一项关于半导体设备对华出口的新限制法案，这让大西洋彼岸的欧盟感到十分震惊和沮丧，并誓言要找美国讨个说法、争取豁免。",
+  "## 贸易摩擦一触即发",
+  "彭博社（Bloomberg）记者 Jorge Valero 报道称，欧盟将向美国施压，要求将欧洲企业排除在新限制之外。欧盟方面认为，这项新法案不仅可能扰乱全球供应链，还风险重重地开辟了跨大西洋贸易关系的另一个战场。",
+  "## 对海外华人的影响",
+  "对于关注半导体行业和国际贸易的海外华人来说，美欧之间在芯片出口管制上的博弈，可能会进一步影响全球科技股的波动，甚至对相关高科技企业的供应链布局和从业者的职业规划产生深远影响。"
+ ],
+ "tags": [
+  "欧盟",
+  "美国",
+  "芯片出口",
+  "半导体",
+  "贸易摩擦"
+ ],
+ "original_title": "EU Expresses Dismay Over US Chip Curb Vote, Vows to Seeks Relief",
+ "lang": "en",
+ "published": "2026-12-21T23:09:45+00:00",
+ "created": "2026-12-22T02:11:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

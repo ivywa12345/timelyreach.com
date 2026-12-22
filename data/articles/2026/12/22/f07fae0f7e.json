@@ -1,0 +1,27 @@
+{
+ "key": "f07fae0f7e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+ "title": "AI泡沫要破？亚洲芯片股集体下挫",
+ "summary": "受美国同行股价下跌影响，亚洲芯片制造商股票普遍走低，市场对人工智能热潮能否持续产生新的疑虑。",
+ "body": [
+  "受美国科技股近期回调的拖累，亚洲芯片制造商的股价在最新交易日集体走低。这波下跌再次引发了市场对人工智能（AI）板块反弹势头能否持久的广泛担忧，投资者开始重新评估AI概念的高估值。",
+  "与此同时，在宏观市场方面，美元对大多数主要货币呈现震荡走高的态势。分析人士指出，当前全球资金正在密切关注科技行业的实际盈利落地情况，稍有风吹草动就会引发板块震荡。",
+  "对于海外华人投资者来说，近期科技股和半导体板块的波动较为剧烈。如果您的投资组合中重仓了AI或芯片相关标的，近期需要密切关注市场情绪变化，注意控制风险，避免盲目追高。"
+ ],
+ "tags": [
+  "芯片股",
+  "人工智能",
+  "美股",
+  "亚洲市场",
+  "投资理财"
+ ],
+ "original_title": "Asian Chip Stocks Fall as AI Trade Doubts Remain: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-21T22:06:56+00:00",
+ "created": "2026-12-22T02:09:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
