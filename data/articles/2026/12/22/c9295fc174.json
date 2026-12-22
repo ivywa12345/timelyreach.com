@@ -1,0 +1,28 @@
+{
+ "key": "c9295fc174",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2135363978331328678",
+ "title": "Anthropic：程序员75%工作最暴露于AI",
+ "summary": "据Anthropic，暴露于AI程度最高的岗位中，计算机程序员达75%，客服代表70%，数据录入员和医疗记录专员均为67%，市场研究员为65%。",
+ "body": [
+  "据Anthropic（人工智能公司），最暴露于AI的10个岗位包括：",
+  "计算机程序员：75%",
+  "客户服务代表：70%",
+  "数据录入员：67%",
+  "医疗记录专员：67%",
+  "市场研究员：65%"
+ ],
+ "tags": [
+  "AI",
+  "就业",
+  "Anthropic"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T13:17:00+00:00",
+ "created": "2026-12-22T20:44:57+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
