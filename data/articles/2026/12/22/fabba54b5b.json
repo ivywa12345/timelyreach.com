@@ -1,0 +1,29 @@
+{
+ "key": "fabba54b5b",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=rss_worldnews",
+ "title": "手握关键矿产，中国成美国芯片政策“阿喀琉斯之踵”？",
+ "summary": "美国商务部长霍华德·卢特尼克在上周的听证会上表示，美国对战略金属的依赖，使得华盛顿在限制芯片对华销售时面临巨大束缚。",
+ "body": [
+  "美国商务部长霍华德·卢特尼克（Howard Lutnick）在上周的国会听证会上坦言，由于美国对关键矿产的严重依赖，华盛顿在试图限制对华芯片销售时处处受掣肘，这些战略金属成为了美国政策的一大软肋。",
+  "## 关键矿产成掣肘",
+  "根据《华尔街日报》报道，中美在科技领域的博弈不仅局限于半导体本身，上游供应链的原材料更是关键所在。卢特尼克指出，正是因为中国在关键矿产供应上占据主导地位，导致美国在制定和推行更严格的芯片出口限制政策时，不得不投鼠忌器。",
+  "> “我们需要这些战略金属，这让华盛顿在限制芯片销售时变得更加困难。” —— 美国商务部长霍华德·卢特尼克（Howard Lutnick）",
+  "对于身处海外的华人来说，中美两国在关键矿产和高科技芯片领域的持续博弈，不仅牵动着全球供应链的神经，也可能对高科技行业的就业、相关企业的投资布局产生深远影响。"
+ ],
+ "tags": [
+  "中美关系",
+  "关键矿产",
+  "芯片政策",
+  "供应链",
+  "华尔街日报"
+ ],
+ "original_title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
+ "lang": "en",
+ "published": "2026-12-22T03:47:00+00:00",
+ "created": "2026-12-22T08:51:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

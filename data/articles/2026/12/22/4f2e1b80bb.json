@@ -1,0 +1,24 @@
+{
+ "key": "4f2e1b80bb",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846?mod=rss_worldnews",
+ "title": "墨西哥毒枭越打越多？30多个暴力团伙走向全球",
+ "summary": "根据《华尔街日报》报道，经过近50年的打击、背叛和地盘争夺，墨西哥的贩毒集团不仅没有被消灭，反而裂变出了30多个极度暴力的全球化帮派。",
+ "body": [
+  "在过去近半个世纪里，随着头目被捕、内部背叛以及不断的地盘争夺，墨西哥原本少数几个走私家族已经彻底分裂，演变出了 **30多个** 极度暴力的跨国贩毒集团。",
+  "这些被称为“超级暴力辛迪加”的组织不仅势力范围遍布全球，其运作模式也变得更加碎片化和难以捉摸，给国际禁毒执法带来了前所未有的巨大挑战。"
+ ],
+ "tags": [
+  "墨西哥毒枭",
+  "国际犯罪",
+  "治安"
+ ],
+ "original_title": "See How Mexico’s Cartels Broke Into Pieces—and Came Back Deadlier",
+ "lang": "en",
+ "published": "2026-12-22T03:00:00+00:00",
+ "created": "2026-12-22T08:54:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

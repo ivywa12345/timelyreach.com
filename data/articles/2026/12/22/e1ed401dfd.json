@@ -1,0 +1,29 @@
+{
+ "key": "e1ed401dfd",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+ "title": "对标SpaceX！美国三大运营商联手扶持这家卫星公司",
+ "summary": "美国三大电信巨头AT&T、Verizon和T-Mobile的合资企业宣布与卫星技术公司AST SpaceMobile合作，使其股价大涨。",
+ "body": [
+  "美国电信市场的几家巨头坐不住了，这次他们选择联手扶持SpaceX在卫星技术领域的主要对手。",
+  "根据MarketWatch的报道，由AT&T、Verizon和T-Mobile三大运营商组成的合资企业，近日正式宣布与卫星技术公司AST SpaceMobile开展合作。这一重磅消息直接为AST SpaceMobile（AST SpaceMobile）的股价带来了巨大提振。",
+  "作为SpaceX在卫星通信领域的强劲对手，AST SpaceMobile一直致力于发展太空蜂窝通信技术。这次能同时获得美国三大无线运营商的青睐，意味着该公司在未来的卫星网络市场中占据了极其有利的地位，也让外界对其技术落地充满了期待。",
+  "对于咱们海外华人来说，手机信号和无线网络的稳定至关重要。美国主流运营商加大对卫星通信的投入，未来很可能会彻底改变偏远地区没信号的痛点，以后出门旅游或遇到紧急情况时，手机连卫星可能会变得和连Wi-Fi一样普遍。"
+ ],
+ "tags": [
+  "AST SpaceMobile",
+  "SpaceX",
+  "AT&T",
+  "Verizon",
+  "T-Mobile",
+  "卫星通信"
+ ],
+ "original_title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+ "lang": "en",
+ "published": "2026-12-21T21:32:00+00:00",
+ "created": "2026-12-22T08:53:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

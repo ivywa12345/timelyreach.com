@@ -1,0 +1,33 @@
+{
+ "key": "6fd435539b",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+ "title": "豪掷30亿美元！SAP为何紧急收购这家AI新秀？",
+ "summary": "为追赶AI浪潮，德国软件巨头SAP正在进行其自2019年以来最大的一笔并购，意图通过整合商业规划软件Pigment提升竞争力。",
+ "body": [
+  "在云端业务投入数百亿后，德国软件巨头SAP（思爱普）又掏钱了。这次的目标是一家名为Pigment的商业规划软件初创公司。据知情人士透露，这笔收购的作价高达30亿美元，这也是SAP自2019年以80亿美元收购Qualtrics以来最大手笔的投资。",
+  "## 为什么是Pigment？",
+  "简单来说，SAP这次是为了补齐AI短板。Pigment这家来自巴黎的公司主打数据分析，能把企业的财务、销售、人力资源数据连接起来，并接入ChatGPT或Claude等大模型，让企业管理人员“动动嘴”就能生成财务分析和决策报表。对于依赖老牌企业软件的SAP来说，Pigment提供的这种敏捷交互正是他们急需的“新武器”。",
+  "Pigment目前的发展势头相当猛，其看点包括：",
+  "- 估值飙升：去年10月融资时的估值约为23亿美元，且获得了英伟达（Nvidia）的注资。",
+  "- 营收强劲：目前的年化收入已突破1亿美元。",
+  "- 名企背书：客户名单里包括优步（Uber）、联合利华（Unilever）以及大名鼎鼎的AI领军企业Anthropic。",
+  "## 对SAP股价意味着什么？",
+  "投资者对老牌软件巨头并不算友好。受传统软件业务疲软及AI冲击担忧影响，SAP今年股价已下跌约9%。分析师认为，SAP自主研发的AI助手Joule虽然起步较晚且初版表现一般，但目前正在稳步改进。此次收购意在将Pigment的规划能力与SAP自有的产品整合，若整合顺利，有望挽回华尔街的信心，将其业务从传统的办公后台升级为真正的“智能决策中枢”。对于在美从事科技或金融行业的华人来说，这意味着企业级办公工具正经历一场以AI为核心的深度洗牌，相关领域的技术岗位需求可能会因此增加。"
+ ],
+ "tags": [
+  "SAP",
+  "人工智能",
+  "科技并购",
+  "美股",
+  "Pigment"
+ ],
+ "original_title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+ "lang": "en",
+ "published": "2026-12-22T08:03:00+00:00",
+ "created": "2026-12-22T08:55:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

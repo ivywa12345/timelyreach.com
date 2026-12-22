@@ -1,0 +1,27 @@
+{
+ "key": "170ef7c2e2",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869?mod=rss_Technology",
+ "title": "国产AI卷起来了！月之暗面发布新模型，主打一个便宜好用",
+ "summary": "国内AI初创公司月之暗面（Moonshot AI）发布最新模型，不仅速度更快、成本更低，在代码和代理能力上依然保持顶尖水平。",
+ "body": [
+  "国内AI界的“当红炸子鸡”月之暗面（Moonshot AI）最近又有大动作。他们刚刚发布了最新一代AI模型，主打“性价比”，不仅处理速度大幅提升，使用成本也降了下来，试图在激烈的国内模型混战中杀出重围。",
+  "虽然这次新模型走的是亲民路线，但“技术底子”一点没丢。据公司透露，新模型在写代码和智能代理（Agent）方面的表现依然处于行业第一梯队，不仅吊打国内大部分同行，甚至足以媲美西方AI巨头上一代的主流模型。",
+  "对于咱们海外华人来说，国产大模型的迭代速度确实惊人。这意味着以后在处理中文文档、辅助编程或进行智能问答时，我们能以**更低的使用门槛**获得**顶尖级别的AI辅助**，这对于留学生写论文查资料，或者华人从业者提高办公效率来说，都是一个值得关注的好消息。"
+ ],
+ "tags": [
+  "人工智能",
+  "MoonshotAI",
+  "月之暗面",
+  "科技新闻",
+  "国产大模型"
+ ],
+ "original_title": "China’s Moonshot AI Launches Cheaper, Faster AI Model",
+ "lang": "en",
+ "published": "2026-12-22T07:07:00+00:00",
+ "created": "2026-12-22T08:52:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "3c55435b4e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
+ "title": "金价最近遇挫，长线还能不能买？",
+ "summary": "金价近期出现回落，安联全球投资指出，短期内金价面临阻力，但长期来看，地缘政治、财政担忧及央行买盘将继续支撑金价需求。",
+ "body": [
+  "黄金价格最近有点走低，不过机构认为长期的好日子还在后头。根据安联全球投资（Allianz Global Investors）的分析，短期内金价确实面临一些逆风，但从长远来看，支持金价上涨的底层逻辑依然稳固。",
+  "## 为什么长线看好黄金",
+  "- 持续的地缘政治不确定性\n- 市场对财政状况的担忧\n- 各国央行持续增加黄金储备以实现多元化配置",
+  "对于关注资产配置的海外华人来说，虽然短期金价可能上下波动，但全球宏观环境的复杂性意味着，黄金作为避险资产的长期配置价值依然受到专业机构的认可。"
+ ],
+ "tags": [
+  "黄金价格",
+  "投资理财",
+  "避险资产",
+  "宏观经济"
+ ],
+ "original_title": "Gold Faces Near-Term Headwinds, But Long-Term Support Intact",
+ "lang": "en",
+ "published": "2026-12-22T04:38:00+00:00",
+ "created": "2026-12-22T08:54:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

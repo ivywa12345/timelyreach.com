@@ -1,0 +1,25 @@
+{
+ "key": "1ba21f09b0",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main",
+ "title": "亚洲股市涨跌互现，大家都在琢磨AI行情还能撑多久？",
+ "summary": "周三亚洲股市表现分化，投资者对持续大热的AI概念股走势持谨慎态度。与此同时，国际原油期货价格回吐了早前的涨幅，市场正在权衡2027年可能出现的原油供过于求与中东红海船只遇袭局势之间的矛盾。",
+ "body": [
+  "周三亚洲股市表现参差不齐，投资者们开始重新审视这波火热的人工智能（AI）热潮到底还能持续多久。",
+  "与此同时，原油市场也面临多空交织的局面。由于市场一方面在担忧2027年的**原油过剩预期**，另一方面又在盯紧中东地区对船只的持续袭击，国际原油期货最终吐出了早前的部分涨幅。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "人工智能",
+  "原油期货",
+  "金融市场"
+ ],
+ "original_title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
+ "lang": "en",
+ "published": "2026-12-22T04:49:00+00:00",
+ "created": "2026-12-22T08:51:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

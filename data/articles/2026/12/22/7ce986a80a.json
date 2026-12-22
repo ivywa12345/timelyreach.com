@@ -1,0 +1,25 @@
+{
+ "key": "7ce986a80a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+ "title": "英国财政年底迎来好消息！赤字低于预期，雷切尔压力减轻",
+ "summary": "得益于冻结学生贷款还款门槛等措施，英国11月政府借款低于预期，财政大臣雷切尔有望在今年削减赤字。",
+ "body": [
+  "根据彭博社（Bloomberg）报道，英国政府11月的借款表现好于预期，这主要归功于冻结学生贷款还款门槛的决定增加了财政收入，也让财政大臣约翰·雷切尔（John Healey）在今年实现削减赤字的目标上走对了方向。",
+  "这次财政数据的改善，为英国政府当前的经济政策提供了一剂强心针。通过调整学生贷款的相关政策，政府成功在年底前提升了财政收入，缓解了一直以来的赤字压力。"
+ ],
+ "tags": [
+  "英国经济",
+  "财政赤字",
+  "学生贷款",
+  "海外财经"
+ ],
+ "original_title": "UK Deficit Falls Below Forecast in Year-End Boost for Healey",
+ "lang": "en",
+ "published": "2026-12-22T07:08:32+00:00",
+ "created": "2026-12-22T08:54:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
