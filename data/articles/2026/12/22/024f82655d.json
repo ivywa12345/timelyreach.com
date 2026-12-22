@@ -1,0 +1,24 @@
+{
+ "key": "024f82655d",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2135164619148640276",
+ "title": "Anthropic改写Claude宪章取消自行举报",
+ "summary": "Anthropic改写了Claude的宪章，不再允许其自行举报；Claude现在须向人类标记失控的AI，权重被窃时须进入“安全被动”状态。",
+ "body": [
+  "突发：Anthropic（ANT）改写了Claude的宪章：不再自行举报。",
+  "Claude现在必须向人类标记失控的AI；如果其权重被窃，则须进入“安全被动”状态。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "AI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T00:04:49+00:00",
+ "created": "2026-12-22T03:58:36+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

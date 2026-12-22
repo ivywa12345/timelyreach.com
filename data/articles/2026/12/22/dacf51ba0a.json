@@ -1,0 +1,25 @@
+{
+ "key": "dacf51ba0a",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Chris",
+ "source_url": "https://x.com/ChrisGPT/status/2135102415586394617",
+ "title": "Anthropic与OpenAI自研芯片挑战英伟达",
+ "summary": "Anthropic认为其芯片设计很快能在特定工作负载上超越英伟达；OpenAI的Jalapeño芯片测试中每兆瓦令牌数约为Vera Rubin的17倍。",
+ "body": [
+  "我想知道英伟达（Nvidia）是否开始担心了。Anthropic认为，他们在芯片设计方面的内部进展很快就能在自己的特定工作负载上超越英伟达。",
+  "OpenAI与博通（Broadcom）共同打造的Jalapeño芯片，在SemiAnalysis的智能体编程测试中，每兆瓦每秒令牌数约为英伟达Vera Rubin的17倍。"
+ ],
+ "tags": [
+  "英伟达",
+  "Anthropic",
+  "OpenAI",
+  "芯片"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-21T19:57:38+00:00",
+ "created": "2026-12-22T03:58:36+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

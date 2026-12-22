@@ -1,0 +1,24 @@
+{
+ "key": "ae3a334d34",
+ "board": "news",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2135143681216704625",
+ "title": "前DeepMind研究者警告AI切尔诺贝利风险",
+ "summary": "数日前因AI安全问题离开谷歌DeepMind的尼尔·南达警告，行业面临“AI切尔诺贝利”风险，即重大事件令公众和监管舆论进一步转向反对。",
+ "body": [
+  "数日前因AI安全问题辞去谷歌DeepMind职务的尼尔·南达（Neel Nanda）警告，行业面临“AI切尔诺贝利”的风险：",
+  "“某种重大、戏剧性的事件，会大规模地使公众舆论和监管舆论进一步转向反对他们。”"
+ ],
+ "tags": [
+  "AI安全",
+  "谷歌",
+  "DeepMind"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-21T22:41:37+00:00",
+ "created": "2026-12-22T03:58:36+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

@@ -1,0 +1,24 @@
+{
+ "key": "019a638341",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "路透社",
+ "source_url": "https://x.com/unusual_whales/status/2135074593773953416",
+ "title": "葡萄牙最大银行遭网络攻击关闭网站应用",
+ "summary": "据路透社报道，葡萄牙最大的国有银行Caixa Geral de Depositos在网络攻击后关闭网站和应用，该行称客户数据未受损、银行卡仍可使用。",
+ "body": [
+  "最新消息：据路透社报道，葡萄牙最大的银行、国有银行Caixa Geral de Depositos在一次网络攻击后关闭了其网站和应用。",
+  "它拥有超过260万数字客户。该银行称，没有客户数据遭到泄露，银行卡仍可使用。"
+ ],
+ "tags": [
+  "银行",
+  "网络攻击",
+  "葡萄牙"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-21T18:07:05+00:00",
+ "created": "2026-12-22T03:58:36+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
