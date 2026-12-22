@@ -1,0 +1,26 @@
+{
+ "key": "1428013ac8",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+ "title": "芯片新规砸盘？纳指跌超1%科技股集体吃瘪",
+ "summary": "受最新芯片出口限制措施影响，科技股集体走低，纳斯达克综合指数大跌超过1%。",
+ "body": [
+  "股市今天遭遇当头一棒！受美国政府拟议的芯片出口限制措施拖累，科技股全线走低，直接把大盘给带崩了，其中纳斯达克综合指数盘中跌幅超过1%。",
+  "这次下跌的主要导火索是针对半导体行业的最新管控消息。虽然具体细节还在发酵，但资本市场对芯片产业链的担忧情绪瞬间拉满，导致一众科技巨头股价承压下行。",
+  "对咱们海外华人来说，科技板块的动荡往往最先刮到打工人的钱包和投资账户里。如果你手里捏着不少科技股或者纳指相关的基金，最近这几天波动可能会比较大，建议多盯紧账户，做好风险防范。"
+ ],
+ "tags": [
+  "美股",
+  "纳斯达克",
+  "芯片股",
+  "科技股"
+ ],
+ "original_title": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
+ "lang": "en",
+ "published": "2026-12-22T09:56:07+00:00",
+ "created": "2026-12-22T17:33:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

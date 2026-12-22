@@ -1,0 +1,26 @@
+{
+ "key": "346dde610c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+ "title": "2027年全球石油会大过剩？华尔街这次可能想早了",
+ "summary": "华尔街分析师普遍预测2027年全球将迎来石油供应过剩，但实际情况可能并没有那么简单。",
+ "body": [
+  "最近华尔街的分析师们开始唱衰油市，普遍预测到 **2027年** 全球会迎来严重的石油供应过剩。不过，华尔街日报道解说专栏作家Spencer Jakab指出，事情可能没那么简单，油市走向远比想象中复杂。",
+  "长期以来，能源市场的供需预测常常受到地缘政治、技术变革和宏观经济的多重影响。虽然当前的资本开支和产能规划让一些机构看到了过剩的苗头，但实际需求和供应弹性的变化往往会让预测大跌眼镜。",
+  "对于海外华人来说，国际油价的波动直接关系到日常生活的方方面面。油价不仅决定了去加油站时的开销，还影响着通胀走势和美联储的降息节奏，进而对大家的钱包、贷款利率以及投资组合产生连锁反应。"
+ ],
+ "tags": [
+  "石油市场",
+  "华尔街",
+  "全球经济",
+  "能源"
+ ],
+ "original_title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+ "lang": "en",
+ "published": "2026-12-22T11:35:00+00:00",
+ "created": "2026-12-22T17:36:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

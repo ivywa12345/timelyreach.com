@@ -1,0 +1,25 @@
+{
+ "key": "845a27a89f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
+ "title": "南非国有水务公司重组：债权人已聘请莱 Nedbank 担任顾问",
+ "summary": "南非国有水务公司 Trans-Caledon Tunnel Authority 的债权人已聘请莱 Nedbank 集团担任顾问，应对公司并入南非国家水资源基础设施局的相关事宜。",
+ "body": [
+  "南非水利部长在回复议会质询时透露，因国有水务公司 Trans-Caledon Tunnel Authority 正面临被并入南非国家水资源基础设施局（South Africa National Water Resources Infrastructure Agency）的变动，该公司债权人已经正式委任莱 Nedbank 集团（Nedbank Group Ltd.）来提供专业咨询服务。",
+  "根据公开信息，Trans-Caledon Tunnel Authority 是南非重要的国家水务企业，此次业务重组和资产划转引发了债权人对其债务及相关权益的关注，聘请专业金融机构担任顾问有助于保障各方在重组过程中的利益。"
+ ],
+ "tags": [
+  "南非",
+  "水务公司",
+  "企业重组",
+  "财经"
+ ],
+ "original_title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
+ "lang": "en",
+ "published": "2026-12-22T16:49:20+00:00",
+ "created": "2026-12-22T17:37:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "20e2771f61",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+ "title": "美国国会拟收紧AI芯片出口，纳斯达克100指数四连涨遭终结",
+ "summary": "由于美国国会推动限制中国获取人工智能芯片的新规，引发市场对北京可能采取报复措施的担忧，纳斯达克100指数于周二下跌，英伟达等半导体巨头跌幅明显。",
+ "body": [
+  "周二，纳斯达克100指数遭遇重挫，**四连涨势头被终结**。这次大跌的导火索，是美国国会正在推进一项旨在限制中国获取人工智能芯片的新法规，这也让市场开始担心会引发北京方面的反制。",
+  "在这波跌势中，芯片股成为了重灾区。其中，英伟达公司（Nvidia Corp.）以及其他多只大型半导体股票迎来了陡峭的跌幅，直接拖累了整个科技股大盘的表现。",
+  "对于关注美股的海外华人投资者来说，华盛顿在科技出口管制上的持续加码，正在给半导体板块带来巨大的不确定性。芯片股的剧烈波动不仅牵动着投资者的钱包，也折射出中美科技博弈对资本市场带来的直接冲击。"
+ ],
+ "tags": [
+  "纳斯达克",
+  "英伟达",
+  "AI芯片",
+  "美股",
+  "出口管制"
+ ],
+ "original_title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
+ "lang": "en",
+ "published": "2026-12-22T09:39:35+00:00",
+ "created": "2026-12-22T17:33:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "f3b022f01b",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+ "title": "CNBC民调20年：美国人到底是怎么看经济和自己的？",
+ "summary": "CNBC通过20年、78次调查和超过64,000次访谈，梳理出了美国人对经济和自我认知的发展脉络。",
+ "body": [
+  "美国主流媒体CNBC近日总结了过去20年里的民调大数据，通过对78次调查、超过64,000名美国民众的采访，还原了美国社会对国家经济和个人境遇的心态变化。",
+  "虽然正文主要记录了长达二十年的数据追踪与分析，但这也折射出美国民众在面对通胀、就业和宏观经济波动时，其信心指数的起伏对于我们在美华人的日常生活、消费决策以及投资理财都具有一定的参考价值。"
+ ],
+ "tags": [
+  "CNBC民调",
+  "美国经济",
+  "宏观数据",
+  "海外生活"
+ ],
+ "original_title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+ "lang": "en",
+ "published": "2026-12-22T13:12:44+00:00",
+ "created": "2026-12-22T17:35:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

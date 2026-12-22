@@ -1,0 +1,29 @@
+{
+ "key": "7e281fe79d",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
+ "title": "美国再出手！针对中国AI芯片的《出口管制现代化法案》都要管什么？",
+ "summary": "美国国会最新推出的《2026年出口管制现代化法案》，意在进一步收紧对华人工智能芯片的出口限制，这一政策调整将如何影响科技行业？",
+ "body": [
+  "美国国会近日正式推出了《2026年出口管制现代化法案》（Export Controls Modernization Act of 2026），此举标志着美国在AI关键技术领域对华封锁进入了新阶段。该法案核心在于进一步强化对先进制程芯片及相关AI技术的出口审批力度，旨在防止中国在高性能计算领域取得突破。",
+  "## 核心重点有哪些？",
+  "- 进一步限制向中国出口用于训练先进AI模型的尖端GPU芯片。\n- 扩大了受管制的半导体生产设备清单。\n- 对AI软硬件配套技术的出口设定了更严格的审查门槛。",
+  "## 对我们有什么影响？",
+  "对于在美从事科技、金融或芯片行业的华人来说，这次法案带来的最直接后果是行业的“合规成本”大幅增加。短期内，科技公司的研发投入和跨国业务可能会受到波及，如果你在相关领域工作，建议密切关注公司法务部门发布的合规调整。对于投资者而言，这不仅是地缘政治的博弈，更是**相关科技股波动加剧**的信号，投资布局需更加审慎。"
+ ],
+ "tags": [
+  "美国政策",
+  "人工智能",
+  "芯片管制",
+  "科技新闻",
+  "职业发展"
+ ],
+ "original_title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+ "lang": "en",
+ "published": "2026-12-22T13:24:00+00:00",
+ "created": "2026-12-22T17:39:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

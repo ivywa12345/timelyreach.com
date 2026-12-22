@@ -1,0 +1,28 @@
+{
+ "key": "663cdc3de9",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d?mod=rss_worldnews",
+ "title": "中东局势彻底乱了？伊拉克民兵指挥官遭无人机袭杀，伊朗导弹轰炸科威特",
+ "summary": "波斯湾冲突急剧升级，伊拉克发生无人机袭击导致一名亲伊朗民兵指挥官身亡，同时伊朗向科威特发射了导弹。",
+ "body": [
+  "波斯湾地区的战火正在迅速蔓延，最新消息显示，伊拉克境内的一场无人机袭击炸死了一名亲伊朗的民兵指挥官，与此同时，伊朗也向邻国科威特发射了导弹。",
+  "## 局势骤然升级",
+  "根据伊拉克官方及相关消息，此次无人机袭击精准打击了当地亲伊朗民兵武装的一名指挥官，导致其当场身亡。几乎在同一时间，波斯湾对岸的伊朗更是直接向科威特方向发射了导弹，令本已紧绷的地区安全局势雪上加霜，周边国家和国际社会正密切关注事态的发展。",
+  "对于身处海外的华人朋友来说，中东局势的动荡往往会通过国际原油市场传导，进而影响到大家的油费和生活成本。同时，地缘政治风险加剧也提醒我们，随时关注国际局势、做好应对各种不确定性的准备尤为重要。"
+ ],
+ "tags": [
+  "中东局势",
+  "波斯湾冲突",
+  "伊朗",
+  "伊拉克",
+  "科威特"
+ ],
+ "original_title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+ "lang": "en",
+ "published": "2026-12-22T14:11:00+00:00",
+ "created": "2026-12-22T17:33:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

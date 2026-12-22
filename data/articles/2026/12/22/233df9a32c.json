@@ -1,0 +1,29 @@
+{
+ "key": "233df9a32c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main",
+ "title": "甲骨文豪掷千金建数据中心，能不能回本全看OpenAI脸色？",
+ "summary": "数据库巨头甲骨文公司（Oracle）正斥巨资扩建数据中心以布局人工智能，但其未来收益高度依赖于其核心大客户OpenAI的支付能力。",
+ "body": [
+  "人工智能浪潮下，数据库巨头甲骨文公司（Oracle）为了争夺市场份额，正在疯狂砸钱扩建数据中心。虽然公司高层信誓旦旦表示资金已经准备充足，但华尔街分析师却指出，这家科技巨头正把自己和最大的AI金主——OpenAI捆绑在了一条船上。",
+  "## 豪赌AI基建",
+  "甲骨文目前正通过大规模举债和资本支出，全力投入算力基础设施建设。对于甲骨文来说，这不仅是跟上潮流，更是一场押注未来的豪赌。如果OpenAI能如期履行合同并持续投入巨额算力租用资金，甲骨文的这项投资将赚得盆满钵满；反之，若AI行业热度消退或大客户需求生变，甲骨文可能面临巨大的财务压力。",
+  "## 对在美华人的影响",
+  "对于在美华人科技从业者而言，这一动向释放了一个重要信号：AI领域的基础设施竞争已进入白热化阶段。作为科技行业的重要风向标，甲骨文的经营稳定性直接关系到相关领域的就业岗位及股市表现。未来一段时间，甲骨文与OpenAI的合作进展，将成为判断AI行业是否泡沫化以及科技股是否值得长期持有的关键指标。建议大家在配置资产时，密切关注科技巨头在AI基建投入上的边际收益变化。"
+ ],
+ "tags": [
+  "甲骨文",
+  "OpenAI",
+  "人工智能",
+  "科技股",
+  "美股"
+ ],
+ "original_title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+ "lang": "en",
+ "published": "2026-12-22T10:30:00+00:00",
+ "created": "2026-12-22T17:39:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

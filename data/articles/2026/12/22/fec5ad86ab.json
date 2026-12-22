@@ -1,0 +1,27 @@
+{
+ "key": "fec5ad86ab",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews",
+ "title": "美中关系风高浪急！中国军方出奇招绕过芯片禁令？",
+ "summary": "华尔街日报报道称，随着特朗普与习近平再度面对紧张的双边关系和未能兑现的贸易承诺，中国军方正想方设法绕过美国的芯片禁令。",
+ "body": [
+  "近期美中关系再度面临考验，根据《华尔街日报》资深记者魏玲玲（Lingling Wei）的最新报道，在特朗普（Donald Trump）与习近平重回紧张的贸易和外交博弈之际，中国军方被发现找到了绕过美国严厉芯片封锁的途径。",
+  "这场科技与国防的较量正在持续升级。一方面是美国持续加码的技术围堵，试图切断中国获取尖端半导体和AI算力的渠道；另一方面，中国相关方面为了国家安全与军事现代化，正在积极寻找替代方案和突破口。这也让外界对华盛顿的制裁实际效果打上了问号。",
+  "对于身在海外的华人来说，美中两国在科技、贸易和地缘政治上的持续博弈，不仅牵动着全球经济的神经，也可能在无形中影响到大家的投资风向、职业发展乃至两国的签证与经商环境，后续走向值得高度关注。"
+ ],
+ "tags": [
+  "中美关系",
+  "芯片禁令",
+  "特朗普",
+  "习近平",
+  "华尔街日报"
+ ],
+ "original_title": "You Asked About Xi Jinping’s China. Here Are Some Answers.",
+ "lang": "en",
+ "published": "2026-12-22T11:55:00+00:00",
+ "created": "2026-12-22T17:36:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

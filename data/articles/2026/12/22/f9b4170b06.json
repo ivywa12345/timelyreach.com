@@ -1,0 +1,25 @@
+{
+ "key": "f9b4170b06",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/new-jersey-democrats-homeschooling-bill-5440b2cd?mod=rss_opinion",
+ "title": "新泽西州盯上在家上学？新规让家长头大",
+ "summary": "新泽西州出台了针对在家上学（home-schooling）的新规定，华尔街日报社论认为这些新规给家长增添了不必要的负担。",
+ "body": [
+  "近日，新泽西州（New Jersey）正计划对在家上学的家庭实施一系列全新的监管规定，引发了当地社会的关注。",
+  "华尔街日报编辑部（The Editorial Board）发表社论指出，这些所谓的新法规不仅缺乏实际意义，反而会给那些选择让孩子在家里接受教育的父母们带来不必要的沉重负担。对于许多重视教育自主权的家庭来说，过多的行政干预可能会打乱他们原本的教育节奏。目前该事件正在持续发酵中，对于有子女教育需求的当地华人家庭来说，未来孩子在家上学的合规成本和手续可能会增加。"
+ ],
+ "tags": [
+  "新泽西州",
+  "在家上学",
+  "子女教育",
+  "美国政策"
+ ],
+ "original_title": "New Jersey Goes After Home-Schoolers",
+ "lang": "en",
+ "published": "2026-12-21T22:26:00+00:00",
+ "created": "2026-12-22T17:33:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

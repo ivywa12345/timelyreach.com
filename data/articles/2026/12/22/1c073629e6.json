@@ -1,0 +1,26 @@
+{
+ "key": "1c073629e6",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/red-cross-to-meet-officials-over-report-headquarters-to-be-sold",
+ "title": "红十字会总部要被特朗普买下来扩建白宫了？",
+ "summary": "美国总统特朗普表示，其总统图书馆已签署合同，计划购买位于华盛顿的美国红十字会总部大楼，此举旨在扩大白宫的占地面积。",
+ "body": [
+  "美国总统特朗普（Donald Trump）近日透露，他的总统图书馆已经签署了一份合同，准备买下位于华盛顿特区的美国红十字会（American Red Cross）总部大楼。他表示，这笔交易将允许白宫扩大其园区面积。",
+  "针对这起引发关注的收购传闻，相关官员透露，红十字会高层将与特朗普政府的官员会面，就大楼出售的报告进行深入沟通和讨论。",
+  "对于关注华盛顿政治地标变迁以及白宫周边规划的海外华人来说，这一动向值得持续关注。"
+ ],
+ "tags": [
+  "特朗普",
+  "美国红十字会",
+  "白宫",
+  "华盛顿"
+ ],
+ "original_title": "Red Cross to Meet Trump Officials Over Report DC Headquarters to Be Sold",
+ "lang": "en",
+ "published": "2026-12-22T13:36:40+00:00",
+ "created": "2026-12-22T17:34:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

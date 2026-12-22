@@ -1,0 +1,28 @@
+{
+ "key": "389c9d3140",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+ "title": "芯片股突然大跌！美国刚过法案，中国会怎么出招？",
+ "summary": "受美国通过Match Act法案影响，英伟达等芯片股集体下跌。分析人士认为，中国可能会先观望美国及其盟友对该规则的执行力度，再决定如何反制。",
+ "body": [
+  "英伟达（Nvidia）等一众芯片股近日集体走低，起因是美国最新通过了名为Match Act的法案，让市场对中美科技战的走向再次捏了一把汗。",
+  "## 市场反应与各方观望",
+  "在这项法案通过后，芯片板块应声下跌。不过，据分析人士指出，北京方面目前并没有立刻采取激烈的报复行动，而是选择按兵不动。",
+  "业内专家普遍认为，中国可能会先仔细观察美国及其盟友在实际操作中到底会把这个规则执行得有多严格，然后再制定下一步的应对策略。",
+  "对于关注科技股走势和中美关系的海外华人来说，这项新法案的落地意味着半导体供应链的不确定性还在增加，大家的投资组合和相关行业的职业机会可能还会持续受到波及。"
+ ],
+ "tags": [
+  "芯片股",
+  "英伟达",
+  "中美关系",
+  "海外华人"
+ ],
+ "original_title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+ "lang": "en",
+ "published": "2026-12-22T17:30:00+00:00",
+ "created": "2026-12-22T17:35:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

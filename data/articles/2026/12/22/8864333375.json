@@ -1,0 +1,25 @@
+{
+ "key": "8864333375",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+ "title": "临近假期获利了结，大豆玉米期货集体“回头”",
+ "summary": "受周五假期影响，粮食与油籽期货市场出现回调，交易活跃度显著下降。",
+ "body": [
+  "周五假期临近，全球谷物和油籽期货市场昨日刚刚迎来的一波上涨势头，今天就因资金“获利了结”而集体回调。由于假期效应，整个市场的交易节奏明显放缓，投资者大多选择落袋为安，避免在长假前持有过多风险头寸。",
+  "根据彭博社的报道，这种缩量调整主要是因为之前的涨幅已经触发了市场的回撤心理。在全球农产品市场波动加剧的背景下，即便是小幅的价格回调，对于高度关注通胀和物价走势的在美华人来说，也是值得留意的信号，毕竟这直接关联着咱们日常的食品成本支出。"
+ ],
+ "tags": [
+  "财经",
+  "农产品",
+  "期货",
+  "通胀"
+ ],
+ "original_title": "Grain and Oilseed Futures Fall on Profit-Taking Ahead of Holiday",
+ "lang": "en",
+ "published": "2026-12-22T04:40:03+00:00",
+ "created": "2026-12-22T17:39:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

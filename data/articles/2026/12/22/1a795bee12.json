@@ -1,0 +1,31 @@
+{
+ "key": "1a795bee12",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=rss_worldnews",
+ "title": "中东局势又紧了？国际油价冲破90美元，华人的钱包要遭殃？",
+ "summary": "周二国际油价走高，布伦特原油价格稳居每桶90美元上方。受伊朗针对地区航运行动升级的影响，市场对中东海域安全风险的担忧情绪再次升温，油气供应或将面临中断压力。",
+ "body": [
+  "周二国际油价再次迎来上涨，布伦特原油（Brent crude）价格稳稳站上**每桶90美元**大关。这次涨价背后的推手，主要是因为中东地区局势突变，让全球能源市场的神经再次紧绷起来。",
+  "## 中东航运风波再起",
+  "目前，伊朗针对中东海域航运的针对性行动不断升级，引发了全球投资者对原油供应链安全的强烈不安。一旦波斯湾等关键航道的运输受阻，全球石油的正常供应就会被直接“卡脖子”。",
+  "## 对在美华人的影响",
+  "对于咱们在美的华人来说，油价重返高位可不是好消息。这不仅意味着去加油站又要多掏腰包，更直接的影响还在于：",
+  "- 交通通勤成本将显著上升，生活支出压力增大\n- 油价上涨会带动整体物价水平，原本逐渐降温的通胀可能再次反弹\n- 能源相关板块的股票及宏观经济预期也会受此波动影响，建议大家近期密切关注账户波动",
+  "虽然目前还没有出现全面断供的情况，但如果地缘政治冲突进一步恶化，能源市场的连锁反应恐怕还会持续发酵。"
+ ],
+ "tags": [
+  "国际油价",
+  "中东局势",
+  "通货膨胀",
+  "在美生活",
+  "经济动态"
+ ],
+ "original_title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
+ "lang": "en",
+ "published": "2026-12-22T16:35:00+00:00",
+ "created": "2026-12-22T17:38:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
