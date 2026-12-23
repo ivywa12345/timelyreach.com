@@ -1,0 +1,25 @@
+{
+ "key": "389c8368e7",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+ "title": "华尔街杀回亚洲！靠着这波狂潮赚翻了",
+ "summary": "华尔街各大银行正通过亚洲股市的AI热潮赚取创纪录的费用，交易员们纷纷签署办公室租约，市场一片火热。",
+ "body": [
+  "近期亚洲股市迎来一波强劲的上涨行情，华尔街各大银行正从中赚取创纪录的手续费，赚得盆满钵满。",
+  "随着这股由人工智能（AI）驱动的市场热潮持续升温，不仅银行收益暴增，交易员们也纷纷在当地签署新的办公室租约，似乎人人都想在这场亚洲市场的盛宴中分一杯羹。"
+ ],
+ "tags": [
+  "华尔街",
+  "亚洲股市",
+  "AI热潮",
+  "金融快讯"
+ ],
+ "original_title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
+ "lang": "en",
+ "published": "2026-12-23T03:00:00+00:00",
+ "created": "2026-12-23T05:57:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

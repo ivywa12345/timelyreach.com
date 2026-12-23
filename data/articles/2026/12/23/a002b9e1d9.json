@@ -1,0 +1,24 @@
+{
+ "key": "a002b9e1d9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main",
+ "title": "特朗普质疑芯片限制法案，亚洲股市反应不一",
+ "summary": "特朗普对芯片限制法案表达怀疑，认为可能损害美国芯片产业，引发亚洲股市波动。",
+ "body": [
+  "特朗普 (Trump) 近期表示，针对芯片的限制法案如果成为法律，可能会对美国芯片产业造成伤害，这一表态直接影响了市场情绪，导致亚洲股市走势分化。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片法案",
+  "亚洲股市",
+  "美国经济"
+ ],
+ "original_title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
+ "lang": "en",
+ "published": "2026-12-23T04:55:00+00:00",
+ "created": "2026-12-23T05:58:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

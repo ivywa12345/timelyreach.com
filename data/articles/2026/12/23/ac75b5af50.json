@@ -1,0 +1,28 @@
+{
+ "key": "ac75b5af50",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=rss_Technology",
+ "title": "花大钱买谷歌手机，打开却全是空盒子？",
+ "summary": "多名消费者网购谷歌Pixel手机却只收到空包装盒，谷歌与联邦快递目前正在紧急调查。",
+ "body": [
+  "最近，不少网购谷歌（Google）高端智能手机的消费者傻眼了——满心欢喜等到快递，打开一看里面竟然只有空盒子，根本没有手机。目前，谷歌和联邦快递（FedEx）正在联手调查这些昂贵的包裹究竟是怎么“变空”的。",
+  "> “我们正在严肃对待此事，并与联邦快递合作进行彻底调查。”\n> —— 谷歌发言人",
+  "对于这次事故涉及的具体订单数量、被盗手机的总价值，以及问题究竟出在哪个物流环节，两家公司目前都还没有给出具体说法。不管是仓库打包时漏了，还是在运输途中被“内部偷盗”，都让网购大件电子产品的消费者捏了一把汗。",
+  "对于海外华人来说，网购这类贵重电子产品时也得多留个心眼。如果大家近期准备入手几百美元甚至上千美元的新手机，收快递时最好当着快递员的面开箱验货，或者进行录像留存证据。万一不幸中招成了“空盒受害者”，也能及时联系商家和快递公司索赔，避免钱货两空。"
+ ],
+ "tags": [
+  "谷歌",
+  "联邦快递",
+  "网购陷阱",
+  "海外消费",
+  "科技新闻"
+ ],
+ "original_title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+ "lang": "en",
+ "published": "2026-12-23T01:00:00+00:00",
+ "created": "2026-12-23T05:59:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

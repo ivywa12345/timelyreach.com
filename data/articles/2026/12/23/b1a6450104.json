@@ -1,0 +1,29 @@
+{
+ "key": "b1a6450104",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews",
+ "title": "出口破纪录也带不动？2026年中国经济到底难在哪",
+ "summary": "华尔街日报报道指出，虽然2026年中国出口创下纪录并成为经济增长动力，但楼市低迷和投资萎缩依然拖累了整体经济复苏。",
+ "body": [
+  "刚刚过去的2026年，中国经济可以说是“冰火两重天”：一方面靠着强劲的出口撑起了经济增长，但另一方面，房地产市场的持续低迷和投资端的萎缩，依然让整体经济复苏步履维艰。",
+  "## 撑起增长的出口",
+  "虽然海外需求表现不俗，让2026年的出口数据十分亮眼，甚至创下了纪录，但这股外贸的强劲东风，依然无法完全对冲国内深层次的经济压力。",
+  "## 难以拔出的泥潭",
+  "在出口高歌猛进的同时，国内的房地产市场危机和投资紧缩（investment crunch）继续成为拖累经济发展的两大主要痛点。内需不足和资产价格的回落，让许多传统经济引擎依然深陷泥潭。",
+  "对于关注国内经济走向的海外华人来说，国内市场的复苏节奏、资产配置以及相关行业的景气度，依然充满不确定性，值得持续保持关注。"
+ ],
+ "tags": [
+  "中国经济",
+  "出口",
+  "房地产",
+  "华尔街日报"
+ ],
+ "original_title": "The Year Record Exports Couldn’t Fix China’s Broader Economic Troubles",
+ "lang": "en",
+ "published": "2026-12-23T04:00:00+00:00",
+ "created": "2026-12-23T05:56:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

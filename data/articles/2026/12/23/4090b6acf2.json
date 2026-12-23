@@ -1,0 +1,26 @@
+{
+ "key": "4090b6acf2",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/jimmy-lai-hospital-hong-kong-china-d5c498a3?mod=rss_opinion",
+ "title": "美媒呼吁特朗普：是时候给老朋友习近平打个电话了！",
+ "summary": "《华尔街日报》编辑委员会发文称，目前正被关押的黎智英健康状况恶化，并建议美国当选总统特朗普可以借此机会与中国领导人沟通。",
+ "body": [
+  "近日，《华尔街日报》（The Wall Street Journal）编辑委员会发表了一篇评论文章，指出目前身陷囹圄的黎智英（Jimmy Lai）健康状况正在恶化，并认为现在或许是美国当选总统特朗普（Donald Trump）与其老朋友习近平通话的一个好时机。",
+  "对于长期关注中美关系和香港局势的海外华人来说，这类来自主流美媒的高层喊话往往折射出美国政坛对华政策的风向变化。后续特朗普是否会采取外交行动，以及中方如何回应，将是值得持续关注的外交动向。"
+ ],
+ "tags": [
+  "黎智英",
+  "特朗普",
+  "习近平",
+  "华尔街日报",
+  "中美关系"
+ ],
+ "original_title": "Jimmy Lai Is in Failing Health",
+ "lang": "en",
+ "published": "2026-12-22T23:12:00+00:00",
+ "created": "2026-12-23T05:59:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

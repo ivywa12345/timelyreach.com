@@ -1,0 +1,24 @@
+{
+ "key": "467d174bab",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1",
+ "title": "塞黑天翻地覆？前央行行长要当新总理了",
+ "summary": "根据彭博社报道，在经历去年10月大选老牌领导人下台后，塞黑前央行行长预计将出任该国下一届政府总理。",
+ "body": [
+  "据地区广播公司N1周三早些时候报道，在经历去年10月大选老牌领导人亚历山大·武契奇（Aleksandar Vucic）及其政党下台的政治变动后，塞黑前国家银行行长即将出任该国下一届政府总理，领导新政府。",
+  "这次政权更迭标志着该地区政治格局的重要转折。此前执政多年的老牌领导人武契奇及其党派在去年10月的选举中落败，为新领导层的上台铺平了道路。作为前央行行长，新总理人选的经济背景备受关注，外界正密切关注其上台后如何处理该国的经济与外交事务。"
+ ],
+ "tags": [
+  "塞尔维亚",
+  "巴尔干",
+  "国际政经"
+ ],
+ "original_title": "Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says",
+ "lang": "en",
+ "published": "2026-12-23T05:16:06+00:00",
+ "created": "2026-12-23T05:57:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

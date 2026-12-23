@@ -1,0 +1,29 @@
+{
+ "key": "b39e796101",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/23/us-news/us-and-brazil-recognize-each-others-ambassadors-easing-recent-tensions/",
+ "title": "美巴外交破冰！互认大使结束几个月摩擦",
+ "summary": "美国和巴西通过外交途径达成共识，相互承认各自的大使，化解了过去几个月的紧张关系。美国国务卿马可·鲁比奥与巴西外长毛罗·维埃拉在通话中解决了一系列签证与外交僵局。",
+ "body": [
+  "经过几个月的摩擦，美国和巴西终于迎来了外交破冰，双方在周二的电话通话中同意相互承认各自的大使，化解了一场持续数月的双边外交风波。",
+  "美国国务院表示，美国国务卿马可·鲁比奥（Marco Rubio）与巴西外长毛罗·维埃拉（Mauro Vieira）达成共识，巴西将正式认可美国驻巴西大使丹尼·佩雷斯（Danny Perez），华盛顿也将恢复巴西驻美大使玛丽亚·路易扎·里贝罗·维奥蒂（Maria Luiza Ribeiro Viotti）的签证。",
+  "这场外交风波源于今年8月，当时美国在双方关系紧张之际撤销了维奥蒂的多重入境签证。与此同时，自2023年以来一直空缺的美国驻巴西大使人选佩雷斯也迟迟未能获得巴西批准。巴西政府此前曾指责美方撤销签证意在干预其大选，偏袒右翼候选人、特朗普的盟友小弗拉维奥·博尔索纳罗（Flávio Bolsonaro）。而在博尔索纳罗落败并逃往美国后，特朗普政府还向他和家人发放了签证，这也让现任巴西总统路易斯·伊纳西奥·卢拉·达·硅瓦（Luiz Inácio Lula da Silva）与特朗普之间的矛盾进一步加剧。",
+  "> “他们还同意致力于建立更紧密的经贸联系、合作打击跨国犯罪，并解决其他外交签证问题。” —— 美国国务院",
+  "目前，两国关系缓和有望为在美侨胞和相关商业活动带来更多稳定性，双方恢复在贸易和打击犯罪等领域的合作，也标志着两国关系正试图回到正常轨道。"
+ ],
+ "tags": [
+  "美国",
+  "巴西",
+  "外交",
+  "签证",
+  "国际新闻"
+ ],
+ "original_title": "US and Brazil recognize each other’s ambassadors, easing recent tensions",
+ "lang": "en",
+ "published": "2026-12-23T05:35:32+00:00",
+ "created": "2026-12-23T05:58:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

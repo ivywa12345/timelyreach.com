@@ -1,0 +1,24 @@
+{
+ "key": "5fa8850958",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/australia-sees-nuclear-sub-spending-surging-over-46-billion",
+ "title": "澳大利亚核潜艇计划烧钱无底洞？未来十年至少砸460亿美元！",
+ "summary": "彭博社报道称，澳大利亚未来十年发展核潜艇舰队的开支将大幅飙升，预计至少花费460亿美元（约合710亿澳元）。",
+ "body": [
+  "澳大利亚的核潜艇梦，这下是要彻底开启“疯狂烧钱”模式了！根据彭博社的最新消息，堪培拉现在预计，开发核潜艇舰队的成本将大幅增加，计划在未来十年内砸下至少 **460亿美元**（约合710亿澳元）的巨资。"
+ ],
+ "tags": [
+  "澳大利亚",
+  "核潜艇",
+  "军事防务",
+  "海外新闻"
+ ],
+ "original_title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+ "lang": "en",
+ "published": "2026-12-23T04:47:06+00:00",
+ "created": "2026-12-23T05:59:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

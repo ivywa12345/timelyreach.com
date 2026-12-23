@@ -1,0 +1,26 @@
+{
+ "key": "e9e1648751",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/poland-warns-citizens-to-brace-for-disruption-from-cyberattacks",
+ "title": "过节前先取现金？波兰政府紧急警告：防范严重网络攻击！",
+ "summary": "波兰政府警告公民在假期期间做好应对网络攻击的准备，建议备好现金并加满汽车油箱。",
+ "body": [
+  "波兰政府近日向全国公民发出紧急提醒，建议大家在假期期间**随身备好现金并加满汽车油箱**，以防范可能发生的严重网络攻击和由此带来的生活混乱。",
+  "这次官方警告的背景是近期波兰面临的网络安全威胁不断升级。彭博社（Bloomberg）报道指出，波兰政府认为假期往往是黑客和敌对势力发动网络袭击的高峰期，可能会对基础设施、金融支付或交通系统造成干扰。",
+  "对于海外华人来说，这也提醒我们在日常生活中需要对网络安全保持警惕，尤其是在节假日出行和消费时，适当保留一些应急现金和物资，以应对突发的数字服务中断。"
+ ],
+ "tags": [
+  "波兰",
+  "网络攻击",
+  "海外安全",
+  "突发新闻"
+ ],
+ "original_title": "Poland Warns Citizens to Brace for Disruption From Cyberattacks",
+ "lang": "en",
+ "published": "2026-12-23T05:30:00+00:00",
+ "created": "2026-12-23T05:57:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "9928051808",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+ "title": "特朗普表态不急于再打伊朗，油价应声下跌",
+ "summary": "由于美国当选总统特朗普暗示近期没有计划对伊朗恢复打击，地缘政治冲突升级的担忧缓解，国际油价随之下跌。",
+ "body": [
+  "彭博社（Bloomberg）于12月23日报道，由于美国总统唐纳德·特朗普（Donald Trump）释放出近期不打算对伊朗恢复打击的信号，市场对中东局势再度升级的担忧降温，导致国际油价出现回落。",
+  "此前，市场一直高度警惕中东局势会否进一步恶化并冲击全球原油供应链。随着特朗普明确表示近期没有进一步的军事打击计划，地缘政治风险溢价有所回落，直接拉低了原油市场的价格表现。"
+ ],
+ "tags": [
+  "国际油价",
+  "特朗普",
+  "伊朗",
+  "中东局势",
+  "能源市场"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 23",
+ "lang": "en",
+ "published": "2026-12-22T23:02:40+00:00",
+ "created": "2026-12-23T05:59:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

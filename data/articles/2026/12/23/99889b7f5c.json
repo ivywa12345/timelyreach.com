@@ -1,0 +1,25 @@
+{
+ "key": "99889b7f5c",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_Technology",
+ "title": "美国商务部“手软”了？几十家被建议拉黑的企业被卡住",
+ "summary": "美国跨机构小组此前建议将数十家企业列入黑名单，但商务部官员推迟了行动，导致政府部门之间产生分歧。",
+ "body": [
+  "据《华尔街日报》报道，美国一个负责审查贸易黑名单的跨机构小组最近建议，把包括Megaspeed在内的几十家公司列入管制名单。不过，美国商务部的官员却迟迟不愿下手，把这事给压了下来，这也直接导致了美国政府内部不同部门之间出现了裂痕。",
+  "目前，这场跨机构的博弈还在继续，被点名的这些企业暂时逃过一劫。对于在海外关注中美贸易和供应链走向的华人朋友来说，美国出口管制政策的执行力度和部门协调情况，将直接影响相关行业未来的商业环境和合规风险。"
+ ],
+ "tags": [
+  "美国商务部",
+  "黑名单",
+  "贸易管制",
+  "供应链"
+ ],
+ "original_title": "Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
+ "lang": "en",
+ "published": "2026-12-23T02:00:00+00:00",
+ "created": "2026-12-23T05:57:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
