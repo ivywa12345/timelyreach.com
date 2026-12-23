@@ -10,6 +10,7 @@
     var has = !!getPw();
     pwForm.hidden = has;
     postForm.hidden = !has;
+    if (has && editor) grow();
   }
 
   function send(doc, pw) {
@@ -39,137 +40,83 @@
   });
   $("token-reset").addEventListener("click", function (e) { e.preventDefault(); setPw(""); show(); });
 
-  postForm.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var f = postForm, msg = $("post-msg"), btn = $("post-submit");
-    var body = f.body.value.split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean);
-    var owner = !f.source_name.value.trim();
-    var doc = {
-      title: f.title.value.trim(),
-      summary: f.summary.value.trim(),
-      body: body,
-      source_name: f.source_name.value.trim() || "站长",
-      source_url: f.source_url.value.trim(),
-      board: f.board.value,
-      tags: f.tags.value.split(/[,，]/).map(function (t) { return t.trim(); }).filter(Boolean).slice(0, 4),
-      author: owner ? "站长" : ""
-    };
-    btn.disabled = true;
-    msg.textContent = "提交中…";
-    send(doc, getPw()).then(function () {
-      msg.textContent = "已提交！几分钟后自动发布。";
-      f.reset();
-    }).catch(function (err) {
-      if (/密码/.test(err.message)) { setPw(""); show(); }
-      msg.textContent = "失败：" + err.message;
-    }).then(function () { btn.disabled = false; });
-  });
+  /* ---------- 编辑器（所见即所得，源码在 tools/editor/） ---------- */
+  var DRAFT = "tr_admin_draft", FIELDS = ["board", "title", "summary", "source_name", "source_url", "tags"];
+  var fileIn = $("img-file"), saveTimer, sending = false;
 
-  /* ---------- 所见即所得：工具栏 + 实时预览 + 图片上传 ---------- */
-  var ta = $("body-text"), pv = $("preview"), fileIn = $("img-file");
-  var esc = function (t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
-  function inline(t) {
-    var o = esc(t);
-    o = o.replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^)\s]+)\)/g, '<a href="$2">$1</a>');
-    o = o.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, "$1<em>$2</em>");
-    return o;
-  }
-  var local = {}; // 上传中的图片先用本地数据预览
-  function block(b) {
-    b = b.trim(); var lines = b.split("\n"), m;
-    if (b.indexOf("### ") === 0) return "<h3>" + inline(b.slice(4)) + "</h3>";
-    if (b.indexOf("## ") === 0) return "<h2>" + inline(b.slice(3)) + "</h2>";
-    if ((m = /^!\[([^\]]*)\]\(((?:https?:\/\/|\/)[^)\s]+)\)$/.exec(b)))
-      return '<figure><img src="' + esc(local[m[2]] || m[2]) + '" alt="">' + (m[1] ? "<figcaption>" + esc(m[1]) + "</figcaption>" : "") + "</figure>";
-    if (lines.every(function (l) { return l.indexOf("> ") === 0; })) return "<blockquote>" + lines.map(function (l) { return inline(l.slice(2)); }).join("<br>") + "</blockquote>";
-    if (lines.every(function (l) { return /^[-•] /.test(l); })) return "<ul>" + lines.map(function (l) { return "<li>" + inline(l.slice(2)) + "</li>"; }).join("") + "</ul>";
-    return "<p>" + lines.map(inline).join("<br>") + "</p>";
-  }
-  function render() {
-    var blocks = ta.value.split(/\n\s*\n/).filter(function (x) { return x.trim(); });
-    pv.innerHTML = blocks.length ? blocks.map(block).join("") : '<p class="muted">预览会显示在这里</p>';
-  }
-  ta.addEventListener("input", render);
+  function notify(text, bad) { var m = $("post-msg"); m.textContent = text; m.className = "form-msg" + (bad ? " err" : ""); }
 
-  function wrap(before, after, placeholder) {
-    var s = ta.selectionStart, e = ta.selectionEnd, sel = ta.value.slice(s, e) || placeholder;
-    ta.value = ta.value.slice(0, s) + before + sel + after + ta.value.slice(e);
-    ta.focus(); ta.selectionStart = s + before.length; ta.selectionEnd = s + before.length + sel.length; render();
-  }
-  function prefixLines(prefix, placeholder) {
-    var s = ta.selectionStart, e = ta.selectionEnd, sel = ta.value.slice(s, e) || placeholder;
-    var out = sel.split("\n").map(function (l) { return prefix + l; }).join("\n");
-    var lead = s > 0 && ta.value.slice(s - 2, s) !== "\n\n" ? (ta.value.slice(s - 1, s) === "\n" ? "\n" : "\n\n") : "";
-    ta.value = ta.value.slice(0, s) + lead + out + "\n\n" + ta.value.slice(e);
-    ta.focus(); render();
-  }
-  function insertAtCursor(text) {
-    var s = ta.selectionStart;
-    var lead = s > 0 && ta.value.slice(s - 2, s) !== "\n\n" ? (ta.value.slice(s - 1, s) === "\n" ? "\n" : "\n\n") : "";
-    ta.value = ta.value.slice(0, s) + lead + text + "\n\n" + ta.value.slice(ta.selectionEnd);
-    ta.focus(); render();
-  }
-
-  var acts = {
-    h2: function () { prefixLines("## ", "小标题"); },
-    h3: function () { prefixLines("### ", "小标题"); },
-    bold: function () { wrap("**", "**", "粗体"); },
-    italic: function () { wrap("*", "*", "斜体"); },
-    quote: function () { prefixLines("> ", "引用内容"); },
-    list: function () { prefixLines("- ", "要点"); },
-    link: function () { var u = prompt("链接地址（https://…）"); if (u) wrap("[", "](" + u.trim() + ")", "链接文字"); },
-    image: function () { fileIn.click(); }
-  };
-  $("tools").addEventListener("click", function (e) {
-    var a = e.target && e.target.getAttribute && e.target.closest("button") && e.target.closest("button").getAttribute("data-act");
-    if (a && acts[a]) acts[a]();
-  });
-
-  function shrink(file) { // 最长边 1600px，转成 JPEG（PNG 带透明的也会铺白底）
-    return new Promise(function (resolve, reject) {
-      var img = new Image(), url = URL.createObjectURL(file);
-      img.onload = function () {
-        var k = Math.min(1, 1600 / Math.max(img.width, img.height));
-        var c = document.createElement("canvas"); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
-        var g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
-        URL.revokeObjectURL(url); resolve(c.toDataURL("image/jpeg", 0.85));
-      };
-      img.onerror = function () { reject(new Error("读不了这张图片")); };
-      img.src = url;
+  function upload(data) {
+    return fetch("/api/upload", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Admin-Password": encodeURIComponent(getPw()) },
+      body: JSON.stringify({ data: data })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        if (!r.ok) throw new Error(d.error || ("服务器返回 " + r.status));
+        return d.url;
+      });
     });
   }
-  function uploadImage(file) {
-    var msg = $("post-msg");
-    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { msg.textContent = "只支持 JPG / PNG / WebP 图片"; return; }
-    msg.textContent = "图片处理中…";
-    shrink(file).then(function (data) {
-      return fetch("/api/upload", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "X-Admin-Password": encodeURIComponent(getPw()) },
-        body: JSON.stringify({ data: data })
-      }).then(function (r) {
-        return r.json().catch(function () { return {}; }).then(function (d) {
-          if (r.status === 404 || r.status === 405) throw new Error("上传接口还没部署上，稍后再试");
-          if (!r.ok) throw new Error(d.error || ("服务器返回 " + r.status));
-          local[d.url] = data;
-          var cap = prompt("图片说明（可空）") || "";
-          insertAtCursor("![" + cap.replace(/[\[\]]/g, "") + "](" + d.url + ")");
-          msg.textContent = "图片已上传。";
-        });
-      });
-    }).catch(function (err) { msg.textContent = "失败：" + err.message; });
+
+  function readDraft() { try { return JSON.parse(localStorage.getItem(DRAFT)) || {}; } catch (e) { return {}; } }
+  function saveDraft() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () {
+      var d = { doc: editor.json() };
+      FIELDS.forEach(function (k) { d[k] = postForm.elements[k].value; });
+      try { localStorage.setItem(DRAFT, JSON.stringify(d)); } catch (e) { /* 图片还没传完时可能超出浏览器限额，传完会再存 */ }
+    }, 600);
   }
-  fileIn.addEventListener("change", function () { if (fileIn.files[0]) uploadImage(fileIn.files[0]); fileIn.value = ""; });
-  ta.addEventListener("paste", function (e) {
-    var items = (e.clipboardData && e.clipboardData.files) || [];
-    if (items.length && /^image\//.test(items[0].type)) { e.preventDefault(); uploadImage(items[0]); }
+  function grow() { // 标题和导语随内容长高
+    [postForm.elements.title, postForm.elements.summary].forEach(function (t) { t.style.height = "auto"; t.style.height = t.scrollHeight + "px"; });
+  }
+  function clearAll() {
+    postForm.reset(); editor.clear(); clearTimeout(saveTimer);
+    try { localStorage.removeItem(DRAFT); } catch (e) {}
+    grow();
+  }
+
+  var draft = readDraft();
+  FIELDS.forEach(function (k) { if (draft[k]) postForm.elements[k].value = draft[k]; });
+  var editor = TREditor.create({ element: $("editor"), toolbar: $("tools"), upload: upload, notify: notify, onChange: saveDraft, content: draft.doc || "" });
+
+  postForm.addEventListener("input", function () { grow(); saveDraft(); });
+  window.addEventListener("resize", grow);
+  [postForm.elements.title, postForm.elements.summary].forEach(function (t) {
+    t.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.isComposing) e.preventDefault(); });
   });
-  ta.addEventListener("dragover", function (e) { e.preventDefault(); });
-  ta.addEventListener("drop", function (e) {
-    var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
-    if (f && /^image\//.test(f.type)) { e.preventDefault(); uploadImage(f); }
+  $("img-btn").addEventListener("click", function () { fileIn.click(); });
+  fileIn.addEventListener("change", function () { editor.addFiles(Array.from(fileIn.files)); fileIn.value = ""; });
+  $("draft-clear").addEventListener("click", function (e) { e.preventDefault(); if (confirm("清空标题和正文？")) { clearAll(); notify(""); } });
+
+  postForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (sending) return;
+    var f = postForm.elements, btn = $("post-submit"), line = function (el) { return el.value.replace(/\s+/g, " ").trim(); };
+    var source = line(f.source_name);
+    sending = btn.disabled = true;
+    notify("提交中…");
+    editor.blocks().then(function (body) {
+      var summary = line(f.summary);
+      if (!body.length) throw new Error("正文还是空的");
+      // 文章页会省略和导语开头相同的段落，避免悄悄丢掉一段
+      if (body.some(function (p) { return p.indexOf(summary.slice(0, 40)) === 0; })) throw new Error("导语和正文某一段的开头一样，发布后那段会被省略，请改一下导语");
+      return send({
+        title: line(f.title), summary: summary, body: body,
+        source_name: source || "站长", source_url: f.source_url.value.trim(), board: f.board.value,
+        tags: f.tags.value.split(/[,，]/).map(function (t) { return t.trim(); }).filter(Boolean).slice(0, 4),
+        author: source ? "" : "站长"
+      }, getPw());
+    }).then(function () {
+      clearAll();
+      notify("已提交！几分钟后自动发布。");
+    }).catch(function (err) {
+      if (/密码/.test(err.message)) { setPw(""); show(); }
+      notify("失败：" + err.message, true);
+    }).then(function () { sending = btn.disabled = false; });
   });
-  postForm.addEventListener("reset", function () { setTimeout(render, 0); });
-  render();
+
   show();
+  grow();
 })();

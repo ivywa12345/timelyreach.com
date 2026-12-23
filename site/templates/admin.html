@@ -2,7 +2,7 @@
 {% set no_tracking = true %}
 {% extends "base.html" %}
 {% block content %}
-<section class="card narrow">
+<section class="card admin-page">
   <h1>站长后台</h1>
   <p class="muted small">文章会保存到仓库的 <code>inbox/</code> 目录，几分钟内自动发布（发布后会出现在对应版块和首页）。</p>
 
@@ -21,34 +21,45 @@
         {% for b in boards if b.kind == 'auto' and b.id != 'brief' %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}
       </select>
     </label>
-    <label>标题<input name="title" required maxlength="80" placeholder="15–30 个字，有信息量"></label>
-    <label>导语（一两句话，会显示在列表和搜索结果里）<textarea name="summary" rows="2" maxlength="200"></textarea></label>
-    <div>
-      <strong>正文</strong> <span class="muted small">（段落之间空一行；左边写，右边是发布后的样子）</span>
-      <div class="editor-tools" id="tools">
-        <button type="button" data-act="h2" title="大标题">大标题</button>
-        <button type="button" data-act="h3" title="小标题">小标题</button>
-        <button type="button" data-act="bold"><b>粗体</b></button>
-        <button type="button" data-act="italic"><i>斜体</i></button>
-        <button type="button" data-act="quote">引用</button>
-        <button type="button" data-act="list">列表</button>
-        <button type="button" data-act="link">链接</button>
-        <button type="button" data-act="image">插入图片</button>
-        <input type="file" id="img-file" accept="image/jpeg,image/png,image/webp" hidden>
-      </div>
-      <div class="editor-split">
-        <textarea name="body" id="body-text" required placeholder="第一段&#10;&#10;## 小标题&#10;&#10;第二段"></textarea>
-        <div class="preview-body" id="preview" aria-label="预览"></div>
-      </div>
-      <p class="muted small">图片可以直接粘贴或拖进编辑框；也可以点“插入图片”。图片会自动压缩，约 1–2 分钟后在网站上可见。</p>
+    <div class="editor-tools" id="tools" role="toolbar" aria-label="排版">
+      <button type="button" data-act="p">正文</button>
+      <button type="button" data-act="h2">大标题</button>
+      <button type="button" data-act="h3">小标题</button>
+      <button type="button" data-act="bold"><b>粗体</b></button>
+      <button type="button" data-act="italic"><i>斜体</i></button>
+      <button type="button" data-act="quote">引用</button>
+      <button type="button" data-act="list">列表</button>
+      <button type="button" data-act="olist">编号</button>
+      <button type="button" data-act="link">链接</button>
+      <button type="button" id="img-btn">图片</button>
+      <button type="button" data-act="table">表格</button>
+      <button type="button" data-act="undo">撤销</button>
+      <button type="button" data-act="redo">重做</button>
+      <span data-table-tools hidden>
+        <button type="button" data-act="rowadd">加一行</button>
+        <button type="button" data-act="coladd">加一列</button>
+        <button type="button" data-act="rowdel">删这行</button>
+        <button type="button" data-act="coldel">删这列</button>
+        <button type="button" data-act="tabledel">删表格</button>
+      </span>
+      <input type="file" id="img-file" accept="image/*" multiple hidden>
     </div>
+    <div class="wysiwyg post">
+      <div class="post-head">
+        <textarea class="ed-title" name="title" rows="1" required maxlength="80" aria-label="标题" placeholder="标题"></textarea>
+        <textarea class="ed-dek dek" name="summary" rows="1" required maxlength="200" aria-label="导语" placeholder="导语：一两句话，会显示在列表和搜索结果里"></textarea>
+      </div>
+      <div id="editor"></div>
+    </div>
+    <p class="muted small">这里看到的就是发布后的样子。表格、网页图文、图表截图都可以直接粘贴；草稿自动存在这台浏览器里。</p>
     <label>署名来源（原创就留空，会显示“站长”）<input name="source_name" maxlength="30" placeholder="华尔街日报"></label>
     <label>原文链接（可选）<input name="source_url" type="url" placeholder="https://"></label>
     <label>标签（用逗号分隔，最多 4 个）<input name="tags" maxlength="60" placeholder="美股, 美联储"></label>
     <button class="btn" type="submit" id="post-submit">发布</button>
     <p class="form-msg" id="post-msg" role="status"></p>
-    <p class="muted small"><a href="#" id="token-reset">退出后台</a></p>
+    <p class="muted small"><a href="#" id="draft-clear">清空草稿</a> · <a href="#" id="token-reset">退出后台</a></p>
   </form>
 </section>
+<script src="/static/js/editor.bundle.js?v={{ now[:13] }}" defer></script>
 <script src="/static/js/admin.js?v={{ now[:13] }}" defer></script>
 {% endblock %}

@@ -90,3 +90,14 @@ def test_robots_blocks_scrapers_but_not_search_engines(tmp_path):
     assert "User-agent: AhrefsBot" in robots and "User-agent: Bytespider" in robots
     for good in ("Googlebot", "Bingbot", "OAI-SearchBot", "Claude-SearchBot", "PerplexityBot"):
         assert f"User-agent: {good}" not in robots
+
+
+def test_admin_editor_tables_lists_and_escapes():
+    table = str(rich_text("| 期限 | IV |\n| --- | --- |\n| 0DTE \\| x | **14%** |"))
+    assert "<th>期限</th>" in table and "<td>0DTE | x</td>" in table and "<td><strong>14%</strong></td>" in table
+    assert "<script>" not in str(rich_text("| <script> |\n| --- |\n| b |"))
+    assert str(rich_text("1. 甲\n2. 乙")) == "<ol><li>甲</li><li>乙</li></ol>"
+    assert str(rich_text("1. 单独一行")) == "<p>1. 单独一行</p>"
+    assert str(rich_text("5\\*3\\*2 \\[注\\] \\<b>")) == "<p>5*3*2 [注] \\&lt;b&gt;</p>"
+    assert str(rich_text("\\## 原样")) == "<p>## 原样</p>"
+    assert str(rich_text("\u200b**粗**\u200b\u200b*斜*\u200b")) == "<p><strong>粗</strong><em>斜</em></p>"

@@ -27,19 +27,39 @@ _INLINE = [
 ]
 _LINK = re.compile(r"\[([^\]]+)\]\(((?:https?://|/)[^)\s]+)\)")
 _IMG = re.compile(r"^!\[([^\]]*)\]\(((?:https?://|/)[^)\s]+)\)$")
+_ESCAPED = re.compile(r"\\([\\*\[\]|#>•.-])")  # the admin editor writes \* for a literal *
+_HIDDEN = re.compile("[\ue000-\ue07f\ue0ff]")
+
+
+def _hide(text: str) -> str:
+    """Escaped characters -> private-use stand-ins, so the markup patterns below cannot see them."""
+    return _ESCAPED.sub(lambda m: "\ue0ff" if m.group(1) == "•" else chr(0xE000 + ord(m.group(1))), text)
+
+
+def _unhide(html: str) -> str:
+    return _HIDDEN.sub(lambda m: "•" if m.group(0) == "\ue0ff" else str(escape(chr(ord(m.group(0)) - 0xE000))), html)
 
 
 def _inline(text: str) -> str:
-    out = str(escape(text))
+    out = str(escape(_hide(text)))
     out = _LINK.sub(lambda m: f'<a href="{m.group(2)}" rel="noopener" target="_blank">{m.group(1)}</a>', out)
     for rx, rep in _INLINE:
         out = rx.sub(rep, out)
-    return out
+    return _unhide(out).replace("\u200b", "")
+
+
+def _table(lines: list[str]) -> str:
+    """| a | b | rows with a | --- | line second; the first row is the header."""
+    rows = [[c.strip() for c in _hide(ln.strip())[1:-1].split("|")] for ln in lines]
+    head = "".join(f"<th>{_inline(c)}</th>" for c in rows[0])
+    body = "".join("<tr>" + "".join(f"<td>{_inline(c)}</td>" for c in r) + "</tr>" for r in rows[2:])
+    return f'<div class="table-wrap"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 def rich_text(block: str) -> Markup:
-    """One body block -> HTML. Plain paragraphs stay plain; the owner can add ## headings, > quotes,
-    - lists, ![caption](url) images, **bold**, *italic* and [text](url) links. Everything is escaped first."""
+    """One body block -> HTML. Plain paragraphs stay plain; the owner can add ## headings, > quotes, - and 1. lists,
+    | tables |, ![caption](url) images, **bold**, *italic* and [text](url) links. Everything is escaped first.
+    The admin editor (tools/editor/format.js) writes these blocks; keep the two in step."""
     b = (block or "").strip()
     lines = b.split("\n")
     if b.startswith("### "):
@@ -50,10 +70,17 @@ def rich_text(block: str) -> Markup:
     if m:
         cap = f"<figcaption>{escape(m.group(1))}</figcaption>" if m.group(1) else ""
         return Markup(f'<figure><img src="{escape(m.group(2))}" alt="{escape(m.group(1))}" loading="lazy">{cap}</figure>')
+    if len(lines) > 1 and re.fullmatch(r"\|(\s*:?-{3,}:?\s*\|)+", lines[1].strip()) and all(
+            re.fullmatch(r"\s*\|.*\|\s*", ln) for ln in lines):
+        return Markup(_table(lines))
     if all(ln.startswith("> ") for ln in lines):
         return Markup("<blockquote>" + "<br>".join(_inline(ln[2:]) for ln in lines) + "</blockquote>")
     if all(re.match(r"[-•] ", ln) for ln in lines):
         return Markup("<ul>" + "".join(f"<li>{_inline(ln[2:])}</li>" for ln in lines) + "</ul>")
+    if len(lines) > 1 and all(re.match(r"\d+\. ", ln) for ln in lines):
+        first = int(lines[0].split(".")[0])
+        start = f' start="{first}"' if first != 1 else ""
+        return Markup(f"<ol{start}>" + "".join(f"<li>{_inline(ln.split('. ', 1)[1])}</li>" for ln in lines) + "</ol>")
     return Markup("<p>" + "<br>".join(_inline(ln) for ln in lines) + "</p>")
 
 

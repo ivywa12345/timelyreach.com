@@ -49,3 +49,8 @@
 - robots.txt：`/login /search /new /admin /analytics /api/` 禁止抓取；`BLOCKED_BOTS`（Ahrefs、Semrush、MJ12、Bytespider、CCBot 等）整站禁止。搜索引擎和 AI 搜索爬虫（Googlebot、Bingbot、OAI-SearchBot、Claude-SearchBot、PerplexityBot）保留。robots.txt 只约束守规矩的爬虫，恶意流量要靠 Cloudflare 规则。
 - GA4：`navigator.webdriver` 为真（自动化浏览器）不发 GA/GTM。GA4 里“活跃用户 > 浏览量”多半是绕过本站脚本直接向 Google 发的垃圾事件（测量 ID 公开在页面里），在报告里按“主机名 = www.timelyreach.com”过滤。
 - 登录链接不再嵌套 `/login?next=/login?next=…`（`app.js` 的 `loginUrl()`）。
+
+## 后台编辑器（/admin，所见即所得）
+- 源码 `tools/editor/`（TipTap），改完要 `cd tools/editor && npm install && npm run build`，并提交生成的 `site/static/js/editor.bundle.js`（CI 不会编译它）。表单、草稿、发布逻辑在 `site/static/js/admin.js`。
+- 编辑器把内容存成正文段落标记（`format.js`），网站由 `build.py` 的 `rich_text()` 渲染，两边要一起改。支持：大/小标题、粗斜体、链接、引用、列表、编号、表格（第一行是表头）、图片+说明；`\*` 之类的反斜杠表示原样字符。
+- 粘贴的图片自动上传到 `site/static/uploads/`，一次一张（并行提交会冲突）；图没传完或失败时不允许发布。
