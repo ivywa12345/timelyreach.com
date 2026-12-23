@@ -1,0 +1,28 @@
+{
+ "key": "1c7ad874fa",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-mounts-massive-attack-on-kyiv-a-day-before-holiday-truce",
+ "title": "特朗普刚喊停火，俄罗斯就对基辅发动大规模袭击？",
+ "summary": "在特朗普推动的停火协议生效前夕，俄罗斯对乌克兰首都基辅及多个地区发动了大规模无人机与导弹攻击。",
+ "body": [
+  "在特朗普（Donald Trump）斡旋的假期停火协议即将生效的关键时刻，俄罗斯并没有停手，反而对乌克兰首都基辅（Kyiv）及其他多个地区发起了猛烈的无人机和导弹攻势。",
+  "## 停火前夜的猛攻",
+  "这次袭击发生的时间点非常敏感。虽然各方对特朗普主导的这项假期停火协议抱有期待，但俄军显然在协议正式生效前的最后窗口期，加大了打击力度。目前，袭击的具体伤亡和损毁情况还在进一步统计中。",
+  "## 对在美华人的影响",
+  "对于在美华人来说，东欧局势的动荡不仅可能影响全球能源价格和通胀预期，更触动着地缘政治的敏感神经。投资者需密切关注这一局势变化可能导致的金融市场波动，尤其是在圣诞假期前后的股市表现。此外，乌克兰战事的升级也可能继续干扰全球供应链，从而间接影响到美国国内的生活成本。"
+ ],
+ "tags": [
+  "俄乌冲突",
+  "特朗普",
+  "国际局势",
+  "基辅"
+ ],
+ "original_title": "Russia Mounts Massive Attack on Kyiv Before Truce Due to Start",
+ "lang": "en",
+ "published": "2026-12-23T05:59:59+00:00",
+ "created": "2026-12-23T13:43:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

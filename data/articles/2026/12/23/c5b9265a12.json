@@ -1,0 +1,27 @@
+{
+ "key": "c5b9265a12",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
+ "title": "美股涨势如虹，美国经济真的被“带飞”了吗？",
+ "summary": "华尔街日报分析指出，市场对未来增长的高预期正在提振美国经济，但与此同时，针对芯片行业的出口限制也引发了投资者的阵阵恐慌。",
+ "body": [
+  "最近华尔街又热闹起来了，投资者对经济前景的高预期像给经济打了强心针，不少分析认为，这种高涨的投资情绪正在实打实地拉动美国经济向前冲。",
+  "不过，硬币总有两面。在股市一片向好的同时，最新的政策风向让不少人捏了一把汗。特别是近期美国对芯片出口实施了更严厉的限制措施，这波操作直接让相关行业的投资者感到不安，毕竟全球科技供应链盘根错节，谁也拿不准这会给企业业绩带来多大波动。",
+  "对咱们在美华人来说，这种宏观层面的博弈其实挺直接地影响着钱袋子。不管是直接入市的股民，还是在科技行业工作的工程师，都需要盯紧这些政策动向。特别是科技行业的波动，往往预示着未来几年就业环境和薪酬走势的变化，保持关注、分散风险，成了当下保护资产的核心逻辑。"
+ ],
+ "tags": [
+  "美股",
+  "美国经济",
+  "科技行业",
+  "投资理财",
+  "芯片限令"
+ ],
+ "original_title": "Great Investing Expectations Are Boosting America’s Economy",
+ "lang": "en",
+ "published": "2026-12-23T11:31:00+00:00",
+ "created": "2026-12-23T13:44:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

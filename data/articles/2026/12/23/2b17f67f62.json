@@ -1,0 +1,27 @@
+{
+ "key": "2b17f67f62",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+ "title": "美股期指稳住了！芯片股止跌回升，大家都在等这个通胀数据",
+ "summary": "周三美国股市期指小幅上涨，英伟达等芯片股从前一天的跌势中回稳，市场正密切等待即将公布的关键PCE通胀数据。",
+ "body": [
+  "周三（当地时间），美国股市期指呈现小幅上涨态势。前一天遭遇下跌的英伟达公司（Nvidia Corp.）等芯片股终于止跌回稳，给市场带来了一丝喘息的机会。",
+  "目前，华尔街的交易员们都在屏息以待，等待美国即将发布的一项关键通胀数据——个人消费支出（PCE）物价指数。这项数据历来是美联储制定货币政策的重要参考依据，将直接影响市场对接下来利率走势的判断。",
+  "对在美华人来说，美股的波动和通胀数据直接关系到大家的退休金账户、投资理财收益，以及整体的经济环境。密切关注通胀走向，能帮我们更好地评估未来的借贷成本和市场风险。"
+ ],
+ "tags": [
+  "美股",
+  "通胀",
+  "芯片股",
+  "英伟达",
+  "海外华人"
+ ],
+ "original_title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+ "lang": "en",
+ "published": "2026-12-23T13:22:28+00:00",
+ "created": "2026-12-23T13:45:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

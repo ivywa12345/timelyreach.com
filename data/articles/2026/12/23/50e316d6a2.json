@@ -1,0 +1,26 @@
+{
+ "key": "50e316d6a2",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+ "title": "逛超市也要被“大数据杀熟”？美国零售商正申请黑科技专利",
+ "summary": "网购时的动态定价未来可能搬到实体店里。美国零售商正在申请专利，希望通过追踪顾客在店内的行为来实时调整商品价格。",
+ "body": [
+  "网购时常常遇到的“大数据杀熟”和动态定价，未来可能要开进你家门口的实体超市了。MarketWatch 报道称，许多大型零售连锁店正在申请新技术专利，打算把网上的追踪套路搬到线下果蔬区。",
+  "过去多年来，线上零售商一直通过数字追踪技术（Digital cookies）记录消费者的点击习惯。而现在，实体零售商则希望在现实的实体店里复制这种操作，通过各种新技术掌握消费者的逛街轨迹和购买偏好，并以此来制定店内的实时价格。",
+  "对于经常在美国生活的华人来说，这种趋势可能会直接影响到我们的日常开销。如果实体店也能像机票或网约车一样根据个人数据实时变价，以后去超市买菜可能真得像网购一样，得货比三家、看准时机再出手了，稍不注意钱包就要“大出血”。"
+ ],
+ "tags": [
+  "大数据杀熟",
+  "实体零售",
+  "消费安全",
+  "海外生活"
+ ],
+ "original_title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+ "lang": "en",
+ "published": "2026-12-23T13:30:00+00:00",
+ "created": "2026-12-23T13:44:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "9352e515fd",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology",
+ "title": "AI干活太快人类快看不过来了！这家大厂内部正在上演“人机赛跑”",
+ "summary": "人工智能独角兽Anthropic内部面临新挑战，自主AI代理（AI Agents）写代码和管运营的速度太快，人类研究人员快要跟不上监督的节奏了。",
+ "body": [
+  "最近，科技圈传出一个让人既焦虑又觉得科幻的消息——大名鼎鼎的AI初创公司Anthropic内部，人类快要管不住自家的AI了！",
+  "## 人类监督快要成瓶颈了",
+  "根据独立研究人员透露，Anthropic开发的自主系统现在已经能够自己写代码、甚至管理日常运营了。问题是，这些AI干活的速度和效率实在太高，导致人类员工在后面想要维持监督和审查，简直是用尽全力也跟不上节奏，人机之间的“速度差”越来越明显。",
+  "## 对海外华人的影响",
+  "对于身处海外、特别是从事科技和互联网行业的华人来说，这种现象绝对值得警惕。AI代理（AI Agents）从单纯的聊天工具升级为能自主干活的“数字员工”，正在以极高的速度重塑职场。这不仅意味着未来的工作效率会被无限拔高，也给咱们的职业规划敲响了警钟：如何从“干活的人”转型为“管AI的人”，将是保住饭碗的关键。"
+ ],
+ "tags": [
+  "Anthropic",
+  "人工智能",
+  "AI代理",
+  "职场变化",
+  "科技新闻"
+ ],
+ "original_title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+ "lang": "en",
+ "published": "2026-12-23T13:13:00+00:00",
+ "created": "2026-12-23T13:42:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

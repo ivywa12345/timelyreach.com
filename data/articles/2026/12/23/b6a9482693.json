@@ -1,0 +1,28 @@
+{
+ "key": "b6a9482693",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+ "title": "川普对芯片法案泼冷水，美股期货今早为啥没动静？",
+ "summary": "由于川普对芯片法案表态充满不确定性，加上原油价格下跌以及美联储看重的通胀数据超预期，美股期货市场今日开盘前表现平淡。",
+ "body": [
+  "今天美股开盘前的气氛有点微妙，股指期货基本上没什么波澜。这主要是因为川普（Donald Trump）对芯片法案（CHIPS Act）的态度引发了市场的不确定性，让科技股和相关板块的投资者心里直打鼓。",
+  "## 市场多空消息交织",
+  "除了芯片法案的变数外，今天金融市场上还有几个关键动向值得关注：\n- 原油价格出现下跌，原因是总统表示目前没有计划对伊朗进行即时打击\n- 美联储（Federal Reserve）最偏爱的通胀衡量指标表现得比预期要“火热”\n- **通胀数据超预期**意味着降息之路可能更加曲折",
+  "对于咱们海外华人来说，大盘这种不上不下的震荡行情，最考验投资耐心。特别是手里握着科技股或者半导体板块的朋友，政策风向一旦有变，波动就会加大。大家在资产配置上还是得稳字当头，随时留意后续的政策落地情况。"
+ ],
+ "tags": [
+  "美股",
+  "川普",
+  "芯片法案",
+  "通胀",
+  "原油"
+ ],
+ "original_title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill",
+ "lang": "en",
+ "published": "2026-12-23T09:52:56+00:00",
+ "created": "2026-12-23T13:41:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

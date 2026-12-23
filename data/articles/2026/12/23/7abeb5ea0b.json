@@ -1,0 +1,28 @@
+{
+ "key": "7abeb5ea0b",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/chinas-advantage-in-the-ai-race-15c6dbef?mod=rss_worldnews",
+ "title": "AI中美之争：为什么说中国实验室更有优势？",
+ "summary": "李开复在《华尔街日报》发表观点文章，分析了中国在AI竞赛中的独特优势，指出尽管中国实验室出于无奈而分享技术进展，但这种合作文化反而带来了意外的益处。",
+ "body": [
+  "人工智能领域的竞争日趋白热化，曾在科技界引发广泛讨论。创新工场（Sinovation Ventures）创始人李开复（Kai-Fu Lee）日前在《华尔街日报》（Wall Street Journal）撰文指出，中国在AI竞赛中拥有独特优势，其中一个关键就在于其独特的实验室合作文化。",
+  "## 独特的合作文化",
+  "文章指出，中国的AI实验室在技术推进方面展现出了极强的协同效应。虽然这种技术进展的共享在一定程度上是出于外部环境的无奈之举，但从长远来看，这种开放和协作的文化氛围反而转化为了一种实实在在的竞争优势，让相关团队能够更快地迭代和攻克技术难关。",
+  "对于关注人工智能发展的海外华人来说，中美两国在AI领域的不同发展路径和文化差异，不仅影响着全球科技格局的演变，也可能在未来对科技行业的就业趋势和商业创新产生深远影响。"
+ ],
+ "tags": [
+  "人工智能",
+  "中美科技战",
+  "李开复",
+  "华尔街日报",
+  "科技趋势"
+ ],
+ "original_title": "Opinion | China’s Advantage in the AI Race",
+ "lang": "en",
+ "published": "2026-12-22T21:00:00+00:00",
+ "created": "2026-12-23T13:46:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

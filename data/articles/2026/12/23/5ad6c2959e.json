@@ -1,0 +1,27 @@
+{
+ "key": "5ad6c2959e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico",
+ "title": "墨西哥通胀突然飙升至两年新高，央行降息悬了？",
+ "summary": "墨西哥12月上旬的年通胀率创下两年来的最高水平，这给计划长期维持利率不变的墨西哥央行（Banxico）敲响了警钟。",
+ "body": [
+  "近期准备关注墨西哥经济动向的朋友们注意了，墨西哥的物价又往上涨了。根据彭博社（Bloomberg）报道，在12月上旬，墨西哥的年度通胀率加速上升，达到了两年来的最高点。",
+  "## 通胀升温压力大",
+  "这次通胀数据表现亮眼但也让人捏把汗，直接给当地的政策制定者们出了个难题。此前，墨西哥央行（Banxico）曾承诺要在较长一段时间内保持利率稳定，但面对突然飙升的通胀，未来的货币政策走向可能会面临新的变数和考验。",
+  "对于在墨西哥投资、生活或有商业往来的华人来说，通胀率走高意味着生活成本可能进一步增加，同时也需要密切关注当地汇率和利率政策的后续变化，及时调整资产配置。"
+ ],
+ "tags": [
+  "墨西哥经济",
+  "通胀",
+  "墨西哥央行",
+  "海外财经"
+ ],
+ "original_title": "Mexico Inflation Soars to Two-Year High in Test for Banxico",
+ "lang": "en",
+ "published": "2026-12-23T12:17:17+00:00",
+ "created": "2026-12-23T13:47:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
