@@ -1,0 +1,30 @@
+{
+ "key": "a30c76d420",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+ "title": "天天盯着AI干活，软件工程师成“保姆”了？",
+ "summary": "AI浪潮下，不少程序员正陷入职业身份危机：原本写代码的他们，现在却把大把时间花在“伺候”AI代理上，引发了行业内的吐槽。",
+ "body": [
+  "最近科技圈传出一个扎心的声音：软件工程师（Software Engineer）们的日常正在发生剧变。很多程序员抱怨，他们现在的工作重心不再是自己敲代码，而是变成了给AI“当保姆”，整天盯着AI自动生成的代码看，生怕出错。",
+  "## 程序员的身份尴尬",
+  "现在的硅谷办公室里，大家讨论的不再是复杂的算法，而是如何调试AI代理（AI agents）。不少从业者对此感到焦虑，觉得自己的核心竞争力正在被稀释。有人吐槽道：“这里已经没人正儿八经写代码了，大家都在盯着屏幕里的AI干活。”",
+  "## 两极分化的看法",
+  "不过，并不是所有人都对这种转变感到沮丧。虽然一部分人对于每天做AI的“监工”感到深恶痛绝，但也有另一部分工程师认为这是一个转型的契机。这部分人开始把精力转向更宏大的产品设计和系统架构上，试图跳出简单的码农思维，往产品经理或架构师的方向靠拢。",
+  "对于在美从事科技行业的华人来说，这波趋势意味着我们要么得拥抱AI，**成为利用工具的“指挥官”**，要么就得重新评估自己的技术护城河。当纯粹的码字工作变得廉价，如何利用AI提升产出，或许才是未来几年保住饭碗的关键所在。"
+ ],
+ "tags": [
+  "程序员",
+  "AI",
+  "职业发展",
+  "硅谷",
+  "科技行业"
+ ],
+ "original_title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+ "lang": "en",
+ "published": "2026-12-23T17:12:00+00:00",
+ "created": "2026-12-23T17:38:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

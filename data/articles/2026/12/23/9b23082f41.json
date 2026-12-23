@@ -1,0 +1,28 @@
+{
+ "key": "9b23082f41",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
+ "title": "通胀比预想更顽固？美股高位震荡，川普又给芯片法案添“变数”",
+ "summary": "11月PCE通胀数据小幅超预期，美股表现平淡，加上川普对芯片法案的最新言论，市场风向开始变得扑朔迷离。",
+ "body": [
+  "周三美股表现有点“闹心”，原本市场期待通胀降温能为行情添把火，结果刚出炉的11月个人消费支出（PCE）物价指数显示，通胀比预想的还要稍微“烫手”一点。这组美联储最看重的通胀数据，直接给市场的降息预期泼了一盆冷水。",
+  "除了通胀数据作祟，半导体板块也因为政治因素陷入波动。美国候任总统川普（Donald Trump）近日对旨在扶持本土芯片制造的《芯片与科学法案》（CHIPS Act）表达了不确定态度，引发了华尔街对行业补贴政策未来走向的担忧。",
+  "## 市场前景与华人影响",
+  "目前市场呈现出一种“钝化”状态，纳斯达克指数在数据发布后出现下滑，投资者正密切关注美联储后续的利率决策。对于在美华人来说，通胀的反复意味着生活成本——特别是超市购物和日常消费，可能还要在**高位继续徘徊一段时间**。如果你持有科技股或是在芯片相关领域工作，近期的政策不确定性可能会带来账户市值的波动，建议大家在资产配置上多留一份心眼，别被短期消息面带着跑。"
+ ],
+ "tags": [
+  "美股",
+  "通胀",
+  "川普",
+  "芯片法案",
+  "财经分析"
+ ],
+ "original_title": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+ "lang": "en",
+ "published": "2026-12-23T14:49:00+00:00",
+ "created": "2026-12-23T17:39:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

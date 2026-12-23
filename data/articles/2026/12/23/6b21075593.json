@@ -1,0 +1,25 @@
+{
+ "key": "6b21075593",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/what-can-republicans-do-on-affordability-a127fc62?mod=rss_opinion",
+ "title": "共和党人到底怎么帮老百姓的钱包解压？",
+ "summary": "华尔街日报发表评论指出，信奉劳动价值的共和党人需要向民众解释，如何才能让普通人的薪水重新撑起一个家。",
+ "body": [
+  "最近美国物价让人头大，选民最关心的就是生活成本问题。华尔街日报发表了一篇评论文章指出，一个信奉劳动尊严的政党，必须切实向普通老百姓说清楚，怎么才能让一笔普通的工资重新买得起房、养得起家。",
+  "对于在海外辛苦打拼、关心钱包和家庭开支的华人来说，政客们空喊口号已经不管用了，大家更想看到实实在在能减轻生活负担、让普通收入过上好日子的政策落地。"
+ ],
+ "tags": [
+  "美国经济",
+  "生活成本",
+  "共和党",
+  "通货膨胀"
+ ],
+ "original_title": "What Can Republicans Do on Affordability?",
+ "lang": "en",
+ "published": "2026-12-23T17:31:00+00:00",
+ "created": "2026-12-23T17:35:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

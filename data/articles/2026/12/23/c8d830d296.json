@@ -1,0 +1,24 @@
+{
+ "key": "c8d830d296",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
+ "title": "欧洲酒企迎来好日子？分析师：新一年啤酒比烈酒更吃香！",
+ "summary": "根据投行伯恩斯坦（Bernstein）的分析，欧洲酒类制造商在新的一年将迎来持续复苏，其中啤酒的表现预计将优于烈酒。",
+ "body": [
+  "知名投行伯恩斯坦（Bernstein）近日发布报告指出，欧洲的酒类生产商可以期待在新的一年里延续复苏势头，不过不同品类的表现会有所分化，其中啤酒在竞争中略胜一筹，表现将优于烈酒（spirits）。"
+ ],
+ "tags": [
+  "欧洲经济",
+  "酒类市场",
+  "商业动态",
+  "投资风向"
+ ],
+ "original_title": "Europe’s Booze Makers Can Keep the Good Times Going",
+ "lang": "en",
+ "published": "2026-12-23T10:29:00+00:00",
+ "created": "2026-12-23T17:37:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

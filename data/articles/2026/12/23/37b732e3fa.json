@@ -1,0 +1,26 @@
+{
+ "key": "37b732e3fa",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
+ "title": "俄罗斯油价终于涨不动了？背后原因竟然是这个！",
+ "summary": "俄罗斯汽油零售价格创下五周以来最慢涨幅，主要由于近期针对炼油厂的袭击减少，使得部分设施得以恢复生产。",
+ "body": [
+  "最近开车的小伙伴可能发现油价没那么疯长了。彭博社消息称，由于近期乌克兰对俄罗斯炼油厂的袭击减少，俄罗斯国内的汽油零售价格迎来了五周以来的最慢涨幅，炼油产能也总算喘了一口气开始恢复。",
+  "根据当地官方统计数据，这次油价涨幅放缓直接得益于部分受损炼油厂完成维修并重新投入运营。此前，由于多处石油加工设施遭到袭击，俄罗斯国内的燃油供应一度吃紧，导致价格不断攀升。",
+  "虽然这只是远在东欧的能源市场波动，但全球原油和成品油供应链环环相扣，国际油价的任何风吹草动，最终都可能通过全球市场传导到大家的加油钱包里。海外华人平时也需要多留意国际能源走势，提前做好生活成本的规划。"
+ ],
+ "tags": [
+  "俄罗斯油价",
+  "国际油市",
+  "能源供应",
+  "海外生活"
+ ],
+ "original_title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
+ "lang": "en",
+ "published": "2026-12-23T17:21:47+00:00",
+ "created": "2026-12-23T17:36:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

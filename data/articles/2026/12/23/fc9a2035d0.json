@@ -1,0 +1,25 @@
+{
+ "key": "fc9a2035d0",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+ "title": "谁是 2026 年的最佳 CEO？经济学人帮你盘点",
+ "summary": "《经济学人》最新评估了全球表现最顶尖的首席执行官（CEO），引发外界关注。",
+ "body": [
+  "知名媒体《经济学人》（The Economist）最近发布了一项评估，专门审视和评判了全球各大企业中表现最出色的首席执行官（CEO），引发了商业圈的热议。这次评估主要聚焦于这些掌门人在复杂经济环境下的领导能力和业绩表现。",
+  "对于关注全球商业动态、职场发展以及海外投资的华人来说，顶尖企业领袖的决策往往直接影响着行业风向和就业市场。了解这些优秀 CEO 的管理之道，也能为我们观察全球经济走向提供一个独特的视角。"
+ ],
+ "tags": [
+  "经济学人",
+  "CEO",
+  "商业领袖",
+  "全球经济"
+ ],
+ "original_title": "Who was the best CEO of 2026?",
+ "lang": "en",
+ "published": "2026-12-23T15:32:48+00:00",
+ "created": "2026-12-23T17:35:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "d606168091",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_lifestyle",
+ "title": "AI正在杀手工作？真相可能和你想的不一样",
+ "summary": "华尔街日报最新分析指出，AI正在改变就业市场，但其冲击方式并非人们预期的那样。同时，企业高管对网络攻击感到恐慌，而一位CEO的意外离世也凸显了企业接班人规划的重要性。",
+ "body": [
+  "最近大家都在聊AI抢饭碗的事，不过华尔街日报的专栏文章指出，AI对工作岗位的冲击，其实和我们想象的不太一样。",
+  "与此同时，企业老板们现在正为频发的网络攻击急得团团转，而某位CEO的突然离世，也给所有公司敲响了警钟，再次说明了做好接班人规划到底有多重要。",
+  "对于身在海外的华人打工人来说，技术变革和职场竞争正在加速，无论是日常工作的饭碗保卫战，还是关注所在公司的运营风险，都需要我们多留个心眼，提前做好职业规划和应对准备。"
+ ],
+ "tags": [
+  "人工智能",
+  "职场发展",
+  "网络安全",
+  "企业管理"
+ ],
+ "original_title": "AI Is Killing Jobs, Just Not in the Way We Expected",
+ "lang": "en",
+ "published": "2026-12-23T15:55:00+00:00",
+ "created": "2026-12-23T17:35:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

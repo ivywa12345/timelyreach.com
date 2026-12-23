@@ -1,0 +1,28 @@
+{
+ "key": "16fdb6bcb3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
+ "title": "美国通胀数据一出，中美欧债券收益率全线飙升！",
+ "summary": "美国最新PCE通胀数据公布后，引发全球债券市场震动，美债和欧洲国债收益率双双攀升。",
+ "body": [
+  "美国最新个人消费支出（PCE）数据公布后，全球债券市场迎来一波震动，美债和欧洲国债收益率双双走高。",
+  "## 债券收益率飙升",
+  "- 10年期美国国债收益率一度冲高至 **5.032%** 后才有所回落\n- 10年期德国国债收益率从先前的 3.252% 上升至 3.260%",
+  "对于在美华人来说，国债收益率的波动往往会直接传导至房贷、车贷等各类消费贷款利率，进而影响到大家的日常生活成本和投资理财回报。"
+ ],
+ "tags": [
+  "美债收益率",
+  "PCE数据",
+  "通胀",
+  "欧洲国债",
+  "华尔街日报"
+ ],
+ "original_title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+ "lang": "en",
+ "published": "2026-12-23T15:03:00+00:00",
+ "created": "2026-12-23T17:35:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

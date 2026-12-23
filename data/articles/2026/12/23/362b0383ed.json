@@ -1,0 +1,28 @@
+{
+ "key": "362b0383ed",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation",
+ "title": "特朗普暗示要否决芯片禁令？这葫芦里卖的什么药？",
+ "summary": "特朗普近期对旨在限制中国获取高端AI芯片及设备的相关法案表达了保留意见，引发各界关注。",
+ "body": [
+  "针对限制中国获取人工智能（AI）芯片及尖端制造设备的法案，特朗普（Donald Trump）近期释放出了可能行使否决权的信号。虽然该法案最终大概率仍会生效，但特朗普此举显然是为了在当前敏感时期，给中美之间紧绷的局势留出一丝缓冲空间。",
+  "## 芯片战风向突变？",
+  "彭博社（Bloomberg）分析指出，这一动作背后的核心考量，是特朗普试图在对华强硬政策与避免激进对抗引发贸易报复之间寻找微妙的平衡。目前中国方面也在密切评估对相关限制政策的报复方案，而特朗普的这一表态，实际上是在给双方的博弈留出回旋余地。",
+  "对于在美华人来说，这一消息意义重大。半导体产业的波动不仅直接关系到硅谷科技公司的股价与就业，更关乎供应链的稳定。若法案最终受阻或修改，或许能暂时缓解科技行业的“制裁焦虑”，但中美在关键技术领域的博弈依然是悬在海外华人职场和投资头上的**长期不确定因素**。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片战",
+  "中美关系",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation",
+ "lang": "en",
+ "published": "2026-12-23T16:45:49+00:00",
+ "created": "2026-12-23T17:38:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
