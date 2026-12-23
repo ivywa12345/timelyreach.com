@@ -1,0 +1,26 @@
+{
+ "key": "8361a84176",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "中时新闻网",
+ "source_url": "https://www.wenxuecity.com/news/2026/12/23/126875272.html",
+ "title": "Anthropic限制Claude协助训练模型引反弹",
+ "summary": "Anthropic以安全为由限制Claude协助研究训练新模型，引发科技界反弹，有投资人将Claude从自家产品中移除。",
+ "body": [
+  "人工智能公司Anthropic以安全为由，限制旗下聊天机器人Claude协助用户研究如何训练新模型，引发科技界反弹。据《纽约邮报》报道，Anthropic于18日宣布，最新版Claude将拒绝协助用户研究如何从零开始训练语言模型，称若协助开发更强大的AI，可能助长一场人类无法控制的智慧爆炸。",
+  "这项限制已纳入21日推出的Claude Opus 5.6，用户若要求协助设计新的语言模型，系统可能将对话切换至能力较弱的旧版本。Anthropic估计，受新规影响的对话不到千分之一。消息公布隔天，勒昆在社交平台X写下“是时候跟Claude说再见了”，英伟达的AI官方账号也表示不明白为什么有人想限制研究。",
+  "比特币投资人庞普利亚诺从旗下个人理财App“Silvia”移除Claude，称执行长阿莫迪和公司都不可信。生技新创公司Ligandal创始人华森称，Claude曾把团队为实验挑选的化合物全部换掉，导致一轮实验全毁、损失约1万美元；该公司一年在Anthropic服务上花费5万至10万美元，已于12月12日前取消全部4份Claude Max订阅。",
+  "Anthropic共同创始人麦坎德利许坦承，公司6月采用的一项防护措施曾使部分回答品质下降，用户起初未收到提示，公司随后才加上提醒。他强调公司没有训练Claude去破坏用户工作。名为“NO CLAUDE”的授权条款3天已有逾1000个GitHub项目采用。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "人工智能"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-23T13:50:38+00:00",
+ "created": "2026-12-23T19:42:48+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
