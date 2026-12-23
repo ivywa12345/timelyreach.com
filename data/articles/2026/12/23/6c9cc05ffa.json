@@ -1,0 +1,24 @@
+{
+ "key": "6c9cc05ffa",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2135706233495589010",
+ "title": "法国银行网络攻击或损失2.35亿美元",
+ "summary": "据检察官说法，法国银行Crédit Mutuel Arkéa在11月一次网络攻击中可能损失高达2.35亿美元，黑客经第三方IT供应商漏洞入侵并将资金转为加密货币。",
+ "body": [
+  "据检察官说法，法国银行Crédit Mutuel Arkéa在11月一次网络攻击中可能损失高达2.35亿美元。",
+  "据《回声报》，黑客通过第三方IT供应商的漏洞入侵，并将资金转换为加密货币。该行最初称损失为1.07亿美元。"
+ ],
+ "tags": [
+  "银行",
+  "网络攻击",
+  "加密货币"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-23T11:57:00+00:00",
+ "created": "2026-12-23T15:22:14+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
