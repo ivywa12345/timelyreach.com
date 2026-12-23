@@ -218,7 +218,9 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 700; line-height
 .btn:disabled { opacity: .5; cursor: default; }
 .btn-small { padding: 5px 10px; font-size: .78rem; }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--rule); }
-.btn-github { width: 100%; padding: 11px; }
+.btn-oauth { display: flex; width: 100%; padding: 11px; }
+.btn-oauth + .btn-oauth { margin-top: 14px; }
+.btn-google { background: #fff; color: #1f1f1f; border-color: #747775; }
 .divider { text-align: center; color: var(--muted); margin: 18px 0 6px; font-size: .85rem; position: relative; }
 .divider::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--rule); }
 .divider span { background: var(--bg); padding: 0 10px; position: relative; }
@@ -287,4 +289,3 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 700; line-height
 .more-list a { font-family: var(--serif); font-size: 1.05rem; font-weight: 700; line-height: 1.45; }
 .more-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .pw-login { margin-top: 18px; } .pw-login summary { cursor: pointer; color: var(--muted); font-size: .9rem; margin-bottom: 8px; }
-.btn-google { display: block; width: 100%; margin-bottom: 10px; }
