@@ -1,0 +1,26 @@
+{
+ "key": "500efdcc90",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
+ "title": "天然气库存大降！今年供暖季首个三位数消耗来了",
+ "summary": "美国能源信息署（EIA）最新数据显示，上周美国天然气库存大幅减少101 Bcf（十亿立方英尺），创下本供暖季首次三位数降幅，不过整体库存仍高于五年平均水平。受此影响，天然气期货价格在数据公布后继续走低。",
+ "body": [
+  "美国能源信息署（EIA）公布的最新数据显示，上周美国天然气库存大幅下降了 **101 Bcf**（十亿立方英尺）。这也是今年供暖季迎来的首次三位数消耗，显示随着天气变冷，取暖用气需求正在显著上升。",
+  "不过，虽然单周消耗量不小，但由于此前基数较高，目前的天然气总库存量依然高于五年平均水平。受这份库存报告影响，天然气期货价格在数据出炉后继续保持走低态势。",
+  "对于咱们海外华人民众来说，能源价格变动直接关系到每个月的冷暖气账单。虽然目前库存依然充足、短期内价格承压走低，但随着严冬深入，取暖成本依然是大家需要关注的民生开支。"
+ ],
+ "tags": [
+  "天然气",
+  "美国能源",
+  "取暖费",
+  "财经快讯"
+ ],
+ "original_title": "U.S. Natural Gas Inventories Post 101 Bcf Weekly Draw",
+ "lang": "en",
+ "published": "2026-12-23T18:10:00+00:00",
+ "created": "2026-12-23T19:59:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

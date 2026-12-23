@@ -1,0 +1,26 @@
+{
+ "key": "7ed001cf0f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+ "title": "美通胀数据意外“爆表”，美元应声上涨！",
+ "summary": "美国11月个人消费支出（PCE）物价指数超出预期，导致美元汇率出现显著上涨。",
+ "body": [
+  "美国最新的通胀数据新鲜出炉，结果有点出人意料。根据美国商务部发布的11月个人消费支出（PCE）物价指数，数据表现比市场预期的要热，这直接推高了美元的行情。",
+  "PCE是美联储非常看重的一个通胀指标。这次数据“超预期”意味着物价上涨的压力依然存在，这让原本预期美联储会持续降息的投资者感到纠结，美元也因此走强。",
+  "对于咱们在美华人来说，美元走强通常意味着回国换汇时能换到的钱变少了。如果未来利率长期维持在高位，不仅房贷利息压力难减，信用卡消费的成本也会水涨船高，大家在个人理财和消费计划上还是得留个心眼。"
+ ],
+ "tags": [
+  "美元",
+  "通胀",
+  "财经资讯",
+  "美国经济"
+ ],
+ "original_title": "Dollar Rises After U.S. Inflation Data",
+ "lang": "en",
+ "published": "2026-12-23T14:34:00+00:00",
+ "created": "2026-12-23T20:01:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

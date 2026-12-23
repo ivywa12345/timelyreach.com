@@ -1,0 +1,26 @@
+{
+ "key": "d53cd404fd",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
+ "title": "通胀数据超预期，金价竟然没跌反而涨了？",
+ "summary": "美国最新PCE通胀数据高于预期，美元和美债收益率双双走高，但黄金期货却顶住压力逆势收涨。",
+ "body": [
+  "美国最新公布的个人消费支出（PCE）通胀数据表现超预期，本来让黄金期货盘面捏了一把汗，甚至出现了一波回落。不过，市场很快消化了这波情绪，黄金最终顶住了美元走强和美债收益率上升的双重压力，强势收高。",
+  "> \"黄金期货在经历PCE引发的下跌后迅速企稳，展现出意外的韧性。\"",
+  "对于经常关注资产配置的海外华人来说，通胀数据和美元走势直接关系到大家的钱包。近期贵金属市场的这种“抗跌”表现，说明避险资金对黄金依然保持着相当高的热情。如果你最近有资产配置或保值增值的需求，不妨多盯紧这些关键经济指标的动态。"
+ ],
+ "tags": [
+  "黄金期货",
+  "PCE通胀",
+  "美联储",
+  "资产配置"
+ ],
+ "original_title": "Gold Futures Edge Up After PCE-Induced Dip",
+ "lang": "en",
+ "published": "2026-12-23T19:06:00+00:00",
+ "created": "2026-12-23T19:57:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

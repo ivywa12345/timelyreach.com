@@ -1,0 +1,30 @@
+{
+ "key": "64fa0a380d",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?mod=rss_worldnews",
+ "title": "SpaceX承认：我们确实限速了乌军无人机！",
+ "summary": "马斯克的SpaceX公司承认，其为乌克兰军队提供、由五角大楼资助的星链服务，从设计之初就压根没打算用来覆盖无人机。",
+ "body": [
+  "近日，马斯克（Elon Musk）旗下的太空探索技术公司（SpaceX）公开承认，他们确实对乌克兰军队使用的卫星互联网服务进行了限速和管控，原因是该服务原本就不是为了支持无人机作战而设计的。",
+  "## 划清界限的背后",
+  "这起事件源于此前引发关注的乌军无人机通信受限问题。作为美国国防部合同的一部分，SpaceX向乌克兰提供的大量终端原本旨在保障前线的基础通信与网络连接。",
+  "但随着俄乌冲突中无人机的大规模广泛应用，乌军开始试图利用这些高速卫星网络来引导和操控无人机进行侦察与打击。对此，SpaceX方面明确表示，公司的初衷与合同规定均不包含支持武器化无人机的远程操控，因此采取了技术限制手段来防止服务被滥用。",
+  "## 对科技与战争的思考",
+  "这桩新闻再次把民间商业科技公司卷入地缘政治冲突的漩涡推到了风口浪尖。当私人商业卫星网络成为现代战争的关键基础设施时，科技巨头的政策边界究竟该划在哪里，也引发了外界的持续热议。"
+ ],
+ "tags": [
+  "SpaceX",
+  "马斯克",
+  "乌克兰",
+  "无人机",
+  "卫星互联网"
+ ],
+ "original_title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+ "lang": "en",
+ "published": "2026-12-23T19:12:00+00:00",
+ "created": "2026-12-23T19:57:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

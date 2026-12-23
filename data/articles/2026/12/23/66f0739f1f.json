@@ -1,0 +1,26 @@
+{
+ "key": "66f0739f1f",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/how-the-ndaa-unraveled-6c0ef7b0?mod=rss_opinion",
+ "title": "两党又谈崩了？国防授权法案为何卡壳",
+ "summary": "华尔街日报专栏作家 Kimberley A. Strassel 分析了年度《国防授权法案》（NDAA）为何在国会陷入僵局，两党在关键议题上的争执导致这一重要立法进展受阻。",
+ "body": [
+  "近日据《华尔街日报》专栏作家 Kimberley A. Strassel 报道，备受关注的年度《国防授权法案》（National Defense Authorization Act, 简称 NDAA）在国会推进过程中遭遇重大阻碍，两党围绕法案内容的博弈导致其最终未能顺利通过。",
+  "作为美国国会每年必须通过的关键立法之一，国防授权法案原本旨在确定五角大楼的年度预算和政策重点。然而，今年的审议过程却因附加了大量政治争端而变得异常艰难，各方在核心政策和资金分配上迟迟无法达成妥协。",
+  "对于关注美国政治动向的海外华人和留学生来说，国会立法陷入僵局往往意味着政府运作和相关预算的不确定性增加。我们将持续关注该法案后续是否会通过妥协重新回到立法议程上来。"
+ ],
+ "tags": [
+  "美国政治",
+  "国会",
+  "国防授权法案",
+  "华尔街日报"
+ ],
+ "original_title": "How the NDAA Unraveled",
+ "lang": "en",
+ "published": "2026-12-23T18:26:00+00:00",
+ "created": "2026-12-23T19:58:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

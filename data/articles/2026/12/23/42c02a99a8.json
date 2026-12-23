@@ -1,0 +1,30 @@
+{
+ "key": "42c02a99a8",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/23/us-news/dhs-fires-ice-officer-who-fatally-shot-colombian-man-in-maine/",
+ "title": "在缅因州枪杀哥伦比亚男子，美国国土安全部开除了这名ICE特工",
+ "summary": "美国国土安全部（DHS）已正式解雇了今年7月在缅因州枪杀一名哥伦比亚籍男子的移民和海关执法局（ICE）特工。死者当时并非执法目标，此案此前已引发当地广泛抗议和对执法部门背景审查的强烈质疑。",
+ "body": [
+  "今年7月，美国移民和海关执法局（ICE）特工大卫·布鲁耶特（David Brouillette）在缅因州比迪福德（Biddeford）自家车位附近，开枪打死了25岁的哥伦比亚男子霍安·塞巴斯蒂安·杜兰·格雷罗（Johan Sebastián Durán Guerrero）。国土安全部高级官员周三证实，涉案特工目前已被开除。",
+  "## 并非执法目标 引发广泛抗议",
+  "缅因州官方事后证实，死者杜兰·格雷罗根本不是当日ICE执法行动的目标，身上也没有驱逐令。他生前是一名送货司机，有合法的工卡和待审的庇护申请。事发时，执法人员正在监视另一个地址，布鲁耶特供称因怀疑对方试图逃跑而开枪，但现场目击者和监控视频对执法过程提出了质疑。",
+  "## 涉事特工背景遭家属痛批",
+  "受害者家属的代理律师本杰明·吉德恩（Benjamin Gideon）指出，官方的开除决定“迟到了五个多月”。国土安全部表示，布鲁耶特被解雇的官方原因是“违规使用官方数据库”。美联社此前报道显示，布鲁耶特的多位亲属曾爆料称他有精神健康问题和暴力倾向，这让外界对ICE在大规模招聘时的背景审查机制产生了强烈质疑。",
+  "> “从他们的角度来看，布鲁耶特被解雇来得太晚了，政府此举似乎是为了与其划清界限，以避免更多负面影响。”\n> —— 死者家属律师 Benjamin Gideon"
+ ],
+ "tags": [
+  "移民执法",
+  "ICE",
+  "缅因州",
+  "美国新闻",
+  "突发快讯"
+ ],
+ "original_title": "DHS fires ICE officer who fatally shot Colombian man in Maine",
+ "lang": "en",
+ "published": "2026-12-23T19:55:41+00:00",
+ "created": "2026-12-23T19:58:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

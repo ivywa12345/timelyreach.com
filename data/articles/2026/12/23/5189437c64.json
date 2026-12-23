@@ -1,0 +1,26 @@
+{
+ "key": "5189437c64",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+ "title": "星链在乌克兰“限速”惹争议，SpaceX终于出来解释了",
+ "summary": "针对去年10月限制乌克兰境内星链服务速度一事，SpaceX首次披露了更多细节，此举正值美国民主党议员即将掌控关键国会委员会之际。",
+ "body": [
+  "SpaceX最近终于开口，回应了去年10月削减乌克兰星链（Starlink）服务速度的争议。这事儿在当时闹得沸沸扬扬，甚至引来了不少国会议员的强烈不满。",
+  "随着美国国会权力的更迭，民主党议员即将接管多个关键委员会。对于SpaceX来说，在这个节骨眼上把事情交代清楚，显然是为了应对未来可能面临的监管压力。",
+  "目前，SpaceX虽然没有公布具体的限制原因，但这件事反映出太空通信服务在战争背景下的复杂性。作为科技巨头，SpaceX的一举一动不仅影响着战场态势，也直接触动了华盛顿的敏感神经。"
+ ],
+ "tags": [
+  "SpaceX",
+  "星链",
+  "乌克兰",
+  "科技新闻"
+ ],
+ "original_title": "SpaceX Offers More Detail on Why It Slowed Starlink in Ukraine",
+ "lang": "en",
+ "published": "2026-12-23T18:40:11+00:00",
+ "created": "2026-12-23T20:01:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

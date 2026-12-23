@@ -1,0 +1,26 @@
+{
+ "key": "ac149c4de7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+ "title": "智利铜矿因污染水源被无限期叫停",
+ "summary": "智利矿业监管机构下令英美资源集团（Anglo American Plc）旗下的铜矿无限期停产，直到落实纠正措施确保安全运营，此前该矿引发的环境危机已污染了圣地亚哥的供水水道。",
+ "body": [
+  "近日，智利矿业监管机构对英美资源集团（Anglo American Plc）旗下的铜矿采取了强硬措施，下令该矿**无限期停产**，直到彻底落实保障安全运营的纠正措施。这是智利政府针对该国首都圣地亚哥供水水道遭污染的环境危机，所升级的一项重要监管回应。",
+  "据了解，此前该矿引发的环境污染问题已经影响到了当地的水源供应，给圣地亚哥居民的日常生活带来了隐患。为了防止事态进一步恶化，监管部门决定不再容忍，直接开出了“不达标不复工”的硬性罚单。",
+  "近年来，海外矿业巨头在拉美等地的环保和安全合规问题备受当地政府和民众关注。对于在海外投资和生活的人士来说，环保违规不仅会导致企业面临巨额损失和停产整顿，也可能对当地的公用设施和社区安全产生连锁反应。"
+ ],
+ "tags": [
+  "英美资源集团",
+  "智利铜矿",
+  "环境污染",
+  "海外矿业"
+ ],
+ "original_title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+ "lang": "en",
+ "published": "2026-12-23T18:53:05+00:00",
+ "created": "2026-12-23T19:59:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

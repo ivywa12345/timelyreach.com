@@ -1,0 +1,25 @@
+{
+ "key": "f3c9d2d0cd",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/unraveling-the-economics-behind-a-sweater-05ce63db?mod=rss_opinion",
+ "title": "一件毛衣背后的经济学，到底是谁在赚钱？",
+ "summary": "华尔街日报通过分析一件毛衣的经济账，揭示了生产链条中资本和机器所有权的核心作用。",
+ "body": [
+  "平时大家买毛衣时，可能很少想过这件衣服背后到底是谁在真正赚钱。华尔街日报（The Wall Street Journal）最近的一篇报道指出，要想搞懂这件毛衣的经济账，最核心的一点就是去问一个问题：**到底是谁拥有这些机器？**",
+  "在服装制造的漫长链条中，从羊毛的采买、纺纱到最终织造成衣，每一个环节都离不开大量昂贵的工业设备。谁掌握了生产机器，谁就能在整个利润分配中占据主导地位，这也决定了全球供应链的财富流向。"
+ ],
+ "tags": [
+  "经济学",
+  "供应链",
+  "毛衣背后的故事",
+  "华尔街日报"
+ ],
+ "original_title": "Unraveling the Economics Behind a Sweater",
+ "lang": "en",
+ "published": "2026-12-23T17:40:00+00:00",
+ "created": "2026-12-23T19:59:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
