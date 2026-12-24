@@ -1,0 +1,28 @@
+{
+ "key": "2b79335788",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/tariffs-aim-at-canada-hit-an-american-small-business-5fa96530?mod=rss_opinion",
+ "title": "关税大棒砸向加墨？美国中小企业先撑不住了",
+ "summary": "美国水溶性纸张企业 SmartSolve Industries 本来迎来了最好的一年，却突然收到高达 15 万美元的关税账单，面临严峻经营压力。",
+ "body": [
+  "美国水溶性纸张企业 SmartSolve Industries 本来迎来了公司史上生意最好的一年，直到一张突如其来的 15 万美元关税账单寄到手里，让他们的好日子差点戛然而止。",
+  "## 关税大棒误伤本土企业",
+  "SmartSolve Industries 创始人乔纳森·雅库布沃斯（Jonathan Jakubowski）怎么也没想到，原本针对加拿大等国的关税政策，最终却狠狠砸向了他们这家美国本土的小微企业，让他们的供应链成本飙升。",
+  "## 在美华人的现实影响",
+  "这件事也给在美做生意或从事进出口贸易的华人敲响了警钟：在大国贸易摩擦和关税政策的大背景下，**供应链成本波动**往往会最先传导到中小企业身上，直接影响到大家的利润甚至饭碗。"
+ ],
+ "tags": [
+  "美国经济",
+  "关税政策",
+  "中小企业",
+  "供应链"
+ ],
+ "original_title": "Tariffs Aim at Canada, Hit an American Small Business",
+ "lang": "en",
+ "published": "2026-12-23T22:43:00+00:00",
+ "created": "2026-12-24T17:29:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "a86cf7af22",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+ "title": "靠上摩根士丹利大树，三菱日联证券要发力了！",
+ "summary": "三菱日联金融集团（MUFG）高管透露，未来三年计划将日本国内核心证券业务的收入提升40%以上，主要靠深化与摩根士丹利（Morgan Stanley）的战略合作。",
+ "body": [
+  "三菱日联金融集团（Mitsubishi UFJ Financial Group Inc.，简称MUFG）的一位高管近日表示，他们正把目光投向更高的目标，计划在未来三年内，把旗下主要证券业务在日本本土的收入大幅提升 **40%以上**。",
+  "能有这么大的底气，关键在于他们计划进一步深化与美国华尔街巨头摩根士丹利（Morgan Stanley）的战略联盟，借助对方的实力和资源来拓展日本国内市场。"
+ ],
+ "tags": [
+  "三菱日联",
+  "摩根士丹利",
+  "日本金融",
+  "券商业务"
+ ],
+ "original_title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+ "lang": "en",
+ "published": "2026-12-24T15:00:00+00:00",
+ "created": "2026-12-24T17:30:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

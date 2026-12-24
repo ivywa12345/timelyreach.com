@@ -1,0 +1,26 @@
+{
+ "key": "65d379b861",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+ "title": "中东局势降温，国际油价节前继续跌！",
+ "summary": "由于市场对中东局势短期升级的担忧有所缓解，加之节前交易清淡，国际油价期货价格进一步下跌。",
+ "body": [
+  "节前的国际油市有点冷清，油价不仅没涨，反而延续了前一个交易日的跌势继续下滑。",
+  "市场分析认为，这一波油价下跌的主要原因是中东地区的紧张局势有所缓和，投资者原本担心的短期冲突升级风险降低，导致油市的“避险溢价”回落。再加上正值假期前的轻仓交易时段，市场交投清淡，进一步放大了价格的波动。",
+  "对海外华人来说，油价回落是个好消息。这意味着近期去加油站加油时，钱包能稍微轻松一点，日常出行和物流的成本也有望随之降低。"
+ ],
+ "tags": [
+  "油价",
+  "国际新闻",
+  "中东局势",
+  "海外生活"
+ ],
+ "original_title": "Oil Futures Extend Decline in Light Pre-Holiday Trade",
+ "lang": "en",
+ "published": "2026-12-24T15:04:00+00:00",
+ "created": "2026-12-24T17:29:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

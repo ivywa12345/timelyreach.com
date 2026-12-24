@@ -1,0 +1,27 @@
+{
+ "key": "f1188d7918",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+ "title": "日元又跌了！美元兑日元一度冲上161.98关口",
+ "summary": "受美联储加息预期升温及日本央行行长言论影响，日元对美元汇率跌至一周低点，美元一度触及161.98日元。",
+ "body": [
+  "近期日元汇率再次承压，对美元汇率跌至一周以来的低点。截至最新交易，美元对日元汇率一度攀升至 **161.98日元** 的高位。",
+  "这次日元下跌主要是因为市场正在消化日本央行（BOJ）行长的最新表态，同时投资者普遍押注美联储（Fed）将进一步收紧货币政策。随着美日两国的货币政策预期差持续拉大，日元自然成了被抛售的对象。",
+  "对于在海外生活和需要兑换外汇的华人来说，日元走软意味着去日本旅游或消费的成本降低了。但这也反映出全球外汇市场的剧烈波动，持有日元资产的投资者需要密切关注汇率风险。"
+ ],
+ "tags": [
+  "日元汇率",
+  "美联储",
+  "日本央行",
+  "美元",
+  "外汇市场"
+ ],
+ "original_title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
+ "lang": "en",
+ "published": "2026-12-24T11:22:00+00:00",
+ "created": "2026-12-24T17:31:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

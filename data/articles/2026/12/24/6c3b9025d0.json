@@ -1,0 +1,25 @@
+{
+ "key": "6c3b9025d0",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/anglo-american-extends-chile-copper-mine-suspension-as-work-on-spills-continues-456e419d?mod=rss_worldnews",
+ "title": "英美资源集团延长智利铜矿停工期，含金量影响还在评估",
+ "summary": "英美资源集团宣布将智利某铜矿的停工期延长15个工作日，以继续处理泄漏事故相关善后工作。",
+ "body": [
+  "矿业巨头英美资源集团（Anglo American）近日宣布，由于需要继续开展泄漏事故的相关处理工作，旗下位于智利的铜矿将**延长停工15个工作日**。",
+  "此前，该铜矿因发生泄漏事故而被迫暂停作业。英美资源集团表示，目前正在全力推进清理与修复工作，并将在适时评估此次停工对整体铜产量以及运营成本的具体影响。"
+ ],
+ "tags": [
+  "英美资源集团",
+  "智利铜矿",
+  "矿业新闻",
+  "海外财经"
+ ],
+ "original_title": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
+ "lang": "en",
+ "published": "2026-12-24T08:15:00+00:00",
+ "created": "2026-12-24T17:29:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

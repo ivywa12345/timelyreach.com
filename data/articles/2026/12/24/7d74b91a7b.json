@@ -1,0 +1,25 @@
+{
+ "key": "7d74b91a7b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+ "title": "中美贸易休战延长，稀土概念股应声下跌",
+ "summary": "由于中美两国同意延长贸易休战期，供应链中断的担忧缓解，稀土相关股票出现下跌。",
+ "body": [
+  "中美两国同意延长贸易休战期，这让供应链断裂的威胁暂时缓解，相关稀土板块的股票也随之下跌。",
+  "彭博社（Bloomberg）记者 Annie Lee 报道指出，贸易紧张局势的缓和直接降低了市场对稀土供应危机的担忧，导致此前受到追捧的稀土概念股出现回调。"
+ ],
+ "tags": [
+  "中美贸易",
+  "稀土",
+  "股票市场",
+  "海外快讯"
+ ],
+ "original_title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+ "lang": "en",
+ "published": "2026-12-24T03:02:48+00:00",
+ "created": "2026-12-24T17:29:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

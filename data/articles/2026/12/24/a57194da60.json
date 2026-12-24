@@ -1,0 +1,26 @@
+{
+ "key": "a57194da60",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
+ "title": "美国天然气价格又跌了！因为这个原因……",
+ "summary": "由于天气预报显示未来对天然气的需求依然疲软，且库存远超五年同期平均水平，美国天然气期货价格出现下跌。",
+ "body": [
+  "近期关注美国能源市场的华人朋友可能注意到了，美国天然气期货价格又往下走了。根据《华尔街日报》（Wall Street Journal）的报道，这主要是因为天气预报显示，接下来一段时间由天气驱动的用气需求比较低迷。",
+  "除了天气不够冷或不够热、导致冷暖气需求减少之外，另一个关键因素是库存相当充裕。目前的天然气库存明显高于过去五年的同期平均水平，市场根本不缺气，价格自然也就失去了上涨的动力。",
+  "对于在美华人来说，虽然天然气期货下跌短期内可能会让大家在交冬季取暖费或夏季电费时稍微松一口气，但能源价格的波动也直接关系到整体通胀和大家的日常生活成本。我们会继续关注相关动态。"
+ ],
+ "tags": [
+  "美国经济",
+  "天然气期货",
+  "能源价格",
+  "生活成本"
+ ],
+ "original_title": "U.S. Natural Gas Futures Lower on Weather Outlook",
+ "lang": "en",
+ "published": "2026-12-24T13:50:00+00:00",
+ "created": "2026-12-24T17:30:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

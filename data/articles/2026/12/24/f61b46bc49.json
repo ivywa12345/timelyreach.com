@@ -1,0 +1,29 @@
+{
+ "key": "f61b46bc49",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=rss_Technology",
+ "title": "亚马逊拍了年度热片，却自砸招牌不敢上映？",
+ "summary": "亚马逊旗下的影视部门制作了一部备受关注的电影《Artificial》，但最终却拒绝将其上映。背后的原因竟然与OpenAI创始人萨姆·阿尔特曼（Sam Altman）在片中遭到尖锐讽刺，而亚马逊与OpenAI之间有着紧密的合作关系有关。",
+ "body": [
+  "知名媒体《华尔街日报》记者杰西卡·图恩克尔（Jessica Toonkel）近日爆料，科技巨头亚马逊（Amazon）今年制作了一部备受瞩目的电影《Artificial》，但令人大跌眼镜的是，这家公司竟然选择将成片压箱底，拒绝公映。",
+  "## 夹在巨头之间的电影",
+  "这部电影之所以遭遇冷遇，核心矛盾在于影片对OpenAI创始人萨姆·阿尔特曼（Sam Altman）进行了毫不留情的尖锐讽刺。然而尴尬的是，作为出品方的亚马逊与OpenAI之间却保持着非常紧密的商业合作关系。这种微妙的利益冲突，最终导致这部“年度热片”成了不见天日的牺牲品。",
+  "## 资本与创作的博弈",
+  "这件事也让外界再次看到大厂资本在面对涉及重要合作伙伴的敏感内容时，往往会选择自我审查。对于关注AI行业动态和影视圈八卦的海外华人来说，这也算是一桩科技圈与好莱坞交织的魔幻现实主义闹剧。"
+ ],
+ "tags": [
+  "亚马逊",
+  "OpenAI",
+  "萨姆·阿尔特曼",
+  "影视圈八卦",
+  "科技巨头"
+ ],
+ "original_title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+ "lang": "en",
+ "published": "2026-12-24T01:00:00+00:00",
+ "created": "2026-12-24T17:28:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

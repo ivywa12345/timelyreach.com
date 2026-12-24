@@ -1,0 +1,31 @@
+{
+ "key": "f2c3c75b33",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/markets/citadel-securities-which-once-paid-226-million-misleading-clients-pricing-takes-sec-court",
+ "title": "华尔街巨头急了！Citadel把SEC告上法庭，只为保住这个规则",
+ "summary": "全球最大做市商Citadel Securities正式起诉美国证交会（SEC），试图阻止其废除有着20年历史的“最佳价格”规则（Rule 611）。此举引发业界巨大争议，也让人重新审视华尔街巨头的真正意图。",
+ "body": [
+  "全球最大做市商之一 Citadel Securities 已正式向联邦上诉法院提起诉讼，要求撤销美国证交会（SEC）近期废除《NMS条例》第611条（Rule 611）的决定。",
+  "## 争夺价格保护规则",
+  "这项实行了二十年的“禁止越盘交易规则”（trade-through rule），过去一直强制要求交易场所不能以低于其他地方显示的最好报价来执行股票订单。由肯·格里芬（Ken Griffin）掌舵的 Citadel 强烈抨击 SEC 的废除决定是“鲁莽行动”，并警告此举将削弱价格发现机制、减少流动性并损害市场公平。然而，Jane Street 和 Hudson River Trading 等竞争对手以及 Robinhood 却对废除该规则表示支持。",
+  "SEC 主席保罗·阿特金斯（Paul Atkins）则认为，Rule 611 实际上阻碍了投资者选择、抑制了市场创新，甚至催生了大量仅靠吃规则红利生存的小型交易所。根据新规，该规则预计将于 **2027年6月21日** 正式废除。",
+  "## 巨头真正的担心是什么",
+  "除了公开声称的流动性担忧外，业内分析认为 Citadel 更多是为了保护自身的护城河。- 规则废除后，新进入的券商和交易平台不再需要费时费力连接美国大大小小 **18个** 交易所，从而降低了行业门槛。- 此举还可能为近年来兴起的代币化股票（tokenized stocks）扫清监管障碍，让更灵活的链上交易平台获得发展空间。- Citadel 自身其实也通过投资加密交易所等方式悄悄布局了代币化证券资产。",
+  "对海外华人投资者来说，美国股票市场交易规则的这波大地震，长期来看可能会重塑整个美股及新兴代币化资产的交易生态。虽然日常散户的交易成本和订单执行可能不会立刻受到冲击，但随着中小竞争者入场和交易所门槛降低，未来的券商服务和美股交易体验或将迎来新一轮洗牌。"
+ ],
+ "tags": [
+  "美股",
+  "SEC",
+  "Citadel",
+  "华尔街",
+  "金融监管"
+ ],
+ "original_title": "Citadel Securities, Which Once Paid $22.6 Million For Misleading Clients On Pricing, Takes SEC To Court To Save \"Best Price\" Rule",
+ "lang": "en",
+ "published": "2026-12-24T14:30:00+00:00",
+ "created": "2026-12-24T17:31:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

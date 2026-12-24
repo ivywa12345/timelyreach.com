@@ -1,0 +1,29 @@
+{
+ "key": "b4a59c983f",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/",
+ "title": "平安夜大风暴！纽约三大机场全跪了，节假日出行大乱",
+ "summary": "圣诞节前夕，一场狂风暴雨袭卷纽约地区，肯尼迪国际机场、拉瓜迪亚机场和纽瓦克机场遭遇停飞或大面积延误，给节假日出行的旅客带来严重混乱。",
+ "body": [
+  "平安夜本来该高高兴兴回家过节，结果纽约的三大交通枢纽却集体“告急”。根据美国联邦航空管理局（FAA）的消息，因为狂风大作，肯尼迪国际机场（JFK）、拉瓜迪亚机场（LaGuardia）和纽瓦克机场（Newark）在平安夜当天全线遭遇地面停飞（ground stops）。",
+  "## 机场大面积停飞与延误",
+  "- 肯尼迪国际机场一度停飞至上午11点45分。\n- 拉瓜迪亚机场停飞持续到中午12点，离港航班平均延误高达**105分钟**。\n- 新泽西州的纽瓦克机场停飞至上午11点30分，抵港航班平均延误约**60分钟**。",
+  "## 暴风雨与洪水警报齐发",
+  "这场恶劣天气不仅影响了航班，还带来了暴雨和强风。纽约市紧急管理局（NYC Emergency Management）针对布鲁克林、布朗克斯和皇后区南部发布了沿海洪水警告，史泰登岛也收到了洪水警报。气象部门预测，周四下午的风速最高可达每小时 **55英里**，可能导致树木倒塌和脚手架坍塌，提醒市民出行注意安全。"
+ ],
+ "tags": [
+  "纽约",
+  "机场延误",
+  "平安夜",
+  "暴风雨",
+  "假日出行"
+ ],
+ "original_title": "JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos",
+ "lang": "en",
+ "published": "2026-12-24T15:34:11+00:00",
+ "created": "2026-12-24T17:31:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

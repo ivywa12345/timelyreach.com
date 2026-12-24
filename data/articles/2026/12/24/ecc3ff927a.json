@@ -1,0 +1,27 @@
+{
+ "key": "ecc3ff927a",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews",
+ "title": "中美贸易“休战期”又延长了！背后到底发生了啥？",
+ "summary": "中美贸易休战期正式延长至7月，同时智能手机盗窃案激增引发企业关注，美联储青睐的通胀指标也创下三年新高。",
+ "body": [
+  "华尔街日报（Wall Street Journal）记者Mark R. Long报道称，中美两国的贸易休战期已经正式延长至今年7月。对于关注两国经贸关系走向的人来说，这是一个值得注意的最新进展。",
+  "除了中美贸易动态之外，近期还有两则受到广泛关注的商业与经济消息：",
+  "- 智能手机盗窃案频发，正促使相关企业全力追查背后的原因\n- 美联储（Federal Reserve）最为青睐的通胀衡量指标攀升至**三年来的最高水平**",
+  "这些宏观经济的变化和治安动态，最终都可能传导到大家的日常生活、日常消费以及投资理财中，值得持续关注。"
+ ],
+ "tags": [
+  "中美贸易",
+  "美联储通胀",
+  "海外财经",
+  "华尔街日报"
+ ],
+ "original_title": "U.S., China Extend Trade Truce to July",
+ "lang": "en",
+ "published": "2026-12-24T11:56:00+00:00",
+ "created": "2026-12-24T17:31:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

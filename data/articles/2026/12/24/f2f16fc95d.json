@@ -1,0 +1,25 @@
+{
+ "key": "f2f16fc95d",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/sector-privado-de-cuba-teme-ser-el-nuevo-blanco-de-sanciones-de-trump",
+ "title": "古巴私企要遭殃？特朗普若挥起制裁大棒，华尔街和当地老板全慌了",
+ "summary": "古巴私营企业担忧自己可能成为美国当选总统特朗普新一轮制裁的目标。由于在古巴做生意无法完全避开与国家机构的联系，数千家当地小微企业面临被美国制裁的风险。",
+ "body": [
+  "古巴的私营企业主们最近有点焦虑，因为他们很可能成为美国当选总统特朗普（Donald Trump）上台后挥舞制裁大棒的新目标。",
+  "根据彭博社（Bloomberg）报道，记者吉姆·维斯（Jim Wyss）指出，在古巴这个特殊的商业环境下，私营企业想要完全不和国家机构打交道几乎是不可能的。然而，正是这种无法割裂的官方联系，让当地数千家小微企业（Mipymes）面临着被美国政府制裁的巨大风险，令当地创业者和投资者深感不安。"
+ ],
+ "tags": [
+  "古巴私企",
+  "特朗普制裁",
+  "美国外交政策",
+  "海外经商"
+ ],
+ "original_title": "Sector privado de Cuba teme ser el nuevo blanco de sanciones de Trump",
+ "lang": "en",
+ "published": "2026-12-24T12:40:33+00:00",
+ "created": "2026-12-24T17:29:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
