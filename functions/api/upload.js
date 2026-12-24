@@ -1,23 +1,13 @@
-// 站长后台上传图片：校验后台密码，把图片写进仓库的 site/static/uploads/，返回站内地址。
+// 站长后台上传图片：确认是站长账号登录，把图片写进仓库的 site/static/uploads/，返回站内地址。
+import { denyUnlessAdmin, json } from "../_admin.js";
+
 const REPO = "ivywa12345/timelyreach.com";
 const MAX_BYTES = 3 * 1024 * 1024;
 
-function json(status, body) {
-  return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8" } });
-}
-function sameSecret(a, b) {
-  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
-  let diff = 0;
-  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return diff === 0;
-}
-
 export async function onRequestPost({ request, env }) {
-  if (!env.ADMIN_PASSWORD || !env.ADMIN_GH_TOKEN) return json(503, { error: "后台还没配置好" });
-  const norm = (v) => String(v || "").replace(/\s+/g, "");
-  let given = request.headers.get("x-admin-password") || "";
-  try { given = decodeURIComponent(given); } catch { /* sent unencoded */ }
-  if (!sameSecret(norm(given), norm(env.ADMIN_PASSWORD))) return json(401, { error: "后台密码不对" });
+  const denied = await denyUnlessAdmin(request, env);
+  if (denied) return denied;
+  if (!env.ADMIN_GH_TOKEN) return json(503, { error: "后台还没配置好：缺少 ADMIN_GH_TOKEN" });
 
   let doc;
   try { doc = await request.json(); } catch { return json(400, { error: "内容格式不对" }); }

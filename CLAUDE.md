@@ -34,7 +34,7 @@
 ## 待办
 - Wenxuecity：等用户决定是否改用原始媒体的公开 feed（华尔街见闻、财联社、第一财经等）。
 - Search Console 覆盖率报告（noindex / 规范网址问题）待用户提供。
-- 设置 `CF_STATS_TOKEN`；AdSense ID；确认 apex→www 跳转；移除 `functions/api/post.js` 里临时的密码长度诊断；确认登录页不再跳动。
+- 设置 `CF_STATS_TOKEN`；AdSense ID；确认 apex→www 跳转；确认登录页不再跳动。
 
 ## inbox 机器人注意
 - 文章 key = 原文链接的哈希：同一个链接再推一次会被当作重复直接跳过（并移到 done/）。滚动更新的页面（如 Apollo Daily Spark）每天链接不变，要在 JSON 里加 `"uid": "2026-11-18"` 之类的唯一值才会作为新文章发布。
@@ -54,3 +54,4 @@
 - 源码 `tools/editor/`（TipTap），改完要 `cd tools/editor && npm install && npm run build`，并提交生成的 `site/static/js/editor.bundle.js`（CI 不会编译它）。表单、草稿、发布逻辑在 `site/static/js/admin.js`。
 - 编辑器把内容存成正文段落标记（`format.js`），网站由 `build.py` 的 `rich_text()` 渲染，两边要一起改。支持：大/小标题、粗斜体、链接、引用、列表、编号、表格（第一行是表头）、图片+说明；`\*` 之类的反斜杠表示原样字符。
 - 粘贴的图片自动上传到 `site/static/uploads/`，一次一张（并行提交会冲突）；图没传完或失败时不允许发布。
+- 没有后台密码：用站长邮箱账号登录网站（Google 或邮箱链接）后打开 /admin 即可。服务器（`functions/_admin.js`）拿登录 token 向 Supabase 核对，仓库公开，所以只存站长邮箱的 SHA-256；换站长账号就换这个哈希。/analytics 的 Cloudflare 流量也用同一检查。

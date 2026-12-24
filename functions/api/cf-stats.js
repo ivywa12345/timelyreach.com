@@ -1,32 +1,18 @@
 // Traffic numbers from Cloudflare Web Analytics for the owner-only stats page.
-// Needs Pages secrets ADMIN_PASSWORD, CF_STATS_TOKEN (API token with Account Analytics: Read) and CF_ACCOUNT_ID,
+// Needs Pages secrets CF_STATS_TOKEN (API token with Account Analytics: Read) and CF_ACCOUNT_ID,
 // all synced from GitHub secrets on deploy. The Web Analytics site tag can be overridden with CF_SITE_TAG.
+import { denyUnlessAdmin, json } from "../_admin.js";
+
 const DEFAULT_SITE_TAG = "a5eb0553616d4001b827fe56e2f4cf51"; // the beacon Cloudflare Pages injects
-
-function json(status, body) {
-  return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
-}
-
-function sameSecret(a, b) {
-  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
-  let diff = 0;
-  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return diff === 0;
-}
-
-const norm = (v) => String(v || "").replace(/\s+/g, "");
 
 function query(group, dims, order) {
   return `${group}: rumPageloadEventsAdaptiveGroups(filter: $filter, limit: ${dims ? 10 : 1}, orderBy: [${order}]) { count sum { visits } ${dims ? `dimensions { ${dims} }` : ""} }`;
 }
 
 export async function onRequestGet({ request, env }) {
-  if (!env.CF_STATS_TOKEN || !env.CF_ACCOUNT_ID || !env.ADMIN_PASSWORD) {
-    return json(503, { error: "还没配置好：缺少 CF_STATS_TOKEN / CF_ACCOUNT_ID / ADMIN_PASSWORD" });
-  }
-  let given = request.headers.get("x-admin-password") || "";
-  try { given = decodeURIComponent(given); } catch { /* sent unencoded */ }
-  if (!sameSecret(norm(given), norm(env.ADMIN_PASSWORD))) return json(401, { error: "后台密码不对" });
+  const denied = await denyUnlessAdmin(request, env);
+  if (denied) return denied;
+  if (!env.CF_STATS_TOKEN || !env.CF_ACCOUNT_ID) return json(503, { error: "还没配置好：缺少 CF_STATS_TOKEN / CF_ACCOUNT_ID" });
 
   const days = Math.min(90, Math.max(1, parseInt(new URL(request.url).searchParams.get("days") || "30", 10) || 30));
   const until = new Date();

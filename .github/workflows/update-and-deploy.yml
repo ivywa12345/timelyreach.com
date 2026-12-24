@@ -139,7 +139,8 @@ jobs:
           RAW_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           RAW_CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CF_PROJECT: ${{ vars.CLOUDFLARE_PROJECT || 'timelyreach' }}
-          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+          SUPABASE_URL: ${{ vars.SUPABASE_URL || secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY || secrets.SUPABASE_ANON_KEY }}
           ADMIN_GH_TOKEN: ${{ secrets.ADMIN_GH_TOKEN }}
           CF_STATS_TOKEN: ${{ secrets.CF_STATS_TOKEN }}
         run: |
@@ -153,10 +154,10 @@ jobs:
           export CLOUDFLARE_API_TOKEN="$(clean "$RAW_CF_TOKEN")"
           export CLOUDFLARE_ACCOUNT_ID="$(clean "$RAW_CF_ACCOUNT")"
           npx --yes wrangler@4.139.0 pages project create "$CF_PROJECT" --production-branch=main 2>/dev/null || true
-          # 站长后台（/api/post）用的两个 secret：从 GitHub secrets 同步到 Cloudflare Pages
+          # 站长后台（/api/post）用的设置（登录校验 + 写仓库的 token）：从 GitHub secrets 同步到 Cloudflare Pages
           # 统计页读取 Cloudflare 流量用：账号 ID 和只读令牌
           printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | npx --yes wrangler@4.139.0 pages secret put CF_ACCOUNT_ID --project-name="$CF_PROJECT" >/dev/null && echo "synced CF_ACCOUNT_ID"
-          for name in ADMIN_PASSWORD ADMIN_GH_TOKEN CF_STATS_TOKEN; do
+          for name in SUPABASE_URL SUPABASE_ANON_KEY ADMIN_GH_TOKEN CF_STATS_TOKEN; do
             val="$(clean "${!name}")"
             if [ -n "$val" ]; then
               printf '%s' "$val" | npx --yes wrangler@4.139.0 pages secret put "$name" --project-name="$CF_PROJECT" >/dev/null && echo "synced $name"

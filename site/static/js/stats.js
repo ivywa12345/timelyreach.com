@@ -14,17 +14,14 @@ function start() {
     $("an-off").hidden = false;
     return;
   }
-  var sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+  var sb = window.TR_SB;
 
   function count(table, build) {
     var q = sb.from(table).select("*", { count: "exact", head: true });
     return (build ? build(q) : q).then(function (r) { return r.count || 0; });
   }
 
-  // ---- Cloudflare traffic (through our own /api/cf-stats, guarded by the admin password) ----
-  var PW_KEY = "tr_admin_pw";
-  function getPw() { try { return localStorage.getItem(PW_KEY) || ""; } catch (e) { return ""; } }
-  function setPw(v) { try { v ? localStorage.setItem(PW_KEY, v) : localStorage.removeItem(PW_KEY); } catch (e) {} }
+  // ---- Cloudflare traffic (through our own /api/cf-stats, which checks for the owner account) ----
   function bars(rows, label) {
     if (!rows || !rows.length) return "<p class=\"muted\">暂无数据</p>";
     var max = Math.max.apply(null, rows.map(function (r) { return r.visits; })) || 1;
@@ -34,16 +31,11 @@ function start() {
   }
   function loadCf() {
     var box = $("an-cf");
-    var pw = getPw();
-    if (!pw) {
-      box.innerHTML = '<form id="cf-pw" class="form"><label>后台密码（和后台发文章用的是同一个）<input type="password" name="pw" required autocomplete="current-password"></label><button class="btn" type="submit">查看流量</button></form>';
-      $("cf-pw").onsubmit = function (e) { e.preventDefault(); setPw(e.target.pw.value.trim()); loadCf(); };
-      return;
-    }
-    fetch("/api/cf-stats?days=30", { headers: { "X-Admin-Password": encodeURIComponent(pw) } }).then(function (r) {
+    sb.auth.getSession().then(function (r) {
+      return fetch("/api/cf-stats?days=30", { headers: { Authorization: "Bearer " + (r.data.session ? r.data.session.access_token : "") } });
+    }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (d) { return { status: r.status, d: d }; });
     }).then(function (x) {
-      if (x.status === 401) { setPw(""); loadCf(); return; }
       if (x.status !== 200) {
         box.innerHTML = '<p class="notice">' + esc(x.d.error || ("出错了（" + x.status + "）")) + (x.d.detail ? "<br><small>" + esc(x.d.detail) + "</small>" : "") + "</p>";
         return;
@@ -66,7 +58,10 @@ function start() {
     var user = r.data.session && r.data.session.user;
     if (!user) { $("an-login").hidden = false; return null; }
     return sb.from("profiles").select("role").eq("id", user.id).maybeSingle().then(function (p) {
-      if (!p.data || p.data.role !== "admin") { $("an-login").hidden = false; $("an-login").textContent = "这个页面只有站长账号能看。"; return null; }
+      if (p.data && p.data.role === "admin") return true;
+      return fetch("/api/cf-stats?days=1", { headers: { Authorization: "Bearer " + r.data.session.access_token } }).then(function (x) { return x.status !== 401 && x.status !== 403; });
+    }).then(function (ok) {
+      if (!ok) { $("an-login").hidden = false; $("an-login").textContent = "这个页面只有站长账号能看。"; return null; }
       return true;
     });
   }).then(function (ok) {

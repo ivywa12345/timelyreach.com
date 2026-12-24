@@ -8,6 +8,7 @@
   var sb = null;
   if (CFG.supabaseUrl && CFG.supabaseAnonKey && window.supabase) {
     sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
+    window.TR_SB = sb; // shared with the owner pages (one client per page)
   }
   var BOARDS = {};
   (CFG.boards || []).forEach(function (b) { BOARDS[b.id] = b; });

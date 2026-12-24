@@ -1,17 +1,8 @@
-// 站长后台的发布接口：校验后台密码，再用服务器端保存的 GitHub token 把文章写进 inbox/。
-// 需要在 Cloudflare Pages 项目里有 ADMIN_PASSWORD 和 ADMIN_GH_TOKEN 两个 secret（由部署流程从 GitHub secrets 同步）。
+// 站长后台的发布接口：确认是站长账号登录，再用服务器端保存的 GitHub token 把文章写进 inbox/。
+// 需要在 Cloudflare Pages 项目里有 ADMIN_GH_TOKEN、SUPABASE_URL、SUPABASE_ANON_KEY（由部署流程从 GitHub secrets 同步）。
+import { denyUnlessAdmin, json } from "../_admin.js";
+
 const REPO = "ivywa12345/timelyreach.com";
-
-function json(status, body) {
-  return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8" } });
-}
-
-function sameSecret(a, b) {
-  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length) return false;
-  let diff = 0;
-  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return diff === 0;
-}
 
 function b64(str) {
   const bytes = new TextEncoder().encode(str);
@@ -21,16 +12,9 @@ function b64(str) {
 }
 
 export async function onRequestPost({ request, env }) {
-  if (!env.ADMIN_PASSWORD || !env.ADMIN_GH_TOKEN) {
-    return json(503, { error: "后台还没配置好：缺少 ADMIN_PASSWORD 或 ADMIN_GH_TOKEN" });
-  }
-  // The deploy step strips whitespace from secrets, so compare both sides without it.
-  const norm = (v) => String(v || "").replace(/\s+/g, "");
-  let given = request.headers.get("x-admin-password") || "";
-  try { given = decodeURIComponent(given); } catch { /* sent unencoded */ }
-  if (!sameSecret(norm(given), norm(env.ADMIN_PASSWORD))) {
-    return json(401, { error: "后台密码不对" });
-  }
+  const denied = await denyUnlessAdmin(request, env);
+  if (denied) return denied;
+  if (!env.ADMIN_GH_TOKEN) return json(503, { error: "后台还没配置好：缺少 ADMIN_GH_TOKEN" });
   let doc;
   try {
     doc = await request.json();
@@ -40,7 +24,7 @@ export async function onRequestPost({ request, env }) {
   if (!doc || !String(doc.title || "").trim() || !Array.isArray(doc.body) || !doc.body.length) {
     return json(400, { error: "标题和正文不能为空" });
   }
-  if (doc.check) return json(200, { ok: true }); // password check only
+  if (doc.check) return json(200, { ok: true }); // access check only
 
   const created = new Date().toISOString().replace(/\.\d+Z$/, "Z");
   doc.created = created;
