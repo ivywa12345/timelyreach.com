@@ -1,0 +1,21 @@
+{
+  "title": "Claude 5.6双模型将登陆微软Copilot",
+  "summary": "Anthropic的Claude Opus与Sonnet 5.6将登陆微软Copilot，经Cowork、Studio、Chat及Office推出。",
+  "body": [
+    "不同的工作需要不同的模型。Anthropic的Claude Opus 5.6和Claude Sonnet 5.6将登陆Microsoft Copilot。",
+    "这些模型正在通过Copilot Cowork、Copilot Studio、Copilot Chat、Word、Excel和PowerPoint推出。",
+    "Work IQ将Opus 5.6和Sonnet 5.6连接到你的文件、会议、聊天和业务数据，让回复反映你的工作，而不仅仅是提示词。"
+  ],
+  "images": [
+    "https://pbs.twimg.com/media/HaKQjzZWUAAaGl6.png"
+  ],
+  "source_name": "Microsoft Copilot",
+  "source_url": "https://x.com/MSFTCopilot/status/2135428121419456870",
+  "board": "finance",
+  "tags": [
+    "Anthropic",
+    "微软",
+    "AI"
+  ],
+  "created": "2026-12-22T17:31:53Z"
+}
