@@ -1,0 +1,25 @@
+{
+ "key": "1ce94f589f",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_lifestyle",
+ "title": "特朗普考虑对古巴动武？高级顾问紧急警告风险",
+ "summary": "据《华尔街日报》报道，美国当选总统特朗普的团队正在权衡对古巴动用军事力量的可能性，不过其高级顾问已就其中的风险发出警告。",
+ "body": [
+  "据《华尔街日报》(Wall Street Journal) 记者 Emma Tucker 报道，美国当选总统特朗普（Donald Trump）目前正在考虑是否对古巴采取军事力量，但这一动向已经引发了其核心团队的高度警惕，高级顾问们纷纷警告此举潜藏着巨大风险。",
+  "目前关于这一讨论的具体细节尚未完全披露，但政策制定者和安全专家正在权衡对古巴施加极端军事施压可能带来的地缘政治冲击以及地区不稳定性。"
+ ],
+ "tags": [
+  "特朗普",
+  "古巴",
+  "美国政治",
+  "外交安全"
+ ],
+ "original_title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
+ "lang": "en",
+ "published": "2026-12-24T11:01:00+00:00",
+ "created": "2026-12-24T17:21:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

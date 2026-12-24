@@ -1,0 +1,29 @@
+{
+ "key": "01d34afc6a",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/weather/christmas-eve-travel-nightmare-faa-orders-wind-related-ground-stops-all-three-major-nyc",
+ "title": "平安夜出行大崩溃！FAA紧急叫停纽约三大机场起飞",
+ "summary": "一场强烈的冬季风暴在美国东半部肆虐，导致平安夜交通陷入瘫痪。联邦航空管理局（FAA）对纽约地区三大机场实施了因强风引起的停飞令，全美已有超过1500架次航班取消或延误。",
+ "body": [
+  "平安夜本来是阖家团圆的日子，但对于打算出行的美国旅客来说却成了彻头彻尾的噩梦。一场横扫美国东半部的强力风暴在节日期间大发神威，导致全美航班大面积瘫痪，交通陷入一片混乱。",
+  "根据航班追踪网站 FlightAware 的数据，继周三出现数千次延误之后，今天早晨全美已经有 **超过 1,500 架次** 航班被取消或延误。东北部的灾情尤为惨烈，由于阵风时速飙升至 56 英里以上并伴随暴雨，联邦航空管理局（FAA）对纽约大都会圈的三大枢纽机场下达了罕见的风力停飞令（Ground Stops），具体情况如下：",
+  "- LaGuardia (LGA)：停飞令延长至美东时间中午 12 点，出发延误长达 2 小时。\n- John F. Kennedy International (JFK)：停飞令持续至美东时间上午 10:45。\n- Newark Liberty International (EWR)：停飞令持续至美东时间上午 11:30。",
+  "这场风暴引发的连锁反应正在波及全美航空网络。而在地面交通方面，恶劣天气同样一路制造麻烦：中西部部分地区在周三迎来了超过一英尺的降雪，爱荷华州和堪萨斯州的高速公路因危险路况被迫关闭；南部地区则遭遇了倾盆大雨，佛罗里达州、佐治亚州和阿拉巴马州纷纷发布了山洪暴发预警。",
+  "对于身处海外或计划在假期出行的华人朋友来说，如果今天有经由纽约或美东地区的行程，务必随时关注航司动态，做好行程延误甚至取消的心理准备，安全永远是第一位的。气象部门还警告称，节后可能还有更猛烈的暴风雪正在酝酿，近期出行一定要多留心天气变化。"
+ ],
+ "tags": [
+  "平安夜出行",
+  "航班延误",
+  "纽约机场",
+  "冬季风暴",
+  "美国交通"
+ ],
+ "original_title": "Christmas Eve Travel Nightmare: FAA Orders Wind-Related Ground Stops At All Three Major NYC Airports",
+ "lang": "en",
+ "published": "2026-12-24T16:00:00+00:00",
+ "created": "2026-12-24T17:21:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "fc190f5e91",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
+ "title": "铝价闹翻天！伦敦金属交易所再度紧急出手，这次为了啥？",
+ "summary": "由于铝市场供应持续紧张，伦敦金属交易所（LME）不得不再次进行干预，以防交易商和生产商遭受重大损失。",
+ "body": [
+  "近期金属市场不太平，伦敦金属交易所（LME）刚刚宣布了对铝交易的第四次干预措施。这次动作的起因是铝市场出现了持续且严重的供需挤压，导致相关生产商和交易商面临巨大的违约或亏损风险。",
+  "简单来说，目前的铝市场就像是被“掐住了脖子”，现货供应极度短缺。这已经是LME近期第四次出手调控，目的就是为了平抑疯狂的波动，防止市场操纵或系统性崩溃带来的连锁反应。",
+  "对于在美华人来说，这类大宗商品市场的剧烈动荡通常是通胀的晴雨表。如果铝价持续维持高位甚至暴涨，这就意味着建筑业、汽车制造业以及包装行业的成本将进一步上升。如果你正好从事相关行业，或者关注投资组合，建议近期密切留意原材料价格的走势，毕竟通胀压力很可能会以商品终端价格的形式反映在大家的日常开销中。"
+ ],
+ "tags": [
+  "伦敦金属交易所",
+  "铝市场",
+  "通胀",
+  "全球金融"
+ ],
+ "original_title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
+ "lang": "en",
+ "published": "2026-12-24T15:18:18+00:00",
+ "created": "2026-12-24T17:18:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "c5400f589b",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+ "title": "黑客攻击竟成AI股票下一个风口？",
+ "summary": "根据MarketWatch报道，网络攻击正在成为推动人工智能（AI）交易的下一个重要驱动力。",
+ "body": [
+  "最近的市场动态表明，日益猖獗的网络攻击正在把资金推向一个新的方向，网络安全与人工智能的结合正在成为华尔街热议的新焦点。",
+  "MarketWatch专栏作家菲利普·范·多恩（Philip van Doorn）在周末阅读专栏中指出，除了安全话题外，这期的热门内容还涵盖了AI如何影响房贷申请人、内部人士疯狂买入的股票、给孩子的金融理财礼物以及专栏“金钱主义者（The Moneyist）”的年度盘点。",
+  "对于海外华人投资者来说，科技股的每一次板块轮动都直接关乎钱包。网络安全与AI的结合不仅是技术趋势，更可能催生出新的投资机会，值得在资产配置时多加关注。"
+ ],
+ "tags": [
+  "人工智能",
+  "网络安全",
+  "美股投资",
+  "科技股"
+ ],
+ "original_title": "Cyberattacks are driving the next big AI trade",
+ "lang": "en",
+ "published": "2026-12-24T16:45:00+00:00",
+ "created": "2026-12-24T17:20:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "5377a6e301",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
+ "title": "花钱就能买国籍？加勒比海岛成富豪避税新天堂",
+ "summary": "根据彭博社报道，加勒比海地区正兴起“投资入籍”热潮，一些岛国试图通过出售国籍吸引全球富豪，打造所谓的“加勒比摩纳哥-迪拜”。",
+ "body": [
+  "如果你有足够的资金，现在买一本新护照可能比想象中还要容易。根据彭博社（Bloomberg）的报道，加勒比海地区的多个国家正大力推广“投资入籍（Citizenship by investment）”项目，吸引全球高净值人群。",
+  "这类项目近年来在加勒比海地区风生水起，不少小岛国希望借此吸引源源不断的外资，甚至打出了将当地打造成“加勒比摩纳哥-迪拜”的口号，通过出售国家主权和公民身份来刺激本土经济。",
+  "对于海外华人投资者和高净值人群来说，这类投资入籍项目虽然提供了资产配置和全球通行的便利，但也伴随着国际监管收紧和地缘政治审查的风险，未来在办理身份时需要更加谨慎评估相关成本。"
+ ],
+ "tags": [
+  "投资入籍",
+  "加勒比海",
+  "海外身份",
+  "资产配置",
+  "彭博社"
+ ],
+ "original_title": "National Sovereignty for Sale",
+ "lang": "en",
+ "published": "2026-12-24T15:30:01+00:00",
+ "created": "2026-12-24T17:21:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

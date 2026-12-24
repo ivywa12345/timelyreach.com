@@ -1,0 +1,23 @@
+{
+ "key": "76ca669856",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+ "title": "中美贸易停火延长半年，大豆市场反应平淡",
+ "summary": "由于市场正在消化中美贸易停火期延长六个月的消息，节前交易中的大豆期货价格保持平稳。",
+ "body": [
+  "近日大豆期货市场迎来了一则受关注的消息，据彭博社报道，随着中美贸易停火期获得 **六个月** 的延长，节前交易中的大豆期货价格表现得相当平稳，市场反应十分平静。"
+ ],
+ "tags": [
+  "大豆",
+  "中美贸易",
+  "财经速递"
+ ],
+ "original_title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
+ "lang": "en",
+ "published": "2026-12-24T05:28:41+00:00",
+ "created": "2026-12-24T17:16:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

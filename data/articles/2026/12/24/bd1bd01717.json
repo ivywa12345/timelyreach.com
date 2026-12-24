@@ -1,0 +1,25 @@
+{
+ "key": "bd1bd01717",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/washingtons-crossing-saved-the-revolution-2da67b66?mod=rss_opinion",
+ "title": "250年前的今天，华盛顿这一仗如何拯救了美国命运？",
+ "summary": "历史学家克雷格·布鲁斯·史密斯回顾了250年前特伦顿战役的历史细节，看乔治·华盛顿如何通过奇袭扭转独立战争乾坤。",
+ "body": [
+  "历史学家克雷格·布鲁斯·史密斯（Craig Bruce Smith）近日撰文指出，整整250年前的特伦顿战役（Battle of Trenton）是美国独立战争的关键转折点，华盛顿通过这次战役成功扭转了对阵英军的颓势，拯救了整场革命。",
+  "在这场具有决定性意义的军事行动中，华盛顿率领军队在严寒中渡过特拉华河，对英军及其雇佣军实施了出其不意的打击，极大地提振了当时陷入绝境的美军士气。",
+  "这场历史战役不仅确立了华盛顿的军事领导地位，也改变了整个美洲大陆的政治走向。历史研究表明，如果没有当时这一关键战役的胜利，后来的美国历史可能会被彻底改写。"
+ ],
+ "tags": [
+  "历史",
+  "美国独立战争",
+  "华盛顿"
+ ],
+ "original_title": "Washington’s Crossing Saved the Revolution",
+ "lang": "en",
+ "published": "2026-12-24T16:55:00+00:00",
+ "created": "2026-12-24T17:15:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

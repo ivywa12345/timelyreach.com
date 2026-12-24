@@ -1,0 +1,27 @@
+{
+ "key": "6064f239ba",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
+ "title": "英伟达前合作伙伴在新加坡被刑事指控，还遭美国调查！",
+ "summary": "英伟达CEO黄仁勋的前红颜知己黄爱丽（Alice Huang）创办的公司Megaspeed在新加坡面临刑事指控，同时在美国也正接受调查。",
+ "body": [
+  "曾经的英伟达（Nvidia）合作伙伴、由黄仁勋（Jensen Huang）前红颜知己黄爱丽（Alice Huang）创立的公司Megaspeed，目前在新加坡遇到了大麻烦，面临刑事指控，且其业务同时在美国遭到调查。",
+  "根据《华尔街日报》报道，这家名为Megaspeed的公司目前正处于舆论的风口浪尖。除了新加坡当地的刑事指控外，美国相关部门也对其展开了深入调查。不过，目前公开的摘要中尚未披露具体的涉案金额、指控细节以及美国调查的具体指向。",
+  "对于身在海外的华人来说，这类涉及知名科技巨头供应链及高管背景的跨境法律纠纷往往备受关注。虽然该案目前尚未直接波及普通华人的日常生活或工作，但它再次提醒大家，在海外经商必须严格合规，任何涉及敏感技术或跨境合作的商业行为都可能面临严密的法律审视。"
+ ],
+ "tags": [
+  "英伟达",
+  "新加坡",
+  "刑事指控",
+  "商业调查",
+  "海外华人"
+ ],
+ "original_title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+ "lang": "en",
+ "published": "2026-12-24T11:19:00+00:00",
+ "created": "2026-12-24T17:21:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "3adfdcbc72",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-overrides-farm-bill-to-expedite-glyphosate-review",
+ "title": "特朗普暗度陈仓：绕过农业法案，急批草甘膦审查！",
+ "summary": "美国总统特朗普在签署农业法案后，低调发布了一份备忘录，推翻了法案中原本给予环保署额外五年时间来审查特定农药的条款，引发关注。",
+ "body": [
+  "美国政坛近日发生了一个低调但重要的动作。据彭博社报道（作者：Ilena Peng、Erin Ailworth 和 Cole Martin），总统特朗普在签署最新农业法案（Farm Bill）后，悄悄发布了一份总统备忘录，直接推翻了法案中的一项关键修改。原本这项修改打算给环保署（EPA）额外长达五年的时间，来重新审查包括草甘膦在内的特定农药，但特朗普的这一举动明显是要加快审查的进度。",
+  "## 农药审查再生变数",
+  "这次被卷入风口浪尖的主要是像草甘膦（Glyphosate）这样的常用农药。按照原本农业法案里的妥协方案，监管部门可以慢条斯理地花上更长时间来评估其安全性和环境影响。然而，随着特朗普这份备忘录的出台，放宽监管的企图被强行按下暂停键，环保署不得不面临更紧迫的审查时间表。目前各方利益相关者对这一突然的干预反应不一，农业界和环保组织也在密切关注后续的政策走向。"
+ ],
+ "tags": [
+  "特朗普",
+  "草甘膦",
+  "美国农业",
+  "环境保护",
+  "政策新闻"
+ ],
+ "original_title": "Trump Overrides Farm Bill to Expedite Glyphosate Review",
+ "lang": "en",
+ "published": "2026-12-24T16:24:27+00:00",
+ "created": "2026-12-24T17:16:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "68b6f4d69e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+ "title": "一晚花1000美元住酒店？华尔街正在狂赚富人旅游钱！",
+ "summary": "富豪们疯狂消费，让美国酒店业主的股票成了华尔街最新的香饽饽。",
+ "body": [
+  "住一晚高达 **1000美元** 的酒店账单让人咋舌，但这笔钱却变成了华尔街股票市场上的新赢家。那些平时不太起眼的美国酒店业主们，正因为富裕游客的疯狂消费而拥有了罕见的定价权。",
+  "根据《华尔街日报》专栏作家大卫·韦纳（David Wainer）的分析，尽管普通消费者的开支开始变得谨慎，但高端旅游市场依然火热。富裕旅行者对高档酒店的需求居高不下，直接把这些酒店资产持有者的业绩和股价推上了新高。"
+ ],
+ "tags": [
+  "酒店业",
+  "美股投资",
+  "高端消费",
+  "通胀"
+ ],
+ "original_title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+ "lang": "en",
+ "published": "2026-12-24T10:30:00+00:00",
+ "created": "2026-12-24T17:21:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
