@@ -1,0 +1,27 @@
+{
+ "key": "beaac69daf",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+ "title": "美股迎来圣诞老人行情！中美贸易休战期延长乐坏投资者",
+ "summary": "美国股市在圣诞节前夕的短时交易中收高，随着白宫延长与中国的贸易休战期，投资者情绪高涨，为“圣诞老人行情”的开启做好准备。",
+ "body": [
+  "美股在圣诞节前夕迎来好消息！由于白宫宣布将与中国的贸易休战期延长六个月，投资者欢欣鼓舞，推动美股在短时交易中集体收高，这也为市场期待的“圣诞老人行情”（Santa rally）拉开了序幕。",
+  "华尔街日报（Wall Street Journal）记者 Joe Stonor 报道指出，这次短时交易日以红盘报收，主要动力来自于宏观贸易利好的释放。市场普遍认为，中美贸易关系趋稳为年底的金融市场注入了一剂强心针，也让投资者在假期前吃下了定心丸。",
+  "对于关注海外资产配置和退休账户的华人朋友来说，年底美股的走势直接关系到大家的“钱袋子”。虽然这只是一个短期的节日行情，但贸易局势的缓和无疑减少了年底市场的动荡风险，让大家可以安心过个好年。"
+ ],
+ "tags": [
+  "美股",
+  "圣诞老人行情",
+  "中美贸易",
+  "华尔街日报",
+  "海外理财"
+ ],
+ "original_title": "U.S. Stocks Climb as Santa Rally Window Opens",
+ "lang": "en",
+ "published": "2026-12-24T18:42:00+00:00",
+ "created": "2026-12-24T22:51:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

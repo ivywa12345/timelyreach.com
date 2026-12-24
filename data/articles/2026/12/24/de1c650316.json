@@ -1,0 +1,25 @@
+{
+ "key": "de1c650316",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/airlines/holiday-travel-weather-christmas-2026-88fd5adf?mod=rss_lifestyle",
+ "title": "圣诞出行要泡汤？风雨交加打乱假期行程",
+ "summary": "圣诞节前夕，恶劣的风雨天气导致航班延误和取消数量不断增加，打乱了许多人的假期出行计划。",
+ "body": [
+  "圣诞节马上就要到了，本来高高兴兴准备出门过节的朋友们可能要头疼了。随着风雨交加的恶劣天气来袭，全美各地的航班延误和取消情况正在不断增加，许多人的假期出行计划眼看就要泡汤了。",
+  "对于近期准备乘机出行、探亲访友的海外华人来说，如果你的行程正好赶上这波恶劣天气，建议一定要提前出门，随时关注航空公司发出的航班动态，以免耽误行程影响过节心情。"
+ ],
+ "tags": [
+  "圣诞出行",
+  "航班延误",
+  "恶劣天气",
+  "交通出行"
+ ],
+ "original_title": "Winds and Rain Throw a Wrench in Holiday Travel",
+ "lang": "en",
+ "published": "2026-12-24T21:29:00+00:00",
+ "created": "2026-12-24T22:50:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

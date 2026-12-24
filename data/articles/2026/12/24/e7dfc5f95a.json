@@ -1,0 +1,29 @@
+{
+ "key": "e7dfc5f95a",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties",
+ "title": "五角大楼新战略：准备让私企帮美军打“网战”！",
+ "summary": "美国国防部发布新网络战略，计划将私营企业纳入军事网络行动，并利用快速发展的AI技术提升数字战争能力。",
+ "body": [
+  "最近，美国国防部（Pentagon）放出大招，搞出了一份全新的网络战略。简单来说，就是美军准备把打“网战”这事儿外包一部分给民间私企，并打算紧紧抓住人工智能（AI）爆发的红利，让数字作战彻底融入美军日常行动中。",
+  "## 为什么要拉私企入伙",
+  "现代战争早就不仅是枪炮的事了，网络空间和AI技术成了各大国较量的新战场。五角大楼这次的新招数，核心就是打破军方和民间的壁垒，**借助私营企业的技术创新和灵活性**，来帮军队更快、更准地开展网络防御和军事行动。毕竟在AI和高科技这块，往往是民企跑得比军方更快。",
+  "## 对在美华人的影响",
+  "对于在美华人特别是身处科技圈、IT行业和AI领域的专业人士来说，这释放了一个明显的信号：未来军工复合体与硅谷科技巨头、初创企业的合作会更紧密。这不仅会带来大量的政府合同和研发资金，也意味着网络安全和AI领域的合规审查、技术竞争可能会更加激烈。"
+ ],
+ "tags": [
+  "五角大楼",
+  "网络安全",
+  "人工智能",
+  "科技新闻",
+  "美国军事"
+ ],
+ "original_title": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
+ "lang": "en",
+ "published": "2026-12-24T17:24:48+00:00",
+ "created": "2026-12-24T22:51:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

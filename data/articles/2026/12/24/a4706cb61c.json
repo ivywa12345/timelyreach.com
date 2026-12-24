@@ -1,0 +1,25 @@
+{
+ "key": "a4706cb61c",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+ "title": "SpaceX疯狂烧钱，竟然要成AI基建的最大推手？",
+ "summary": "根据投行杰富瑞（Jefferies）分析师的看法，SpaceX的大笔支出将再次成为电力股上涨的关键动力，同时多只相关股票也将从中受益。",
+ "body": [
+  "华尔街知名投行杰富瑞（Jefferies）的分析师指出，太空探索技术公司（SpaceX）的大规模资金投入，将成为重新点燃电力股热潮的关键因素，并且相关的几只股票有望从中分一杯羹。",
+  "虽然当前市场目光大都聚焦在科技巨头身上，但分析师认为，SpaceX在能源和基础设施方面的潜在高额支出，将对整个AI基础设施建设产生深远影响，成为幕后最大的推手之一。"
+ ],
+ "tags": [
+  "SpaceX",
+  "人工智能",
+  "美股投资",
+  "电力股"
+ ],
+ "original_title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+ "lang": "en",
+ "published": "2026-12-24T19:08:00+00:00",
+ "created": "2026-12-24T22:50:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

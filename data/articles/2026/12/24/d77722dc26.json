@@ -1,0 +1,29 @@
+{
+ "key": "d77722dc26",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+ "title": "川普松口：将签署芯片出口限制令",
+ "summary": "美国总统川普在接受采访时表示，尽管他本人有所顾虑，但仍将很快签署一项旨在限制中国获取人工智能芯片的法案，此举可能引发中美之间的新一轮摩擦。",
+ "body": [
+  "据彭博社和NBC新闻报道，美国总统唐纳德·特朗普（Donald Trump）近日透露，他将很快签署一项限制中国获取人工智能（AI）芯片能力的法案。虽然他本人对这项法案持有保留意见，但该措施依然在推进中，这也为刚刚延长贸易休战期的中美关系增添了新的变数。",
+  "## 贸易休战暗藏隐患",
+  "这次即将签署的芯片限制法案，直接锁定了当前科技竞争的核心——AI芯片。就在不久前，中美两国才刚刚同意延长贸易休战期，而这项旨在卡住中国AI发展脖子的法案落地，极有可能打破目前的短暂平衡，引发北京方面的强烈反应。",
+  "## 科技战持续升级",
+  "对于在海外关心高科技行业发展、从事相关工作或持有科技股的华人来说，芯片供应链的每一次政策波动都牵动神经。美国政府在核心技术出口上持续收紧口袋，未来相关企业的合规要求和市场布局势必将面临更多挑战。"
+ ],
+ "tags": [
+  "川普",
+  "芯片出口限制",
+  "中美关系",
+  "人工智能",
+  "科技战"
+ ],
+ "original_title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
+ "lang": "en",
+ "published": "2026-12-24T17:55:15+00:00",
+ "created": "2026-12-24T22:50:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

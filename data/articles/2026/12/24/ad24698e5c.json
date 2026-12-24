@@ -1,0 +1,25 @@
+{
+ "key": "ad24698e5c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+ "title": "中美贸易休战期延长半年！全球市场松了一口气",
+ "summary": "中美两国同意将贸易休战期延长六个月，缓解了全球贸易紧张局势，推动新兴市场股票和货币全线上涨。",
+ "body": [
+  "美中两国日前正式同意，将双方的**贸易休战期延长六个月**。这一消息犹如一颗定心丸，迅速驱散了市场对全球贸易摩擦升级的阴霾，也大大提振了投资者对风险资产的胃口，推动新兴市场的股票和货币迎来普遍上涨。",
+  "在此之前，市场一直对两国贸易关系走向高度敏感，投资者普遍担心摩擦再起会冲击全球供应链和经济复苏。此次休战期的延长，为全球商业环境提供了更多确定性，让紧绷的国际贸易神经暂时放松下来。"
+ ],
+ "tags": [
+  "中美贸易",
+  "新兴市场",
+  "全球经济",
+  "投资理财"
+ ],
+ "original_title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+ "lang": "en",
+ "published": "2026-12-24T10:31:09+00:00",
+ "created": "2026-12-24T22:50:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "ef779aaa09",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+ "title": "贸易缓和助力美股反弹，还有哪些利好消息值得关注？",
+ "summary": "最新贸易局势的缓和推动了美股市场的持续反弹，同时人工智能公司Anthropic取得进展，国债收益率保持在高位。",
+ "body": [
+  "近期贸易局势的缓和给市场注入了一剂强心针，直接助力美股市场延续了反弹势头。投资者们的信心得到了一定程度的恢复，风险偏好有所回暖。",
+  "除了贸易方面的积极进展外，市场上的其他焦点还包括人工智能独角兽Anthropic的业务增长，以及持续处于高位的国债收益率。这些因素共同交织成了近期复杂的金融市场环境。",
+  "对于海外华人来说，美股的表现直接关系到大家的401(k)养老金账户和日常投资组合。而国债收益率居高不下，也意味着房贷利率和各类借贷成本短期内很难大幅回落，大家在做大笔财务规划时仍需谨慎。"
+ ],
+ "tags": [
+  "美股",
+  "贸易局势",
+  "Anthropic",
+  "国债收益率",
+  "海外理财"
+ ],
+ "original_title": "Trade Truce Helps Extend Stock Rally",
+ "lang": "en",
+ "published": "2026-12-24T18:21:00+00:00",
+ "created": "2026-12-24T22:49:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

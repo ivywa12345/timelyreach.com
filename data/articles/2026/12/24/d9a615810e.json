@@ -1,0 +1,26 @@
+{
+ "key": "d9a615810e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+ "title": "特朗普将“不情愿”签署芯片出口法案？",
+ "summary": "据《华尔街日报》报道，特朗普将不情愿地签署一项芯片出口法案。同时，恶劣天气影响了假期出行，而一场离奇的AI婚礼也引发关注。",
+ "body": [
+  "据《华尔街日报》报道，美国当选总统特朗普预计将“不情愿地”签署一项关于芯片出口的法案。虽然具体细节尚未完全披露，但这一动向备受科技界和国际贸易领域的关注。",
+  "与此同时，近期还有多起新闻受到关注：包括风雨交加的大风天气打乱了民众的假期出行计划，以及一场颇具话题度的“AI婚礼”内幕曝光。",
+  "对于关注中美科技战和海外芯片供应链的华人朋友来说，这项法案的最终落地可能会对相关行业的走向产生深远影响。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片出口",
+  "科技新闻",
+  "海外华人"
+ ],
+ "original_title": "Trump Will Reluctantly Sign Chip-Export Bill",
+ "lang": "en",
+ "published": "2026-12-24T22:26:00+00:00",
+ "created": "2026-12-24T22:49:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

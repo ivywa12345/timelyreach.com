@@ -1,0 +1,26 @@
+{
+ "key": "298a742359",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f?mod=rss_markets_main",
+ "title": "美联储暂缓大动作！摩根大通、美国银行资本金要求保持不变",
+ "summary": "美联储在推出新规前，决定暂时不提高美国银行和摩根大通的资本金要求。",
+ "body": [
+  "在酝酿中的新规落地前，华尔街巨头的资本压力暂时缓解了。根据《华尔街日报》报道，美联储（Federal Reserve）日前决定，暂不提高摩根大通（JPMorgan Chase）和美国银行（Bank of America）等大型银行的资本金要求。",
+  "原本按照之前的监管预期，这些华尔街大行需要在新年到来前，大幅增加其资产负债表上的资本储备。不过，随着这项新规的暂缓，银行在短期内免去了筹集更多资金的紧绷感。目前，各方仍在密切关注美联储未来关于资本充足率的最终政策走向。"
+ ],
+ "tags": [
+  "美联储",
+  "摩根大通",
+  "美国银行",
+  "华尔街",
+  "银行监管"
+ ],
+ "original_title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
+ "lang": "en",
+ "published": "2026-12-21T22:36:00+00:00",
+ "created": "2026-12-24T22:52:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
