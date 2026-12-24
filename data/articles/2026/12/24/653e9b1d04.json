@@ -1,0 +1,28 @@
+{
+ "key": "653e9b1d04",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+ "title": "金价节前小幅回落，还能不能买？",
+ "summary": "由于节前交易清淡，国际金价小幅下跌。专家分析认为，全球主要经济体持续收紧货币政策，高收益率可能会继续压制金价，投资者更倾向于选择有利息的资产。",
+ "body": [
+  "在节前清淡的交易氛围中，国际金价近期出现了小幅回落。华尔街日报指出，虽然金价有所波动，但其整体走势依然受到高收益率的压制。",
+  "## 为什么金价受到压制",
+  "根据金融网站 Kudo.com 的分析，目前全球主要经济体都在维持偏紧的货币政策。这导致全球债券等收益率维持在较高水平，相比之下，不产生利息的金制品和黄金资产对投资者的吸引力自然就减弱了，资金更愿意流向那些能生息的资产。",
+  "## 对海外华人的影响",
+  "对于习惯通过购买黄金来保值增值的华人朋友来说，如果高收益率的金融产品继续受到青睐，黄金短期内的上涨动力可能有限。在配置资产时，不妨多关注存款、债券等生息资产的收益情况，根据个人的风险承受能力来平衡自己的“钱包”。"
+ ],
+ "tags": [
+  "黄金价格",
+  "投资理财",
+  "美联储政策",
+  "海外华人"
+ ],
+ "original_title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
+ "lang": "en",
+ "published": "2026-12-24T02:29:00+00:00",
+ "created": "2026-12-24T08:53:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "e43a9dfa9d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology",
+ "title": "豪掷100亿美元！这家芯片巨头明年全力押注AI",
+ "summary": "全球第二大存储芯片制造商SK海力士计划明年向一个AI和半导体基金注资100亿美元，展现出对该行业前景的极强信心。",
+ "body": [
+  "全球第二大存储芯片制造商SK海力士（SK Hynix）日前宣布，计划在明年投入 **100亿美元** 设立一个专注于人工智能和半导体的投资基金。这是该公司继创下历史纪录的利润后，再次用真金白银对AI赛道投下信任票。",
+  "SK海力士近年来凭借在AI高带宽内存（HBM）领域的优势赚得盆满钵满。此次拿出巨资设立基金，不仅体现了管理层对半导体行业持续繁荣的信心，也标志着其正进一步加码布局全球AI产业链。",
+  "对于关注科技股和半导体行业的海外华人投资者来说，芯片巨头的持续重金投入，意味着AI硬件基础设施建设在短期内依然强劲，相关产业链的景气度有望延续。"
+ ],
+ "tags": [
+  "SK海力士",
+  "人工智能",
+  "半导体",
+  "科技投资",
+  "芯片产业"
+ ],
+ "original_title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+ "lang": "en",
+ "published": "2026-12-24T01:26:00+00:00",
+ "created": "2026-12-24T08:50:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

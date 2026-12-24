@@ -1,0 +1,26 @@
+{
+ "key": "6211ada2c9",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/clint-eastwood-dies-age-96-5e95b01b?mod=rss_opinion",
+ "title": "传奇巨星克林特·伊斯特伍德去世，享年96岁",
+ "summary": "美国传奇演员兼导演克林特·伊斯特伍德去世，享年96岁。《华尔街日报》编辑委员会发文悼念，称赞他在电影艺术和政治见解上都展现出过人的智慧。",
+ "body": [
+  "美国影坛传来令人悲痛的消息，传奇演员兼导演克林特·伊斯特伍德（Clint Eastwood）于近日去世，享年96岁。",
+  "《华尔街日报》（The Wall Street Journal）编辑委员会撰文悼念这位美国影坛的绝对巨星。文章指出，伊斯特伍德不仅对电影艺术有着深刻的理解，在政治观点上也表现出独特的智慧。",
+  "作为好莱坞的常青树，他的一生跨越了美国电影的黄金时代，留下了大量脍炙人口的经典作品，其影响力深远。"
+ ],
+ "tags": [
+  "克林特·伊斯特伍德",
+  "好莱坞",
+  "讣闻",
+  "美国电影"
+ ],
+ "original_title": "Clint Eastwood, American Classic",
+ "lang": "en",
+ "published": "2026-12-23T22:51:00+00:00",
+ "created": "2026-12-24T08:49:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

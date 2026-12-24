@@ -1,0 +1,25 @@
+{
+ "key": "df489c8e08",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+ "title": "帝国品牌松口？385亿美元收购案有戏",
+ "summary": "英国烟草巨头帝国品牌表态，如果奥驰亚和日本烟草正式提出收购，他们准备向股东推荐这一提案，并将收购截止日期延长至1月15日。",
+ "body": [
+  "英国烟草巨头帝国品牌（Imperial Brands）近日释放信号，表示如果奥驰亚（Altria）和日本烟草（Japan Tobacco）最终发出正式要约，他们愿意向股东推荐这份高达 **385亿美元** 的最新收购提案。",
+  "为了给这笔重量级交易留出更多商讨时间，双方已同意将收购要约的截止日期延长至1月15日。",
+  "目前该交易仍处于意向和沟通阶段，后续是否会产生实质性进展，还要看各方在接下来的几周内如何进一步谈拢。"
+ ],
+ "tags": [
+  "商业动态",
+  "海外收购",
+  "烟草行业"
+ ],
+ "original_title": "Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal",
+ "lang": "en",
+ "published": "2026-12-24T07:32:00+00:00",
+ "created": "2026-12-24T08:48:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "0d5b2d82f2",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_lifestyle",
+ "title": "专家对AI的迷茫，怎么像极了上世纪的“知识分子”？",
+ "summary": "华尔街日报专栏文章批评当前的AI制定者和专家表现幼稚且充满混乱，让人想起20世纪那些脱离实际的知识分子。",
+ "body": [
+  "最近《华尔街日报》刊登了一篇由巴顿·斯韦姆（Barton Swaim）撰写的专栏评论，把矛头对准了那些负责指导人工智能（AI）发展的所谓专家和决策者们。",
+  "作者在文章中指出，这些AI决策者的表现不仅充满了混乱，而且极其幼稚，简直让人回想起20世纪那些最糟糕、脱离现实的知识分子。"
+ ],
+ "tags": [
+  "人工智能",
+  "华尔街日报",
+  "专家评论",
+  "科技发展"
+ ],
+ "original_title": "Opinion | Our Ignorable AI Mandarins",
+ "lang": "en",
+ "published": "2026-12-23T22:16:00+00:00",
+ "created": "2026-12-24T08:50:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

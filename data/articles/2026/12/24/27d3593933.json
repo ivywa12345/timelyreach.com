@@ -1,0 +1,25 @@
+{
+ "key": "27d3593933",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+ "title": "年末迎来“圣诞老人”行情？亚洲股市集体上涨",
+ "summary": "由于投资者期待美国总统特朗普能对芯片出口法案行使否决权，带动了亚洲股市普遍上涨，这也契合了年底股市通常会走高的季节性规律。",
+ "body": [
+  "亚洲股市近期迎来一波上涨行情，投资者正密切关注美股市场是否会出现所谓的“圣诞老人”行情——这是一种惯例，指的是股票通常会在每年最后几周出现上涨的季节性趋势。",
+  "此次股市情绪回暖的背景，源于市场对美国一项芯片出口相关法案的政策走向产生期待，投资者希望相关政策能出现变数，从而提振了整体市场的信心。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "圣诞老人行情",
+  "芯片出口",
+  "华尔街日报"
+ ],
+ "original_title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+ "lang": "en",
+ "published": "2026-12-24T05:29:00+00:00",
+ "created": "2026-12-24T08:52:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

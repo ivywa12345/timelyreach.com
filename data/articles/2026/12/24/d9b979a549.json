@@ -1,0 +1,26 @@
+{
+ "key": "d9b979a549",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+ "title": "欧洲股市迎节前连涨！科技股和银行股带头冲锋",
+ "summary": "在假期缩短的交易日里，欧洲主要股市开盘走高，在银行股和科技股的带领下延续了此前的连涨势头。",
+ "body": [
+  "在假期前的缩短交易日中，欧洲股市迎来了一个好开头。欧洲斯托克600指数（Stoxx Europe 600）开盘后继续走高，成功延续了近期的连涨势头。",
+  "从盘面来看，这一波上涨主要受到两大板块的强力拉动。其中，银行股和科技股表现亮眼，成为了推动欧洲大陆股市持续走强的主力军。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "斯托克600",
+  "科技股",
+  "银行股",
+  "海外财经"
+ ],
+ "original_title": "European Stock Indexes Rise as Stoxx 600 Extends Winning Streak",
+ "lang": "en",
+ "published": "2026-12-24T08:34:00+00:00",
+ "created": "2026-12-24T08:50:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

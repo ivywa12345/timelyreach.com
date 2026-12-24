@@ -1,0 +1,26 @@
+{
+ "key": "19c395ec84",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+ "title": "俄乌罕见开启两天假期停火！特朗普调停失败后，这次停火能撑多久？",
+ "summary": "俄乌双方开始了为期两天的假期停火，此前美国总统特朗普曾试图促成俄乌停战但未获成功。",
+ "body": [
+  "俄乌双方近日罕见地开始了为期两天的假期停火，这也让外界将目光聚焦在：即便是一个极短的战斗暂停，到底能不能真正维持下去。",
+  "在此之前，美国总统唐纳德·特朗普（Donald Trump）曾试图撮合俄乌双方彻底结束这场冲突，但最终未能成功。虽然迎来了难得的短暂和平窗口，但整体局势依然没有看到全面和平的曙光。",
+  "对于远在海外的华人来说，这场持续动荡的冲突不仅牵动着全球能源和粮食市场的神经，也时刻影响着国际地缘政治的走向与大家的日常生活成本。"
+ ],
+ "tags": [
+  "俄乌冲突",
+  "停火协议",
+  "特朗普",
+  "国际新闻"
+ ],
+ "original_title": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+ "lang": "en",
+ "published": "2026-12-23T21:03:28+00:00",
+ "created": "2026-12-24T08:49:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

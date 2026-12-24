@@ -1,0 +1,25 @@
+{
+ "key": "2952691277",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+ "title": "特朗普考虑对古巴动武？本人采访中这样说",
+ "summary": "美国前总统特朗普在接受采访时表示，他正在权衡对古巴进行军事打击的可能性，不过其高级顾问们敦促他保持谨慎。",
+ "body": [
+  "据《华尔街日报》报道，美国前总统特朗普在近期的一场采访中透露，他正在考虑对古巴采取军事打击行动。不过，他的顶级顾问们目前正敦促他对此事保持谨慎。",
+  "在谈到这个加勒比海岛国时，特朗普在采访中给出了独特的评价，他称古巴拥有“美丽的海岸线”，但同时直言该国“没有石油”。目前关于这一政策动向的细节尚未完全披露，各方仍在评估其潜在影响。"
+ ],
+ "tags": [
+  "特朗普",
+  "古巴",
+  "军事打击",
+  "美国政治"
+ ],
+ "original_title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+ "lang": "en",
+ "published": "2026-12-24T04:29:00+00:00",
+ "created": "2026-12-24T08:48:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

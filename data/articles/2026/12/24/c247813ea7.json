@@ -1,0 +1,26 @@
+{
+ "key": "c247813ea7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer",
+ "title": "烟草巨头帝国品牌传出300亿英镑惊天收购？",
+ "summary": "彭博社报道称英国帝国品牌（Imperial Brands）面临高达300亿英镑的收购传闻，或将创下英国富时100指数自2018年以来最大交易纪录。",
+ "body": [
+  "近日市场传出消息，英国知名烟草巨头帝国品牌（Imperial Brands）正面临一项高达 **30 亿英镑**（约合数百亿美元）的巨额收购案，引发金融圈高度关注。",
+  "如果这笔交易最终敲定，将成为英国富时100指数（FTSE 100）自 2018 年以来规模最大的重磅并购交易，同时也为今年表现复杂的英国汇市和股市投下了一颗震撼弹。",
+  "对海外华人投资者和关注英国经济走向的人来说，这类老牌传统巨头的资本大动作往往牵动着英镑汇率和英国大盘股的走势，值得持续关注其后续进展。"
+ ],
+ "tags": [
+  "财经",
+  "英国股市",
+  "收购",
+  "帝国品牌"
+ ],
+ "original_title": "£30 Billion Imperial Brands Bid Brings FTSE 100’s Biggest Deal Since 2018 Closer",
+ "lang": "en",
+ "published": "2026-12-24T07:35:20+00:00",
+ "created": "2026-12-24T08:52:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

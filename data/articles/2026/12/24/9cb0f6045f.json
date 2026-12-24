@@ -1,0 +1,25 @@
+{
+ "key": "9cb0f6045f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/zimbabwe-considers-lithium-export-permits-for-certain-miners",
+ "title": "津巴布韦锂矿出口：禁令之下留了活口？",
+ "summary": "津巴布韦计划从1月起禁止锂矿石直接出口，但最新消息显示，该国可能会继续向部分锂矿生产商发放出口许可。",
+ "body": [
+  "津巴布韦近日传出消息，尽管该国计划从明年1月起实施严格的海外锂矿石出口禁令，但为了照顾部分企业的实际情况，官方可能会继续为特定锂矿生产商发放出口许可。",
+  "津巴布韦拥有非常丰富的锂矿资源，近年来吸引了大量国际资本和矿业公司前往投资。为了推动本国矿产品深加工、增加附加值，津巴布韦政府此前决定收紧政策，计划全面叫停未加工锂矿的海外直运。不过，考虑到某些矿企的特殊进展或合同安排，政策似乎保留了一定的灵活性。"
+ ],
+ "tags": [
+  "津巴布韦",
+  "锂矿",
+  "矿产出口",
+  "海外投资"
+ ],
+ "original_title": "Zimbabwe Considers Lithium Export Permits for Certain Miners",
+ "lang": "en",
+ "published": "2026-12-24T08:11:48+00:00",
+ "created": "2026-12-24T08:49:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

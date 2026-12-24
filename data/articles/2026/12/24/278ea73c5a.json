@@ -1,0 +1,25 @@
+{
+ "key": "278ea73c5a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+ "title": "暖冬加供应充足，欧洲天然气价格创三年多来最长连跌纪录！",
+ "summary": "受温和的冬天气候和强劲的供应推动，欧洲天然气价格即将创下三年多来持续时间最长的周线连跌纪录。",
+ "body": [
+  "由于今年冬天天气异常温和，加上市场供应保持强劲，成功抵消了市场对供应脆弱的持续担忧，欧洲天然气价格正迎来超过三年以来最长的一波周线连跌行情。",
+  "彭博社（Bloomberg）记者Elena Mazneva报道指出，尽管欧洲天然气市场的整体平衡仍然比较脆弱，但目前的供需形势明显缓解了价格压力，让欧洲消费者暂时松了一口气。"
+ ],
+ "tags": [
+  "欧洲天然气",
+  "暖冬",
+  "能源市场",
+  "海外财经"
+ ],
+ "original_title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+ "lang": "en",
+ "published": "2026-12-24T07:38:19+00:00",
+ "created": "2026-12-24T08:50:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

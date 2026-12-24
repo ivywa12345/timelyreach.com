@@ -1,0 +1,29 @@
+{
+ "key": "56eddcc7f8",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+ "title": "OpenAI CEO：AI智商快超过人类了！老Sam呼吁联邦赶紧立法管管",
+ "summary": "随着新一届美国国会即将上台，OpenAI CEO奥特曼（Sam Altman）发出警告称AI将比人类更聪明，并提议成立联邦监管机构来限制AI的智商上限。",
+ "body": [
+  "随着美国新一届国会即将走马上任，人工智能巨头 OpenAI 的 CEO 奥特曼（Sam Altman）近日抛出一个惊人观点：AI 变得比人类聪明的那一天真的快要来了，联邦政府必须出手进行干预。",
+  "## 呼吁成立联邦监管机构",
+  "奥特曼在一场活动中阐述了他对未来监管的构想。他认为，美国有必要设立一个新的联邦级监管机构，而这个机构的核心职责之一，就是对人工智能的聪明程度设定红线，明确规定“AI相对于人类到底能有多聪明”。",
+  "虽然人工智能技术的爆发给各行各业带来了前所未有的生产力，但随之而来的安全隐患和失控风险也让业内大佬感到担忧。奥特曼此次主动向国会“递交尚方宝剑”、呼吁收紧联邦监管，折射出头部科技公司对超级AI失控的敬畏与防范心理。",
+  "对于关注科技前沿的海外华人来说，AI 技术的狂飙突进不仅正在重塑职场竞争格局，未来还可能面临更严格的联邦政策约束。这场关于“给AI设定智商上限”的讨论，或将对未来的科技产业和数字生活产生深远影响。"
+ ],
+ "tags": [
+  "OpenAI",
+  "Sam Altman",
+  "人工智能监管",
+  "美国国会",
+  "科技新闻"
+ ],
+ "original_title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+ "lang": "en",
+ "published": "2026-12-24T02:52:00+00:00",
+ "created": "2026-12-24T08:49:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

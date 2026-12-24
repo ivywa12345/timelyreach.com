@@ -1,0 +1,26 @@
+{
+ "key": "89cfb513b9",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/japan-defense-spending-sanae-takaichi-704807c6?mod=rss_opinion",
+ "title": "日本这次砸重金扩军，川普会买账吗？",
+ "summary": "华尔街日报社论指出，日本正在承担财政风险大力发展军事力量，美国当选总统川普应当注意到这一变化。",
+ "body": [
+  "日本东京正在承担不小的财政风险来加强国防建设，华尔街日报编辑委员会认为，这一动向值得美国当选总统川普（Donald Trump）的关注。",
+  "近年来，日本面对复杂的地缘政治环境，开始逐步突破以往的防卫限制，大幅增加军事预算。这一财政动作虽然给日本政府带来了经济压力，但也展现了其提升自主防卫能力的决心。",
+  "对于美日同盟而言，日本在防务上的积极投入不仅改变了自身的安全角色，也回应了长期以来美国要求盟友承担更多防务责任的呼声。"
+ ],
+ "tags": [
+  "日本",
+  "国防",
+  "川普",
+  "美日同盟"
+ ],
+ "original_title": "Japan Steps Up on Self-Defense",
+ "lang": "en",
+ "published": "2026-12-23T22:45:00+00:00",
+ "created": "2026-12-24T08:50:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
