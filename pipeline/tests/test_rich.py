@@ -101,3 +101,16 @@ def test_admin_editor_tables_lists_and_escapes():
     assert str(rich_text("5\\*3\\*2 \\[注\\] \\<b>")) == "<p>5*3*2 [注] \\&lt;b&gt;</p>"
     assert str(rich_text("\\## 原样")) == "<p>## 原样</p>"
     assert str(rich_text("\u200b**粗**\u200b\u200b*斜*\u200b")) == "<p><strong>粗</strong><em>斜</em></p>"
+
+
+def test_only_api_uses_pages_functions(tmp_path):
+    import json
+    from pathlib import Path
+
+    from timelyreach import build
+    from timelyreach.store import Store
+
+    out = build.build_site(tmp_path / "site", store=Store(tmp_path / "data"), user_threads=[], stats={})
+    assert json.loads((out / "_routes.json").read_text())["include"] == ["/api/*"]
+    functions = Path(build.__file__).resolve().parents[2] / "functions"
+    assert functions.is_dir() and not list(functions.rglob("_middleware.js"))

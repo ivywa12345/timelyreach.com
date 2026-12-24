@@ -14,7 +14,7 @@
 - 版块：自动 picks/brief/finance/news/china/hot；用户 invest/money/house/career/chat。
 - `pipeline/config/sources.yaml`：WSJ 系列、Economist、Bloomberg、ZeroHedge、NYPost、CNBC、MarketWatch、Fed、USCIS、Zaobao(china 版块, RSSHub)；twitter 与 xiaohongshu 停用；wenxuecity-finance 目前被 403。
 - Supabase 项目 `oltegpsgghnbyezypmns`，publishable key 公开可见；GitHub Environment 名为 `SUPABASE_URL`。
-- Cloudflare：Pages + `functions/api/post.js`（后台发文）、`cf-stats.js`（需 `CF_STATS_TOKEN`，未设）、`_middleware.js`。
+- Cloudflare：Pages + `functions/api/post.js`（后台发文）、`cf-stats.js`（需 `CF_STATS_TOKEN`，未设）。**不要加 `functions/_middleware.js`**：它会让每个页面/图片请求都计入 Functions 每天 10 万次的免费额度（2026-12-23 用到 75%）。`_routes.json` 限定只有 `/api/*` 走 Functions；裸域名→www 靠 Cloudflare Redirect Rule，`base.html` 里有脚本兜底。
 
 ## 排序/首页规则
 - 版块：近 4 天最热前 5（HOT_MIN_SCORE=30，简报版块除外），其余按时间倒序。

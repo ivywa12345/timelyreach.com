@@ -424,6 +424,9 @@ def _write_seo_files(out: Path, site: SiteConfig, articles: list[Article], user_
     for loc, lastmod, freq in urls[:50000]:
         lines.append(f"<url><loc>{xml_escape(loc)}</loc><lastmod>{lastmod[:10]}</lastmod><changefreq>{freq}</changefreq></url>")
     lines.append("</urlset>")
+    # Only /api/* may run Pages Functions: everything else is served as free static files. Without this, a
+    # root middleware (or a new function) makes every page, image and script count towards 100k requests/day.
+    _write(out / "_routes.json", json.dumps({"version": 1, "include": ["/api/*"], "exclude": []}))
     _write(out / "sitemap.xml", "\n".join(lines))
 
     # Google News sitemap: only articles from the last 2 days
