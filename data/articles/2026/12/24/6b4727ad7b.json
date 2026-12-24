@@ -1,0 +1,25 @@
+{
+ "key": "6b4727ad7b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
+ "title": "AI概念股又行了？美股这波上涨说明啥",
+ "summary": "美股近期再度上涨，投资者暂时抛开对利率和通胀的担忧，重新涌入人工智能（AI）板块。",
+ "body": [
+  "美股这几天又涨回来了！面对之前让大家揪心的利率和通胀问题，交易员们这次选择直接“无视”，转头又重新杀回了人工智能（AI）板块，带动美股大盘走高。",
+  "根据《华尔街日报》（The Wall Street Journal）记者Rob Curran的报道，市场这波操作表明，大家对AI相关投资的热情依然高涨，只要科技股带头冲锋，宏观经济的阴霾暂时就被抛到了脑后。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "华尔街",
+  "财经新闻"
+ ],
+ "original_title": "U.S. Stocks Rise as AI Optimism Returns",
+ "lang": "en",
+ "published": "2026-12-23T21:56:00+00:00",
+ "created": "2026-12-24T00:20:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

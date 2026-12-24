@@ -1,0 +1,26 @@
+{
+ "key": "9bfdf8c4db",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/japan-defense-spending-sanae-takaichi-704807c6?mod=rss_worldnews",
+ "title": "日本这次真砸钱扩军了，特朗普会看在眼里吗？",
+ "summary": "华尔街日报社论指出，日本正在冒着财政风险大力提升军事自卫能力，华盛顿应该注意到这一转变。",
+ "body": [
+  "近日，《华尔街日报》发表了一篇备受关注的社论，指出东京正在承担财政风险来建立自己的军事力量，而美国前总统特朗普应当注意到日本在国防上的这一重大步调。",
+  "长期以来，日本受限于和平宪法和财政压力，在军事投入上一直较为保守。但面对日益复杂的地缘政治环境，日本政府近来明显加快了防卫建设的步伐，通过承担更大的财政风险来升级自卫能力。",
+  "分析人士认为，日本此举不仅是为了自身的安全防卫，也是在向美国盟友展示其承担更多防务责任的决心。对于关注国际局势和中美日三边关系的海外华人来说，日本军事动向的变化值得持续关注。"
+ ],
+ "tags": [
+  "日本自卫",
+  "军事防卫",
+  "国际局势",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Japan Steps Up on Self-Defense",
+ "lang": "en",
+ "published": "2026-12-23T22:45:00+00:00",
+ "created": "2026-12-24T00:20:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

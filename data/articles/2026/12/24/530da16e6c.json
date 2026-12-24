@@ -1,0 +1,32 @@
+{
+ "key": "530da16e6c",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/23/us-news/ag-letitia-james-opens-probe-into-nyc-hospital-where-doctor-allegedly-used-pregnant-patients-as-drug-guinea-pigs/",
+ "title": "把孕妇当小白鼠？纽约一医院被查，涉事医生被解雇",
+ "summary": "纽约州总检察长办公室对皇后区一家医院展开刑事调查，起因是一名妇产科医生涉嫌在未告知风险的情况下，向46名孕妇开具可能危及胎儿健康的处方药物。州长霍楚尔和卫生部门官员对此表示震惊，涉事医生已被解雇。",
+ "body": [
+  "纽约州总检察长办公室近日对皇后区一家医院展开刑事调查，指控该院一名医生涉嫌将孕妇当作“小白鼠”，在她们不知情的情况下使用处方药物，严重威胁未出生婴儿的安全。",
+  "这次刑事调查由纽约州总检察长詹姆斯（Letitia James）带头，此前州长霍楚尔（Kathy Hochul）和州卫生局长麦克唐纳（James McDonald）经过内部调查发现了重大的医疗违规行为，随即将此案移交给司法部门处理。涉事的圣约翰 episcopal 医院（St. John’s Episcopal Hospital）已于周日解雇了涉事妇产科医生马丁加诺（Dr. Daniel Martingano）。",
+  "> “医疗保健中最根本的责任就是保护患者，对圣约翰 episcopal 医院的指控令人震惊。”——纽约州长霍楚尔",
+  "## 46名孕妇成白鼠",
+  "州卫生监管人员发现，马丁加诺医生在未经批准的情况下擅自扩大了一项症状管理项目，在没有医学正当理由的情况下，向46位准妈妈开出了以下药物：\n- 强效类固醇药物氯倍他索（clobetasol）\n- 肌肉松弛剂替扎尼定（tizanidine）\n- 含有成瘾性巴比妥酸盐的复方止痛药费奥里西特（Fioricet）",
+  "官方表示，这些孕妇在服用药物时，完全不知道这些处方可能对自己和胎儿带来的健康风险。根据调查，这家医院有 **90%** 的患者依赖政府医疗补助（Medicare 或 Medicaid），而在受影响的46名孕妇中，除两人外全部为黑人女性，其中不乏语言沟通困难者或有精神病史的患者，**最年轻的患者年仅14岁**。这一丑闻是通过内部举报人曝光的。",
+  "皇后区区长理查兹（Donovan Richards）痛斥该医生将黑人女性当成小白鼠，并将其比作历史上臭名昭著的塔斯基吉梅毒试验。目前院方已公开道歉并表示正在加强患者安全管理，但该丑闻对去年刚开设新产房的医院来说无疑是沉重打击。",
+  "对于在美华人孕产妇而言，选择医疗机构时务必关注医院的合规记录与医生的执业信誉。如果在就医过程中遇到医生未经同意擅自使用不明药物或拒绝告知治疗风险的情况，应果断拒绝并及时向州卫生部门举报，切实保护自身和孩子的健康安全。"
+ ],
+ "tags": [
+  "纽约新闻",
+  "医疗丑闻",
+  "孕妇权益",
+  "刑事调查",
+  "华人生活"
+ ],
+ "original_title": "AG Letitia James opens probe into NYC hospital where doctor allegedly used pregnant patients as drug ‘guinea pigs’",
+ "lang": "en",
+ "published": "2026-12-23T23:36:12+00:00",
+ "created": "2026-12-24T00:23:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,24 @@
+{
+ "key": "c314f392a0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+ "title": "油价周四跌惨后企稳，中东航运安全让交易员揪心",
+ "summary": "在周四大跌近4%之后，国际油价终于在周五企稳，目前交易员们正在密切评估中东地区航运面临的最新威胁。",
+ "body": [
+  "在经历了前一天将近 4% 的大跌之后，国际油价在周四总算稳住了阵脚。目前，原油交易员们正在密切评估中东地区航运面临的各种安全威胁，这些地缘政治的不确定性正持续搅动着全球能源市场。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "国际新闻",
+  "能源市场"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 24",
+ "lang": "en",
+ "published": "2026-12-23T23:10:41+00:00",
+ "created": "2026-12-24T00:22:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

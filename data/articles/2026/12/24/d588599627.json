@@ -1,0 +1,30 @@
+{
+ "key": "d588599627",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
+ "title": "湾区创业者“误打误撞”：竟在祖国发现被禁的英伟达芯片？",
+ "summary": "一名旧金山创业者无意中发现文件，显示阿里巴巴等中国公司拥有英伟达的高端芯片，引发外界对出口管制的关注。",
+ "body": [
+  "近日，《华尔街日报》报道了一件听起来像侦探小说的事：一名旧金山（San Francisco）的初创公司创始人，竟然在无意间“顺藤摸瓜”发现了被美国禁运的英伟达（Nvidia）高端芯片的身影。",
+  "## 意外发现的秘密",
+  "事情的起因是这位旧金山初创公司创始人偶然浏览到了一些文件。这些文件不仅没有被加密隐藏，反而清清楚楚地显示出，中国科技巨头阿里巴巴（Alibaba）等企业正在使用或拥有原本被美国政府严令禁止出口的尖端硬件设备。",
+  "## 出口管制再受审视",
+  "近年来，美国为了限制中国在人工智能（AI）等高科技领域的发展，出台了一系列严厉的芯片出口禁令，试图把英伟达等美企的顶级算力挡在大洋彼岸。然而，这次“误打误撞”的发现再次暴露出，在全球化的高科技供应链中，单靠行政禁令往往很难做到滴水不漏。",
+  "对于远在大洋彼岸的我们来说，中美科技战的每一次升级、芯片供应链的任何风吹草动，都可能间接影响到相关科技股的走势，甚至波及身处科技行业的华人的职业规划和求职机会。"
+ ],
+ "tags": [
+  "英伟达",
+  "阿里巴巴",
+  "芯片禁令",
+  "人工智能",
+  "华尔街日报"
+ ],
+ "original_title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+ "lang": "en",
+ "published": "2026-12-23T00:00:00+00:00",
+ "created": "2026-12-24T00:21:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

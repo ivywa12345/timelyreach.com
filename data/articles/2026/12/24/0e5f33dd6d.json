@@ -1,0 +1,25 @@
+{
+ "key": "0e5f33dd6d",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+ "title": "明天美股提前收盘！圣诞节这天银行和邮局都歇业",
+ "summary": "美国股市将在周四圣诞节前夕提前至东部时间下午1点收盘，周五圣诞节当天全天休市。银行和邮政快递服务也将受到影响。",
+ "body": [
+  "明天就是圣诞节前夕了，大家的股票交易要抓紧时间。根据MarketWatch报道，美国股市将在本周四（圣诞节前夕）**提前至东部时间下午1点收盘**，而在周五的圣诞节当天将全天休市，不开盘交易。",
+  "除了股市打烊，日常生活中的一些重要服务也会有所调整。受节日影响，各大银行和日常邮件投递服务也将同步进行调整或暂停，建议大家提前处理好转账和寄件等事务。"
+ ],
+ "tags": [
+  "美股",
+  "圣诞节",
+  "休市通知",
+  "海外生活"
+ ],
+ "original_title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+ "lang": "en",
+ "published": "2026-12-23T21:22:00+00:00",
+ "created": "2026-12-24T00:21:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

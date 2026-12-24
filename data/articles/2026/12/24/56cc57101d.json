@@ -1,0 +1,25 @@
+{
+ "key": "56cc57101d",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+ "title": "川普签了新农业法案，超市股这回要沾光？",
+ "summary": "美国总统川普签署了为期五年的新农业法案，其中延缓了将更多食品券成本转嫁给各州的计划，这被认为对超市等食品零售商是个好消息。",
+ "body": [
+  "美国总统川普（Donald Trump）正式签署了一项为期五年的新农业法案（farm bill）。对普通消费者和零售行业来说，这项法案里藏着一个大家关心的利好消息，那就是它延缓了一项可能会影响地方财政的成本分摊计划。",
+  "根据业内分析，这项法案暂时搁置了把补充营养援助计划（即俗称的食品券项目，即 SNAP）中更多费用推给各州承担的计划。对于各大超市和其他食品零售企业来说，这意味着潜在的财务压力减轻了，因此相关零售板块有望迎来一波提振。"
+ ],
+ "tags": [
+  "美国经济",
+  "川普",
+  "超市股",
+  "零售行业"
+ ],
+ "original_title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+ "lang": "en",
+ "published": "2026-12-23T22:13:00+00:00",
+ "created": "2026-12-24T00:20:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

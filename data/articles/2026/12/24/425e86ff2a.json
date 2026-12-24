@@ -1,0 +1,26 @@
+{
+ "key": "425e86ff2a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+ "title": "金价稳住涨幅！美国通胀数据释放什么信号？",
+ "summary": "由于美国11月消费者支出回升，交易员正在重新评估美联储的降息路径，国际金价目前保持了温和涨幅。",
+ "body": [
+  "随着美国最新消费数据出炉，黄金价格在近期交易中稳住了之前的温和涨幅。市场交易员们正紧盯着这些通胀相关的线索，试图摸清美国联邦储备委员会（Fed）接下来在利率政策上的走向。",
+  "根据彭博社（Bloomberg）报道，这波行情背后的直接推手是美国11月消费者支出的回升。通胀数据的微妙变化直接牵动着美联储的神经，也让市场上关于利率路径的讨论变得更加激烈。",
+  "对于在海外生活的华人来说，美联储的利率走向直接关系到大家的钱包。利率如果发生变化，不仅会影响美元汇率和银行存款利率，还会波及房贷、车贷等各类贷款成本。我们会继续关注后续的金融市场动向，看看这会对大家的日常生活和资产配置带来怎样的实际影响。"
+ ],
+ "tags": [
+  "黄金价格",
+  "美联储利率",
+  "美国通胀",
+  "海外理财"
+ ],
+ "original_title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+ "lang": "en",
+ "published": "2026-12-24T00:06:52+00:00",
+ "created": "2026-12-24T00:19:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

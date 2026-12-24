@@ -1,0 +1,26 @@
+{
+ "key": "3fa41258d9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+ "title": "美股科技股带飞！亚洲股市集体高开",
+ "summary": "受美国科技股反弹以及中美贸易战休战期延长六个月的利好消息刺激，亚洲股市开盘走高，暂时冲淡了市场对芯片出口管制收紧的担忧。",
+ "body": [
+  "周四亚洲股市迎来集体高开，这主要是沾了美国科技股强势反弹的光。虽然近期大家一直担心芯片出口管制会进一步收紧，但美股的亮眼表现和贸易层面的积极进展，还是成功稳住了投资者的信心。",
+  "这次提振市场信心的关键因素，是中美贸易休战期正式延长了 **6个月**。这个消息暂时缓解了市场对两国经贸摩擦升级的焦虑，让亚太地区的投资者松了一口气。",
+  "不过，分析人士指出，尽管短期内有科技股回暖和贸易缓和的双重利好撑盘，但美国针对芯片出口的紧缩政策依然像一块大石头悬在半空，后续走向仍需密切关注。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "美股科技股",
+  "中美贸易",
+  "芯片出口"
+ ],
+ "original_title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-23T22:23:07+00:00",
+ "created": "2026-12-24T00:21:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

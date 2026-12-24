@@ -1,0 +1,27 @@
+{
+ "key": "9a77f153f8",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+ "title": "中美贸易休战期再延长！美国把最后期限推到7月",
+ "summary": "美国将与中国的贸易休战期延长六个月至7月，与此同时，美国总统特朗普正在考虑是否签署一项旨在限制向中国出口微芯片的法案。",
+ "body": [
+  "华尔街日报（Wall Street Journal）记者凌凌·韦（Lingling Wei）报道，美国已正式将与中国的贸易休战期延长至今年7月。",
+  "## 悬而未决的芯片法案",
+  "此次为期半年的延期，正值美国总统特朗普（President Trump）面临关键抉择之际。他目前正在权衡是签署还是否决一项旨在限制微芯片流向中国的相关立法。",
+  "对于关注中美经贸关系的在美华人来说，这项新动向意味着短期内关税政策保持相对稳定，但高科技领域的博弈仍在继续，未来走向依然充满变数。"
+ ],
+ "tags": [
+  "中美贸易",
+  "微芯片",
+  "关税政策",
+  "白宫动态"
+ ],
+ "original_title": "U.S. Extends Trade Truce With China to July",
+ "lang": "en",
+ "published": "2026-12-23T23:23:00+00:00",
+ "created": "2026-12-24T00:19:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

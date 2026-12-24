@@ -1,0 +1,25 @@
+{
+ "key": "bd8592ec1d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
+ "title": "马州也加入特朗普的择校计划了？不过要拖到这年...",
+ "summary": "马萨诸塞州州长希利同意参与特朗普的联邦择校计划，但宣布该州将延迟至2028年加入。",
+ "body": [
+  "马萨诸塞州州长马拉·希利 (Maura Healey) 近期做出决定，同意加入美国总统唐纳德·特朗普 (Donald Trump) 备受争议的联邦择校计划，不过她同时也踩了急刹车，把该州的正式加入时间推迟到了 **2028年**。",
+  "这项联邦择校计划自推出以来就伴随着不小的争议。作为民主党人，希利此次虽然选择加入，但高达数年的延迟实施期，也引发了各界的关注与讨论。对于关心教育政策的当地民众来说，未来的政策走向仍有待观察。"
+ ],
+ "tags": [
+  "马萨诸塞州",
+  "特朗普",
+  "择校计划",
+  "美国教育"
+ ],
+ "original_title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
+ "lang": "en",
+ "published": "2026-12-23T21:25:59+00:00",
+ "created": "2026-12-24T00:23:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

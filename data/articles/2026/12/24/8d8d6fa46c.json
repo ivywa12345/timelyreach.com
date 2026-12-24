@@ -1,0 +1,27 @@
+{
+ "key": "8d8d6fa46c",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+ "title": "特朗普的一句话，直接把芯片股震了！",
+ "summary": "华尔街日报报道，近期特朗普的一番言论引发了芯片股的大幅波动，同时美国国债对通胀数据反应平淡，而SpaceX的估值则迎来了上涨。",
+ "body": [
+  "最近美国金融市场可不太平，特朗普关于芯片行业的相关言论一出，直接让相关的芯片股坐上了“过山车”，引发了市场的剧烈摇摆。",
+  "除了芯片板块的大起大落外，金融市场还关注到两个动向：美国国债对最新的通胀数据表现得十分淡定，仿佛没受太大影响；另一方面，太空探索技术公司 SpaceX（SpaceX）则是迎来了好消息，估值进一步增长。",
+  "对于咱们海外华人来说，科技股和芯片股的震荡往往直接关联到科技公司的裁员、招聘以及大家的投资账户。接下来大选前后的政策风向变化，大家买股票、做理财时可得系好安全带，多盯着点风吹草动了。"
+ ],
+ "tags": [
+  "芯片股",
+  "特朗普",
+  "美股",
+  "SpaceX",
+  "华尔街日报"
+ ],
+ "original_title": "Chip Stocks Swing On Trump Question",
+ "lang": "en",
+ "published": "2026-12-23T21:26:00+00:00",
+ "created": "2026-12-24T00:19:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

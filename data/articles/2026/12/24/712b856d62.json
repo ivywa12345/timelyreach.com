@@ -1,0 +1,27 @@
+{
+ "key": "712b856d62",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?mod=rss_Technology",
+ "title": "特朗普警告：限制对华芯片出口恐引发贸易战！",
+ "summary": "特朗普表示，美国国会本周全票通过的限制对华芯片出口法案可能会损害美国芯片产业，并极有可能引发贸易战。",
+ "body": [
+  "美国当选总统特朗普近日公开表示，国会本周全票通过的一项旨在限制对华芯片出口的法案，**极有可能引发贸易战**，并且会实打实地伤害到美国本土的芯片产业。",
+  "这项法案在国会通过时获得了罕见的全票一致支持。然而，特朗普对此表达了担忧，认为过紧的出口限制未必能达到预期效果，反而可能对美国自身的半导体企业造成负面冲击。",
+  "对于关注中美经贸关系的海外华人来说，芯片产业的动向往往直接牵动着科技股的神经，也可能对高科技行业的就业和供应链稳定性产生连锁反应，后续发展值得密切关注。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片出口",
+  "中美贸易战",
+  "半导体产业",
+  "华尔街日报"
+ ],
+ "original_title": "Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+ "lang": "en",
+ "published": "2026-12-23T12:58:00+00:00",
+ "created": "2026-12-24T00:19:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

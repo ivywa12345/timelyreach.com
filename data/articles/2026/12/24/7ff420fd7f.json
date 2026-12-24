@@ -1,0 +1,26 @@
+{
+ "key": "7ff420fd7f",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signs-major-farm-policy-package-with-support-for-ethanol",
+ "title": "特朗普签署农业新法案：全年都能加乙醇汽油了！",
+ "summary": "美国总统特朗普签署了一项重大的农业政策法案，允许全年销售高比例乙醇汽油，并赞扬这是民主党接管国会前的一次两党妥协。",
+ "body": [
+  "美国总统特朗普（Donald Trump）正式签署了一项重大的农业政策法案。根据新法案，美国民众以后全年都可以买到高比例的乙醇汽油（ethanol gasoline），这也为农户和清洁能源行业带来了一大利好。",
+  "在民主党即将在新一届国会中掌握多数席位之际，特朗普大力称赞这项法案是两党妥协的成果，展现了跨党派合作达成实质性立法的能力。",
+  "这项农业法案不仅关乎能源和环保，对于依赖农业经济的地区以及相关从业者来说，也意味着未来政策和市场的进一步稳定。"
+ ],
+ "tags": [
+  "特朗普",
+  "农业法案",
+  "乙醇汽油",
+  "美国政治"
+ ],
+ "original_title": "Trump Signs Major Farm Policy Package With Support for Ethanol",
+ "lang": "en",
+ "published": "2026-12-23T22:03:17+00:00",
+ "created": "2026-12-24T00:21:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

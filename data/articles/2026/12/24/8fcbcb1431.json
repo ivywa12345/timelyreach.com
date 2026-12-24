@@ -1,0 +1,30 @@
+{
+ "key": "8fcbcb1431",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+ "title": "中美贸易停战再延期！这回能谈出个啥？",
+ "summary": "美国和中国同意将贸易休战期再延长六个月，为双方继续谈判关税等棘手问题争取时间，尽管辉达丑闻和美国国会的新出口管制仍在威胁两国关系。",
+ "body": [
+  "美国和中国近日正式同意，将双方的贸易休战期再延长六个月，这让全球最大两个经济体有更多时间来啃下关税等硬骨头。",
+  "## 隐忧仍在摩擦不断",
+  "虽然谈判窗口得以拉长，但两国之间的地缘政治和科技博弈一点也没闲着。当前正值辉达公司（Nvidia Corp.）卷入丑闻之际，美国国会也在积极推动实施新的出口管制措施，这些变数随时可能让刚缓和一点的双边关系再度紧张。",
+  "## 关税交锋前路未卜",
+  "根据彭博社（Bloomberg）记者 Yash Roy、Alicia Diaz 和 Jeff Mason 的报道，过去几个月的接触虽然维持了表面平静，但深层次的分歧依然存在。此次延期意味着双方将拥有 **六个月** 的缓冲期来处理复杂的经贸摩擦。",
+  "对于关注中美动态的海外华人来说，贸易关系的走向直接牵动着供应链稳定、商品价格以及部分行业的就业。这半年的延期能否真正化解矛盾，还得看接下来的几轮谈判结果。"
+ ],
+ "tags": [
+  "中美贸易",
+  "关税谈判",
+  "海外华人",
+  "出口管制",
+  "辉达"
+ ],
+ "original_title": "US and China Agree to Extend Trade Truce by Another Six Months",
+ "lang": "en",
+ "published": "2026-12-23T21:00:31+00:00",
+ "created": "2026-12-24T00:19:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

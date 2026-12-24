@@ -1,0 +1,26 @@
+{
+ "key": "67e9ae86c9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9?mod=rss_markets_main",
+ "title": "美元创下2015年以来最强劲的一年！",
+ "summary": "今年以来美元表现强劲，美元指数（DXY）上涨约8%，有望创下十多年来的最佳年度表现。",
+ "body": [
+  "今年对于美元来说是个“大年”。根据《华尔街日报》报道，衡量美元对六种主要货币汇率的美元指数（DXY）在今年迄今为止已经上涨了 **约8%**。",
+  "这一显著涨幅意味着，美元目前正走在通往 **2015年以来最佳年度表现** 的轨道上，这也是十多年来少有的强势周期。",
+  "对于身处海外的华人来说，美元走强意味着汇率变动可能会直接影响到大家的跨国汇款、回国消费以及资产配置的实际购买力。"
+ ],
+ "tags": [
+  "美元",
+  "汇率",
+  "财经新闻",
+  "美元指数"
+ ],
+ "original_title": "Dollar on Track for Best Year Since 2015",
+ "lang": "en",
+ "published": "2026-12-22T16:30:00+00:00",
+ "created": "2026-12-24T00:22:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

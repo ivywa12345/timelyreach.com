@@ -1,0 +1,26 @@
+{
+ "key": "c23f3a3e77",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/in-hoc-anno-domini-ceb4f37d?mod=rss_opinion",
+ "title": "为什么《华尔街日报》每年圣诞节都要重发这篇老文章？",
+ "summary": "华尔街日报将再次刊登已故编辑 Vermont Royster 在 1949 年撰写的经典社论《In Hoc Anno Domini》，该社论自当年起已连续多年在圣诞节期间发布。",
+ "body": [
+  "如果你在圣诞节期间关注《华尔街日报》（The Wall Street Journal），大概率会看到一篇充满历史沉淀的老文章——《In Hoc Anno Domini》。这篇社论最初由已故编辑 Vermont Royster 于 1949 年执笔，自此之后，这份报纸每年都会雷打不动地将它重新刊发一次。",
+  "作为《华尔街日报》的传统节目，这篇诞生于战后冷战初期的社论历经数十载风雨而不衰。虽然篇幅不长，但它深刻探讨了人类历史的坐标与圣诞节背后的精神意义，成为了该报最具标志性的文化符号之一。",
+  "对于海外华人读者来说，了解这类美国主流媒体的经久不衰的传统，不仅能感受到当地独特的节日文化氛围，也能一窥美国新闻界对历史与经典的珍视态度。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "圣诞节",
+  "经典社论",
+  "美国传统"
+ ],
+ "original_title": "In Hoc Anno Domini",
+ "lang": "en",
+ "published": "2026-12-23T22:56:00+00:00",
+ "created": "2026-12-24T00:19:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
