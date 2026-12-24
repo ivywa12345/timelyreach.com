@@ -1,0 +1,24 @@
+{
+ "key": "85b211aeb2",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2135016690484215936",
+ "title": "高盛：99%对冲基金用生成式AI裁后勤",
+ "summary": "高盛称AI并未让对冲基金投资更出色，却让其削减后勤人员；受访273只基金中99%使用生成式AI，仅18%主要为投资优势而采用。",
+ "body": [
+  "据高盛（Goldman Sachs）称，AI并没有让对冲基金成为更好的投资者，但确实让它们削减了后勤员工。",
+  "受访的273只基金中，99%使用生成式AI，高于2024年的26%。只有18%主要为了获得投资优势而采用AI。"
+ ],
+ "tags": [
+  "对冲基金",
+  "人工智能",
+  "高盛"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-21T14:17:00+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

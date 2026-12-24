@@ -1,0 +1,23 @@
+{
+ "key": "6d276dc725",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2135811896653578452",
+ "title": "英伟达股价今日涨3.0%至139.01美元",
+ "summary": "英伟达（NVDA）今日上涨3.0%至139.01美元，Gamma敞口随之飙升，GEX现为5.47亿美元，高于开盘时的约7,000万美元。",
+ "body": [
+  "英伟达（Nvidia，NVDA）今日上涨3.0%，至139.01美元。",
+  "NVDA的Gamma敞口随之飙升。GEX现为5.47亿美元，高于开盘时的约7,000万美元。"
+ ],
+ "tags": [
+  "英伟达",
+  "美股"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-23T18:56:52+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

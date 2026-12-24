@@ -1,0 +1,24 @@
+{
+ "key": "9c12a8d770",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2134725773546193025",
+ "title": "美国最大电网运营商或明夏削减数据中心用电",
+ "summary": "美国最大电网运营商PJM称，明年夏天最热的日子里可能不得不削减数据中心用电，以避免华盛顿特区地区轮流停电。",
+ "body": [
+  "美国最大的电网运营商PJM表示，明年夏天在最热的日子里，它可能不得不削减数据中心的用电，以避免华盛顿特区（Washington, DC）地区轮流停电。",
+  "北弗吉尼亚是世界上最大的数据中心枢纽。"
+ ],
+ "tags": [
+  "电网",
+  "数据中心",
+  "AI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-20T19:01:00+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

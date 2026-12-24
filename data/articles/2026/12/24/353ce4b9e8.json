@@ -1,0 +1,25 @@
+{
+ "key": "353ce4b9e8",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "GameGPU",
+ "source_url": "https://x.com/GameGPU_com/status/2134347459157697016",
+ "title": "未证实传闻：英伟达或发布RTX 60显卡",
+ "summary": "硬件爆料者称英伟达可能在CES 2027发布采用Rubin架构、最高32GB GDDR7显存的RTX 60显卡，此消息尚未证实。",
+ "body": [
+  "英伟达（NVIDIA）可能在CES 2027上发布GeForce RTX 60显卡，采用Rubin架构，显存最高32 GB GDDR7。",
+  "据硬件爆料者称，该系列包括四款新GPU。GR202驱动旗舰RTX 6090，配备512位总线和32 GB GDDR7。GR203面向RTX 6080和RTX 6070 Ti，GR204负责中端RTX 6070，GR206覆盖入门型号。旗舰卡保留PCIe 5.0 x16、单个12V-2x6接口和DisplayPort 2.1b输出。",
+  "如果英伟达在2027年1月与华硕ROG展示同期发布RTX 60，RTX 6090和RTX 6080可能在2月上市，随后RTX 6070在初春上市。"
+ ],
+ "tags": [
+  "英伟达",
+  "芯片",
+  "人工智能"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-19T17:57:43+00:00",
+ "created": "2026-12-24T14:50:33+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

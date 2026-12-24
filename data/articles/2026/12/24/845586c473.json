@@ -1,0 +1,25 @@
+{
+ "key": "845586c473",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "OpenAI",
+ "source_url": "https://x.com/OpenAI/status/2135495906405532006",
+ "title": "OpenAI称GPT-Ada两周建成两款游戏",
+ "summary": "OpenAI称GPT-Ada在游戏开发上达到世界级水平，团队用两周以这款Voyager计划首个模型建成了两款游戏，更快的原型开发让开发者并行探索创意。",
+ "body": [
+  "GPT-Ada在游戏开发方面是世界级的。",
+  "在短短两周内，我们用GPT-Ada建成了两款游戏，它是OpenAI Voyager计划的第一个模型。",
+  "更快的原型开发让开发者有更多时间并行探索他们的创意想法。"
+ ],
+ "tags": [
+  "OpenAI",
+  "AI",
+  "游戏"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T22:01:14+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

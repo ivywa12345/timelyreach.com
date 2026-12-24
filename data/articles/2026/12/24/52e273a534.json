@@ -1,0 +1,24 @@
+{
+ "key": "52e273a534",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Benzinga",
+ "source_url": "https://x.com/Benzinga/status/2133706310772195387",
+ "title": "Anthropic已募资，OpenAI融资遇阻",
+ "summary": "格林伯格表示，Anthropic在IPO前已筹到资金，OpenAI难以按期望价格融资，银行担忧和新云贷款风险使金融股承压。",
+ "body": [
+  "Anthropic在首次公开募股（IPO）前筹到了资金，而OpenAI现在正难以按其期望的价格融资。",
+  "霍华德·格林伯格（Howard Greenberg）告诉亚当·梅什（Adam Mesh），银行的担忧是其中一部分原因，金融精选行业指数基金（XLF）因担心对新云公司（neoclouds）的贷款过多而承压。"
+ ],
+ "tags": [
+  "Anthropic",
+  "OpenAI",
+  "IPO"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-17T23:30:01+00:00",
+ "created": "2026-12-24T14:50:33+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

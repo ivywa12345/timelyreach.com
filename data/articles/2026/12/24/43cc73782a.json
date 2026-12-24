@@ -1,0 +1,25 @@
+{
+ "key": "43cc73782a",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Elizabeth Warren",
+ "source_url": "https://x.com/SenWarren/status/2135022576888123876",
+ "title": "沃伦呼吁司法部严审英伟达收购Hugging Face",
+ "summary": "参议员沃伦称英伟达已主导AI芯片市场，收购开源模型平台Hugging Face可能进一步操纵市场，呼吁司法部密切审查。",
+ "body": [
+  "英伟达（NVIDIA）已经主导AI芯片市场。如今它想收购Hugging Face，一个主要的开源模型平台。",
+  "这笔交易可能让英伟达拥有更大权力，以有利于自己的方式操纵市场。",
+  "我呼吁司法部（DOJ）密切审查这笔交易。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI芯片",
+  "反垄断"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-21T14:40:23+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "e15edf6cde",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Chartlyst",
+ "source_url": "https://x.com/chartlyst/status/2135356543042298003",
+ "title": "Anthropic非独家，谷歌持股约13.3%",
+ "summary": "原帖称Claude也在谷歌云和微软运行，谷歌持有Anthropic约13.3%股份，并锁定超过1,213亿美元云支出；解禁上限分步打开。",
+ "body": [
+  "还有一些人们往往跳过的细节：",
+  "Anthropic并非独家。Claude也在谷歌云（Google Cloud）和微软（Microsoft）上运行。谷歌持有约13.3%（按148.50美元计算为2,636亿美元），并锁定了超过1,213亿美元的云支出，期限约7.3年（每年约166亿美元）。",
+  "会计处理也会变得嘈杂。IPO前可转换票据计入累计其他综合收益（AOCI），而不是收益。IPO后，N类股的波动预计将直接流入净利润。看看Alphabet第三季度87亿美元的亏损（大部分来自SpaceX），就知道这些估值标记能多快逆转。",
+  "解禁上限分步打开：1月5日3.03亿股，1月19日3.53亿股，2月2日3.53亿股，一直延续到2027年11月18日。Anthropic（ANT）亚马逊（AMZN）微软（MSFT）Alphabet（GOOGL）"
+ ],
+ "tags": [
+  "Anthropic",
+  "谷歌",
+  "美股"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T12:47:27+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

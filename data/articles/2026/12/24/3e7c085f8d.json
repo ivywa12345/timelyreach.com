@@ -1,0 +1,28 @@
+{
+ "key": "3e7c085f8d",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Mike Zaccardi",
+ "source_url": "https://x.com/MikeZaccardi/status/2134333188428157017",
+ "title": "CPI为何远低于PCE通胀四项权重差异",
+ "summary": "住房在CPI中权重约为PCE两倍，科技与AI在核心PCE中权重约为35倍等四项差异，解释了CPI为何远低于PCE。",
+ "body": [
+  "为什么消费者价格指数（CPI）远低于个人消费支出（PCE）通胀？四项权重与覆盖范围差异：",
+  "1. 住房：在CPI中的权重约为2倍（住房成本降温更快地拖低CPI）",
+  "2. 科技/AI：在核心PCE中的权重约为35倍（硬件/软件价格飙升的影响更大）",
+  "3. 市场费用：股市上涨推高PCE中按资产管理规模收取的费用",
+  "4. 医疗保健：雇主和联邦医疗保险（Medicare）支出使PCE中这一项占比更大",
+  "历史上，PCE通常比CPI低约30至40个基点。"
+ ],
+ "tags": [
+  "通胀",
+  "CPI",
+  "PCE"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-19T17:01:00+00:00",
+ "created": "2026-12-24T14:50:33+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

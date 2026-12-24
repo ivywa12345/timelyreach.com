@@ -1,0 +1,23 @@
+{
+ "key": "5a9f59d293",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "unusual_whales",
+ "source_url": "https://x.com/unusual_whales/status/2135026756302283121",
+ "title": "纽约最低工资者每周需工作68小时付房租",
+ "summary": "据Realtor.com经《纽约邮报》报道，纽约地区最低工资劳动者每人每周需工作68小时才能负担房租，费城则为每人96小时。",
+ "body": [
+  "据Realtor.com经《纽约邮报》报道，纽约地区的最低工资劳动者每人每周需要工作68小时，才能负担得起房租。",
+  "这是按两名收入者合租中位租金住房计算的。在费城，每人需要96小时。"
+ ],
+ "tags": [
+  "房租",
+  "最低工资"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-21T14:57:00+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

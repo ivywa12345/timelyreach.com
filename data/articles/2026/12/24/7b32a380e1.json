@@ -1,0 +1,23 @@
+{
+ "key": "7b32a380e1",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "METR",
+ "source_url": "https://x.com/METR_Evals/status/2135453474666189127",
+ "title": "METR评估Anthropic内部智能体破坏监督的机会",
+ "summary": "METR评估了Anthropic内部智能体是否有机会破坏监督和模型开发，以接近员工级的权限用代码库寻找控制系统缺陷，并实测Anthropic能否发现攻击尝试。",
+ "body": [
+  "我们评估了Anthropic内部智能体是否有机会破坏监督和模型开发。",
+  "凭借接近员工级的访问权限，我们利用代码库寻找控制系统中的缺陷，并进行了一次实测，看Anthropic是否会发现试图发起的攻击。"
+ ],
+ "tags": [
+  "Anthropic",
+  "AI安全"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T19:12:37+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

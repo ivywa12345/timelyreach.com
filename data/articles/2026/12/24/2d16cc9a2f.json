@@ -1,0 +1,27 @@
+{
+ "key": "2d16cc9a2f",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Linux user",
+ "source_url": "https://x.com/linuxuser1996/status/2135354368308252680",
+ "title": "英伟达一边投资Anthropic一边建开放模型",
+ "summary": "英伟达承诺向Anthropic投入最高100亿美元并在IPO时买入约同等金额股票，同时五年投入260亿美元开发开放权重模型。",
+ "body": [
+  "英伟达（NVIDIA）一边向Anthropic投入资金，一边构建与之竞争的开放模型。",
+  "这家芯片制造商承诺向Anthropic投入最高100亿美元，后来在首次公开募股（IPO）时买入了约同等金额的股票。与此同时，它在五年内投入260亿美元开发开放权重模型。Nemotron附带可下载的权重、训练数据和技术。NOCA是其开放的计算机使用智能体，已在GitHub上以Apache 2.0发布。",
+  "当Anthropic阻止外部将未来Claude模型用于预训练研究时，英伟达的AI账号回复：“试图限制研究让我们感到困惑。”",
+  "Anthropic仍关闭研究之门。英伟达为这家公司提供资金，也向开发者提供开放替代方案。更多开放模型意味着更多定制智能体和更多推理。两条路径都需要GPU。",
+  "无论哪种方式，英伟达都出售GPU。对Anthropic的持股只是让封闭路径也能带来回报。"
+ ],
+ "tags": [
+  "英伟达",
+  "Anthropic",
+  "人工智能"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T12:38:49+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

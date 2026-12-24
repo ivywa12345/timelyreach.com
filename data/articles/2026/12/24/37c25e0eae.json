@@ -1,0 +1,24 @@
+{
+ "key": "37c25e0eae",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2135490226546151480",
+ "title": "英伟达B300租金破10.5美元概率降至46%",
+ "summary": "Polymarket认为英伟达B300在1月平均租金超每小时10.50美元的概率为46%，低于一周前约55%；12月13日为10.71美元。",
+ "body": [
+  "Polymarket交易者现在认为，英伟达（Nvidia，NVDA）B300 GPU在1月的平均租金超过每小时10.50美元的概率为46%，低于一周前的约55%。",
+  "据Ornn的指数，B300在12月13日的租金为每小时10.71美元。"
+ ],
+ "tags": [
+  "英伟达",
+  "GPU",
+  "AI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-22T21:38:40+00:00",
+ "created": "2026-12-24T14:50:34+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
