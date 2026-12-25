@@ -1,0 +1,25 @@
+{
+ "key": "790c93220d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/biotech/ipsen-licenses-cancer-drug-candidate-from-corellia-for-up-to-880-million-654b1716?mod=rss_Technology",
+ "title": "大手笔！法国药企砸近9亿美元买下癌症新药",
+ "summary": "法国制药巨头益普生（Ipsen）与美国生物医药公司Corellia达成重磅合作，斥资高达8.8亿美元引进一款早期癌症新药候选产品，进一步拓展其肿瘤学管线。",
+ "body": [
+  "法国制药公司益普生（Ipsen）近日宣布，已与美国生物医药公司Corellia达成一项总金额高达 **8.8亿美元** 的重磅授权协议，将一款具有潜力的抗体偶联药物（ADC）收入囊中。",
+  "益普生表示，此次合作主要为了进一步充实其在血液学和肿瘤学领域的早期研发管线，通过引入创新疗法来增强公司在该领域的竞争力。这笔交易也反映出当前制药行业巨头们正通过外部合作加速布局前沿抗癌技术的趋势。"
+ ],
+ "tags": [
+  "医药动态",
+  "癌症新药",
+  "益普生",
+  "商业合作"
+ ],
+ "original_title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+ "lang": "en",
+ "published": "2026-12-21T07:37:00+00:00",
+ "created": "2026-12-25T13:42:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

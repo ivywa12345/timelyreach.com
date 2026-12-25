@@ -1,0 +1,28 @@
+{
+ "key": "524154285e",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/geopolitical/german-minister-says-investors-are-ready-buy-control-tiktok-europe",
+ "title": "欧洲也坐不住了？德国高官逼问TikTok：要么卖出控股权，要么等着瞧！",
+ "summary": "德国媒体部长要求TikTok在2027年第一季度前表态，是否愿意将欧洲业务的多数股权出售给欧洲投资者，否则欧盟明年将采取政治行动。TikTok对此强硬拒绝，称该提议毫无根据。",
+ "body": [
+  "德国媒体部长沃尔夫冈·魏默尔（Wolfram Weimer）近日向短视频平台TikTok发出通牒，要求其在 **2027年第一季度** 前明确表态，是否愿意将欧洲业务的多数控制权转让给欧洲投资者，否则欧盟将在明年采取政治行动。",
+  "这已经不是德国官员第一次提议。早在今年5月，魏默尔就提出了这一构想，并在11月与奥地利数字化国务秘书亚历山大·普罗尔（Alexander Proell）发表联合声明。按照他们的设想，欧洲投资者将成立合资企业，收购由中国字节跳动（ByteDance）拥有的TikTok欧洲业务至少 **51%的股份**。魏默尔透露，他已与媒体、科技、电信及金融行业的潜在投资者进行过接触，并认为能够筹集到足够的资金。",
+  "> \"这纯属无稽之谈，没有任何事实依据。\" —— TikTok发言人",
+  "面对德国官员的逼宫，TikTok在12月23日明确予以拒绝。TikTok发言人表示，公司一直严格遵守欧盟的各项规定，包括数据保护法和《数字服务 Act》，并且已经投资高达 **120亿欧元（约合128.1亿美元）** 用于保护欧洲用户的欧洲数据项目。此前，欧盟监管机构刚刚以违反《数字服务法》为由，对TikTok开出了19.1亿欧元（约合2.04亿美元）的天价罚单，指责其成瘾性设计损害了未成年人的身心健康。参考此前美国通过强迫字节跳动剥离业务来避免封禁的先例，欧洲如今也开始在合规与所有权问题上向TikTok施压。"
+ ],
+ "tags": [
+  "TikTok",
+  "欧洲业务",
+  "字节跳动",
+  "德国政府",
+  "欧盟监管"
+ ],
+ "original_title": "German Minister Says Investors Are Ready To Buy Control Of TikTok Europe",
+ "lang": "en",
+ "published": "2026-12-25T10:20:00+00:00",
+ "created": "2026-12-25T13:44:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

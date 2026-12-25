@@ -1,0 +1,24 @@
+{
+ "key": "38b62ee5ad",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-xi-signals-he-ll-press-ahead-with-anti-graft-campaign",
+ "title": "重磅信号！反腐风暴还要接着刮",
+ "summary": "彭博社报道称，中国领导人习近平表示将在2027年下半年关键党代会召开前，继续坚定不移推进反腐败斗争。",
+ "body": [
+  "中国最高领导人近期释放明确信号，标志着这场备受瞩目的反腐败风暴不仅不会停歇，反而将持续深入推进，直到2027年下半年的关键党代会召开。",
+  "这次表态再次向外界表明了从严治党的坚定决心，持续净化政治生态已成为常态。对于关注国内政治走向和营商环境的人士来说，这一动向无疑释放了强烈的持续监管信号。"
+ ],
+ "tags": [
+  "反腐败",
+  "政治风向",
+  "中国时政"
+ ],
+ "original_title": "China’s Xi Signals He’ll Press Ahead With Anti-Graft Campaign",
+ "lang": "en",
+ "published": "2026-12-25T11:40:16+00:00",
+ "created": "2026-12-25T13:42:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "f05441024e",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+ "title": "中国央行急了？国债收益率跌进历史新低，盯上机构非理性买债",
+ "summary": "中国人民银行（PBOC）近日对债券市场潜在风险发出警告，表示将密切监控主要投资者的非理性交易行为。此前，由于债券价格大涨导致收益率跌至历史最低水平，引发了监管层对金融风险的日益担忧。",
+ "body": [
+  "中国央行最近对债券市场（bond market）亮起红灯，明确表示将密切盯着大机构的“非理性交易”。这背后的直接原因，是一波疯狂的买债热潮把国债收益率硬生生压到了**历史最低点**，让监管层坐立难安。",
+  "这场行情的核心在于收益率的断崖式下跌。在金融市场上，债券价格和收益率是反着走的，收益率创新低意味着大家都在拼命抢购债券，泡沫风险正在不断积聚。一旦市场风向突变，手握大量长期债券的金融机构极易遭受重创，这也是央行坐不住、急着发警告的主要原因。",
+  "对于海外华人投资者来说，国内央行出手干预债市，释放了防范金融系统性风险的强烈信号。如果国内无风险收益率持续走低，资金流向和人民币资产的估值逻辑可能会发生变化，建议大家密切关注后续宏观政策对汇率和投资市场的影响。"
+ ],
+ "tags": [
+  "中国央行",
+  "国债市场",
+  "金融风险",
+  "收益率"
+ ],
+ "original_title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+ "lang": "en",
+ "published": "2026-12-25T11:06:16+00:00",
+ "created": "2026-12-25T13:41:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

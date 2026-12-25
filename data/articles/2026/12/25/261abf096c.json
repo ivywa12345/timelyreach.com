@@ -1,0 +1,26 @@
+{
+ "key": "261abf096c",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/personal-finance/holiday-scandal-fifth-avenue-tipping-doormen-6187486e?mod=rss_lifestyle",
+ "title": "第五大道节日丑闻：不给门卫小费的人到底怎么想的？",
+ "summary": "华尔街日报发表评论文章，讨论了年底给公寓门卫小费的传统，指出这是应得的年终奖而非施舍，并区分了慷慨与吝啬。",
+ "body": [
+  "每到年底，纽约第五大道（Fifth Avenue）等高档公寓里的节日小费风波就会上演，这也成了分清谁大方、谁吝啬的关键时刻。",
+  "文章指出，年底给门卫（doormen）的小费绝不是什么施舍，而是他们应得的年终奖，承载着住户对他们一年到头辛勤服务的认可。",
+  "对在美华人来说，身居公寓或社区时，处理好与物业、门卫等基层工作人员的关系至关重要，这不仅关乎人际和谐，也直接影响到日常生活服务的质量与安全。"
+ ],
+ "tags": [
+  "海外生活",
+  "纽约",
+  "小费文化",
+  "公寓生活"
+ ],
+ "original_title": "The Holiday Scandal on Fifth Avenue: People Who Don’t Tip the Doormen",
+ "lang": "en",
+ "published": "2026-12-25T11:00:00+00:00",
+ "created": "2026-12-25T13:40:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

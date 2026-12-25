@@ -1,0 +1,25 @@
+{
+ "key": "a4e4a56008",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+ "title": "克里米亚大桥恢复小客车通行！临时方案出台",
+ "summary": "在经历乌克兰袭击受损后，俄罗斯已通过临时交通安排恢复了克里米亚大桥的小客车公路交通。",
+ "body": [
+  "据彭博社（Bloomberg News）报道，在遭遇乌克兰方面的袭击并受损后，俄罗斯目前已经通过临时的交通安排，重新恢复了克里米亚大桥（Crimea Bridge）的小客车公路通行。",
+  "这条大桥是连接俄罗斯本土与克里米亚半岛的重要交通和战略要道，此前由于遭到攻击而导致部分路段受损，交通一度受到影响。目前俄方采取的为临时通行方案，旨在尽快缓解该地区的交通压力。"
+ ],
+ "tags": [
+  "克里米亚大桥",
+  "俄乌冲突",
+  "交通恢复",
+  "俄罗斯"
+ ],
+ "original_title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+ "lang": "en",
+ "published": "2026-12-25T08:04:38+00:00",
+ "created": "2026-12-25T13:43:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

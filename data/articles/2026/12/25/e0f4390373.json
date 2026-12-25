@@ -1,0 +1,26 @@
+{
+ "key": "e0f4390373",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+ "title": "天天泡健身房 vs 天天跑步，谁掉肌肉和体能更快？",
+ "summary": "经济学人探讨了力量训练者和有氧运动爱好者的体能流失速度差异，结果显示力量训练在对抗体能下降时似乎更有优势。",
+ "body": [
+  "如果你最近因为偷懒没去锻炼，是不是觉得体能掉得飞快？最近《经济学人》（The Economist）就探讨了一个让健身爱好者头疼的问题：一个人停止锻炼后，体能到底流失得有多快？",
+  "文章指出，相比于疯狂做有氧运动的“有氧达人”（cardio nuts），经常泡健身房撸铁的“肌肉控”（gym rats）似乎更有优势。也就是说，力量训练积累下来的体能底子，可能比单纯练心肺更能经得起偷懒的考验。",
+  "对于平时工作忙、经常要在加班和健身之间做抉择的海外华人来说，了解不同运动的“保质期”，能帮我们更科学地分配有限的锻炼时间，让辛苦练出来的身材和健康不至于说没就没。"
+ ],
+ "tags": [
+  "健身",
+  "健康生活",
+  "体能流失",
+  "力量训练"
+ ],
+ "original_title": "How fast do you lose fitness?",
+ "lang": "en",
+ "published": "2026-12-25T10:21:45+00:00",
+ "created": "2026-12-25T13:41:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

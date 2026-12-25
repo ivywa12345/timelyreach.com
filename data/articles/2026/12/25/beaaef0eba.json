@@ -1,0 +1,27 @@
+{
+ "key": "beaaef0eba",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/25/us-news/suspect-75-arrested-for-murder-of-marilee-ruth-burt-15-who-vanished-56-years-ago/",
+ "title": "尘封56年！15岁女孩当年步行回家遇害，75岁嫌犯在圣诞前夕落网",
+ "summary": "美国科罗拉多州发生了一起尘封半个多世纪的悬案告破。一名75岁的老人因涉嫌在1970年谋杀一名15岁少女而被捕。",
+ "body": [
+  "科罗拉多州警方近日宣布，75岁的威廉·刘易斯（William Lewis）在圣诞节前夕被捕，他涉嫌与1970年一起轰动当地的15岁少女谋杀案有关。",
+  "受害女孩玛丽莉·露丝·伯特（Marilee Ruth Burt）于1970年2月26日放学步行回家时失踪，当时她刚看完一场初中篮球赛。第二天，人们在鹿溪峡谷（Deer Creek Canyon）找到了她的遗体，法医证实她生前遭到性侵并被勒死。",
+  "这起案件多年来一直陷入僵局。虽然案发大约15年后警方就提取到了DNA证据，但一直没有比对成功，且到1998年时已经排除至少7名嫌疑人。",
+  "目前，刘易斯因涉嫌一级谋杀被关押，阿拉帕霍县（Arapahoe County）治安官办公室表示将在周一召开新闻发布会公布更多细节。"
+ ],
+ "tags": [
+  "美国悬案",
+  "DNA破案",
+  "科罗拉多州",
+  "刑事案件"
+ ],
+ "original_title": "75-year-old suspect arrested for murder of girl, 15, who vanished 56 years ago",
+ "lang": "en",
+ "published": "2026-12-25T13:15:38+00:00",
+ "created": "2026-12-25T13:41:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

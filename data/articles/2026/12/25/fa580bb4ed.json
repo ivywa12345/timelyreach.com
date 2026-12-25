@@ -1,0 +1,26 @@
+{
+ "key": "fa580bb4ed",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/our-ignorable-ai-mandarins-146e2c7b?mod=rss_opinion",
+ "title": "20世纪知识分子的傲慢，怎么在AI时代又重演了？",
+ "summary": "华尔街日报专栏作家撰文指出，如今的AI政策制定者们表现出的困惑与幼稚，简直让人想起20世纪最糟糕的知识分子，他们对技术盲目自信却又脱离实际。",
+ "body": [
+  "近期，《华尔街日报》发表了一篇由专栏作家巴顿·斯韦姆（Barton Swaim）撰写的评论文章，犀利点评了当今的AI政策制定者和所谓的技术精英。",
+  "文章指出，这些手握人工智能监管大权的“AI权贵们”在面对真正的人工智能发展时，表现出的糊涂与天真，简直和上个世纪那些脱离群众、自以为是的知识分子如出一辙。",
+  "对于关注人工智能技术发展的海外华人来说，这些高层决策者的盲目与混乱可能会直接影响到未来的科技走势、行业监管乃至相关从业者的职业环境。"
+ ],
+ "tags": [
+  "人工智能",
+  "华尔街日报",
+  "科技评论",
+  "海外关注"
+ ],
+ "original_title": "Our Ignorable AI Mandarins",
+ "lang": "en",
+ "published": "2026-12-23T22:16:00+00:00",
+ "created": "2026-12-25T13:41:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "63443d5897",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51?mod=rss_worldnews",
+ "title": "顶着导弹过圣诞！基辅人在黑暗中点燃希望",
+ "summary": "面对空袭和断电，乌克兰基辅居民依然坚定庆祝圣诞节。",
+ "body": [
+  "尽管俄罗斯的空袭规模空前密集，导致多地频繁断电，但乌克兰首都基辅（Kyiv）的居民依然展现出顽强的意志，克服重重困难庆祝圣诞节。",
+  "这场冲突给当地人的日常生活带来了巨大冲击，空袭警报和停电成了家常便饭，但节日的气氛和对未来的期盼并没有被炮火熄灭。当地民众通过各种方式坚守传统，在严冬与黑暗中寻找一丝光亮与温暖。"
+ ],
+ "tags": [
+  "乌克兰",
+  "圣诞节",
+  "基辅",
+  "海外观察"
+ ],
+ "original_title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+ "lang": "en",
+ "published": "2026-12-25T12:27:00+00:00",
+ "created": "2026-12-25T13:40:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

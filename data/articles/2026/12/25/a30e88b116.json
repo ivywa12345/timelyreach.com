@@ -1,0 +1,32 @@
+{
+ "key": "a30e88b116",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/energy/christmas-morning-explosion-rocks-critical-nyc-power-substation-cold-snap-sweeps-northeast",
+ "title": "圣诞节大清早，纽约核心变电站突然炸了！滚滚黑烟直冲天际",
+ "summary": "圣诞节清晨，纽约皇后区一座关键电力变电站发生火灾并伴随爆炸，黑烟冲天。幸运的是未造成大规模停电，起火原因正值寒潮袭来，尚在调查中。",
+ "body": [
+  "圣诞节本来该是个阖家欢乐的日子，但纽约的圣诞节大清早却并不平静。据媒体综合报道，圣诞节当天午夜刚过，纽约皇后区（Queens）的一座关键电力变电站发生火灾并引发爆炸，现场腾起了一团粗壮的黑色浓烟，直冲纽约的天际线。",
+  "## 关键变电站突发大火",
+  "纽约市应急管理局（NYC Emergency Management）证实，这起火灾发生在皇后区弗农大道（Vernon Boulevard）与第35大街交汇处附近，涉事地点为联合爱迪生公司（Con Edison）的雷尼变电站（Rainey Substation）。",
+  "这座 **345千伏** 的变电站是纽约市高压输电网络的重要组成部分，它紧邻大型的雷文斯伍德发电厂（Ravenswood Generating Station）。该发电厂承担了纽约市超过 **20%** 的电力供应能力，地理位置极其关键。",
+  "## 寒潮突袭与事故巧合",
+  "幸运的是，这场发生于圣诞节早晨的变电站火灾似乎并未引发全市范围内的大规模电网瘫痪。目前，联合爱迪生公司和纽约当局尚未公布变电站起火的具体原因。",
+  "不过，这起事故发生的时机非常微妙，正好赶上一股强烈的寒潮连夜席卷纽约。根据拉瓜迪亚机场（LaGuardia Airport）的数据，在凌晨12点34分变电站起火前后的一个小时内，气温骤降了 **7华氏度**，夜间总跌幅更是接近 **17华氏度**。气温骤降是否与变压器故障有关，目前官方还在调查中。",
+  "冬季极寒天气对电网负荷和基础设施都是严峻考验。对于生活在纽约的居民来说，极端天气不仅考验供暖，也提醒着大家城市关键基础设施的安全不容忽视。应急部门此前已提醒附近居民，如果看到或闻到烟味应留在室内并关闭窗户。"
+ ],
+ "tags": [
+  "纽约",
+  "突发新闻",
+  "变电站爆炸",
+  "寒潮",
+  "海外生活"
+ ],
+ "original_title": "Christmas Morning Explosion Rocks Critical NYC Power Substation As Cold Snap Sweeps Northeast",
+ "lang": "en",
+ "published": "2026-12-25T12:20:00+00:00",
+ "created": "2026-12-25T13:41:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

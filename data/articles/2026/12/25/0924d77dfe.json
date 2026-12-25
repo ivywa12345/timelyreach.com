@@ -1,0 +1,27 @@
+{
+ "key": "0924d77dfe",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+ "title": "今年市场行情太魔幻！连“常胜将军”对冲基金也挨了闷棍",
+ "summary": "2026年市场波动剧烈，连Balyasny、Hudson Bay和Walleye等多经理对冲基金也猝不及防遭遇亏损，目前正忙着向投资者解释应对措施。",
+ "body": [
+  "今年（2026年）的金融市场到底有多魔幻？连平时号称“风雨不透”的顶级对冲基金都栽了跟头。根据《华尔街日报》报道，今年异常剧烈的市场波动让几家老牌多经理对冲基金（Multimanager funds）始料未及，业绩受到冲击。",
+  "## 哪些大牌基金中招了",
+  "- 知名多经理基金 Balyasny（Balyasny Asset Management）\n- 对冲基金 Hudson Bay（Hudson Bay Capital Management）\n- 另类资产管理机构 Walleye（Walleye Capital）",
+  "面对今年捉摸不定的市场行情，这些平时靠着招募大量投资团队、分散押注来对冲风险的机构也感到措手不及。不过，他们在业绩受挫后，已经纷纷行动起来，向各自的投资者汇报并调整策略，试图稳住阵脚。"
+ ],
+ "tags": [
+  "华尔街",
+  "对冲基金",
+  "美股市场",
+  "投资理财"
+ ],
+ "original_title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+ "lang": "en",
+ "published": "2026-12-25T10:30:00+00:00",
+ "created": "2026-12-25T13:40:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
