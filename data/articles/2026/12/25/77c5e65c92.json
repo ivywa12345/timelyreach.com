@@ -1,0 +1,26 @@
+{
+ "key": "77c5e65c92",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology",
+ "title": "当高中生开始用ChatGPT写作文，美国课堂变味了？",
+ "summary": "作者在《华尔街日报》撰文回忆，当AI横空出世后，高中同学们选论文题目时开始先考虑AI是否好写，导致写作失去了原本的灵魂。",
+ "body": [
+  "人工智能（AI）的普及不仅改变了职场，也彻底颠覆了高中的英语课堂。据《华尔街日报》专栏作家Ruhan Gupta回忆，自从聊天机器人兴起后，同学们选论文题目时的逻辑变了，大家不再问“我对什么感兴趣”，而是开始琢磨“哪个题目让AI更好发挥”。",
+  "文章指出，这种现象让传统的写作课失去了本该有的探索意义和个人思考。当学生们习惯了依赖工具来生成大纲、润色词句甚至直接代笔，写作从一项苦心孤诣的自我表达，变成了一场如何向机器下达指令的效率游戏。",
+  "对于关注教育的海外华人家长来说，孩子的中文或英文写作一直备受重视。在AI时代，如何引导孩子在借助科技提高效率的同时，不丢掉独立思考和真正的表达能力，已经成了摆在家长和老师面前的一道新难题。"
+ ],
+ "tags": [
+  "ChatGPT",
+  "人工智能",
+  "美国教育",
+  "高中生"
+ ],
+ "original_title": "Opinion | I Miss Freshman English, Before ChatGPT",
+ "lang": "en",
+ "published": "2026-12-25T19:57:00+00:00",
+ "created": "2026-12-25T23:58:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

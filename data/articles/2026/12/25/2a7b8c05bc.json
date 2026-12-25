@@ -1,0 +1,26 @@
+{
+ "key": "2a7b8c05bc",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/california-nurses-union-strike-0200b8e8?mod=rss_opinion",
+ "title": "节日期间搞罢工？加州护士直接拿病人当筹码",
+ "summary": "加州两名护士发起节日期间的罢工行动，导致病患面临无人照顾的困境，引发外界对医疗体制的强烈争议。",
+ "body": [
+  "最近，加州（California）医疗系统再次引发争议，一对护士发起的罢工行动竟然选在了节日期间，直接把病人当成了谈判的筹码，让不少患者和家属捏了一把汗。",
+  "根据《华尔街日报》（The Wall Street Journal）编辑委员会的报道，这次罢工不仅打乱了医院的正常运营，也让外界再次聚焦于医护人员权益与患者生命安全之间的艰难平衡。",
+  "对于咱们在海外生活的华人来说，看病一直是件大事。无论是日常就医还是紧急情况，最怕的就是医疗资源掉链子。这类极端罢工不仅影响了节日期间的医疗服务质量，也让人不得不为当地的医疗保障体系捏一把冷汗。"
+ ],
+ "tags": [
+  "加州新闻",
+  "医疗罢工",
+  "海外生活",
+  "护士罢工"
+ ],
+ "original_title": "California’s Medicare for All Harbinger",
+ "lang": "en",
+ "published": "2026-12-25T20:08:00+00:00",
+ "created": "2026-12-25T23:59:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
