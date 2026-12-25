@@ -1,0 +1,25 @@
+{
+ "key": "ba2dccebbe",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
+ "title": "日本防卫费再创新高！2027财年将狂砸785亿美元",
+ "summary": "日本防卫省计划在2027财年投入约12.7万亿日元（约合78.5亿美元）用于国防，创下历史新高。",
+ "body": [
+  "日本防卫省近日敲定计划，准备在从4月开始的新财年里豪掷约12.7万亿日元，折合下来大约是**785亿美元**的巨资。这一举动完全符合首相高市早苗（Sanae Takaichi）此前提出的政见，旨在将日本的安全防卫开支持续推向史无前例的高峰。",
+  "近年来，日本一直在大幅调整其防卫预算，不断刷新历史纪录。随着地区安全局势的变化，这笔庞大的资金最终会流向何方、对周边地区会产生怎样的长期影响，无疑将成为国际社会持续关注的焦点。"
+ ],
+ "tags": [
+  "日本",
+  "防卫预算",
+  "军事动态",
+  "海外观察"
+ ],
+ "original_title": "Japan to Spend Record $78.5 Billion on Defense in FY2027",
+ "lang": "en",
+ "published": "2026-12-25T06:47:54+00:00",
+ "created": "2026-12-25T19:51:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

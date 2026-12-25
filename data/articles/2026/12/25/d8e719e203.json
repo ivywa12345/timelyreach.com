@@ -1,0 +1,24 @@
+{
+ "key": "d8e719e203",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/cubas-long-wait-for-liberty-5680ebd7?mod=rss_opinion",
+ "title": "古巴的漫长苦难：百万人仍在苦苦煎熬",
+ "summary": "《华尔街日报》发表评论指出，多年过去，世界在争论不休，而数百万古巴人仍在持续遭受苦难。",
+ "body": [
+  "当世界各地的争论年复一年地进行时，古巴普通民众的困境却迟迟不见改善。根据《华尔街日报》的报道，在这段漫长的岁月里，数以百万计的古巴人依然在日常生活中承受着巨大的苦难。",
+  "多年来，外界关于古巴政策和局势的讨论从未停止，但对当地民众而言，生活并没有迎来实质性的改变。这种持久的困境让无数古巴人在现实中苦苦支撑，渴望看到真正的转变与自由。"
+ ],
+ "tags": [
+  "古巴",
+  "海外观察",
+  "国际新闻"
+ ],
+ "original_title": "Cuba’s Long Wait for Liberty",
+ "lang": "en",
+ "published": "2026-12-25T16:50:00+00:00",
+ "created": "2026-12-25T19:52:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
