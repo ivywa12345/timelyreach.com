@@ -1,0 +1,24 @@
+{
+ "key": "3e3c8aaf1a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+ "title": "日股迎来13年最强外资热潮，2026年还要继续买？",
+ "summary": "彭博社报道称，今年海外投资者买入日本股票的规模有望创下2013年以来的最高纪录，且随着全球人工智能（AI）热头放缓，策略师预计这一趋势有望延续到2026年。",
+ "body": [
+  "海外资金今年正疯狂涌入日本股市，买入规模有望创下 **13年来最高** 纪录。彭博社（Bloomberg）报道指出，随着全球人工智能（AI）热潮逐渐失去动力，一些市场策略师预计，这股外资买爆日本股市的趋势在明年仍将持续。"
+ ],
+ "tags": [
+  "日本股市",
+  "外资流入",
+  "海外投资",
+  "财经新闻"
+ ],
+ "original_title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+ "lang": "en",
+ "published": "2026-12-24T23:31:33+00:00",
+ "created": "2026-12-25T05:58:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

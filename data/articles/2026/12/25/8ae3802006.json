@@ -1,0 +1,26 @@
+{
+ "key": "8ae3802006",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+ "title": "古巴拉响防空警报：全岛戒备，有人焦虑有人盼",
+ "summary": "面对美国可能采取军事行动的传闻，古巴全岛近期开始拉响防空警报并进行学校防空演习，岛内民众的心情在焦虑、不安与一丝乐观之间交织。",
+ "body": [
+  "据《华尔街日报》报道，面对美国可能发起的军事打击，古巴全国上下近期弥漫着焦虑与不确定性。为了应对潜在威胁，岛内各地不仅拉响了防空警报，还开展了针对性的学校防空演习。",
+  "不过，据作者Santiago Pérez观察，古巴民众对这一局势的反应并不完全相同。除了普遍的担忧和焦虑之外，在某些群体中，竟然还夹杂着对美军可能采取行动的某种“乐观”情绪。",
+  "目前，这场地缘政治博弈的走向尚不明朗，古巴国内紧张的备战气氛仍在持续，各方也在密切关注华盛顿方面的下一步动作。"
+ ],
+ "tags": [
+  "古巴",
+  "美国",
+  "军事行动",
+  "国际局势"
+ ],
+ "original_title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+ "lang": "en",
+ "published": "2026-12-25T01:00:00+00:00",
+ "created": "2026-12-25T05:57:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "28fd20f303",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon",
+ "title": "特朗普松口：乌克兰马上能拿到美国防空导弹了！",
+ "summary": "美国总统特朗普表示，乌克兰将通过北约盟友获得一批新的美国爱国者导弹，并直言基辅“极度需要”这些防空拦截器。",
+ "body": [
+  "美国总统特朗普（Donald Trump）近日透露，乌克兰很快就能通过北约（NATO）盟友获得一批全新的美国防空导弹。面对基辅严峻的防空压力，他直言乌克兰目前“极度需要”这些拦截器。",
+  "## 导弹从哪来？",
+  "- 乌克兰将获得美国制造的爱国者（Patriot）导弹\n- 这批防空武器将通过北约盟友转交给乌克兰\n- 交付时间为“近期”",
+  "此次军售与转交动向正值乌克兰空防面临巨大挑战之际。对于身处战火中的乌克兰来说，更多的防空拦截器意味着能够更好地保护城市和基础设施免受空中打击。"
+ ],
+ "tags": [
+  "特朗普",
+  "乌克兰",
+  "防空导弹",
+  "北约",
+  "美国军事援助"
+ ],
+ "original_title": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
+ "lang": "en",
+ "published": "2026-12-25T00:23:55+00:00",
+ "created": "2026-12-25T05:56:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

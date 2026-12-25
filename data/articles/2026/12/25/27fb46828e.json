@@ -1,0 +1,24 @@
+{
+ "key": "27fb46828e",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/christmas-with-the-neighbors-3b95f5d8?mod=rss_opinion",
+ "title": "弗吉尼亚新邻居，收到了一份“火热”的圣诞大礼？",
+ "summary": "华尔街日报专栏文章报道了弗吉尼亚州新定居者收到的一份带有讽刺意味的“温馨”欢迎。",
+ "body": [
+  "最近，弗吉尼亚州（Virginia）的一群定居者收到了一份非常应景又“火热”的邻里欢迎，作者詹姆斯·弗里曼（James Freeman）在《华尔街日报》上记录了这件有趣的事。",
+  "这篇题为《与邻居共度圣诞》（Christmas With the Neighbors）的文章指出，虽然新移民本该享受新环境，但这次的“欢迎仪式”显然别有一番风味。"
+ ],
+ "tags": [
+  "弗吉尼亚",
+  "华尔街日报",
+  "社区新闻"
+ ],
+ "original_title": "Christmas With the Neighbors",
+ "lang": "en",
+ "published": "2026-12-24T20:44:00+00:00",
+ "created": "2026-12-25T05:55:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

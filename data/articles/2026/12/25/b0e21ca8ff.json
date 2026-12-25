@@ -1,0 +1,27 @@
+{
+ "key": "b0e21ca8ff",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+ "title": "说好的大涨呢？中国股市回吐全部“午间强心针”涨幅",
+ "summary": "中国股市已经完全回吐了上个月底官方罕见盘中表态后引发的全部涨幅，反映出投资者对后续政策落实力度的失望。",
+ "body": [
+  "上个月底，中国监管部门曾罕见地在盘中发声支持市场，一度点燃了股民的热情，但最新行情显示，这份“强心针”带来的涨幅已经彻底化为乌有。",
+  "## 政策力度引发担忧",
+  "回顾当时的情况，官方在盘中突然释放罕见的力挺信号，让市场短暂兴奋了一阵。但随后的行情走势表明，投资者对后续具体政策的落地和实施力度产生了明显的失望情绪，最终导致股市把之前的涨幅全部吐了回去。",
+  "这也提醒了大家，在目前的市场环境下，官方表态固然能带来一时的情绪反弹，但长期的走势归根结底还是要看后续的实际政策和经济基本面能不能跟上。"
+ ],
+ "tags": [
+  "中国股市",
+  "彭博社",
+  "财经动态",
+  "政策分析"
+ ],
+ "original_title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+ "lang": "en",
+ "published": "2026-12-25T05:08:12+00:00",
+ "created": "2026-12-25T05:56:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

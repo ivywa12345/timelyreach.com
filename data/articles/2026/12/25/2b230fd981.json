@@ -1,0 +1,26 @@
+{
+ "key": "2b230fd981",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts",
+ "title": "画风突变？朝鲜援俄军火突然“断供”了！",
+ "summary": "据彭博社报道，卫星图像显示俄罗斯货船访问朝鲜的次数几乎完全停止，金正恩此前向俄罗斯源源不断输送数百万枚炮弹的军火链几乎已经停摆。",
+ "body": [
+  "如果你最近一直在关注俄乌局势，可能会注意到一个微妙的变化：朝鲜运往俄罗斯的军火支援突然按下了暂停键。根据彭博社（Bloomberg）报道，卫星图像显示，俄罗斯货船近期前往朝鲜访问的次数已经近乎归零，这意味着双方此前的武器运输线基本停摆了。",
+  "此前，朝鲜最高领导人金正恩曾大力支援俄罗斯总统普京（Vladimir Putin）的乌克兰战事，向俄方输送了数百万枚火炮炮弹等大量军事物资。然而，随着乌克兰战场形势的不断演变，这条曾经繁忙的“军火管道”如今却几乎没有了动静，卫星监测显示海上运输已经急剧减少甚至停顿。",
+  "目前各方仍在密切关注这一现象背后的原因，以及它是否会对比俄罗斯在战场上的物资消耗产生实质性影响。这场持续的冲突牵动着全球神经，后续局势的发展仍有待进一步观察。"
+ ],
+ "tags": [
+  "朝鲜",
+  "俄罗斯",
+  "乌克兰局势",
+  "军事动态"
+ ],
+ "original_title": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+ "lang": "en",
+ "published": "2026-12-24T01:00:00+00:00",
+ "created": "2026-12-25T05:57:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "9a69e8444e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews",
+ "title": "通缉中国战机飞行员培训网络：逮捕与引渡推进长期博弈",
+ "summary": "一名涉嫌为中国战斗机飞行员提供培训网络的核心人员近期被捕并引渡，这标志着西方国家针对该潜在军事培训网络的打击行动取得了最新进展，不过幕后主谋仍然在逃。",
+ "body": [
+  "近期，随着一名涉案人员的落网与引渡，西方国家针对一个据称涉嫌为中国战斗机飞行员提供培训的网络，展开了长达数年的打击与博弈，并取得了实质性进展。",
+  "据《华尔街日报》报道，此次逮捕和引渡行动推进了这一慢节奏的跨国执法进程。不过，执法部门面临的挑战依然存在，该网络被指控的幕后主谋目前仍然处于无法触及的境外状态。",
+  "对于海外华人而言，随着美西方对涉及中国军事技术及人员培训的监管持续收紧，相关领域的学术交流、商业合作以及高技术人才的背景审查预计将变得更加严格。"
+ ],
+ "tags": [
+  "军事培训",
+  "引渡",
+  "中美关系",
+  "国家安全"
+ ],
+ "original_title": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
+ "lang": "en",
+ "published": "2026-12-25T03:00:00+00:00",
+ "created": "2026-12-25T05:55:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

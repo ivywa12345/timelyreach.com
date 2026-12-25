@@ -1,0 +1,27 @@
+{
+ "key": "9f1a8ff21c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+ "title": "财政部放大招！中国承诺2027年加快财政支出以提振经济",
+ "summary": "中国财政部表示，为了让财政政策更加有效，将在2027年加快政府财政支出，以扭转今年财政支出疲软对经济增长造成的拖累。",
+ "body": [
+  "中国财政部近日宣布，为了使财政政策发挥更大效力，中国将在2027年加快政府财政支出步伐。",
+  "## 为什么要加快支出",
+  "在此之前，由于今年政府财政支出进度相对缓慢，财政状况在很大程度上反而成了拖累经济增长的主要因素。",
+  "随着这一新政策的推出，未来几年政府资金有望更快、更直接地投入到实体经济中，从而为经济复苏提供更有力的支撑。"
+ ],
+ "tags": [
+  "中国经济",
+  "财政政策",
+  "财政部",
+  "宏观经济"
+ ],
+ "original_title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+ "lang": "en",
+ "published": "2026-12-25T05:20:41+00:00",
+ "created": "2026-12-25T05:56:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

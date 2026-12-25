@@ -1,0 +1,26 @@
+{
+ "key": "709ba108a7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+ "title": "日本财务省出招：2027财年将大刀阔斧调整国债发行",
+ "summary": "日本财务省公布了下一财年的国债发行计划，拟削减两年期国债发行量，同时大力推行面向个人的零售国债和折扣国库券。",
+ "body": [
+  "根据彭博社报道，日本财务省近日敲定了一项针对下一财年（从4月起）的国债发行调整计划，核心内容包括减少短期国债供应，并把目光转向普通老百姓和特定票据市场。",
+  "具体来看，日本财务省在这次新计划中采取了三大方向：\n- 大幅削减两年期国债的发行规模\n- 全面加码零售国债的销售力度\n- 显著提升折扣国库券（discount bills）的销售额",
+  "这次调整显示出日本在应对国债结构上的新动向，通过压减短期品种、吸引民间散户资金，试图优化整体的债务管理结构。"
+ ],
+ "tags": [
+  "日本经济",
+  "国债发行",
+  "财经新闻",
+  "日本财务省"
+ ],
+ "original_title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+ "lang": "en",
+ "published": "2026-12-25T00:22:02+00:00",
+ "created": "2026-12-25T05:58:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

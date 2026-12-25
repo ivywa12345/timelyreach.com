@@ -1,0 +1,26 @@
+{
+ "key": "d4567c7cbf",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/how-2026-became-the-year-of-ai-discomfort-0baa6634?mod=rss_Technology",
+ "title": "为什么说2026年是人工智能的“尴尬之年”？",
+ "summary": "华尔街日报记者探讨了2026年科技领域的重要时刻，分析了AI发展过程中面临的种种现实挑战和公众的不适感。",
+ "body": [
+  "近期，华尔街日报（Wall Street Journal）的科技编辑和记者们坐在一起，深入复盘了当前科技领域最受关注的大事件，并把即将到来的2026年戏称为人工智能的“尴尬之年”。",
+  "在这场讨论中，记者 Angel Au-Yeung 与副科技主编 Sam Schechner 在主播 Bob McMillan 的主持下，共同剖析了AI技术在飞速发展的同时，给普通人和整个社会带来的种种现实碰撞与不适感。虽然AI应用越来越普及，但它引发的焦虑、信任危机以及对工作岗位的冲击也达到了前所未有的高度。",
+  "对于咱们海外华人来说，AI技术的发展直接关乎我们的工作饭碗和职业转型。随着AI在各行各业的渗透，如何在技术浪潮中保持竞争力，将是未来几年大家不得不面对的现实问题。"
+ ],
+ "tags": [
+  "人工智能",
+  "华尔街日报",
+  "科技趋势",
+  "海外生存"
+ ],
+ "original_title": "How 2026 Became the Year of AI Discomfort",
+ "lang": "en",
+ "published": "2026-12-24T17:26:00+00:00",
+ "created": "2026-12-25T05:56:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
