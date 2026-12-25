@@ -1,0 +1,26 @@
+{
+ "key": "43e42f5ae3",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/25/us-news/preliminary-3-2-magnitude-bay-area-earthquake-rattles-san-ramon/",
+ "title": "圣诞节早晨不安宁！湾区突发3.2级地震，过去几天已连震几十次",
+ "summary": "圣诞节当天早晨，加州湾区孔特拉科斯塔县（Contra Costa County）发生3.2级地震，这也是该地区近期持续发生数十次群震中的最新一次。",
+ "body": [
+  "圣诞节本该是个安稳过节的日子，但加州湾区的小伙伴们却被早起的一场地震晃醒了。根据美国地质调查局（USGS）的数据，圣诞节早晨8点22分，孔特拉科斯塔县圣拉蒙（San Ramon）附近发生了一场 **3.2级** 的地震，震源深度为6.2英里。紧接着在不到9点时，又发生了一场2.9级的余震。虽然震级不算太大，但圣拉蒙、丹维尔、都柏林、普莱森顿以及海沃德等周边多地居民都感受到了轻微晃动。",
+  "其实这已经是这几天来的“常规操作”了。就在圣诞节前夕，圣拉蒙地区已经开启了“震动模式”，在短短24小时内连续发生了 **超过36次** 的群震。其中最大的一场发生在周二，最初报告为3.7级，随后被美国地质调查局上调至3.8级。好在目前的这些地震都没有造成人员伤亡或重大财产损失的报告，但也让不少当地华人感叹：加州的生活，果然少不了地震的伴侣。在地震频发的加州，家里的应急包和防震准备还是得随时检查好，图个安心。"
+ ],
+ "tags": [
+  "加州地震",
+  "湾区新闻",
+  "圣拉蒙",
+  "圣诞节",
+  "海外生活"
+ ],
+ "original_title": "Christmas morning earthquake rattles California as swarm of tremors continues",
+ "lang": "en",
+ "published": "2026-12-25T17:22:25+00:00",
+ "created": "2026-12-25T17:24:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

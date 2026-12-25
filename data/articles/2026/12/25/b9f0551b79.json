@@ -1,0 +1,27 @@
+{
+ "key": "b9f0551b79",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+ "title": "芬兰宣布击落闯入北约领空的俄罗斯导弹！",
+ "summary": "芬兰官方证实击落了一枚违反北约领空的俄罗斯导弹，欧洲领导人警告称，这类偶发入侵行为极易导致乌克兰战争的意外升级。",
+ "body": [
+  "芬兰政府近日证实，芬兰军方成功击落了一枚违反北约（NATO）领空的俄罗斯导弹。这一事件立刻引发了欧洲各国的高度警惕，也让乌克兰局势再次处于风口浪尖。",
+  "欧洲多国领导人对此事发出警告，指出即使是无意或偶发的领空入侵，也极有可能引发无法预料的严重升级风险，让冲突进一步扩大。",
+  "对身处海外的我们来说，欧洲局势的持续紧张不仅牵动着全球经济和能源市场的神经，也可能对地缘政治稳定带来长远影响。"
+ ],
+ "tags": [
+  "芬兰",
+  "北约",
+  "俄罗斯导弹",
+  "乌克兰战争",
+  "欧洲局势"
+ ],
+ "original_title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
+ "lang": "en",
+ "published": "2026-12-25T17:01:00+00:00",
+ "created": "2026-12-25T17:23:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

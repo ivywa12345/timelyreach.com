@@ -1,0 +1,26 @@
+{
+ "key": "af3241707a",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-blind-spots-in-rahm-emanuels-middle-east-thinking-9def2007?mod=rss_opinion",
+ "title": "美前高官伊曼纽尔忽略了？叙利亚和土耳其恐成美国大麻烦",
+ "summary": "华尔街日报指出，叙利亚政府对武装派别的脆弱控制力以及土耳其在当地的巨大影响力，将成为美国未来不得不面对的隐患。",
+ "body": [
+  "据《华尔街日报》报道，美国现任及前任官员在思考中东局势时，往往存在一些盲区。其中最值得警惕的是，叙利亚现政府对境内各武装派别的控制其实非常脆弱，随时可能生变。",
+  "与此同时，土耳其在叙利亚内部施加了巨大的影响力。这种错综复杂的局势，未来都将演变成美国在中东地区不得不处理的棘手问题。"
+ ],
+ "tags": [
+  "中东局势",
+  "叙利亚",
+  "土耳其",
+  "美国外交",
+  "华尔街日报"
+ ],
+ "original_title": "The Blind Spots in Rahm Emanuel’s Middle East Thinking",
+ "lang": "en",
+ "published": "2026-12-25T16:51:00+00:00",
+ "created": "2026-12-25T17:25:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

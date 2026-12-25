@@ -1,0 +1,26 @@
+{
+ "key": "553ed3d89d",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868?mod=rss_Technology",
+ "title": "新药临床试验折戟！诺华自体免疫病新药未达预期目标",
+ "summary": "诺华公司用于治疗罕见自身免疫性疾病的新药ianalumab在一项后期临床试验中未能达到主要目标。",
+ "body": [
+  "华尔街日报报道，瑞士制药巨头诺华（Novartis）在研药物 ianalumab 近期遭遇挫折，在一项评估其作为免疫性血小板减少症（ITP）一线治疗药物的后期临床试验中，**未能达到主要目标**。",
+  "ITP 是一种罕见的自身免疫性疾病，会导致患者血小板减少并面临出血风险。此次试验旨在验证 ianalumab 作为该病首发患者一线疗法的疗效，但结果并未如预期般理想。",
+  "对于关注生物医药行业进展以及依赖创新疗法的患者群体来说，这一结果意味着该药距离最终上市和临床应用还有一段距离，其后续研发走向仍有待诺华进一步披露。"
+ ],
+ "tags": [
+  "诺华",
+  "新药研发",
+  "临床试验",
+  "自身免疫病"
+ ],
+ "original_title": "Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial",
+ "lang": "en",
+ "published": "2026-12-21T07:16:00+00:00",
+ "created": "2026-12-25T17:25:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

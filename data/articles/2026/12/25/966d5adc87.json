@@ -1,0 +1,23 @@
+{
+ "key": "966d5adc87",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-25/uganda-releases-ex-army-chief-muntu-after-10-days-in-detention",
+ "title": "乌干达前陆军司令被抓10天后，放出来了！",
+ "summary": "乌干达前陆军司令穆吉沙·蒙图因涉嫌颠覆活动被扣押在秘密地点10天后，目前已获释。",
+ "body": [
+  "据彭博社（Bloomberg）报道，乌干达军方近日释放了前陆军司令穆吉沙·蒙图（Mugisha Muntu）。他此前因为涉嫌颠覆国家政权罪名，在不为人知的秘密拘留所里被关押了整整 **10天**。"
+ ],
+ "tags": [
+  "乌干达",
+  "非洲政坛",
+  "军事新闻"
+ ],
+ "original_title": "Uganda Releases Ex-Army Chief Muntu After 10 Days in Detention",
+ "lang": "en",
+ "published": "2026-12-25T10:23:17+00:00",
+ "created": "2026-12-25T17:25:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
