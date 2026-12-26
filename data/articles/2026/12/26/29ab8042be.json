@@ -1,0 +1,27 @@
+{
+ "key": "29ab8042be",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=rss_Technology",
+ "title": "美企定价习惯成美联储大难题？这篇带你看懂最新动向",
+ "summary": "华尔街日报最新报道指出，美国企业的定价习惯正在给美联储带来挑战，同时朝鲜黑客利用美国AI进行网络攻击，明年的汽车市场也将充满怪异变化。",
+ "body": [
+  "最近华尔街日报（Wall Street Journal）的一篇报道引起了广泛关注，作者 Emma Tucker 指出，美国企业的定价习惯正在成为美联储（Fed）当前面临的一大挑战。",
+  "除了企业定价问题外，这篇报道还提到了另外两个科技与消费领域的现象：朝鲜黑客利用美国AI技术窃取人脸、文件和加密货币，以及新的一年里汽车市场可能会出现超出想象的诡异变化。",
+  "这些宏观经济动向和安全隐患，未来或许会直接或间接地影响到我们在海外华人的钱包、日常网安以及出行消费选择，值得大家多留个心眼。"
+ ],
+ "tags": [
+  "美联储",
+  "美国经济",
+  "网络安全",
+  "汽车市场",
+  "华尔街日报"
+ ],
+ "original_title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+ "lang": "en",
+ "published": "2026-12-26T12:02:00+00:00",
+ "created": "2026-12-26T12:56:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

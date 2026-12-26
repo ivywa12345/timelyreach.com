@@ -1,0 +1,26 @@
+{
+ "key": "f5d93030c5",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/intelligence-bungles-from-oswald-to-comey-and-brennan-3b362d2d?mod=rss_opinion",
+ "title": "情报部门究竟掩盖了多少官僚无能？",
+ "summary": "华尔街日报专栏文章指出，从奥斯威到科米再到布伦南，许多情报信息被列为机密，其唯一目的往往只是为了掩盖官方的无能。",
+ "body": [
+  "华尔街日报（Wall Street Journal）专栏作家霍尔曼·W·詹金斯（Holman W. Jenkins, Jr.）近日撰文犀利发问：情报部门究竟有多少信息被列为机密，其实只是为了掩盖官员自己的无能？",
+  "文章回顾了从奥斯威（Oswald）到前联邦调查局（FBI）局长科米（James Comey），再到前中情局（CIA）局长布伦南（John Brennan）历年来的种种情报失误。作者质疑，本应保护国家安全的顶级机构，常常把“国家安全”当成挡箭牌，用来遮丑和逃避问责。",
+  "对于海外华人来说，这类关于美国政府权力与信息透明度的讨论并不陌生。政府部门权力的边界和问责机制，不仅关系到纳税人的钱花得明不明白，也直接影响到公众对国家安全政策的信任度。"
+ ],
+ "tags": [
+  "情报部门",
+  "美国政治",
+  "华尔街日报",
+  "信息透明"
+ ],
+ "original_title": "Intelligence Bungles From Oswald to Comey and Brennan",
+ "lang": "en",
+ "published": "2026-12-25T20:00:00+00:00",
+ "created": "2026-12-26T12:57:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

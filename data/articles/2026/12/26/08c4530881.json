@@ -1,0 +1,32 @@
+{
+ "key": "08c4530881",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/26/us-news/ozempic-wegovy-among-15-prescription-drugs-getting-major-medicare-price-cuts-jan-1-heres-what-patients-need-to-know/",
+ "title": "减肥神药大降价！1月1日起，这15种处方药迎重磅砍价",
+ "summary": "从明年1月1日起，包括减肥神药Ozempic和Wegovy在内的15种高价处方药将迎来联邦医保（Medicare）的大幅降价，部分药物降幅甚至高达71%，预计能为符合条件的患者省下大笔真金白银。",
+ "body": [
+  "对于关注医疗开销的在美华人来说，有一个重大利好消息：从1月1日起，全美数百万拥有联邦医保（Medicare）处方药保障的民众，将迎来新一轮的联邦药品降价，其中包括大名鼎鼎的糖尿病和减重药物。",
+  "这项降价政策源于2022年通过的《通货膨胀削减法案》（Inflation Reduction Act）。这是联邦政府首次被赋予权力，直接与制药巨头谈判部分最贵药物的价格。第二轮谈判共涵盖15种处方药，官方预计到2027年能为医保受益人节省约 **6.85亿美元** 的自付费用。",
+  "## 哪些药能便宜，能省多少",
+  "此次降价的15种药物涵盖糖尿病、哮喘、癌症等多种常见慢性病。其中最受瞩目的减重及糖尿病药物由诺和诺德（Novo Nordisk）公司生产，价格迎来了断崖式下跌：",
+  "- Ozempic、Rybelsus和Wegovy：30天疗程的协商新价降至 **274美元**，而2024年的标价高达959美元，降幅高达 **71%**。\n- 其他上榜药物还包括治疗前列腺癌的Xtandi、治疗乳腺癌的Ibrance、治疗哮喘的Trelegy Ellipta，以及多款糖尿病和肠胃病用药。\n- 本轮药物的整体协商折扣在原标价基础上减去了38%至85%不等。",
+  "## 华人关心的几个关键点",
+  "虽然降价力度空前，但并非所有华人都直接受益。这项政策主要面向参加了联邦医保D部分（Medicare Part D）且计划涵盖这些药品的参保人员，不仅限于老年人，部分符合条件的残障年轻群体也能享受。",
+  "需要注意的是，减重药物的医保报销限制依然存在。例如，Ozempic主要用于治疗2型糖尿病，而Wegovy主要用于特定体重管理和心血管风险控制。如果单纯为了减肥而开处方，并不意味着自动符合享受该优惠价的资格。此外，这项福利仅限联邦医保，购买商业保险或公司医保的人群无法自动享受该折扣，建议大家通过官网的Plan Finder仔细核对自家的Part D计划。"
+ ],
+ "tags": [
+  "医保降价",
+  "Ozempic",
+  "Wegovy",
+  "联邦医保",
+  "华人生活"
+ ],
+ "original_title": "Ozempic, Wegovy among 15 prescription drugs getting major Medicare price cuts Jan. 1 — here’s what patients need to know",
+ "lang": "en",
+ "published": "2026-12-26T12:00:00+00:00",
+ "created": "2026-12-26T12:58:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

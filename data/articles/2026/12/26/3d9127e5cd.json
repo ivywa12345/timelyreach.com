@@ -1,0 +1,25 @@
+{
+ "key": "3d9127e5cd",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+ "title": "欧洲天然气库存告急缓解？消耗速度变慢了",
+ "summary": "欧洲本月的天然气库存消耗速度有所放缓，储量已回升至2021年同期的水平，暂时缓解了今年冬天储量创历史新低的担忧。",
+ "body": [
+  "据彭博社（Bloomberg）报道，欧洲的天然气库存消耗速度在这个月明显慢了下来。虽然这个冬天开始时，欧洲的天然气储量处于历史最低点，但目前库存已经回到了2021年的水平。",
+  "## 气库存状况缓解",
+  "彭博社记者 Elena Mazneva 指出，由于此前欧洲天然气库存见底，外界对今年冬天的能源供应一直捏着一把汗。不过，最新的统计数据显示，储量消耗速度的放缓，让欧洲的能源储备状况暂时向好，回到了几年前的同期水平。"
+ ],
+ "tags": [
+  "欧洲天然气",
+  "能源危机",
+  "海外能源"
+ ],
+ "original_title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+ "lang": "en",
+ "published": "2026-12-26T08:46:02+00:00",
+ "created": "2026-12-26T12:57:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

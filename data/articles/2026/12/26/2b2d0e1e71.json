@@ -1,0 +1,25 @@
+{
+ "key": "2b2d0e1e71",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8?mod=rss_Technology",
+ "title": "咱天天过的其实是32小时？难怪脑子快烧干了！",
+ "summary": "根据华尔街日报最新报道，现代人由于频繁同时处理多项任务（multitasking），每天过得就像32小时一样漫长，导致大脑极度疲惫，而未来AI还将占用我们更多时间。",
+ "body": [
+  "每天只有24小时，但现代人过得却像是32小时，难怪大家都觉得脑子快要烧干了！根据《华尔街日报》专栏作家朱莉·贾贡（Julie Jargon）的最新报道，由于我们习惯了同时处理多项任务（multitasking），日常生活已经被塞得满满当当。",
+  "新报告指出，随着人工智能（AI）技术的普及，预计在未来几年内，AI还将进一步“吞噬”我们更多的宝贵时间，让本就疲惫不堪的大脑雪上加霜。这种生活节奏不仅让人时刻处于高压之下，也给海外华人在职场和日常生活中的专注力和身心健康敲响了警钟。"
+ ],
+ "tags": [
+  "人工智能",
+  "职场压力",
+  "生活方式",
+  "海外华人"
+ ],
+ "original_title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
+ "lang": "en",
+ "published": "2026-12-26T12:00:00+00:00",
+ "created": "2026-12-26T12:58:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
