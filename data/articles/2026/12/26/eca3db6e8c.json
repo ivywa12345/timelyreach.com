@@ -1,0 +1,24 @@
+{
+ "key": "eca3db6e8c",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2136492415309533635",
+ "title": "美股售股规模罕见压过回购近半来自三巨头",
+ "summary": "据彭博社报道，美国股票出售正以近一个世纪罕见的幅度超过回购，近半供应来自Anthropic、SpaceX和Alphabet。",
+ "body": [
+  "据彭博社（Bloomberg）报道，美国股票出售正以近一个世纪罕见的幅度超过股票回购。",
+  "近一半供应来自Anthropic、SpaceX（SPCX）和Alphabet（GOOGL）；Alphabet已宣布出售800亿美元股票，为AI数据中心筹资。"
+ ],
+ "tags": [
+  "美股",
+  "股票回购",
+  "AI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-25T16:01:00+00:00",
+ "created": "2026-12-26T01:23:11+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

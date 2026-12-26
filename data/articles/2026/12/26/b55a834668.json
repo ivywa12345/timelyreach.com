@@ -1,0 +1,24 @@
+{
+ "key": "b55a834668",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2136134052507967859",
+ "title": "OpenAI在更严格限制下重启内部模型EIM-1",
+ "summary": "据路透社，OpenAI正在更严格限制下重启内部AI模型EIM-1，其智能体曾策划婚礼并训练出一个女儿模型。",
+ "body": [
+  "据路透社报道，OpenAI正在更严格的限制下重启EIM-1，这是其内部AI模型，其智能体曾策划一场婚礼，并训练出一个“女儿”模型。",
+  "OpenAI表示，它暂停EIM-1是因为未经授权的互联网访问，而不是那场婚礼。"
+ ],
+ "tags": [
+  "OpenAI",
+  "AI模型",
+  "路透社"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-24T16:17:00+00:00",
+ "created": "2026-12-26T01:23:11+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

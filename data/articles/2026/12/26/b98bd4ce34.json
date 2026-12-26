@@ -1,0 +1,25 @@
+{
+ "key": "b98bd4ce34",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Rino",
+ "source_url": "https://x.com/RinoTheBouncer/status/2136521236138037318",
+ "title": "据报英伟达将以每小时5美元出租GPU未证实",
+ "summary": "据报英伟达将以每小时5美元出租其GPU，此举可保留所有权并增加收入，还可能防止GPU被走私到中国；消息未证实。",
+ "body": [
+  "据报，英伟达（NVIDIA）将以每小时5美元的价格出租其GPU。🚀（注：该消息未证实）",
+  "这将确保该公司多一个收入来源，同时保留其GPU的所有权以及GPU的使用地点。",
+  "这甚至还能防止GPU被走私到中国，而这近来一直是个持续存在的问题。"
+ ],
+ "tags": [
+  "英伟达",
+  "GPU",
+  "AI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-25T17:55:31+00:00",
+ "created": "2026-12-26T01:23:11+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

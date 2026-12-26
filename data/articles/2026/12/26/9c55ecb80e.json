@@ -1,0 +1,24 @@
+{
+ "key": "9c55ecb80e",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2136117592934715872",
+ "title": "荷兰法院禁止Meta智能眼镜在荷兰销售",
+ "summary": "荷兰法院以大规模、结构性隐私侵犯为由，禁止Meta智能眼镜在荷兰销售，Meta表示将上诉。",
+ "body": [
+  "最新消息：荷兰一家法院已禁止Meta（META）智能眼镜在荷兰销售，理由是存在“大规模和结构性”隐私侵犯。",
+  "Meta还被禁止使用荷兰居民的录音来训练AI。Meta表示将提起上诉。"
+ ],
+ "tags": [
+  "Meta",
+  "智能眼镜",
+  "隐私"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-24T15:11:35+00:00",
+ "created": "2026-12-26T01:23:11+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

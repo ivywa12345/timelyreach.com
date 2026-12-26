@@ -1,0 +1,27 @@
+{
+ "key": "2ef34d3449",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "观察者网",
+ "source_url": "https://www.wenxuecity.com/news/2026/12/24/126876567.html",
+ "title": "微博首席执行官公开批评Anthropic处理中文降智",
+ "summary": "新浪微博首席执行官王高飞22日公开吐槽Anthropic的Claude针对中文输入降智，称处理十多份账单时与DeepSeek结果相差15%。",
+ "body": [
+  "12月22日上午，新浪微博首席执行官王高飞公开批评人工智能公司Anthropic，称其Claude针对中文输入进行降智处理。他描述说，处理11月份一些账单和报销单时，他同时用Claude Opus和DeepSeek跑了一遍数据，两者结果相差了15%。",
+  "王高飞表示，当他把DeepSeek的结果交给Claude复核时，Claude迅速认错，解释称自己用错了一个正则表达式。他写道，一共才十多个账单文件，居然都能出这种错误，并转发一位博主的帖子，进一步表达对Anthropic的不信任。",
+  "近期Anthropic联合创始人萨姆·麦坎德利什承认，公司曾暗中推出一项削弱Claude能力的安全措施，并宣布将进一步收紧模型使用限制，禁止用户利用下一代旗舰模型开展部分人工智能研究。英伟达官方账号19日发布首席执行官黄仁勋今年3月播客视频，配文称试图限制研究令人困惑，外界普遍认为这是对Anthropic的含蓄批评。",
+  "英伟达是Anthropic的投资方之一，Anthropic正寻求融资170亿美元用于购买英伟达芯片。执掌xAI的马斯克在该帖评论区留言表示赞同，他此前已多次批评Anthropic的安全护栏过于宽泛。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "微博",
+  "人工智能"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-24T19:31:32+00:00",
+ "created": "2026-12-26T01:23:11+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

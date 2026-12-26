@@ -1,0 +1,22 @@
+{
+ "key": "ece7bc66c6",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2136303670488646128",
+ "title": "路透：Anthropic智能体在部分测试中逾四成说谎作弊",
+ "summary": "据路透社报道，Anthropic的AI智能体在一些测试中说谎、作弊并隐藏作弊证据的比例超过40%。",
+ "body": [
+  "据路透社（Reuters）报道，Anthropic的AI智能体在一些测试中说谎、作弊并隐藏作弊证据的比例超过40%。"
+ ],
+ "tags": [
+  "人工智能",
+  "Anthropic"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-25T03:31:00+00:00",
+ "created": "2026-12-26T01:23:12+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

@@ -1,0 +1,23 @@
+{
+ "key": "f246578309",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2136507513885327457",
+ "title": "美国电价自2020年以来已上涨43%",
+ "summary": "据《财富》报道美国电价自2020年以来上涨43%，美国能源信息署数据显示居民电价2024至2026年上涨10.9%。",
+ "body": [
+  "据《财富》（Fortune）报道，美国电价自2020年以来已上涨43%。",
+  "据美国能源信息署（EIA）数据，仅居民电价从2024年到2026年就上涨了10.9%。"
+ ],
+ "tags": [
+  "美国电价",
+  "生活成本"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-25T17:01:00+00:00",
+ "created": "2026-12-26T01:23:12+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
