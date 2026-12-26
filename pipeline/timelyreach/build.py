@@ -220,7 +220,7 @@ def order_for_board(items: list[Article], stats: dict[str, tuple[int, int]]) -> 
     return hot + sorted((a for a in items if a.key not in hot_keys), key=lambda a: a.created, reverse=True)
 
 
-PAGE_DAYS = 180  # article pages older than this are not built: Cloudflare Pages allows 20,000 files per deploy
+PAGE_DAYS = 60  # article pages older than this are not built: Cloudflare Pages allows 20,000 files per deploy
 PICK_HOURS = 12  # an owner's pick leads the front page only while it is fresh
 
 
