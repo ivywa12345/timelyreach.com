@@ -1,0 +1,25 @@
+{
+ "key": "524f570d88",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+ "title": "欧盟禁令倒计时！俄罗斯LNG货轮赶在年底前疯狂涌入",
+ "summary": "由于欧盟即将对俄罗斯海运液化天然气实施进口禁令，装载着俄罗斯LNG的油轮正赶在元旦前夕紧急涌向欧洲。",
+ "body": [
+  "大批运载俄罗斯液化天然气（LNG）的油轮正在全速赶往欧盟（European Union），赶在年底前完成交付，因为欧盟即将对来自该国的海运天然气供应实施禁令。",
+  "随着新年倒计时开始，这批能源物资的涌入引发了市场的广泛关注。虽然欧盟此前已经逐步减少对俄罗斯化石燃料的依赖，但海运LNG的最后关卡即将在元旦落地，促使贸易商和运输船队赶在禁令生效前抓紧最后的时间窗口完成最后一批货物的清关与卸货。"
+ ],
+ "tags": [
+  "欧洲能源",
+  "俄罗斯LNG",
+  "欧盟禁令",
+  "海外动态"
+ ],
+ "original_title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+ "lang": "en",
+ "published": "2026-12-26T13:49:43+00:00",
+ "created": "2026-12-26T18:52:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

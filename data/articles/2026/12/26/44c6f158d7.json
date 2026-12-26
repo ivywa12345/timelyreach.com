@@ -1,0 +1,25 @@
+{
+ "key": "44c6f158d7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+ "title": "大批美军加油机突降佛州，到底在搞什么动作？",
+ "summary": "根据开源飞行跟踪数据，本周五和周六有十多架美国空军空中加油机飞抵佛罗里达州。",
+ "body": [
+  "根据《迈阿密先驱报》（Miami Herald）引用的开源飞行跟踪数据，本周五和周六两天，有 **十多架** 美国空军（US Air Force）的空中加油机集体飞往佛罗里达州。",
+  "目前官方尚未披露这批军机密集调动的具体原因和下一步任务，但这种规模的军事调动通常意味着美军在特定方向上有突发的空中勤务需求或战略部署。对于身处佛州及关注美军动向的海外华人来说，近期可以多留意当地空域及相关官方通报，了解是否有进一步的军事演习或安全动态。"
+ ],
+ "tags": [
+  "美国空军",
+  "佛罗里达州",
+  "军事动态",
+  "加油机"
+ ],
+ "original_title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+ "lang": "en",
+ "published": "2026-12-26T15:56:42+00:00",
+ "created": "2026-12-26T18:51:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "4d30b91768",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology",
+ "title": "让科技巨头头疼的新墨西哥州司法部长，到底是个什么来头？",
+ "summary": "新墨西哥州司法部长劳尔·托雷斯通过对科技巨头Meta提起诉讼赢得了数十亿美元的赔偿，并将AI竞赛比作核武器。这一强硬作风在支持者和批评者中引发了巨大争议。",
+ "body": [
+  "在华盛顿监管机构迟迟没有动作的时候，来自新墨西哥州的一位律师成了硅谷大厂的“最大噩梦”。据《华尔街日报》报道，新墨西哥州司法部长劳尔·托雷斯（Raúl Torrez）不仅从社交媒体巨头Meta手里拿下了数十亿美元的赔偿，还公开把当前的AI（人工智能）竞争比作核武器。",
+  "## 赚翻了还是吓跑了",
+  "托雷斯的强硬执法手段在当地引发了截然不同的评价：",
+  "- 支持者认为他填补了华盛顿在科技监管上的空白\n- 批评者则指责他的激进政策正在把高薪工作机会和科技公司吓跑",
+  "作为长期关注美国法律政策的海外华人，这类地方官员对科技巨头的重拳出击，往往会在无形中影响到整个科技行业的创新步伐、就业市场，甚至我们日常使用的软件和AI工具的安全性。后续这场法律与科技的博弈将如何发展，值得我们持续关注。"
+ ],
+ "tags": [
+  "科技监管",
+  "Meta",
+  "人工智能",
+  "美国法律"
+ ],
+ "original_title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+ "lang": "en",
+ "published": "2026-12-26T11:00:00+00:00",
+ "created": "2026-12-26T18:51:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

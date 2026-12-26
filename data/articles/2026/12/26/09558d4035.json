@@ -1,0 +1,25 @@
+{
+ "key": "09558d4035",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
+ "title": "科特迪瓦法院下令：暂停最大反对党活动！",
+ "summary": "科特迪瓦法院裁决，暂停该国最大反对党由前瑞信CEO蒂贾尼·蒂亚姆领导的管理层的政治活动。",
+ "body": [
+  "科特迪瓦的一家法院日前作出裁决，下令该国最大的反对党**暂停所有政治活动**。这一禁令直接指向该党现任领导层，其中包括曾任瑞士信贷集团（Credit Suisse AG）首席执行官的蒂贾尼·蒂亚姆（Tidjane Thiam）。",
+  "根据法院命令，蒂亚姆及其领导团队目前暂时无法以该党名义开展相关政治运作。这对于在国际金融界名声显赫、此前归国从政并备受瞩目的蒂亚姆来说，无疑是一次重大的政治挫折。"
+ ],
+ "tags": [
+  "科特迪瓦",
+  "反对党",
+  "蒂贾尼·蒂亚姆",
+  "非洲政治"
+ ],
+ "original_title": "Ivory Coast Court Halts Activities of Top Opposition Party",
+ "lang": "en",
+ "published": "2026-12-26T17:37:51+00:00",
+ "created": "2026-12-26T18:51:28+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

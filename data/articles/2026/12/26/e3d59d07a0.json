@@ -1,0 +1,26 @@
+{
+ "key": "e3d59d07a0",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_opinion",
+ "title": "太真实！当高中生开始用ChatGPT写作文，连课堂味儿都变了",
+ "summary": "一名高中生撰文感慨，自从人工智能兴起后，同学们选文科选题时全先想着怎么塞给聊天机器人，曾经充满思考的大一英语课变味了。",
+ "body": [
+  "最近，一名即将升入大学的学生在《华尔街日报》上发文，吐槽了身边同学过度依赖人工智能（AI）的现象。自从AI技术爆发以来，他和同学们在高中写论文时，选题目甚至都不是从自己的兴趣出发，而是直接用聊天机器人来“量身定制”。",
+  "作者鲁汉·古普塔（Ruhan Gupta）表示，这种变化让原本充满探索乐趣的高中英语课变得无比功利。大家不再享受字斟句酌的写作过程，而是把AI当作高效的代笔工具，这让课堂失去了原本培养独立思考的意义。"
+ ],
+ "tags": [
+  "人工智能",
+  "ChatGPT",
+  "教育",
+  "高中生活",
+  "留学生涯"
+ ],
+ "original_title": "I Miss Freshman English, Before ChatGPT",
+ "lang": "en",
+ "published": "2026-12-25T19:57:00+00:00",
+ "created": "2026-12-26T18:51:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

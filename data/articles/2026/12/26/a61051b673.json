@@ -1,0 +1,25 @@
+{
+ "key": "a61051b673",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/wheres-the-gop-optimism-30c3cc73?mod=rss_opinion",
+ "title": "天天听负面新闻，共和党人为啥不吱声？",
+ "summary": "美国公众天天被各种负面新闻轰炸，但共和党人却很少站出来反击和扭转这种舆论风气。",
+ "body": [
+  "美国公众现在每天都被铺天盖地的负面新闻包围，但有意思的是，共和党人面对这些论调却几乎没什么实质性的反击动作。",
+  "长期以来，外界和媒体常常聚焦于美国社会的各种阴暗面与消极情绪，这种舆论环境很容易让普通民众对现状感到沮丧。然而，本该肩负向选民传递乐观预期、重振信心责任的共和党阵营，在应对和反驳这些悲观论调时却显得有些哑火，并没有推出太多有效的宣传策略来提振士气。"
+ ],
+ "tags": [
+  "美国政治",
+  "共和党",
+  "舆论",
+  "新闻"
+ ],
+ "original_title": "Where’s the GOP Optimism?",
+ "lang": "en",
+ "published": "2026-12-25T16:49:00+00:00",
+ "created": "2026-12-26T18:52:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

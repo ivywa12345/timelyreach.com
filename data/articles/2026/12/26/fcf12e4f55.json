@@ -1,0 +1,27 @@
+{
+ "key": "fcf12e4f55",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+ "title": "厄尔尼诺洪水太猛！厄瓜多尔最大炼油厂被迫紧急停工",
+ "summary": "受厄尔尼诺现象引发的严重洪水影响，厄瓜多尔国家石油公司（Petroecuador）周五宣布暂停其国内最大炼油厂的运营，并紧急启动应急预案。",
+ "body": [
+  "厄瓜多尔国家石油公司（Petroecuador）在社交媒体 X 上发布声明称，由于厄尔尼诺现象带来的洪水威胁，公司已于周五暂停了该国最大炼油厂的全部运营，并迅速启动了应急协议以应对灾情。",
+  "此次遭受洪水袭击并被迫停工的是厄瓜多尔规模最大的炼油设施。作为南美洲重要的石油生产国，极端天气对该国能源基础设施的安全和正常运转已经构成了直接冲击。",
+  "目前该公司正在密切监控洪水灾情并执行应急方案，以期尽快评估受灾程度并恢复生产，后续原油供应和市场影响仍有待进一步观察。"
+ ],
+ "tags": [
+  "厄瓜多尔",
+  "厄尔尼诺",
+  "炼油厂",
+  "洪水",
+  "能源"
+ ],
+ "original_title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+ "lang": "en",
+ "published": "2026-12-26T12:50:24+00:00",
+ "created": "2026-12-26T18:54:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
