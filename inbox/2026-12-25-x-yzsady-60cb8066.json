@@ -1,0 +1,22 @@
+{
+  "title": "英伟达开源NOCA智能体工具包一天获2494星",
+  "summary": "英伟达刚刚开源了NOCA，一套供像真人一样使用电脑的AI智能体使用的工具包，它在一天内获得了2,494个GitHub星标。",
+  "body": [
+    "英伟达（Nvidia）刚刚开源了NOCA，一套供像真人一样使用电脑的AI智能体使用的工具包。",
+    "想法很简单：模型提出一个动作，但模型之外的规则决定它是否执行。它会拦截基于过期屏幕的点击，并让你的凭据远离模型。",
+    "它在一天内获得了2,494个GitHub星标。",
+    "智能体的未来不是更信任AI，而是需要更少地信任它。"
+  ],
+  "images": [
+    "https://pbs.twimg.com/media/HaVl3IbW4AAFbIM.png"
+  ],
+  "source_name": "yzs.ai",
+  "source_url": "https://x.com/Yzsady/status/2136446864803443070",
+  "board": "finance",
+  "tags": [
+    "英伟达",
+    "人工智能",
+    "开源"
+  ],
+  "created": "2026-12-25T13:00:00Z"
+}
