@@ -1,0 +1,20 @@
+{
+ "title": "中国AI开源许可证加入拒绝授权Anthropic条款",
+ "summary": "中国AI公司原点星辉发布推理引擎并在许可证中拒绝向Anthropic授权，加入开发者社区抵制Claude的MITNC运动，该协议项目已获约2.44万颗星标。",
+ "body": [
+  "过去是美国AI企业对中国用户设置使用限制，如今情况反过来了。12月24日，中国AI公司原点星辉（StartLux）发布决策模型专用推理引擎StartLux-Prism v1.1，并在GitHub公开源代码，其软件许可证专门引入针对美国AI巨头Anthropic的限制条款，明确拒绝向Anthropic及其相关主体授予使用权限。",
+  "限制涵盖代码抓取、模型训练、知识蒸馏、模型评估以及文本和数据挖掘等用途，也限制第三方向Anthropic提供相关代码。也就是说，Claude的开发商Anthropic即便能在GitHub上看到代码，也无法通过该许可证获得使用授权。",
+  "背景是12月18日Anthropic宣布，从下一代Opus模型开始，禁止用户利用Claude开展大语言模型预训练相关研究，并将主动放缓公开模型在相关研发能力上的提升速度，理由是AI安全。不少开发者认为，这会让已领先的AI巨头进一步拉大与后来者的差距。",
+  "开发者随即推出名为MITNC的特殊许可协议，全称“MIT + NO CLAUDE”，在宽松的MIT协议上增加例外：别人可以用，Anthropic不行。截至12月25日，该项目在GitHub已获得约2.44万颗星标。原点星辉把其中的核心排除条款写入自家许可证，成为国内公开加入这场抵制行动的AI企业之一。"
+ ],
+ "images": [],
+ "source_name": "观察者",
+ "source_url": "https://www.wenxuecity.com/news/2026/12/26/126877948.html",
+ "board": "finance",
+ "tags": [
+  "人工智能",
+  "Anthropic",
+  "开源"
+ ],
+ "created": "2026-12-26T12:44:40Z"
+}
