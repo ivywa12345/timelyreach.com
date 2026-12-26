@@ -1,0 +1,25 @@
+{
+ "key": "a8cb8f18d8",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
+ "title": "特朗普亲信：古巴政府已经“摇摇欲坠”！美国在加勒比海持续施压",
+ "summary": "美国驻联合国代表认为古巴政权目前“摇摇欲坠”且陷入孤立，而美国正在该地区加强军事部署，不过也有部分共和党议员警告不应盲目动武。",
+ "body": [
+  "近日，美国驻联合国代表对古巴局势做出评估，形容古巴的共产党领导层目前“摇摇欲坠”且处于孤立状态。与此同时，美国正在该地区不断集结军事力量，引发了各方关注。",
+  "背景资料显示，随着美国持续施加政治与经济压力，古巴国内面临的困境日益加剧。不过，面对逐渐紧张的局势，部分共和党议员公开对可能发起的军事打击提出了警告，呼吁谨慎行事。目前，美古关系走向以及该地区的军事动态仍在进一步发展中。"
+ ],
+ "tags": [
+  "古巴",
+  "美国外交",
+  "军事动态",
+  "国际局势"
+ ],
+ "original_title": "Trump Aide Waltz Sees Cuba Shaky, Isolated as Pressure Grows",
+ "lang": "en",
+ "published": "2026-12-26T18:48:18+00:00",
+ "created": "2026-12-26T23:40:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

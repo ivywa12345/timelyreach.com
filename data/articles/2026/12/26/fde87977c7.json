@@ -1,0 +1,25 @@
+{
+ "key": "fde87977c7",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba",
+ "title": "多米尼加截获驶向古巴柴油，美国对哈瓦那施压升级",
+ "summary": "多米尼加共和国于周六扣押了一批运往古巴的柴油，正值美国加大对古巴施压之际。",
+ "body": [
+  "多米尼加共和国官方于周六宣布，当地执法部门成功截获并扣押了一批正准备运往古巴（Cuba）的柴油燃料。此次行动发生的背景，是美国正在不断加大对古巴政府的施压和封锁力度。",
+  "根据彭博社（Bloomberg）记者 Manuela Tobias 的报道，这批燃料原本计划运往古巴，但最终在多米尼加境内被拦下。目前，各方正在密切关注此举对古巴能源供应以及美加勒比地区地缘政治关系的进一步影响。"
+ ],
+ "tags": [
+  "多米尼加",
+  "古巴",
+  "美国施压",
+  "柴油扣押"
+ ],
+ "original_title": "Dominican Republic Says it Seized Diesel Fuel Headed for Cuba",
+ "lang": "en",
+ "published": "2026-12-26T23:00:39+00:00",
+ "created": "2026-12-26T23:39:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

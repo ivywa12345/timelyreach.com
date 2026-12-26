@@ -1,0 +1,25 @@
+{
+ "key": "5ddcc681e7",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/grander-than-myth-9bf30612?mod=rss_opinion",
+ "title": "华盛顿渡过特拉华河250周年：历史地位比传说更伟大",
+ "summary": "在华盛顿横渡特拉华河250周年之际，专栏文章指出他的历史成就不仅没有褪色，反而比以往任何时候都更加伟大。",
+ "body": [
+  "今年是美国国父乔治·华盛顿（George Washington）率部横渡特拉华河（Delaware）的250周年纪念。华尔街日报（Wall Street Journal）专栏作家詹姆斯·弗里曼（James Freeman）撰文指出，经过岁月的洗礼，华盛顿当年建立的成就不仅经受住了考验，反而比以往的传说更加宏大。",
+  "回顾这段历史，华盛顿在独立战争期间面临着极其严峻的考验，而特拉华河的渡江作战成为了战局的转折点。文章认为，在经历两个半世纪的审视后，这位开国元勋的领导力与历史贡献在今天依然闪耀着不容忽视的光芒。"
+ ],
+ "tags": [
+  "美国历史",
+  "华盛顿",
+  "独立战争",
+  "历史纪念"
+ ],
+ "original_title": "‘Grander Than Myth’",
+ "lang": "en",
+ "published": "2026-12-23T21:55:00+00:00",
+ "created": "2026-12-26T23:40:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
