@@ -153,6 +153,12 @@ def _article(n, title="美股大涨", board="finance"):
                    created="2026-10-17T10:00:00+00:00")
 
 
+@pytest.fixture(autouse=True)
+def _keep_old_sample_articles(monkeypatch):
+    """The samples have fixed 2026 dates; the page-age cutoff has its own test in test_rich.py."""
+    monkeypatch.setattr(build, "PAGE_DAYS", 36500)
+
+
 def test_build_site(tmp_path, monkeypatch):
     monkeypatch.delenv("SUPABASE_URL", raising=False)
     store = Store(tmp_path / "data")
