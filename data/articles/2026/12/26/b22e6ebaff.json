@@ -1,0 +1,26 @@
+{
+ "key": "b22e6ebaff",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422?mod=rss_worldnews",
+ "title": "回委内瑞拉才发现，怎么还是老样子？",
+ "summary": "一个曾在美国避难的委内瑞拉家庭选择回到据称已经发生巨变的祖国，但现实却让他们不得不再次离开。",
+ "body": [
+  "美国曾传出委内瑞拉正在发生脱胎换骨般改变的说法，然而一个带着孩子回国的移民家庭却发现，现实依然残酷。他们刚一落地，就猛然记起了当年逼迫自己背井离乡的所有原因——曾经熟悉的面包店里空空如也，严重的物资短缺和经济困境并没有消失。",
+  "> “我开始想起我离开的所有理由。”\n> —— 回国后不久又决定再次离开的委内瑞拉移民",
+  "这几年，有数百万委内瑞拉人为了躲避动荡和饥饿选择出逃，不少人辗转来到了美国。尽管华盛顿近期不时传出该国局势好转的声音，但实际重返故土的民众却发现，物价飞涨、生活艰难等老问题依旧盘桓在这片土地上。这个家庭在经历了一番挣扎后，最终选择再次踏上逃离之路。"
+ ],
+ "tags": [
+  "委内瑞拉",
+  "移民",
+  "美国动态",
+  "海外华人"
+ ],
+ "original_title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
+ "lang": "en",
+ "published": "2026-12-26T03:00:00+00:00",
+ "created": "2026-12-26T05:49:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

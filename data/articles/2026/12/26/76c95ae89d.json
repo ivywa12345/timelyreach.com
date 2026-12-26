@@ -1,0 +1,25 @@
+{
+ "key": "76c95ae89d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+ "title": "特朗普刚斡旋完圣诞停火，基辅就挨了弹道导弹袭击！",
+ "summary": "乌克兰首都基辅在美国总统特朗普斡旋的圣诞停火结束后数小时内，遭到弹道导弹袭击。",
+ "body": [
+  "在美国总统特朗普（Donald Trump）斡旋的为期两天的圣诞停火结束后仅仅几个小时，乌克兰首都基辅（Kyiv）就遭到了一场弹道导弹袭击。",
+  "根据彭博社（Bloomberg）记者奥莱西亚·萨夫罗诺娃（Olesia Safronova）的报道，这次袭击发生在停火协议刚刚失效之后，打破了短暂的平静。目前相关损失和人员伤亡情况仍在统计中，这也让外界对后续的局势发展捏了一把汗。"
+ ],
+ "tags": [
+  "乌克兰局势",
+  "基辅",
+  "特朗普",
+  "导弹袭击"
+ ],
+ "original_title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+ "lang": "en",
+ "published": "2026-12-26T01:32:40+00:00",
+ "created": "2026-12-26T05:50:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

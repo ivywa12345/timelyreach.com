@@ -1,0 +1,26 @@
+{
+ "key": "e2252f4a95",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
+ "title": "朝鲜黑客太会玩！竟然用美国AI偷了4亿美元加密货币",
+ "summary": "根据华尔街日报报道，泄露的数据显示朝鲜黑客利用美国AI聊天机器人实施网络犯罪，攻击了超1400名受害者，涉案金额高达4亿美元。",
+ "body": [
+  "最近曝光的一批黑客自身数据显示，朝鲜网络攻击人员在诈骗和偷窃的几乎每个环节，都在使用美国的人工智能聊天机器人来协助作案。",
+  "根据FBI（美国联邦调查局）的说法，这起针对全球超过1400名受害者的连环诈骗和黑客行动，目前已经卷走了 **4亿美元** 的加密货币、文件和身份信息。"
+ ],
+ "tags": [
+  "朝鲜黑客",
+  "人工智能",
+  "加密货币",
+  "网络安全",
+  "FBI"
+ ],
+ "original_title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+ "lang": "en",
+ "published": "2026-12-26T02:00:00+00:00",
+ "created": "2026-12-26T05:48:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

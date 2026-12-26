@@ -1,0 +1,26 @@
+{
+ "key": "6cfa2178e7",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/donald-trump-auto-tariffs-cost-103-billion-b2924786?mod=rss_opinion",
+ "title": "买车要大出血？汽车关税账单高达1030亿美元！",
+ "summary": "华尔街日报编辑委员会指出，拟议中的汽车关税将带来高达1030亿美元的巨额税收负担，且这还不包括钢铝边境税。",
+ "body": [
+  "根据《华尔街日报》（The Wall Street Journal）编辑委员会的最新报道，如果实施相关的汽车关税政策，将给消费者和市场带来 **1030亿美元** 的沉重税收打击。",
+  "需要注意的是，这笔高达千亿的巨额成本还仅仅是汽车本身的关税，并未将此前已经引发关注的钢铝边境税计算在内。这意味着未来无论是进口车还是本土组装车的零部件成本，都可能面临全面上涨的压力。"
+ ],
+ "tags": [
+  "汽车关税",
+  "华尔街日报",
+  "通货膨胀",
+  "海外车主",
+  "税收负担"
+ ],
+ "original_title": "The Cost of Auto Tariffs: $103 Billion",
+ "lang": "en",
+ "published": "2026-12-25T20:02:00+00:00",
+ "created": "2026-12-26T05:49:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

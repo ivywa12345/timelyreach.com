@@ -1,0 +1,27 @@
+{
+ "key": "999ae94d14",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+ "title": "停火刚结束，俄军导弹就砸向基辅！",
+ "summary": "乌克兰首都基辅在圣诞停火协议到期仅10分钟后便遭到俄罗斯弹道导弹袭击，导致一栋居民楼受损、11人受伤，部分地区供水中断。",
+ "body": [
+  "圣诞停火刚过，乌克兰首都基辅就再次遭遇猛烈空袭。据基辅独立报报道，在第一轮48小时停火协议到期仅仅10分钟后，基辅市便响起了防空警报，并遭到至少两轮弹道导弹袭击，造成**11人受伤**以及一栋居民楼受损。",
+  "基辅市长维塔利·克利奇科（Vitali Klitschko）在社交媒体上紧急呼吁市民寻找掩体。除了居民楼遇袭外，乌克兰的一处基础设施也遭到击中，导致基辅部分地区供水中断。此前，俄罗斯在平安夜对东部顿涅茨克地区的空袭已造成2人死亡，南部赫尔松地区的一起无人机袭击也导致2人受伤。",
+  "> 爆炸声响彻基辅。首都正受到弹道导弹袭击，请立刻掩护！\n> —— 基辅市长 维塔利·克利奇科（Vitali Klitschko）",
+  "莫斯科和基辅目前互相指责对方违反了由特朗普政府斡旋的假期停火协议。不过，美国欧洲司令部（US European Command）此前曾表示，停火初期曾一度维持，没有发生重大远程打击。接下来还将有两轮停火计划，分别在12月31日至1月2日以及1月6日至1月8日东正教圣诞节期间举行。"
+ ],
+ "tags": [
+  "乌克兰局势",
+  "俄罗斯导弹袭击",
+  "基辅",
+  "国际新闻"
+ ],
+ "original_title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+ "lang": "en",
+ "published": "2026-12-26T04:28:53+00:00",
+ "created": "2026-12-26T05:50:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
