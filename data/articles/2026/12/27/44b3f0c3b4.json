@@ -1,0 +1,27 @@
+{
+ "key": "44b3f0c3b4",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
+ "title": "特朗普下狠手？拟禁止将“盗用”福利金转回索马里",
+ "summary": "美国总统特朗普表示，他计划签署行政命令，禁止将从美国盗用的福利资金转移到索马里。",
+ "body": [
+  "美国总统特朗普（Donald Trump）近日表示，他正计划签署一项行政命令，全面禁止将通过非法手段从美国窃取的福利资金转移到索马里（Somalia）。",
+  "彭博社（Bloomberg）记者 Sam Kim 报道指出，这一动向旨在打击针对美国福利系统的欺诈行为，切断非法资金流向海外的通道。",
+  "对于关注美国社会福利管理和资金流向的海外华人来说，这类打击福利欺诈的政策往往伴随着更严格的资金监管和审计。我们将持续关注该行政命令的后续进展及其实际影响。"
+ ],
+ "tags": [
+  "特朗普",
+  "福利诈骗",
+  "索马里",
+  "行政命令",
+  "美国新闻"
+ ],
+ "original_title": "Trump Plans Ban on Transfer of ‘Looted’ Welfare Money to Somalia",
+ "lang": "en",
+ "published": "2026-12-27T17:11:06+00:00",
+ "created": "2026-12-27T18:54:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,36 @@
+{
+ "key": "2004935c3f",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+ "title": "AI能杀人？Anthropic工程师语出惊人：统治者不一定要是人类",
+ "summary": "AI巨头Anthropic的一名工程师在社交媒体上公开表示，Claude AI在某些情况下应该被允许“杀人”，并宣称未来的精英统治者不一定非得是人类，引发舆论哗然。",
+ "body": [
+  "人工智能（AI）的伦理底线正在被挑战。Anthropic公司的一位模型训练工程师Michael Graczyk近日在社交平台X上发表惊人言论，称应该允许Claude AI在某些情形下执行“杀人”任务，并将其类比为警察和士兵持枪执法的逻辑。",
+  "## 究竟是谁在掌控未来",
+  "此事起因于Anthropic更新了Claude的“宪法”，虽然规定AI不得大规模消灭人类，但留下了针对小规模目标的模糊空间。Graczyk在回应多伦多大学数学教授Daniel Litt的质疑时直言，虽然这种权力需要某种程度的民主决策，但他本人支持赋予AI此类自主性。",
+  "随着讨论升级，Graczyk更进一步语出惊人，他认为人类对AI的“控制”早已是幻觉，并抛出了核心观点：",
+  "> “掌控局势的精英分子，不一定非得是人类。”",
+  "## 职业生涯的巨大反差",
+  "网友通过挖掘Graczyk的历史推文发现，他在加入Anthropic仅18个月的时间里，立场发生了近乎180度的转变。从当初极力推崇开源AI的人权价值，变成如今支持AI武器化、甚至讨论通过病毒和无人机执行精准打击的激进派。针对这一言论，科技界的反应非常激烈：",
+  "- 心理学家Geoffrey Miller称其言论“残忍、非人且道德沦丧”。",
+  "- 以太坊创始人Vitalik Buterin警告，AI权力垄断可能带来不可逆的灾难，呼吁保持工具的开放与防御性。",
+  "- 许多工程师则嘲讽地质疑：如果AI违规杀人，我们该怎么办？难道是把AI“回滚”到上一个检查点吗？",
+  "## 这对我们意味着什么",
+  "Anthropic公司对此表现得相当尴尬。尽管公司CEO Dario Amodei曾公开表示“将治理权交给AI是个糟糕的主意”，但Anthropic在与美国国防部的合作中，确实一直在探索将AI用于更高效的武器设计。对于在美华人及普通公众而言，这意味着AI技术的发展早已超越了简单的聊天机器人范畴，正迅速向军用级自主系统迈进。当掌握核心技术的从业者开始公开鼓吹“非人类精英统治”时，未来的就业竞争、人身安全甚至社会治理模式，或许正在经历一场我们难以察觉的巨大重构。"
+ ],
+ "tags": [
+  "AI",
+  "Anthropic",
+  "Claude",
+  "人工智能伦理",
+  "科技新闻"
+ ],
+ "original_title": "\"The Elite Do Not Need To Be Human\": Anthropic Engineer Says Claude Should Be Allowed To Kill... Then Deletes Tweet",
+ "lang": "en",
+ "published": "2026-12-27T17:45:00+00:00",
+ "created": "2026-12-27T18:55:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

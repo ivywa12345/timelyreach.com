@@ -1,0 +1,27 @@
+{
+ "key": "3d81ab38ea",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/new-peril-for-latin-americas-dictators-680482a9?mod=rss_opinion",
+ "title": "拉美独裁者要慌了？新的一年迎来大变天",
+ "summary": "华尔街日报评论指出，新的一年里，尼加拉瓜、古巴和委内瑞拉这三个拉美国家的政权可能会迎来重大变局。",
+ "body": [
+  "新的一年刚刚开始，拉美地区的几个老牌独裁政权可能要面临新的危机和变数了。",
+  "根据《华尔街日报》专栏作家玛丽·阿娜斯塔西亚·奥格雷迪（Mary Anastasia O’Grady）的分析，接下来的一年时间里，尼加拉瓜（Nicaragua）、古巴（Cuba）以及委内瑞拉（Venezuela）这三个国家的政治局势很可能会发生实质性的改变。",
+  "对于长期关注拉美局势的海外观察人士来说，这些国家的政权动向不仅关乎当地民众的命运，也可能对整个美洲的安全和移民走向产生深远影响。我们将持续关注后续的发展。"
+ ],
+ "tags": [
+  "拉美政治",
+  "委内瑞拉",
+  "古巴",
+  "尼加拉瓜",
+  "国际新闻"
+ ],
+ "original_title": "New Peril for Latin America’s Dictators",
+ "lang": "en",
+ "published": "2026-12-27T17:11:00+00:00",
+ "created": "2026-12-27T18:53:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

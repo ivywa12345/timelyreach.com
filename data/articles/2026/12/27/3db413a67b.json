@@ -1,0 +1,26 @@
+{
+ "key": "3db413a67b",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+ "title": "巨型邮轮火过头了？海上巨兽越造越大，到底谁在买单",
+ "summary": "根据《经济学人》报道，当前的邮轮度假市场迎来了前所未有的火爆期，超级大船正在吸引越来越多的游客上船。尽管体型庞大，但这些海上巨无霸依然一票难求。",
+ "body": [
+  "近期，邮轮度假市场比以往任何时候都要火爆。各大邮轮公司纷纷推出超级大船（Supersize vessels），用源源不断的新鲜玩法吸引着全球各地的游客走上甲板，开启海上假期。",
+  "从行业现状来看，这种巨型邮轮的热度不仅没有消退，反而在持续升温。庞大的船体能容纳数千名游客，船上的娱乐设施也越来越像一座小型城市，满足了现代人对度假休闲的高标准要求。",
+  "对于喜欢出海度假的海外华人来说，邮轮游通常是一个省心省力的好选择——吃喝玩乐一价全包，还能一次打卡多个目的地。不过随着船越造越大、人越来越多，岸上观光的拥挤度也在上升，大家在预订时不妨多留意避峰出行。"
+ ],
+ "tags": [
+  "邮轮度假",
+  "旅游趋势",
+  "经济学人",
+  "海外生活"
+ ],
+ "original_title": "Cruise holidays are bigger than ever",
+ "lang": "en",
+ "published": "2026-12-27T17:53:34+00:00",
+ "created": "2026-12-27T18:52:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

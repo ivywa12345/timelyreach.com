@@ -1,0 +1,25 @@
+{
+ "key": "5905972a1f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/riyadh-sets-its-own-policy-22b0892f?mod=rss_worldnews",
+ "title": "沙特对美态度变了？直言走自己的路",
+ "summary": "华尔街日报发表评论指出，沙特阿拉伯在外交政策上正坚定走自己的路，早在2002年就将与以色列关系正常化同巴勒斯坦国建立直接挂钩。",
+ "body": [
+  "近日，《华尔街日报》发表了一篇关于沙特外交走向的评论文章，引发外界关注。文章指出，现在的沙特在制定国家政策时更加独立自主，不再完全按照外部大国的指挥棒转动。",
+  "回溯历史，沙特其实早在 2002 年就明确了核心底线：沙特与以色列实现关系正常化的前提，必须是承认巴勒斯坦国。这一立场多年来没有发生动摇，展现了其在中东事务中的原则性。"
+ ],
+ "tags": [
+  "沙特",
+  "中东局势",
+  "国际关系",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Riyadh Sets Its Own Policy",
+ "lang": "en",
+ "published": "2026-12-27T16:31:00+00:00",
+ "created": "2026-12-27T18:54:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

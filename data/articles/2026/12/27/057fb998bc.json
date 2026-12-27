@@ -1,0 +1,27 @@
+{
+ "key": "057fb998bc",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+ "title": "美股巨头又杀回来了！但这回不能叫“七姐妹”了？",
+ "summary": "华尔街日报指出，美国大型科技股再度登顶，但市场对它们的称呼和逻辑可能已经悄然改变。",
+ "body": [
+  "美股科技巨头最近又重新坐上了头把交椅，不过在华尔街，大家发现这群领头羊已经不能再简单地被称为“七姐妹”（Magnificent Seven）了。",
+  "虽然科技股依然是市场的主心骨，但内部的分化和走势已经发生了微妙的变化，不再是过去那种闭眼买七只股票都能稳赚的局面了。",
+  "对于咱们海外华人来说，平时打理投资或者看401(k)退休账户时，科技股依然是重仓所在。但这个变化提醒我们，盲目跟风买大盘的时代可能正在过去，盯紧每家公司的实际业绩才是硬道理。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "华尔街",
+  "投资理财",
+  "海外华人"
+ ],
+ "original_title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+ "lang": "en",
+ "published": "2026-12-27T16:49:00+00:00",
+ "created": "2026-12-27T18:51:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

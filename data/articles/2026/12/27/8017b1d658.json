@@ -1,0 +1,28 @@
+{
+ "key": "8017b1d658",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+ "title": "股市还没到底？为什么我反而要进场买买买",
+ "summary": "市场分析师罗伯特·罗斯（Robert Ross）分享了他的投资策略：尽管警告信号表明股市可能还有下跌空间，但当恐慌指数VIX飙升至30以上时，他依然选择买入股票。",
+ "body": [
+  "美股市场最近风波不断，各种警告信号都在暗示股市可能还没真正见底。不过，市面上有投资者反其道而行之，认为这反而是个难得的入场机会。",
+  "## 恐慌指数飙升就是买点",
+  "市场分析师罗伯特·罗斯（Robert Ross）在MarketWatch撰文指出，自己有一套固定的操作逻辑：只要市场恐慌指数（VIX）冲破30的大关，哪怕明知短期内还会有所下跌，他也会果断开始买入股票。",
+  "## 对在美华人的启示",
+  "对于平时习惯做长期投资、配置401(k)退休账户或进行美股理财的在美华人来说，这种策略提醒我们，市场恐慌往往伴随着错杀的机会。与其在暴跌时吓得割肉，不如关注那些基本面扎实、因市场情绪错杀而出现合理价格的优质资产，分批建仓可能会比试图精准抄底更稳妥。"
+ ],
+ "tags": [
+  "美股投资",
+  "股市见底",
+  "VIX恐慌指数",
+  "理财策略"
+ ],
+ "original_title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+ "lang": "en",
+ "published": "2026-12-27T18:29:00+00:00",
+ "created": "2026-12-27T18:53:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

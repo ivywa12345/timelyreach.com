@@ -1,0 +1,27 @@
+{
+ "key": "434478a787",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+ "title": "中美开源AI大战：美国科技巨头坐不住了？",
+ "summary": "亚马逊、英伟达等美国科技巨头正加速入局开源人工智能领域，试图在开源AI模型上迎头赶上中国力量。",
+ "body": [
+  "美国科技巨头亚马逊（Amazon）和英伟达（Nvidia）等公司正联手加入开源人工智能模型的竞争，试图在这一领域与中国展开较量。",
+  "长期以来，闭源模型在AI市场占主导地位，但近期开源AI发展迅猛，吸引了大量开发者和资本的目光。在此背景下，美国企业开始加大对开源AI生态的支持与投入，以争夺行业话语权。",
+  "这场中美开源AI的技术较量不仅关乎科技霸权，也将直接影响海外华人在科技、AI开发以及相关就业市场上的发展机遇。"
+ ],
+ "tags": [
+  "人工智能",
+  "开源AI",
+  "中美科技战",
+  "亚马逊",
+  "英伟达"
+ ],
+ "original_title": "Can America beat China in open AI models?",
+ "lang": "en",
+ "published": "2026-12-27T17:29:32+00:00",
+ "created": "2026-12-27T18:54:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

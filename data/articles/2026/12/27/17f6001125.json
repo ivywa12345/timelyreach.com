@@ -1,0 +1,26 @@
+{
+ "key": "17f6001125",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
+ "title": "中东局势周末大爆雷！以色列击毙真主党指挥官",
+ "summary": "周末中东局势骤然紧张，以色列在黎巴嫩升级了对真主党的打击并击毙一名指挥官，同时伊朗支持的武装势力也在沙特和伊拉克卷入冲突。",
+ "body": [
+  "上周末中东地区火药味十足，局势再度全面升级。以色列在黎巴嫩方向加大了对真主党（Hezbollah）的打击力度，并成功击毙了一名真主党指挥官，与此同时，多国境内的伊朗支持势力也纷纷卷入武装对抗。",
+  "根据彭博社（Bloomberg）报道，这场周末的冲突不仅局限于黎巴嫩与以色列边境，伊朗在地区内支持的代理人武装还在沙特阿拉伯和伊拉克参与了多起对抗事件，令本就脆弱的中东和平雪上加霜。",
+  "对于关注海外局势的华人来说，中东战局的持续动荡往往会引发国际原油市场的大幅波动，进而直接影响到油价、通货膨胀以及大家的日常生活成本。我们将持续关注事态最新进展。"
+ ],
+ "tags": [
+  "中东局势",
+  "以色列",
+  "真主党",
+  "国际新闻"
+ ],
+ "original_title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+ "lang": "en",
+ "published": "2026-12-27T12:58:05+00:00",
+ "created": "2026-12-27T18:53:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
