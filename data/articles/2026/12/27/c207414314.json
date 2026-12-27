@@ -1,0 +1,28 @@
+{
+ "key": "c207414314",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+ "title": "特朗普点头支持芯片出口限制，美股期货开盘应声下跌！",
+ "summary": "由于美国总统特朗普表示将让限制芯片出口的法案正式生效，美股股指期货在开盘后集体走低，同时油价也出现了下滑。",
+ "body": [
+  "美国总统特朗普（Donald Trump）日前表态，称他将允许一项旨在限制美国芯片出口的法案正式成为法律。受此消息影响，美国股市指数期货在最新交易日开盘后集体走低。",
+  "## 市场反应与油价走势",
+  "在这则消息的影响下，芯片板块和相关科技股承压，直接拖累了美股大盘的期货表现。与此同时，国际油市也未能幸免，油价在当天交易中同样出现了小幅下滑的走势。",
+  "近年来中美科技博弈和供应链安全一直是海外华人关注的焦点。此次芯片出口限制法案的推进，不仅可能对全球半导体产业链产生深远影响，也直接牵动着身处高科技行业、金融投资领域的华人的钱包与职业发展。"
+ ],
+ "tags": [
+  "美股",
+  "芯片出口",
+  "特朗普",
+  "财经新闻",
+  "海外华人"
+ ],
+ "original_title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-27T22:04:48+00:00",
+ "created": "2026-12-27T23:49:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

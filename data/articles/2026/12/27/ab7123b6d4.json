@@ -1,0 +1,28 @@
+{
+ "key": "ab7123b6d4",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+ "title": "马来西亚政坛要变天？总理安华遭遇执政联盟大危机",
+ "summary": "马来西亚总理安华与盟友艾哈迈德·扎希德关系破裂，执政联盟内部出现动荡，提前举行全国大选的压力正不断增加。",
+ "body": [
+  "马来西亚政坛近日再度陷入政治不确定性之中，据彭博社报道，马来西亚总理安华·易卜拉欣（Anwar Ibrahim）目前正面临来自执政联盟内部的严重考验。他和昔日盟友阿末扎希（Ahmad Zahid Hamidi）的关系出现破裂，这让本就复杂的政局更加紧绷，有关提前举行全国大选的呼声也给政府带来了巨大压力。",
+  "## 联盟内部嫌隙渐生",
+  "这次政治风波的导火索是安华与阿末扎希之间的关系恶化。作为执政联盟中的关键人物，阿末扎希推动提前举行全国大选的举动，让现任政府内部的矛盾彻底浮出水面。这种联盟内部的裂痕不仅削弱了政府的决策效率，也让外界对马来西亚政局的稳定性产生担忧。",
+  "## 政治动荡冲击各方",
+  "对于在海外关注东南亚动态的华人来说，马来西亚政坛的持续动荡可能会影响当地的经济复苏和投资环境。随着选举压力的增加，未来一段时间内马国的政策走向和政局演变仍充满变数，各方势力正在密切关注事态的进一步发展。"
+ ],
+ "tags": [
+  "马来西亚",
+  "安华",
+  "东南亚政治",
+  "大选"
+ ],
+ "original_title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+ "lang": "en",
+ "published": "2026-12-27T23:00:00+00:00",
+ "created": "2026-12-27T23:50:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

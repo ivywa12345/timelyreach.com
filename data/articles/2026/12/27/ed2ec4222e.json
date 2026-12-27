@@ -1,0 +1,25 @@
+{
+ "key": "ed2ec4222e",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election",
+ "title": "执政十年终下台！塞尔维亚总统大选变天，化学教授当选",
+ "summary": "塞尔维亚总统大选尘埃落定，一名化学教授击败对手赢得大选，标志着该国长达十余年的亚历山大·武契奇（Aleksandar Vucic）统治正式走向终结，学生领导的抗议运动最终促成了这场权力交接。",
+ "body": [
+  "塞尔维亚政坛迎来历史性变局。在持续的政治压力和抗议浪潮下，该国刚刚举行了总统大选，最终由一名化学教授胜出，正式接管国家最高权力。",
+  "这场权力更迭并非偶然。在此之前，一场由学生主导的抗议运动在全国范围内风起云涌，最终成功改写了塞尔维亚的政治版图，彻底结束了亚历山大·武契奇（Aleksandar Vucic）超过十年的执政时代。"
+ ],
+ "tags": [
+  "塞尔维亚",
+  "总统大选",
+  "政坛变局",
+  "学生抗议"
+ ],
+ "original_title": "Serbs Elect President as Student Force Finalizes Power Shift",
+ "lang": "en",
+ "published": "2026-12-27T20:12:25+00:00",
+ "created": "2026-12-27T23:50:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

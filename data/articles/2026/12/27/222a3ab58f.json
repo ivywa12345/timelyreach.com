@@ -1,0 +1,27 @@
+{
+ "key": "222a3ab58f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
+ "title": "南卡州法官越权插手？这事儿给所有公司敲响警钟！",
+ "summary": "华尔街日报发表评论指出，南卡罗来纳州的一名州法官竟然试图行使本应属于英国公司董事会的权力，这种司法越权行为引发了外界对企业治理的担忧。",
+ "body": [
+  "近日，《华尔街日报》刊发了一篇评论文章，作者Sherman Joyce指出，美国南卡罗来纳州的一名州法官做出了一个令人跌破眼镜的举动：这位法官直接插手并僭越了一家英国公司董事会的决策权力。",
+  "这起事件的核心在于法院对公司内部治理边界的侵蚀。长期以来，公司的战略决策和管理权力应当归属于其董事会和股东，而司法权力的过度干预，无疑打破了正常的商业规则和权力平衡。",
+  "对于在海外投资和经商的华人企业主来说，这类司法越权现象释放了一个危险信号：如果美国地方法院可以随意将手伸向跨国公司的董事会权力，那么企业的运营风险和法律不确定性将**大幅增加**，在美经营的合规成本和潜在危机也不容忽视。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "司法越权",
+  "公司治理",
+  "海外经商",
+  "法律风险"
+ ],
+ "original_title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+ "lang": "en",
+ "published": "2026-12-27T21:42:00+00:00",
+ "created": "2026-12-27T23:48:43+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

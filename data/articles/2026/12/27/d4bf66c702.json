@@ -1,0 +1,25 @@
+{
+ "key": "d4bf66c702",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews",
+ "title": "像隐形人一样活着！乌克兰步兵化身“活体传感器”硬扛俄军无人机",
+ "summary": "乌克兰步兵为了躲避俄军侦察无人机，常常在隐蔽处一藏就是几个月，靠肉耳聆听敌方动静并艰难求生，这也催生了一种全新的现代战争作战方式。",
+ "body": [
+  "近期，华尔街日报（Wall Street Journal）报道了乌克兰前线步兵的极端生存状态。为了对付无孔不入的俄军无人机，这些徒步士兵不得不长时间藏身于隐蔽地点，靠听觉捕捉敌方动向，在枪林弹雨中苦苦求生，这也正在重塑现代战争的形态。",
+  "在战场上空布满侦察设备的背景下，乌军士兵无法像以往那样随意走动。他们必须化身“活体传感器”（living sensors），在狭小的空间里一躲就是几个月。这种高风险的潜伏任务，不仅考验着他们的生理极限，更对心理素质提出了极大的挑战。"
+ ],
+ "tags": [
+  "乌克兰战争",
+  "军事科技",
+  "无人机战争",
+  "前线动态"
+ ],
+ "original_title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
+ "lang": "en",
+ "published": "2026-12-27T23:00:00+00:00",
+ "created": "2026-12-27T23:48:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

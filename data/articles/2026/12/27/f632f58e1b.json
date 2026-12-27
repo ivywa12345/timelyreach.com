@@ -1,0 +1,27 @@
+{
+ "key": "f632f58e1b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+ "title": "孟加拉国乱局升级：军队进驻边境，被赶下台的前总理扬言要杀回来！",
+ "summary": "孟加拉国边境地区骚乱持续发酵，政府紧急下令军队进驻。与此同时，被罢黜的前总理哈西娜所属政党宣称，她将从印度流亡中返回。",
+ "body": [
+  "孟加拉国局势近日再度紧张，由于抗议活动引发的暴力冲突不断升级，官方已紧急下令将军队部署至边境的杰索尔区（Jashore）。",
+  "与此同时，此前在动荡中被迫下台并流亡印度的前领导人谢赫·哈西娜（Sheikh Hasina）所在的政党放出狠话，称她很快就会返回国内。",
+  "## 局势会如何发展",
+  "这场突如其来的变故引发了当地华人和海外各界的广泛关注，动荡的政局不仅可能冲击当地的治安与供应链，也让未来该国的经济走向和营商环境充满了不确定性。"
+ ],
+ "tags": [
+  "孟加拉国",
+  "国际新闻",
+  "政局动荡",
+  "军事部署"
+ ],
+ "original_title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+ "lang": "en",
+ "published": "2026-12-27T22:59:02+00:00",
+ "created": "2026-12-27T23:51:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

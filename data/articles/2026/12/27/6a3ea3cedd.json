@@ -1,0 +1,25 @@
+{
+ "key": "6a3ea3cedd",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main",
+ "title": "罗德岛州养老金改革：当年这狠招怎么就成功了？",
+ "summary": "华尔街日报社论回顾了罗德岛州当年成功的养老金改革，指出时任州长吉娜·雷蒙多（Gina Raimondo）的大胆改革不仅拯救了濒临崩溃的财政，还同时兼顾了工人和纳税人的利益。",
+ "body": [
+  "当年罗德岛州（Rhode Island）的养老金改革曾轰动一时，华尔街日报（The Wall Street Journal）编辑委员会最近发表社论，再次肯定了时任州长吉娜·雷蒙多（Gina Raimondo）的魄力，称赞她敢于推行变革，最终实现了双赢局面。"
+ ],
+ "tags": [
+  "罗德岛州",
+  "养老金改革",
+  "吉娜雷蒙多",
+  "美国财政",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Rhode Island’s Pension Reform Success",
+ "lang": "en",
+ "published": "2026-12-27T20:40:00+00:00",
+ "created": "2026-12-27T23:52:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

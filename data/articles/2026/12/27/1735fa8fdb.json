@@ -1,0 +1,27 @@
+{
+ "key": "1735fa8fdb",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews",
+ "title": "特朗普对古巴到底有没有下一步计划？",
+ "summary": "华尔街日报编辑委员会发表评论文章，探讨了如果对古巴采取极端行动后，是否会有明确的后续计划，并指出“斩首行动”之后的局势才是最关键的问题。",
+ "body": [
+  "近日，《华尔街日报》编辑委员会（The Wall Street Journal Editorial Board）发表了一篇关于古巴局势的评论文章，直指外界普遍关心的一个核心问题：特朗普对古巴到底有没有长远规划？",
+  "文章指出，如果未来对古巴采取类似“斩首行动”的极端打击手段，那么**行动之后该如何收场**才是真正决定成败的关键所在，然而目前外界并未看到清晰的路线图。",
+  "对于长期关注美古关系的海外华人来说，古巴政局的任何剧烈变动都可能引发加勒比海地区的连锁反应，进而影响到美国的移民政策和地缘政治安全，后续走向值得持续密切关注。"
+ ],
+ "tags": [
+  "古巴",
+  "特朗普",
+  "华尔街日报",
+  "美国外交",
+  "地缘政治"
+ ],
+ "original_title": "Opinion | Does Trump Have a Plan for Cuba?",
+ "lang": "en",
+ "published": "2026-12-27T20:51:00+00:00",
+ "created": "2026-12-27T23:52:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "188c93ab08",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
+ "title": "华尔街又爆大雷！众议院报告揭秘机构操纵内幕",
+ "summary": "美国众议院最新报告揭露了机构股东服务公司（ISS）如何利用其市场主导地位谋利，引发市场关注。",
+ "body": [
+  "最近美国众议院发布的一份新报告，把华尔街幕后的“投票巨无霸”机构股东服务公司（Institutional Shareholder Services，简称 ISS）给曝光了，原来他们一直在利用自己的市场垄断地位搞事情。",
+  "这份报告指出，ISS 在公司治理投票和咨询服务中拥有巨大的话语权，但这也带来了严重的利益冲突和权力滥用问题，让许多上市公司和投资者苦不堪言。长期以来，这类代理顾问公司对企业的决策有着巨大的影响力，直接关乎投资者的钱包。对于关注美股投资的海外华人来说，这类监管动态可能会影响到相关上市公司的治理结构和股价表现，值得保持关注。"
+ ],
+ "tags": [
+  "华尔街",
+  "美股",
+  "投资理财",
+  "机构股东服务公司",
+  "美国国会"
+ ],
+ "original_title": "Opinion | A Proxy Adviser Conflict Exposed",
+ "lang": "en",
+ "published": "2026-12-27T20:45:00+00:00",
+ "created": "2026-12-27T23:51:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

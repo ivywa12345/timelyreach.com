@@ -1,0 +1,25 @@
+{
+ "key": "71303c72bf",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
+ "title": "川普表态：不签字但放行对华芯片限制法案",
+ "summary": "美国当选总统川普表示，他将允许一项旨在限制中国获取人工智能芯片的法案成为法律，但他本人不会签署该法案，并称其对中国“充满敌意且具有侮辱性”。",
+ "body": [
+  "据彭博社（Bloomberg）报道，美国当选总统唐纳德·特朗普（Donald Trump）近期表态称，他将不会阻止一项旨在限制中国获取人工智能芯片的关键法案生效。不过，他明确表示自己不会亲笔签署这份法案，理由是其中的条款对中国来说“充满敌意且具有侮辱性”。",
+  "这项备受关注的立法主要针对中国在人工智能（AI）领域的技术获取能力，旨在进一步收紧相关高端芯片的出口管制。虽然川普选择让法案自动生效以避开直接签字的政治姿态，但这并不妨碍该法案最终成为美国法律，继续对中美高科技产业的供应链产生深远影响。"
+ ],
+ "tags": [
+  "川普",
+  "芯片限制",
+  "人工智能",
+  "中美科技战"
+ ],
+ "original_title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+ "lang": "en",
+ "published": "2026-12-27T21:40:54+00:00",
+ "created": "2026-12-27T23:49:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
