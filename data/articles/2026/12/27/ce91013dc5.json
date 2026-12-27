@@ -1,0 +1,26 @@
+{
+ "key": "ce91013dc5",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/vances-poll-numbers-are-stronger-than-they-look-e8fe4a9c?mod=rss_opinion",
+ "title": "万斯民调数据其实比看上去更稳？",
+ "summary": "分析指出，看似对鲁比奥有利的民调往往没有筛选初选投票率，这让万斯（JD Vance）的支持率被低估了。",
+ "body": [
+  "近期有分析指出，支持佛罗里达州参议员鲁比奥（Marco Rubio）的民调数据往往没有考虑到选民在初选中实际投票的可能性，这导致外界对万斯（JD Vance）支持率的真实情况产生了误解，其实际表现可能比表面上看起来要强劲得多。",
+  "政治分析人士指出，在预测初选结果时，能否准确筛选出真正会去投票的“高意愿选民”至关重要。许多民调未能进行这方面的过滤，从而放大了某些候选人的纸面优势，掩盖了万斯在核心支持群体中的稳固地位。",
+  "对于关注美国政治走向的华人朋友来说，各类民调数据的计算方式往往暗藏玄机，看清背后的投票率筛选机制，才能更准确地判断选情的发展方向。"
+ ],
+ "tags": [
+  "万斯",
+  "美国政治",
+  "民调分析",
+  "初选"
+ ],
+ "original_title": "Vance’s Poll Numbers Are Stronger Than They Look",
+ "lang": "en",
+ "published": "2026-12-23T20:50:00+00:00",
+ "created": "2026-12-27T05:39:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

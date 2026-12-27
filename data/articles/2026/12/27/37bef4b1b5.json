@@ -1,0 +1,25 @@
+{
+ "key": "37bef4b1b5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+ "title": "中国证券业协会建议：国家队和央行联手护盘！",
+ "summary": "中国证券业协会发报告建议，在市场异常波动时，应加强国家队稳定基金与央行流动性工具的协调配合，以稳定股市。",
+ "body": [
+  "据《证券报》周日报道，中国证券业协会（Securities Association of China）的一份报告建议，在股市出现异常波动时，国家背景的稳定基金与央行的流动性支持工具应当实现更紧密的配合，以此来更好地稳定市场。",
+  "虽然这只是行业协会的提议，但也反映了市场各方对如何更高效应对股市剧烈波动的探讨。近年来，为了提振投资者信心，相关部门一直在研究和使用各种市场稳定机制。对关注国内资产配置的海外华人来说，政策层面的这些新动向有助于评估国内资本市场的稳定性和未来的政策风向。"
+ ],
+ "tags": [
+  "中国股市",
+  "证券业协会",
+  "国家队护盘",
+  "央行流动性"
+ ],
+ "original_title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+ "lang": "en",
+ "published": "2026-12-27T04:15:02+00:00",
+ "created": "2026-12-27T05:40:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

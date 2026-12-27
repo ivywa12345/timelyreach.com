@@ -1,0 +1,29 @@
+{
+ "key": "c09e4cec32",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+ "title": "别只盯着“七巨头”了！华尔街眼里的2027年AI新霸主是谁？",
+ "summary": "华尔街分析师对科技股的预测有了新风向，除了亚马逊和谷歌，SpaceX和甲骨文也备受看好，成为2027年的AI新宠。",
+ "body": [
+  "华尔街的投资风向变了！过去备受追捧的科技股“七巨头”不再是唯一的焦点，分析师们现在把目光投向了新一批AI领域的弄潮儿。",
+  "## 谁是华尔街的新宠",
+  "根据《华尔街日报》记者Hannah Erin Lang的报道，目前的股票分析师们正在押注新一代的科技赢家。除了传统的巨头亚马逊（Amazon）和谷歌母公司Alphabet外，两家实力强劲的公司也成功上榜：",
+  "- 备受瞩目的太空探索技术公司 SpaceX\n- 老牌科技巨头甲骨文（Oracle）",
+  "华尔街认为，随着人工智能浪潮的持续演进，这些公司将在2027年展现出更强的统治力，成为科技界的新霸主。这也提醒海外投资者，在关注资产配置时，视野可以适当超越传统的巨头范围，留意这些正在崛起的新兴AI力量。"
+ ],
+ "tags": [
+  "AI",
+  "美股",
+  "华尔街",
+  "亚马逊",
+  "SpaceX"
+ ],
+ "original_title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+ "lang": "en",
+ "published": "2026-12-27T02:00:00+00:00",
+ "created": "2026-12-27T05:41:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

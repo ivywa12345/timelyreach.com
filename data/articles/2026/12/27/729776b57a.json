@@ -1,0 +1,26 @@
+{
+ "key": "729776b57a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+ "title": "哥伦比亚新总统狠招：政府行政开支要砍掉四成！",
+ "summary": "哥伦比亚总统阿韦拉多·德拉埃斯普列拉（Abelardo de la Espriella）在经济救援方案获批后，正式通知各部部长计划将官僚机构成本削减40%。",
+ "body": [
+  "刚通过经济救援方案不久，哥伦比亚总统阿韦拉多·德拉埃斯普列拉（Abelardo de la Espriella）就对政府自身的“钱袋子”下手了。他近日通知内阁各部部长，明确表示打算把繁琐的官僚机构开支大幅压缩，目标是直接砍掉 **40%**。",
+  "这次大刀阔斧的紧缩计划，是在哥伦比亚本月早些时候通过一项重要经济救援方案的背景下推出的。作为总统，德拉埃斯普列拉显然希望通过精简行政开支，来进一步落实国家的整体经济调整计划。",
+  "目前，这位总统已经向各部门下达了明确意图，具体的削减方案和执行细节预计将在后续逐步展开。这场行政瘦身行动能否顺利推进，正受到当地各界的高度关注。"
+ ],
+ "tags": [
+  "哥伦比亚",
+  "政府开支",
+  "经济改革",
+  "南美新闻"
+ ],
+ "original_title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+ "lang": "en",
+ "published": "2026-12-26T23:56:56+00:00",
+ "created": "2026-12-27T05:41:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

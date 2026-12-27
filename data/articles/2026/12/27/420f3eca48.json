@@ -1,0 +1,29 @@
+{
+ "key": "420f3eca48",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews",
+ "title": "11月中国工业利润增长放缓，这说明了啥？",
+ "summary": "最新官方数据显示，11月份中国工业企业利润增速有所放缓，反映出经济复苏仍面临一定压力。",
+ "body": [
+  "中国国家统计局公布最新数据，11月份中国工业企业利润增长步伐明显放缓，引发外界对宏观经济走势的持续关注。",
+  "## 经济复苏现疲态",
+  "作为衡量中国实体经济活力的重要指标，工业企业利润的增幅变动向来备受市场瞩目。分析指出，11月数据的降温，凸显了当前需求不足以及部分行业面临的经营挑战。",
+  "## 后续走势待观察",
+  "面对复杂的内外部经济环境，市场正密切关注接下来的财政和货币政策走向，看是否会有更多稳增长举措出台以提振企业信心。",
+  "对海外华人来说，国内经济的冷暖不仅牵动着本土产业链上下游的亲友，也可能通过全球供应链和汇率波动，间接影响到大家的投资和商业布局。"
+ ],
+ "tags": [
+  "中国经济",
+  "工业利润",
+  "宏观调控",
+  "海外华人"
+ ],
+ "original_title": "China Industrial Profit Growth Slows in November",
+ "lang": "en",
+ "published": "2026-12-27T01:53:00+00:00",
+ "created": "2026-12-27T05:42:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

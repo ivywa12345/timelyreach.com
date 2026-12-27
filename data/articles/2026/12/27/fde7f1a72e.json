@@ -1,0 +1,30 @@
+{
+ "key": "fde7f1a72e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b?mod=rss_worldnews",
+ "title": "欧洲连环神秘爆炸，竟是俄国特工深夜动手？",
+ "summary": "华尔街日报报道称，欧洲近期发生的一系列工业火灾和爆炸案多发生在凌晨，官员们认为这并非普通事故，而是与俄罗斯有关的蓄意破坏行为。",
+ "body": [
+  "近期欧洲发生多起神秘的工业火灾和爆炸事故，调查官员发现了一个共同的可疑规律：这些事故绝大多数都发生在凌晨时分。",
+  "## 蹊跷的作案时间",
+  "华尔街日报（The Wall Street Journal）记者Karolina Jeznach报道指出，工业设施通常在白天满负荷运转时最容易发生意外，然而这连串事故却偏偏挑在凌晨动手。",
+  "这种不寻常的时间选择，让安全官员和情报机构怀疑背后有黑手操纵，并将其与俄罗斯（Russia）关联起来，认为这是一连串精心策划的蓄意破坏行动。",
+  "## 华人需要注意啥",
+  "虽然这些事件发生在欧洲，但也再次给海外华人敲响了警钟：随着地缘政治紧张局势加剧，海外关键基础设施的安全风险正在上升，可能对当地的能源供应、供应链和整体治安产生连锁反应。"
+ ],
+ "tags": [
+  "欧洲安全",
+  "蓄意破坏",
+  "俄罗斯",
+  "华尔街日报",
+  "海外治安"
+ ],
+ "original_title": "The Clue Linking a Chain of European Disasters to Sabotage",
+ "lang": "en",
+ "published": "2026-12-27T03:00:00+00:00",
+ "created": "2026-12-27T05:41:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
