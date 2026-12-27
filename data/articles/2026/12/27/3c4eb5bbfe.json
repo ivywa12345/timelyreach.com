@@ -1,0 +1,26 @@
+{
+ "key": "3c4eb5bbfe",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3?mod=rss_lifestyle",
+ "title": "AI帮新人狂肝活，怎么工资反而变低了？",
+ "summary": "最新薪酬数据显示，AI让职场新人在干更多活的同时，起薪却比前几年的同行低了约7%。",
+ "body": [
+  "根据薪酬数据分析显示，如今的新入职员工虽然借助人工智能（AI）能干更多活，但他们的工资却比做同样工作的同行低了大约 **7%**。",
+  "在AI工具的加持下，初级员工的生产力大幅提升，本该是件好事。然而，薪酬数据却揭示了令人意外的现实：企业不仅没有因为新人的效率提高而多发奖金，反而把薪酬标准往下压了一截。对于在海外面临高昂生活成本的华人职场新人来说，靠技术提效却换不来对等回报，职业发展的性价比似乎正在降低。",
+  "> \"新员工正在用AI做更多事情，但薪酬却缩水了。\" —— 薪酬分析专家"
+ ],
+ "tags": [
+  "职场",
+  "人工智能",
+  "薪酬",
+  "海外华人"
+ ],
+ "original_title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay?",
+ "lang": "en",
+ "published": "2026-12-27T10:30:00+00:00",
+ "created": "2026-12-27T13:09:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "e4f667b983",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/its-a-johnny-cash-christmas-6a8bbf2c?mod=rss_opinion",
+ "title": "约翰尼·卡什的圣诞金曲：为何这首歌唱出节日里的无奈？",
+ "summary": "华尔街日报近日发文探讨了乡村音乐传奇约翰尼·卡什（Johnny Cash）演唱的圣诞歌曲《我听到了圣诞节的钟声》，分析了这首歌如何深刻捕捉到人们在庆祝节日时复杂的内心冲突。",
+ "body": [
+  "说到圣诞节，大家都觉得是普天同庆的日子，不过著名乡村音乐巨星约翰尼·卡什（Johnny Cash）的一首经典圣诞歌曲，却唱出了很多人心底的纠结和矛盾。",
+  "这首名为《我听到了圣诞节的钟声》（‘I Heard the Bells on Christmas Day’）的歌曲，深刻地展现了人们在拥抱圣诞节的传统信息时，内心所经历的冲突与挣扎。",
+  "对于海外华人来说，每到佳节虽然热闹，但往往也伴随着对远方故土的思念，或是生活压力带来的现实感。或许正如这首歌所表达的，在节日的气氛中夹杂着复杂的情感，也是一种真实的生活写照。"
+ ],
+ "tags": [
+  "约翰尼·卡什",
+  "圣诞歌曲",
+  "音乐文化",
+  "节日心情"
+ ],
+ "original_title": "It’s a Johnny Cash Christmas",
+ "lang": "en",
+ "published": "2026-12-23T17:23:00+00:00",
+ "created": "2026-12-27T13:10:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

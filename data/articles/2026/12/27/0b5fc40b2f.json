@@ -1,0 +1,27 @@
+{
+ "key": "0b5fc40b2f",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/were-getting-dramatic-over-ai-development-16542666?mod=rss_opinion",
+ "title": "为什么全球谁也停不下来搞AI？华尔街日报一针见血",
+ "summary": "华尔街日报指出，由于经济、军事和地缘政治方面的巨大诱惑，全球人工智能的发展已经进入狂飙突进状态，谁也无法按暂停键。",
+ "body": [
+  "近期，外界对于人工智能（AI）发展速度过快、竞争过激的讨论越来越多，但华尔街日报发文指出，无论大家怎么担忧，这场AI竞赛根本停不下来。",
+  "## 根本停不下来的三大动力",
+  "- 经济利益：AI技术被视为未来全球经济增长和产业升级的核心引擎\n- 军事需求：各国国防和军事力量都在争夺这一技术高地以维持优势\n- 地缘政治：大国之间在科技领域的博弈让AI研发上升到了国家战略高度",
+  "文章总结认为，因为这三方面的激励实在太巨大了，哪怕过程再戏剧化、伴随多少风险，各方也只能硬着头皮继续把AI搞下去。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技竞争",
+  "地缘政治",
+  "华尔街日报"
+ ],
+ "original_title": "We’re Getting Dramatic Over AI Development",
+ "lang": "en",
+ "published": "2026-12-23T17:39:00+00:00",
+ "created": "2026-12-27T13:09:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

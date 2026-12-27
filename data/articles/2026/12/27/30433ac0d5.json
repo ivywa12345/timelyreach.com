@@ -1,0 +1,26 @@
+{
+ "key": "30433ac0d5",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+ "title": "邪典电影、垃圾车、威士忌，华尔街影子银行现在连这都要投资？",
+ "summary": "资产支持贷款成为私募信贷的最新增长引擎，这些被称为影子银行的机构正将资金投入到各种冷门的小众行业中。",
+ "body": [
+  "说到华尔街的私募信贷，大家可能觉得都是几十亿的大项目。不过根据《华尔街日报》的报道，现在的影子银行正把手伸向各种意想不到的偏门行业，从邪典电影、垃圾车一直到威士忌，到处都能看到它们的影子。",
+  "这种被称为资产支持贷款的业务，目前已经成了私募信贷圈里最火的增长引擎。过去这些另类借贷机构主要盯着传统企业，现在为了寻找高收益，开始转战各种小众且冷门的细分市场。",
+  "虽然这些投资听起来有些奇葩，但对于手握巨资的机构来说，能在传统信贷市场饱和的情况下开辟新财路，正成为它们眼中的香饽饽。"
+ ],
+ "tags": [
+  "私募信贷",
+  "华尔街",
+  "资产支持贷款",
+  "另类投资"
+ ],
+ "original_title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+ "lang": "en",
+ "published": "2026-12-27T10:30:00+00:00",
+ "created": "2026-12-27T13:10:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

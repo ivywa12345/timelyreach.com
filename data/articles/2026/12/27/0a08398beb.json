@@ -1,0 +1,26 @@
+{
+ "key": "0a08398beb",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
+ "title": "也门胡塞武装袭击利雅得：已致2死数十伤",
+ "summary": "周六，也门胡塞武装对沙特首都利雅得发动袭击，造成两名女性死亡，数十人受伤，双方冲突持续升级。",
+ "body": [
+  "周六，也门胡塞武装对沙特阿拉伯首都利雅得（Riyadh）发动了一起袭击，造成**2人死亡**、**数十人受伤**的惨剧。死者均为女性，这场袭击也让该地区持续不断的报复性打击看不到平息的迹象。",
+  "近年来，也门胡塞武装与沙特王国的冲突不断，双方你来我往的军事打击持续升级，这次袭击再次凸显了中东地区紧绷的安全局势。",
+  "对于在海外关心国际局势和中东安全的人士来说，局势的持续动荡可能会对国际油价、航空安全以及区域经济产生潜在影响，值得持续关注。"
+ ],
+ "tags": [
+  "中东局势",
+  "胡塞武装",
+  "沙特",
+  "利雅得"
+ ],
+ "original_title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
+ "lang": "en",
+ "published": "2026-12-27T07:09:09+00:00",
+ "created": "2026-12-27T13:10:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

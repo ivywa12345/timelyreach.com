@@ -1,0 +1,25 @@
+{
+ "key": "8001db0587",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-s-umno-leader-says-party-will-rejoin-government",
+ "title": "马来西亚政坛反转：巫统党魁听从国王旨意，重返安瓦尔内阁",
+ "summary": "马来西亚巫统党魁艾哈迈德·扎希德·哈米迪宣布，在国王介入调解后，他和党内同僚将重返总理安瓦尔的内阁。",
+ "body": [
+  "马来西亚政坛最近上演了一出大戏，原本闹着要走的巫统（UMNO）最终还是乖乖回去了。马来西亚统一机构（UMNO）党魁艾哈迈德·扎希德·哈米迪（Ahmad Zahid Hamidi）公开表示，经过该国国王的亲自介入调解，他和党内的同僚们决定重新加入总理安瓦尔（Anwar Ibrahim）的内阁团队。"
+ ],
+ "tags": [
+  "马来西亚",
+  "政治新闻",
+  "安瓦尔",
+  "巫统",
+  "东南亚政坛"
+ ],
+ "original_title": "Malaysia’s UMNO Leader Says Party Will Rejoin Government",
+ "lang": "en",
+ "published": "2026-12-27T05:51:42+00:00",
+ "created": "2026-12-27T13:11:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

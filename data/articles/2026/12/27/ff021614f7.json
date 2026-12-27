@@ -1,0 +1,25 @@
+{
+ "key": "ff021614f7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+ "title": "极寒天里没水没暖气！俄罗斯北极重要港口遭遇大瘫痪",
+ "summary": "俄罗斯北极港口城市杜丁卡遭遇严重停电，导致供暖和供水系统中断近一周仍未完全恢复，当地居民在严寒中艰难度日。",
+ "body": [
+  "据彭博社（Bloomberg）报道，俄罗斯北极港口城市杜丁卡（Dudinka）在发生重大电力故障近一周后，目前仍在大力恢复供暖和供水服务。这次故障发生在气温极低的严寒天气下，给当地居民的生活带来了严重影响。",
+  "杜丁卡是俄罗斯北极地区的一座关键港口城市，基础设施一旦在大风雪或极寒天气中出问题，维修难度往往极大。虽然相关部门正在紧急抢修，但要在冰天雪地中完全恢复各项基础服务，显然并非易事。"
+ ],
+ "tags": [
+  "俄罗斯",
+  "北极",
+  "极寒天气",
+  "基础设施"
+ ],
+ "original_title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+ "lang": "en",
+ "published": "2026-12-27T08:19:36+00:00",
+ "created": "2026-12-27T13:10:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
