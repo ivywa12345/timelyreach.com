@@ -10,7 +10,7 @@
 - 不造假用户/假互动；不为过 AdSense 审核隐藏来源；不绕过网站的 403 封锁。
 
 ## 关键配置
-- `pipeline/config/site.yaml`：name、base_url、admin_github=ivywa12345、per_page=40、`ga_measurement_id: G-KTLDSECHMJ`、`gtm_id: GTM-K256QZK2`（GTM 内不要再加同一 G- 的 GA4 配置标签）、`analytics_token` 留空（Pages 自带 Cloudflare 信标，手动加会重复计数）、`adsense_client` 与 `ad_slots` 为空（待填 ca-pub 与广告位 ID）。
+- `pipeline/config/site.yaml`：name、base_url、admin_github=ivywa12345、per_page=40、`ga_measurement_id: G-KTLDSECHMJ`、`gtm_id: GTM-K256QZK2`（GTM 内不要再加同一 G- 的 GA4 配置标签）、`analytics_token` 留空（Pages 自带 Cloudflare 信标，手动加会重复计数）、`adsense_client` 已填（2026-12-28，等 AdSense 审核），`ad_slots` 为空（通过后可用自动广告，或填广告位 ID）。
 - 版块：自动 picks/brief/finance/news/china/hot；用户 invest/money/house/career/chat。
 - `pipeline/config/sources.yaml`：WSJ 系列、Economist、Bloomberg、ZeroHedge、NYPost、CNBC、MarketWatch、Fed、USCIS、Zaobao(china 版块, RSSHub)；twitter 与 xiaohongshu 停用；wenxuecity-finance 目前被 403。
 - Supabase 项目 `oltegpsgghnbyezypmns`，publishable key 公开可见；GitHub Environment 名为 `SUPABASE_URL`。
@@ -34,7 +34,7 @@
 ## 待办
 - Wenxuecity：等用户决定是否改用原始媒体的公开 feed（华尔街见闻、财联社、第一财经等）。
 - Search Console 覆盖率报告（noindex / 规范网址问题）待用户提供。
-- 设置 `CF_STATS_TOKEN`；AdSense ID；确认 apex→www 跳转；确认登录页不再跳动。
+- 设置 `CF_STATS_TOKEN`；AdSense 审核结果与广告位；确认 apex→www 跳转；确认登录页不再跳动。
 
 ## inbox 机器人注意
 - 文章 key = 原文链接的哈希：同一个链接再推一次会被当作重复直接跳过（并移到 done/）。滚动更新的页面（如 Apollo Daily Spark）每天链接不变，要在 JSON 里加 `"uid": "2026-11-18"` 之类的唯一值才会作为新文章发布。
