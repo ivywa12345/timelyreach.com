@@ -1,0 +1,24 @@
+{
+ "key": "3d4f6f53fe",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2137533272691187951",
+ "title": "Cloudflare称网络攻击求助自12月1日激增3000%",
+ "summary": "Cloudflare（NET）称，自12月1日以来其网络攻击响应团队接到的求助增加了3,000%，黑客正转向自主AI工具，攻击者中包括民族国家。",
+ "body": [
+  "Cloudflare（NET）表示，自12月1日以来，其网络攻击响应团队接到的求助电话增加了3,000%，黑客正转向使用自主AI工具。",
+  "该团队过去每天只处理1到2起攻击。攻击者中包括民族国家，目标是政府系统。"
+ ],
+ "tags": [
+  "网络安全",
+  "Cloudflare",
+  "AI"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-28T12:57:00+00:00",
+ "created": "2026-12-28T16:20:16+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
