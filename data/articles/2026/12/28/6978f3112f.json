@@ -1,0 +1,25 @@
+{
+ "key": "6978f3112f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+ "title": "美债收益率假期前悄悄走高，大家都去避险了？",
+ "summary": "美国国债收益率在假期缩短且经济数据清淡的一周内有所上升，反映出投资者对安全资产的需求。",
+ "body": [
+  "本周由于假期缩短，加上经济数据发布较少，美国国债收益率反而出现了走高。市场分析认为，这主要是因为投资者在寻找更安全的资产进行配置。",
+  "虽然本周的宏观经济日历比较清淡，没有太多重磅数据出炉，但资金流向依然推动了美债收益率的变化。对于关注投资和理财的海外华人来说，这也提醒我们在假期前后，市场波动往往受资金短期避险情绪的主导，需留意资产配置的调整。"
+ ],
+ "tags": [
+  "美债收益率",
+  "美国国债",
+  "资产配置",
+  "金融市场"
+ ],
+ "original_title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
+ "lang": "en",
+ "published": "2026-12-28T14:15:00+00:00",
+ "created": "2026-12-28T21:12:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

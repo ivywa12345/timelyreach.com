@@ -1,0 +1,25 @@
+{
+ "key": "3e17502cee",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
+ "title": "亚洲市场大起大落，有人靠这发财了？",
+ "summary": "华尔街日报关注亚洲市场剧烈波动中的投资机会与财富管理洞察。",
+ "body": [
+  "最近亚洲金融市场的波动可以说是惊心动魄，不过对于一些精明的投资者和财富管理机构来说，市场的狂飙突进和急剧下跌反而是淘金的好时机。",
+  "华尔街日报（The Wall Street Journal）近期在一篇投资专栏中指出，亚洲市场的复杂性和高波动性虽然让许多散户捏了一把汗，但也孕育出了极佳的分析视角和投资策略。如何看懂这些风向，成了专业人士帮客户守住荷包并实现增值的关键。"
+ ],
+ "tags": [
+  "亚洲市场",
+  "财富管理",
+  "投资策略",
+  "华尔街日报"
+ ],
+ "original_title": "Profiting From Wild Swings in Asian Markets",
+ "lang": "en",
+ "published": "2026-12-28T11:31:00+00:00",
+ "created": "2026-12-28T21:13:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

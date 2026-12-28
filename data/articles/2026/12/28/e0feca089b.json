@@ -1,0 +1,27 @@
+{
+ "key": "e0feca089b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+ "title": "美军空袭古巴引发美元暴涨，日元惨跌至7月以来最低！",
+ "summary": "周一，由于美军对古巴发动空袭引发市场资金疯狂涌入美元，导致日元兑美元汇率跌至今年7月以来的最弱水平。",
+ "body": [
+  "周一外汇市场迎来剧烈波动，由于美军对古巴（Cuba）发动了空袭，引发了全球资金对美元的避险狂热，美元指数强劲飙升，这也直接导致日元（Yen）承压下行，跌到了今年7月以来的最低水平。",
+  "根据彭博社（Bloomberg）报道，这次突发的军事行动直接改变了外汇市场的短期走势。由于地缘政治紧张局势骤然升级，投资者纷纷抛售风险资产和非美货币，转而涌入美元寻求避险，推动美元汇率全线走高。",
+  "对于身处海外的华人来说，汇率的大幅波动往往会影响到大家的钱包。如果近期有跨国汇款、回国换汇或者赴日旅游计划的朋友，需要密切关注美元和日元的汇率走势，提前做好财务规划，避免因汇率剧烈波动带来损失。"
+ ],
+ "tags": [
+  "汇率",
+  "日元",
+  "美元",
+  "美军空袭古巴",
+  "海外财经"
+ ],
+ "original_title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
+ "lang": "en",
+ "published": "2026-12-28T07:02:37+00:00",
+ "created": "2026-12-28T21:12:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

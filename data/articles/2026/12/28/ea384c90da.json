@@ -1,0 +1,29 @@
+{
+ "key": "ea384c90da",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+ "title": "AI把简历造假玩坏了？HR无奈重回“老路”找工作",
+ "summary": "由于AI生成的虚假简历泛滥，数字化求职渠道逐渐失效，招聘人员开始重新采用传统的招聘方式来寻找真正的人才。",
+ "body": [
+  "现在找工作和招人都有点魔幻了。随着AI工具大行其道，求职者可以用它一秒生成完美的简历和求职信，而HR也用AI来海选。结果就是AI对AI，垃圾简历满天飞，直接把数字求职的含金量给“打”没了。",
+  "## 数字化求职正失效",
+  "过去几年，大家投简历全靠网申平台，点一下就能群发几十份。但经济学人（The Economist）指出，现在机器人生成的简历实在太多，导致HR根本分不清真假。数字化申请渠道的价值正在被严重侵蚀，大家不堪其扰。",
+  "## 招聘方被迫回归传统",
+  "面对铺天盖地的AI水分简历，招聘人员（Recruiters）不得不放弃纯线上的盲目筛选，重新拾起老一套的寻才方式。靠熟人推荐、行业内推、线下活动这些传统的“笨办法”，反而成了目前最靠谱的捞人手段。",
+  "对身在海外的华人求职者来说，这意味着闭眼海投的时代彻底过去了。与其在网申系统里和无数AI简历卷，不如多去参加线下社交、激活人脉圈，靠真实口碑和硬实力才能更容易拿到心仪的Offer。"
+ ],
+ "tags": [
+  "AI求职",
+  "海外招聘",
+  "简历造假",
+  "职场趋势"
+ ],
+ "original_title": "AI is making recruiters return to old talent-hunting ways",
+ "lang": "en",
+ "published": "2026-12-28T18:44:36+00:00",
+ "created": "2026-12-28T21:10:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

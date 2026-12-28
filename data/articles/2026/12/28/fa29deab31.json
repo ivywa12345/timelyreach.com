@@ -1,0 +1,26 @@
+{
+ "key": "fa29deab31",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
+ "title": "市政债券现在这么香？收益率逼近美股，风险却小得多！",
+ "summary": "华尔街日报报道指出，目前美国市政债券的收益率达到了近20年来的最高水平，其回报率甚至能与股票市场相媲美，但风险却要小得多。",
+ "body": [
+  "如果你最近正在发愁手里的闲钱该往哪儿放，不妨关注一下美国的市政债券（Municipal Bonds）。根据《华尔街日报》的最新报道，目前的市政债券收益率已经达到了**近20年来的最高点**，甚至开始跟股市的收益率“掰手腕”了，但关键是它的风险却只有股票的一小部分。",
+  "简单来说，市政债券就是美国地方政府为了修路、建学校等公共项目向公众发行的债券。这类债券最吸引人的地方在于它的税收优惠——通常情况下，投资者获得的利息是免交联邦所得税的，如果买的是自己所在州的债券，还能免掉州税和地方税。对于高收入人群来说，这笔账算下来相当划算。",
+  "对咱们海外华人来说，如果你在美国辛辛苦苦攒下了一笔积蓄，既不想承受股市大起大落的心跳，又嫌银行定期存款利息太低，现在这波高收益的市政债券确实是一个值得了解的稳健投资选项。不过具体怎么买、买哪种，还是要根据个人的税务情况和财务规划来决定。"
+ ],
+ "tags": [
+  "美国理财",
+  "市政债券",
+  "投资理财",
+  "海外华人"
+ ],
+ "original_title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
+ "lang": "en",
+ "published": "2026-12-28T10:30:00+00:00",
+ "created": "2026-12-28T21:10:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

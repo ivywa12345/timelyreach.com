@@ -1,0 +1,28 @@
+{
+ "key": "5d2e4b42e6",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+ "title": "中美芯片战升级？美国大豆和谷物期货突然大跌！",
+ "summary": "由于美国可能对华实施新的AI芯片限制以及美军对古巴的打击引发贸易伙伴报复担忧，美国农产品期货价格遭遇大跌。",
+ "body": [
+  "美国大豆和谷物期货价格近日突然遭遇大跌，幕后推手竟然是芯片和地缘政治。彭博社（Bloomberg）报道指出，美国可能进一步限制中国获取人工智能芯片，这让市场高度担忧中国会采取报复措施，进而冲击美国农产品出口。",
+  "## 贸易战阴云笼罩农产品",
+  "这次市场动荡主要源于双重压力：一方面是AI芯片限制可能引发的贸易摩擦，另一方面是美国对古巴（Cuba）的打击行动，让外界担心其他贸易伙伴也会进行报复。对于靠出口吃饭的美国农民来说，这无异于平地一声雷。",
+  "- 美国农产品期货价格全面下跌\n- 市场担忧中国可能实施反制措施\n- 地缘政治紧张局势进一步加剧",
+  "对咱们在海外尤其是关注中美关系的华人来说，这类大宗商品的波动不仅关乎农场主的钱包，往往也是两国经贸风向标。如果贸易摩擦进一步升级，不仅农业受影响，整体经济和相关产业链也难免受到波及。"
+ ],
+ "tags": [
+  "大豆期货",
+  "中美关系",
+  "AI芯片",
+  "农产品出口"
+ ],
+ "original_title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+ "lang": "en",
+ "published": "2026-12-28T16:47:16+00:00",
+ "created": "2026-12-28T21:13:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

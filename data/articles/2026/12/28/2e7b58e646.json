@@ -1,0 +1,26 @@
+{
+ "key": "2e7b58e646",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews",
+ "title": "美军刚空袭古巴，油价怎么反而跌了？",
+ "summary": "美国对古巴一处军事设施发动空袭，旨在打击其无人机项目。受此消息影响，国际油价周一盘初曾短暂上涨，但随后回落收跌。",
+ "body": [
+  "美国政府日前对古巴的一处军事设施实施了空袭，特朗普（Trump）政府表示，此次军事行动的目标是摧毁该国正在推进的无人机项目。",
+  "受这起地缘政治事件影响，国际原油期货价格在周一开盘后曾一度走高。不过，市场情绪很快发生了转变，投资者似乎对这一冲突迅速“免疫”，油价随后吐出早盘涨幅，最终收盘走低。",
+  "对于远洋石油贸易和地缘政治局势来说，美古之间的突然摩擦虽然引发了短暂的避险情绪，但并没有从根本上改变全球原油供需的基本面，这也是油价未能持续冲高的主要原因。"
+ ],
+ "tags": [
+  "国际油价",
+  "美军空袭古巴",
+  "地缘政治",
+  "原油期货"
+ ],
+ "original_title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+ "lang": "en",
+ "published": "2026-12-28T20:21:00+00:00",
+ "created": "2026-12-28T21:10:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

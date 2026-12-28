@@ -1,0 +1,27 @@
+{
+ "key": "f32b7cfb45",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a?mod=rss_Technology",
+ "title": "AI抢饭碗实锤？职场现状：老油条赢了，新人惨了",
+ "summary": "华尔街日报最新分析显示，AI对就业市场的影响逐渐清晰，资深员工在AI浪潮中占据优势，而初级员工正面临更大的工作挑战与冲击。",
+ "body": [
+  "最近关于AI到底抢不抢饭碗，华尔街日报（Wall Street Journal）的资深撰稿人贾斯汀·拉哈特（Justin Lahart）分析了一个很有意思的现象：在这场职场洗牌中，**经验丰富的老员工正在胜出，而刚入职的新人却成了输家**。",
+  "## 几家欢喜几家愁",
+  "- 资深员工利用AI工具大幅提升了工作效率，把原本需要初级员工协助完成的琐碎任务自己顺手就干了。\n- 初级员工面临的工作机会正在减少，因为企业发现很多入门级的文书、编程和分析工作完全可以交由AI替代。\n- 整个劳动力市场对基础岗位的需求正在发生微妙的变化，职场“向上走”的门槛被拉高了。",
+  "对于在海外打拼的华人来说，如果你已经是职场老手，学会驾驭AI能让你的工作如虎添翼；但如果是刚毕业或者刚转行的职场新人，光靠基础技能已经不够用了，必须尽快找到AI无法替代的核心竞争力，否则保住饭碗的压力会越来越大。"
+ ],
+ "tags": [
+  "人工智能",
+  "职场发展",
+  "就业市场",
+  "海外华人"
+ ],
+ "original_title": "AI’s Impact on Jobs Is Becoming Clearer",
+ "lang": "en",
+ "published": "2026-12-28T19:05:00+00:00",
+ "created": "2026-12-28T21:10:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

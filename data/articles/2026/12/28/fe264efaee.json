@@ -1,0 +1,26 @@
+{
+ "key": "fe264efaee",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+ "title": "卢拉第四任期结束时，巴西国债恐将飙升至GDP的92%？",
+ "summary": "根据彭博社报道，巴西国债预计将在总统卢拉第四任期结束时达到GDP的92%，这给未来的财政管理带来了巨大挑战。",
+ "body": [
+  "彭博社最新报道指出，即便巴西现任总统路易斯·伊纳西奥·卢拉·达席尔瓦（Luiz Inácio Lula da Silva）的政府能够顺利达成其财政目标，到其第四任期结束时，该国的公共债务仍预计将攀升至国内生产总值（GDP）的**92%**。",
+  "## 财政压力山大",
+  "根据巴西财政部（Brazil Treasury）的最新预测，这一庞大的债务负担凸显了即将上任的财政部长所面临的严峻考验。如何平衡财政支出与债务增长，将成为卢拉政府未来经济政策的核心难题。"
+ ],
+ "tags": [
+  "巴西",
+  "国债",
+  "卢拉",
+  "经济新闻"
+ ],
+ "original_title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+ "lang": "en",
+ "published": "2026-12-28T20:21:17+00:00",
+ "created": "2026-12-28T21:10:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

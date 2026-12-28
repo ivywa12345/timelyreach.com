@@ -1,0 +1,26 @@
+{
+ "key": "3d927cbf1e",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+ "title": "纳斯达克受古巴军事打击传闻拖累！美股顶住压力缩窄跌幅",
+ "summary": "受对古巴军事打击及芯片法案相关消息影响，纳斯达克指数一度走低，但股市随后消化了对大范围动荡的担忧，成功缩窄了早盘的跌幅。",
+ "body": [
+  "美股周三经历了一波惊险行情，纳斯达克指数因为突发的古巴军事打击传闻和芯片法案的消息而一度走低。不过，市场很快从“这会引发更广泛动荡”的恐慌中缓过神来，投资者顶住压力，在盘中逐步收复了早盘的部分失地。",
+  "这次市场波动的导火索主要来自地缘政治和产业政策的双重夹击。一方面，对古巴的军事打击让投资者担心会引发连锁反应；另一方面，芯片法案的相关动态也让科技板块神经紧绷。不过从全天走势来看，美股展现出了较强的抗压能力，并未出现恐慌性的大面积崩盘。"
+ ],
+ "tags": [
+  "美股",
+  "纳斯达克",
+  "古巴",
+  "芯片法案",
+  "财经新闻"
+ ],
+ "original_title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+ "lang": "en",
+ "published": "2026-12-28T19:49:00+00:00",
+ "created": "2026-12-28T21:11:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
