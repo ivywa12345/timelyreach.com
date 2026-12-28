@@ -1,0 +1,26 @@
+{
+ "key": "91a483d4ba",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/health/pharma/genmab-long-in-big-pharmas-shadow-charts-its-own-path-77a56fa2?mod=rss_Technology",
+ "title": "总活在大药厂阴影下？这家丹麦生物医药公司要单飞了！",
+ "summary": "丹麦生物技术公司Genmab凭借癌症药物的后期临床试验数据，迎来了全新的发展轨迹。",
+ "body": [
+  "长期以来，丹麦生物技术公司Genmab总是活在各大制药巨头的阴影之下，不过这种情况马上就要改变了。该公司的高管近日透露，最新的临床试验数据正推动他们走向一条完全独立的全新发展道路。",
+  "Genmab的首席医疗官塔汉坦（Tahamtan）指出，几款癌症候选药物在后期临床试验（late-stage clinical trials）中表现亮眼，这些关键数据成为了公司转型的底气。",
+  "过去这家生物医药公司多以合作研发的形式参与市场，而现在他们正筹划掌握更多主动权，独立开创属于自己的产品线与商业模式。"
+ ],
+ "tags": [
+  "Genmab",
+  "生物医药",
+  "癌症药物",
+  "临床试验"
+ ],
+ "original_title": "Genmab, Long in Big Pharma’s Shadow, Charts Its Own Path",
+ "lang": "en",
+ "published": "2026-12-28T12:38:00+00:00",
+ "created": "2026-12-28T19:03:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "ec77e0836c",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/-viva-marco-rubio-chants-ring-across-miami-s-cuban-exile-haven",
+ "title": "美军空袭古巴后，迈阿密古巴裔沸腾了：高喊万岁并推举他当总统",
+ "summary": "美国对古巴一处军事基地实施打击后，迈阿密的古巴流亡社区爆发狂热庆祝，民众高呼支持身为古巴移民后代的美国国务卿马可·鲁比奥，甚至有人喊出让他竞选下一任美国总统的口号。",
+ "body": [
+  "美国对古巴这一共产主义岛国的一处军事基地实施打击后几小时内，迈阿密古巴流亡社区的核心地带——第八街（Calle Ocho）上，竟然响起了“马可·鲁比奥万岁”（Viva Marco Rubio）的阵阵欢呼声。",
+  "作为美国国务卿（Secretary of State），马可·鲁比奥本身就是古巴移民的后代。在这次针对古巴军事基地的军事行动后，当地民众对他的支持达到了新高，甚至有人公开呼吁他成为下一任美国总统。"
+ ],
+ "tags": [
+  "古巴",
+  "迈阿密",
+  "马可·鲁比奥",
+  "美国政治"
+ ],
+ "original_title": "‘Viva Marco Rubio’ Chants Ring Across Miami’s Cuban Exile Haven",
+ "lang": "en",
+ "published": "2026-12-28T18:42:19+00:00",
+ "created": "2026-12-28T19:04:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "1564c9cc38",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+ "title": "白宫要对美国FDA下手了？这机构到底怎么回事",
+ "summary": "白宫计划对美国食品药品监督管理局（FDA）进行全面改革。该机构近年来频频出现人事动荡和混乱，但也伴随着一些不错的革新想法。",
+ "body": [
+  "白宫最近正准备对美国食品药品监督管理局（FDA）进行一次大洗牌，引发了外界关注。",
+  "## 机构内部乱象频出",
+  "这家负责全美食品和药品安全的重量级机构，近年来日子并不好过。不仅内部人事更迭频繁，还陷入了一阵阵混乱之中。",
+  "不过，在这些风波背后，该机构也并非毫无建树，期间还是孕育出了一些不错的改革思路和想法。",
+  "对于远在海外的华人来说，FDA的监管效率和审批风向直接关系到日常买到的药物和食品安全，这场高层力推的改革后续会带来什么影响，值得持续关注。"
+ ],
+ "tags": [
+  "美国FDA",
+  "白宫改革",
+  "食品安全",
+  "药品监管"
+ ],
+ "original_title": "The White House wants to overhaul America’s drugs regulator",
+ "lang": "en",
+ "published": "2026-12-28T17:30:20+00:00",
+ "created": "2026-12-28T18:59:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

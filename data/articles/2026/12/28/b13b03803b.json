@@ -1,0 +1,28 @@
+{
+ "key": "b13b03803b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
+ "title": "特朗普不否决芯片法案，纳斯达克为啥跟着跌？",
+ "summary": "华尔街股市周二遭遇下跌，纳斯达克指数表现疲软。这主要是因为美国当选总统特朗普决定不否决一项关键的芯片相关立法，导致半导体板块承压走低。",
+ "body": [
+  "美东时间周二，股市迎来新一轮震荡，纳斯达克指数（Nasdaq）受到科技股拖累走低。引发市场波动的导火索，是当选总统特朗普（Donald Trump）决定不对一项重要的芯片立法行使否决权，这一消息直接让半导体板块感受到了寒意。",
+  "## 芯片股成重灾区",
+  "这次市场下跌的核心原因在于政策走向的不确定性。分析指出，特朗普决定不否决该立法，让半导体行业的相关公司股价承受了明显的下行压力。作为科技股风向标的纳斯达克指数也因此受到牵连，整体表现低迷。",
+  "对于关注美股和科技板块的华人投资者来说，政策面的风吹草动往往会迅速反映在半导体等核心资产的走势上，近期操作需要格外留意相关板块的波动风险。"
+ ],
+ "tags": [
+  "美股",
+  "纳斯达克",
+  "芯片法案",
+  "特朗普",
+  "半导体"
+ ],
+ "original_title": "Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower",
+ "lang": "en",
+ "published": "2026-12-28T09:45:58+00:00",
+ "created": "2026-12-28T18:59:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

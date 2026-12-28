@@ -1,0 +1,26 @@
+{
+ "key": "a0a3b79cac",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+ "title": "美国又出芯片新招，中国嘴上说不怕，心里其实慌了？",
+ "summary": "经济学人分析指出，尽管中国对美国最新的芯片出口管制表现得不屑一顾并扬言报复，但这恰恰暴露了其内心的焦虑。",
+ "body": [
+  "美国近日推出了针对半导体产业的新一轮出口管制措施，试图进一步限制中国获取先进芯片和制造设备的能力。对此，中国官方表现出了强硬态度，不仅公开嘲笑美国的做法，还威胁要进行报复。",
+  "不过，《经济学人》（The Economist）分析认为，中国这种强硬的表态和报复威胁，反而恰恰暴露了他们对美国新规可能造成的实质性打击感到深深的担忧。这些新限制直指中国高科技发展的痛点，让相关产业面临不小的压力。",
+  "对于远在海外的华人来说，中美在科技领域的持续博弈不仅关乎大国风向，也可能波及高科技行业的就业市场和投资风向。我们会持续关注事态发展，看看双方接下来还会有哪些动作。"
+ ],
+ "tags": [
+  "芯片战",
+  "中美关系",
+  "科技管制",
+  "经济学人"
+ ],
+ "original_title": "China scoffs at America’s new chip controls",
+ "lang": "en",
+ "published": "2026-12-28T18:20:30+00:00",
+ "created": "2026-12-28T19:03:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

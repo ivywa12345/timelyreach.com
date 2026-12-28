@@ -1,0 +1,26 @@
+{
+ "key": "9cd4671dfd",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+ "title": "4.6万亿美国市政债遭遇1981年以来最惨12月！投资者疯狂撤资",
+ "summary": "美国规模高达4.6万亿美元的市政债市场遭遇了自1981年以来最糟糕的12月，投资者纷纷选择从市场中撤出资金。",
+ "body": [
+  "对4.6万亿美元规模的美国市政债市场来说，刚刚过去的这个12月简直是一场噩梦，创下了自1981年以来的最惨单月表现，大批投资者正在疯狂从市场中撤回现金。",
+  "根据彭博社（Bloomberg）记者马丁·Z·布劳恩（Martin Z. Braun）的报道，由于市场遭遇抛售潮和资金的大规模撤离，这个通常被视为稳健投资选择的避风港在年底遭遇了严重打击，交投惨淡。",
+  "对于关注美国经济和固定收益市场的海外华人来说，市政债市场的剧烈波动往往反映了整体信贷环境和地方财政的压力，这也提醒我们在做资产配置时需要密切关注利率走向和市场流动性风险。"
+ ],
+ "tags": [
+  "美国市政债",
+  "投资理财",
+  "金融市场",
+  "资产配置"
+ ],
+ "original_title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
+ "lang": "en",
+ "published": "2026-12-28T18:13:39+00:00",
+ "created": "2026-12-28T18:59:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

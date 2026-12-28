@@ -1,0 +1,22 @@
+{
+ "key": "617336ce39",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
+ "title": "受暖和天气影响，美国天然气价格创近一年来最大跌幅",
+ "summary": "美国天然气期货价格暴跌15%，创下2月初以来的最大跌幅，原因是天气预报显示未来几周气温将大幅升高。",
+ "body": [
+  "美国天然气期货价格暴跌15%，创下2月初以来的最大跌幅，原因是天气预报显示未来几周气温将大幅升高。",
+  "（以上为彭博社内容摘译，详情请看原文。欢迎在下面跟帖讨论！）"
+ ],
+ "tags": [
+  "彭博社"
+ ],
+ "original_title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+ "lang": "en",
+ "published": "2026-12-28T14:58:45+00:00",
+ "created": "2026-12-28T19:04:05+00:00",
+ "rewriter": "free-translate",
+ "show_link": true
+}

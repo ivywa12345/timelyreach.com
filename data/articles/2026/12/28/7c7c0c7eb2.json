@@ -1,0 +1,25 @@
+{
+ "key": "7c7c0c7eb2",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+ "title": "美国又对AI芯片下狠手！中国这次会怎么反击？",
+ "summary": "美国国会通过了进一步限制中国获取先进AI芯片和设备的新法案，特朗普也表示将让其正式生效，引发外界对中美科技战升级的关注。",
+ "body": [
+  "美国国会近日通过了一项全新立法，旨在进一步收紧中国获取先进人工智能（AI）芯片及相关制造设备的渠道，候任总统特朗普也已表态将允许该法案正式签署成为法律。",
+  "这标志着美国在芯片领域的打压政策仍在加码，后续中美双方在科技供应链上的博弈势必更加激烈，相关产业的走向也牵动着无数海外华人的神经。"
+ ],
+ "tags": [
+  "美国政治",
+  "AI芯片",
+  "中美科技战",
+  "芯片禁令"
+ ],
+ "original_title": "How China Can Hit Back at US Over New AI Chip Curbs",
+ "lang": "en",
+ "published": "2026-12-28T18:44:05+00:00",
+ "created": "2026-12-28T19:00:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

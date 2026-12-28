@@ -1,0 +1,27 @@
+{
+ "key": "b81e768dc0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+ "title": "废除数十年老规定！美国证交会为啥这么做？",
+ "summary": "美国证交会正在辩护其废除一项旨在确保交易按交易所最优价格执行的数十年来老规定的决定，称该措施已跟不上市场发展。",
+ "body": [
+  "美国证券交易委员会（SEC）最近正在为一项重大决定进行辩护，他们决定废除一项已经实施了数十年的老规定。这项原本旨在确保股票交易在交易所按最佳显示价格执行的规则，被监管机构认为已经跟不上现代市场的飞速发展，因此“理应被淘汰”。",
+  "过去，这项规定一直是保护普通投资者交易价格的重要防线。但随着电子交易和市场结构的巨大变革，监管层认为旧规则不仅无法发挥预期作用，反而可能阻碍了市场的正常演变。不过，这一举动也引发了市场的广泛关注，此前该规定一直受到知名做市商城堡证券（Citadel Securities）等机构的支持。",
+  "对于在美华人投资者来说，监管政策的每一次调整都可能对股市微观结构和交易成本产生潜移默化的影响。虽然日常买卖美股的体验可能不会立刻大变，但这也提醒大家，密切关注华尔街监管动态对于管好自己的钱袋子依然十分重要。"
+ ],
+ "tags": [
+  "美国证交会",
+  "SEC",
+  "美股交易",
+  "城堡证券",
+  "金融监管"
+ ],
+ "original_title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+ "lang": "en",
+ "published": "2026-12-28T17:42:15+00:00",
+ "created": "2026-12-28T19:05:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

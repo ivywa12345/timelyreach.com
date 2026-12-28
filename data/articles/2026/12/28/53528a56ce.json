@@ -1,0 +1,27 @@
+{
+ "key": "53528a56ce",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main",
+ "title": "特朗普警告：台海冲突恐难避免！美媒爆出这些重磅大新闻",
+ "summary": "华尔街日报最新摘要透露，特朗普警告因芯片出口法案导致中国对台攻击可能‘不可避免’，同时医疗成本飙升重创就业与薪资，并提及对古巴的军事打击相关话题。",
+ "body": [
+  "美国当选总统特朗普近日在接受采访时发出惊人警告，他认为由于美国出台的芯片出口相关法案，中国对台湾地区采取军事行动可能已经变得“不可避免”。与此同时，美国国内正面临严重的经济与民生压力，医疗成本的急剧飙升已经开始对普通民众的就业和薪资水平造成了切实的负面影响。",
+  "除了台海局势和国内医疗危机，这份由华尔街日报（Wall Street Journal）主编埃玛·塔克（Emma Tucker）整理的摘要中，还提到了特朗普针对古巴的军事打击（Military Attack on Cuba）相关动向。这些热点议题涵盖了地缘政治博弈与美国百姓的切身利益，引发了各界高度关注。",
+  "对于身处海外的华人来说，无论是中美关系的走向、台海局势的变化，还是美国国内水涨船高的医疗账单，都直接关乎大家的职业发展、财富规划以及日常生活。我们将持续为您追踪这些重大政策的最新进展。"
+ ],
+ "tags": [
+  "特朗普",
+  "台海局势",
+  "芯片出口",
+  "医疗成本",
+  "海外华人"
+ ],
+ "original_title": "Trump’s Military Attack on Cuba",
+ "lang": "en",
+ "published": "2026-12-28T11:01:00+00:00",
+ "created": "2026-12-28T19:05:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

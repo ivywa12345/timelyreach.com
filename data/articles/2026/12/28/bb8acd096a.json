@@ -1,0 +1,26 @@
+{
+ "key": "bb8acd096a",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/america-strikes-cuba-whats-next-def789f0?mod=rss_opinion",
+ "title": "美国要对古巴动手了？川普能加速这个政权倒台吗",
+ "summary": "《华尔街日报》专栏文章分析认为，古巴人民渴望自由，而川普有机会采取行动加速该共产主义独裁政权的崩溃。",
+ "body": [
+  "近日，《华尔街日报》刊发了一篇题为《美国打击古巴，接下来会怎样？(America Strikes Cuba. What’s Next?)》的评论文章，作者杰弗里·斯科特·夏皮罗 (Jeffrey Scott Shapiro) 在文中指出，古巴岛上的民众极度渴望自由，并探讨了美国新政府在此局势下可以发挥的作用。",
+  "长期以来，古巴面临着严重的经济困境和政治高压。作者在文中表示，古巴的共产主义独裁统治并非不可动摇，随着岛内民众对现状的不满加剧，民心正朝着渴望改变的方向发展。",
+  "文章最后分析认为，如果美国采取坚决的施压政策，将有可能进一步削弱该政权的掌控力，并从外部加速其走向崩溃的进程。不过，具体的政策走向和后续发展仍有待观察。"
+ ],
+ "tags": [
+  "古巴",
+  "川普",
+  "美国外交",
+  "国际时政"
+ ],
+ "original_title": "America Strikes Cuba. What’s Next?",
+ "lang": "en",
+ "published": "2026-12-28T16:26:00+00:00",
+ "created": "2026-12-28T19:03:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

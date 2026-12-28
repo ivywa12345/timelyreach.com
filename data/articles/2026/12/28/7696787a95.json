@@ -1,0 +1,28 @@
+{
+ "key": "7696787a95",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+ "title": "特朗普表态不否决芯片限制，美股周一集体下跌",
+ "summary": "由于美国总统特朗普表示不会否决针对中国AI芯片出口的新限制法案，加上古巴海军造船厂遭遇美军袭击引发地缘政治担忧，美股市场在周一出现下滑。",
+ "body": [
+  "美国股市在周一遭遇回落，主要受到地缘政治紧张局势升级的拖累。美国总统特朗普（Donald Trump）公开表示，他不会阻止旨在限制中国获取人工智能（AI）芯片的新立法，这一表态直接打击了市场信心。",
+  "## 地缘政治双重打击",
+  "除了芯片出口限制法案引发的担忧外，美军对古巴一处海军造船厂的袭击事件也进一步加剧了市场的恐慌情绪，投资者对潜在的地缘冲突升级保持高度警惕。",
+  "这波市场波动提醒在美华人，科技行业的监管政策变化以及国际局势的动荡，往往会直接对股市和投资组合产生连锁反应。"
+ ],
+ "tags": [
+  "美股",
+  "芯片出口",
+  "特朗普",
+  "地缘政治",
+  "财经新闻"
+ ],
+ "original_title": "US Stocks Fall as Trump Says He Won’t Veto Curbs on Chip Exports",
+ "lang": "en",
+ "published": "2026-12-28T09:37:00+00:00",
+ "created": "2026-12-28T19:06:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

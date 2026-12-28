@@ -1,0 +1,29 @@
+{
+ "key": "02e9d6c904",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
+ "title": "特朗普公开炮轰芯片法案，台海局势又要变天？",
+ "summary": "特朗普对旨在阻止中国获得先进半导体的美国芯片法案提出抗议，引发外界对美国与北京及台湾地区关系可能出现危机的担忧。",
+ "body": [
+  "美国当选总统特朗普最近对旨在阻止中国获取先进半导体的芯片法案提出了公开抗议，这一举动立刻在中美台三地引发了强烈震动，让外界开始担忧美国未来的地缘政治关系是否会生变。",
+  "## 芯片法案成焦点",
+  "据《华尔街日报》报道（记者 Joyu Wang），这项备受关注的美国芯片立法原本的核心目的，是为了通过政策和资金扶持，全力遏制中国在先进半导体领域的技术突破。然而，特朗普近期对该法案的公开批评，直接触动了北京和台湾地区的敏感神经，也给未来的政策走向打上了大大的问号。",
+  "## 在美华人需关注",
+  "对于身处海外的华人来说，芯片产业的政策动向往往直接关系到科技行业的工作机会、投资环境以及中美关系的整体走向。后续相关政策是否会大洗牌，值得我们持续关注。"
+ ],
+ "tags": [
+  "特朗普",
+  "芯片法案",
+  "中美关系",
+  "台湾地区",
+  "半导体"
+ ],
+ "original_title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+ "lang": "en",
+ "published": "2026-12-28T12:33:00+00:00",
+ "created": "2026-12-28T19:05:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
