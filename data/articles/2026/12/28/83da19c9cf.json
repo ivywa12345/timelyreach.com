@@ -1,0 +1,23 @@
+{
+ "key": "83da19c9cf",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+ "title": "节假日交易清淡油价下跌，中东局势能托住底吗？",
+ "summary": "由于年终假期交易清淡，国际油价出现下跌，但中东紧张局势可能为油价提供一定支撑。",
+ "body": [
+  "近期国际油价出现回落，主要原因是在年终节假日期间，市场交易相对清淡。不过，分析人士指出，虽然假期交投不活跃导致价格下跌，但持续紧张的中东局势依然是影响油价走向的关键变数，随时可能对油价形成支撑。"
+ ],
+ "tags": [
+  "油价",
+  "中东局势",
+  "国际财经"
+ ],
+ "original_title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
+ "lang": "en",
+ "published": "2026-12-27T23:55:00+00:00",
+ "created": "2026-12-28T06:21:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "2ca9f6666f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+ "title": "油价又坐过山车！波斯湾油轮遇袭中东局势紧绷",
+ "summary": "由于波斯湾地区油轮持续遇袭且中东紧张局势升级，国际油市抹去早盘跌幅，最终企稳。",
+ "body": [
+  "波斯湾地区的紧张局势再次牵动全球油市的神经。周四（12月28日），国际油价在经历早盘下跌后成功收复失地，最终保持平稳，主要原因正是该地区的油轮袭击事件引发了市场对原油供应中断的担忧。",
+  "根据彭博社（Bloomberg News）报道，近期波斯湾及更广泛的中东地区冲突不断升级，地缘政治风险持续发酵，直接对全球原油运输通道的安全构成了威胁，这也是支撑油价企稳的关键因素。",
+  "对于海外华人来说，中东局势动荡和油价波动往往会直接传导至生活成本。虽然目前油价只是企稳，但如果地缘冲突进一步恶化，难免会推高油价，进而增加大家的日常出行油费和通胀压力。"
+ ],
+ "tags": [
+  "国际油价",
+  "中东局势",
+  "波斯湾",
+  "海外生活"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 28",
+ "lang": "en",
+ "published": "2026-12-27T23:05:58+00:00",
+ "created": "2026-12-28T06:20:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,24 @@
+{
+ "key": "080cdfe653",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=rss_worldnews",
+ "title": "欧洲军工开足马力，造武器速度居然超过美国了？",
+ "summary": "根据《华尔街日报》报道，欧洲地区的国防生产增长速度在一代人里首次超过了美国，但即便如此，产量依然无法满足需求。",
+ "body": [
+  "近期有媒体爆出，欧洲国家的武器制造速度几十年来首次跑赢了美国。不过，虽然工厂已经开足马力，但面对当前的局势，造出来的武器数量依然远远不够用。",
+  "作为全球军工领域的传统巨头，美国平时的军火产量一直稳居前列。但这次欧洲为了加速武装自己，防务生产的增长势头极为猛烈，在一代人里首次实现了对美国的超越。不过，由于之前多年的投入不足，加上现实需求缺口巨大，欧洲军工企业目前依然面临着巨大的交付压力。"
+ ],
+ "tags": [
+  "欧洲军工",
+  "国防生产",
+  "美欧关系"
+ ],
+ "original_title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
+ "lang": "en",
+ "published": "2026-12-28T02:00:00+00:00",
+ "created": "2026-12-28T06:20:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

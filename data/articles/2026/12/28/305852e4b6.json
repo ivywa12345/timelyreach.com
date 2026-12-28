@@ -1,0 +1,26 @@
+{
+ "key": "305852e4b6",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?mod=rss_worldnews",
+ "title": "中美战场机器人竞赛：中国凭啥被外媒认为占了上风？",
+ "summary": "华尔街日报报道称，中国正凭借自身的技术优势，在军事机器人的研发和应用上走在前列，展现出相比美国的竞争优势。",
+ "body": [
+  "近日，《华尔街日报》发文指出，中国正在利用其在相关领域的专业技术优势，积极将机器人应用到各种场景中，在与美国的战场机器人竞赛中占据了明显的上风。",
+  "这表明军事科技的竞争已经延伸到了无人化、智能化领域。双方谁能更快地将成熟的技术转化为实战能力，将在未来的安全博弈中掌握更多主动权。",
+  "对于关注国际局势的海外华人来说，大国之间在尖端科技和国防领域的暗中较量，不仅关乎地缘政治格局，也可能长远影响全球供应链、高科技研发以及整体的安全环境。"
+ ],
+ "tags": [
+  "军事科技",
+  "机器人",
+  "中美竞争",
+  "华尔街日报"
+ ],
+ "original_title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+ "lang": "en",
+ "published": "2026-12-28T03:00:00+00:00",
+ "created": "2026-12-28T06:19:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

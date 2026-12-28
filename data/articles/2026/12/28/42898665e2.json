@@ -1,0 +1,25 @@
+{
+ "key": "42898665e2",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/awards-that-nobody-earns-21fe760c?mod=rss_opinion",
+ "title": "大家都爱“不劳而获”？这年头连拿奖都成了分钱游戏",
+ "summary": "从各类集会到基金会资助，如今各方势力都在争相伸手申请补助和资金支持。",
+ "body": [
+  "最近有媒体评论指出，从马姆达尼（Mamdani）相关的集会，到盖茨基金会（Gates Foundation）的发钱项目，如今社会上的各方各面似乎都在盯着各种“大礼包”和资金资助，争相伸手拿补贴成了常态。",
+  "这种到处找资助、分一杯羹的现象反映了当前的社会心理。不管是组织活动还是搞研究，大家的焦点似乎都放在了如何拿到外部资金上，仿佛人人都在寻找不需要付出太多汗水就能到手的资源。"
+ ],
+ "tags": [
+  "社会观察",
+  "资金补助",
+  "基金会",
+  "华尔街日报"
+ ],
+ "original_title": "Awards That Nobody Earns",
+ "lang": "en",
+ "published": "2026-12-27T21:31:00+00:00",
+ "created": "2026-12-28T06:20:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

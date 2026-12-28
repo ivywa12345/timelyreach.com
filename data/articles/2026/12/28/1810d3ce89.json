@@ -1,0 +1,26 @@
+{
+ "key": "1810d3ce89",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+ "title": "金价又双叒跌了！美联储加息预期和美元强势压顶",
+ "summary": "由于市场预期美联储将继续加息且美元表现强劲，国际金价近日出现下跌。",
+ "body": [
+  "近期打算买金子或者手里有黄金投资的朋友可能注意到了，金价最近不太平。受美联储（Federal Reserve）可能进一步加息的预期以及强势美元的双重打压，国际金价迎来了下跌。",
+  "对于咱们普通海外华人来说，金价的波动直接关系到大家的资产配置。虽然黄金一直是传统的避险保值工具，但在美元走强和高利率的环境下，持有黄金的机会成本变高了，这也导致部分资金选择撤离黄金市场。"
+ ],
+ "tags": [
+  "黄金",
+  "美联储",
+  "加息",
+  "美元",
+  "投资理财"
+ ],
+ "original_title": "Gold Falls Amid Expectations for More Rate Hikes",
+ "lang": "en",
+ "published": "2026-12-28T02:52:00+00:00",
+ "created": "2026-12-28T06:21:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

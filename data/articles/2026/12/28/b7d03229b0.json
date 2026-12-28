@@ -1,0 +1,28 @@
+{
+ "key": "b7d03229b0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+ "title": "印度股市神话要破灭？连涨十年的好日子快到头了！",
+ "summary": "由于AI概念降温和市场动能减弱，印度股市长达十年的连涨纪录面临中断，年度跌幅能否抹平还要看最后关头的表现。",
+ "body": [
+  "全球股市里最让人羡慕的“长跑健将”之一——印度股市，最近遇到大麻烦了。根据彭博社报道，印度股市这波持续了整整十年的连涨纪录（Winning Streak）现在正面临严峻考验，如果近期没有强力救市，今年的年度涨幅恐怕就要化为乌有。",
+  "## 曾经的香饽饽怎么了",
+  "过去十年里，印度股市凭借强劲的经济增长和科技浪潮一路高歌猛进。然而好景不长，随着全球人工智能（AI）热潮开始降温，之前把印度股市高高托举的AI对冲交易（AI Hedge）也失去了魔力。现在，印度股市正在艰难挣扎，试图抹平今年以来的全部跌幅。",
+  "## 在美华人投资需谨慎",
+  "对于喜欢在全球布局资产的海外华人来说，新兴市场一直是高风险高回报的代表。印度股市这次亮起红灯提醒我们，任何没有基本面无限支撑的长期牛市终究会回归理性。在当前全球宏观环境复杂多变的情况下，盲目追高新兴市场热点板块风险极大，大家的钱包可得捂紧了。"
+ ],
+ "tags": [
+  "印度股市",
+  "海外投资",
+  "金融市场",
+  "AI概念"
+ ],
+ "original_title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+ "lang": "en",
+ "published": "2026-12-28T01:30:00+00:00",
+ "created": "2026-12-28T06:21:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

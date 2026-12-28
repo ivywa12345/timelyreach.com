@@ -1,0 +1,28 @@
+{
+ "key": "9ab0778147",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+ "title": "中东局势吓怕了？亚洲炼厂急求原油“长约护身符”",
+ "summary": "由于美伊冲突一度搅动石油市场，亚洲炼厂正寻求在2027年中东原油长约中争取更好的保护条款，相关谈判正在年底前进行。",
+ "body": [
+  "受美伊冲突导致市场剧烈震荡的影响，亚洲部分炼油厂目前正与中东产油国展开谈判，希望在2027年的原油长期供应协议中加入更强的保护条款，以应对未来的市场风险。",
+  "## 市场动荡催生风险意识",
+  "彭博社（Bloomberg）报道称，由于此前美伊战争（US-Iran war）令石油市场一度陷入混乱，亚洲买家们开始重新审视原油长约的安全保障。随着年底最后几天谈判的持续进行，炼厂与中东供应商正密集讨论如何规避潜在的供应和价格风险。",
+  "## 对海外华人的影响",
+  "对于关注全球能源市场的海外华人来说，中东局势的任何风吹草动都会通过油价传导至日常生活的方方面面，直接影响到加油、出行乃至整体通胀水平，值得持续关注。"
+ ],
+ "tags": [
+  "原油长约",
+  "中东局势",
+  "亚洲炼厂",
+  "能源市场"
+ ],
+ "original_title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+ "lang": "en",
+ "published": "2026-12-28T05:36:29+00:00",
+ "created": "2026-12-28T06:18:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

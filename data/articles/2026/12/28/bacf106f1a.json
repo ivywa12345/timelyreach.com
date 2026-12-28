@@ -1,0 +1,26 @@
+{
+ "key": "bacf106f1a",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/27/us-news/mass-shooting-at-california-sikh-temple-leaves-multiple-hospitalized-suspect-arrested/",
+ "title": "突发！加州锡克教寺庙发生枪击，7人送医，嫌犯已被抓",
+ "summary": "加州圣华金县的一座锡克教寺庙周日傍晚发生枪击案，造成7人受伤送医，目前警方已逮捕一名嫌疑人，作案动机仍在调查中。",
+ "body": [
+  "周日傍晚，加州圣华金县（San Joaquin County）的一座锡克教寺庙发生了一起枪击事件，导致 **7人** 受伤被紧急送往当地医院救治，嫌疑人目前已被警方抓获。",
+  "根据圣华金县警长办公室（San Joaquin County Sheriff’s Office）的消息，这起枪击案发生在傍晚5点刚过，地点位于弗伦奇坎普（French Camp）曼西路（Manthey Road）的古尔德瓦拉锡克教寺庙（Gurdwara Sri Guru Hargobind Sahib ji）。执法人员接警后迅速赶赴现场处理。",
+  "目前，官方尚未公布伤者的具体伤势或当前状况，也没有披露被捕嫌疑人的身份。调查人员正在加紧厘清案发时的具体情况，并排查是否还有其他涉案人员。这起突发暴力事件再次引发了社区对宗教场所安全的关注。"
+ ],
+ "tags": [
+  "加州新闻",
+  "枪击案",
+  "治安",
+  "海外安全"
+ ],
+ "original_title": "Mass shooting at California Sikh temple leaves multiple hospitalized, suspect arrested",
+ "lang": "en",
+ "published": "2026-12-28T03:57:50+00:00",
+ "created": "2026-12-28T06:20:25+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

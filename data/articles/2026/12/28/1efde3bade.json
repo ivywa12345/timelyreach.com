@@ -1,0 +1,27 @@
+{
+ "key": "1efde3bade",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+ "title": "力挺古巴？墨西哥新老总统这回要跟特朗普硬刚！",
+ "summary": "墨西哥现任总统辛鲍姆与其前任洛佩斯公开敦促美国当选总统特朗普避免与古巴发生军事对抗，此举恐引发美墨贸易谈判的摩擦。",
+ "body": [
+  "墨西哥的左翼现任总统克劳迪娅·辛鲍姆（Claudia Sheinbaum）和她极具影响力的前任安德烈斯·曼努埃尔·洛佩斯·奥夫拉多尔（Andrés Manuel López Obrador）近日公开表态，敦促美国总统唐纳德·特朗普（Donald Trump）避免与古巴发生军事对抗。",
+  "目前，美国与这个共产主义岛国的对峙局势持续紧张，而这也给即将到来的北美贸易谈判投下了阴影，随时可能引发新一轮的外交与经贸摩擦。",
+  "对于在美华人特别是关注北美供应链和宏观经济走向的人来说，美墨关系的任何波动都可能直接影响到跨境贸易的成本和稳定性，后续局势值得持续关注。"
+ ],
+ "tags": [
+  "墨西哥",
+  "特朗普",
+  "古巴",
+  "国际政治",
+  "北美贸易"
+ ],
+ "original_title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
+ "lang": "en",
+ "published": "2026-12-28T02:44:08+00:00",
+ "created": "2026-12-28T06:20:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

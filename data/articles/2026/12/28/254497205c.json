@@ -1,0 +1,30 @@
+{
+ "key": "254497205c",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+ "title": "英伟达前客户摊上大事！新加坡起诉涉案超1.6亿美元服务器转移",
+ "summary": "新加坡对英伟达前客户 Megaspeed 提出指控，指控其串谋转移价值逾 1.6 亿美元的服务器，检方称这些服务器涉嫌为犯罪所得。",
+ "body": [
+  "新加坡执法部门于周一正式起诉英伟达（Nvidia）前客户 Megaspeed，指控该公司涉嫌串谋转移 576 台英伟达芯片服务器，总价值高达 **1.6184亿美元**，检方指控这些设备涉嫌为欺诈犯罪所得。",
+  "## 涉案服务器与指控细节",
+  "根据法庭控状，Megaspeed 面临违反新加坡《贪污、贩毒和严重罪案（没收利益）法》的两项指控。检方称，该公司在 2024 年与 Aperia International 串谋转移服务器，随后由 Aperia International 转卖给 Superphi。相关指控具体包括：\n- 第一项指控涉及 512 台戴尔（Dell）H800 服务器，价值 1.428 亿美元，被控为 Aperia International 犯罪所得\n- 第二项指控涉及 64 台华硕（Asus）H800 服务器，价值 1904 万美元，有合理理由相信代表 Aperia Cloud Services 的犯罪所得",
+  "当地媒体 CNA 报道称，这类指控通常出现在洗钱案件中。若罪名成立，Megaspeed 在每项指控上将面临最高达 100 万新加坡元或涉案犯罪所得两倍（以较高者为准）的标准罚款。新加坡当局自 2025 年 2 月起就因服务器采购虚假申报问题对 Megaspeed 展开调查，其母公司 Swiftdata 所有者兼 CEO 詹姆斯·谭（James Tan）也受到关联公司的审查。",
+  "## 牵扯出中美多方关注",
+  "这家公司此前因多重风波进入公众视野。美国联邦检察官在 12 月 8 日解封的一起起诉书中表示，涉嫌代表 Megaspeed 行事的中国籍高管邵舒伟（音译，Shuwei \"Sam\" Shao）与他人串谋，将装有先进英伟达芯片的服务器转运至中国。对此，Megaspeed 坚决否认转运指控，并表示从未授权邵舒伟代表其行事。"
+ ],
+ "tags": [
+  "新加坡",
+  "英伟达",
+  "Megaspeed",
+  "洗钱指控",
+  "服务器转运"
+ ],
+ "original_title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+ "lang": "en",
+ "published": "2026-12-28T04:04:59+00:00",
+ "created": "2026-12-28T06:20:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

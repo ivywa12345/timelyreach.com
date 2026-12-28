@@ -1,0 +1,25 @@
+{
+ "key": "7650b5a1d4",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+ "title": "中美贸易战又要有新动作？金价股市双双跳水！",
+ "summary": "由于市场担忧中美之间可能爆发新一轮贸易摩擦，导致股市回落，黄金价格也在假期缩短的一周伊始随之下跌。",
+ "body": [
+  "本周刚开始，由于市场对中美可能重启新一轮贸易战的担忧升温，拖累全球股市集体回落，连避险黄金也跟着跌了。",
+  "彭博社（Bloomberg）记者 Yihui Xie 报道指出，这次金价下跌主要是受到了股市情绪的牵连。由于投资者担心芯片等相关领域可能迎来新的贸易摩擦，市场风险偏好明显降温，直接影响了贵金属的表现。"
+ ],
+ "tags": [
+  "黄金",
+  "股市",
+  "中美贸易",
+  "财经快讯"
+ ],
+ "original_title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
+ "lang": "en",
+ "published": "2026-12-28T00:06:55+00:00",
+ "created": "2026-12-28T06:21:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

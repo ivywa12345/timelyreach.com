@@ -1,0 +1,32 @@
+{
+ "key": "487e9dfa33",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/no-anonymity-dystopian-bill-wants-your-name-phone-and-ip-address-if-you-download-chinese-ai",
+ "title": "下载中国AI要查身份证？美议员推“史上最严”追踪法案",
+ "summary": "美国国会两党议员推出了一项名为TRACE法案的新议案，拟对下载DeepSeek、Qwen等中国开源AI模型的用户实施严格的实名制和IP地址记录。该法案引发了科技界和数字权益组织的强烈反对，批评其为“科技巨头的特洛伊木马”并涉嫌违宪。",
+ "body": [
+  "下载来自中国等国家的开源AI模型，未来可能需要像开银行账户一样提供个人信息。美国众议员乔什·戈特海默（Josh Gottheimer）和约翰·穆勒纳尔（John Moolenaar）于去年12月9日正式推出了《TRACE法案》（H.R. 11301），矛头直指Hugging Face和GitHub等主流AI开源分享平台。",
+  "## 实名下载与追踪",
+  "根据这项法案，用户在下载来自中国、俄罗斯、伊朗或朝鲜等“受关注外国实体”的特定AI模型时，平台必须提前收集用户的姓名、国家、电子邮箱和手机号码，并在下载时记录其IP地址。如果用户想要上传模型，甚至修改后的模型副本，则必须出示政府颁发的身份证件。",
+  "该法案对“衍生模型”的定义极度宽泛，涵盖了通过微调、蒸馏、合并、量化等方式修改权重的所有内容。这意味着，哪怕只是普通爱好者把一个中国开源模型“瘦身”后放在自己电脑上运行，再分享出去，也可能触及监管红线。",
+  "## 各方激烈交锋",
+  "- 平台必须将用户的下载记录保留至账户“最后一次访问”后的两年，且每次登录都会刷新时间，等于变相无限期留存数据。\n- 违规平台将面临最高**50,000美元**的罚款，而故意提供虚假信息的个人最高可被罚款**10,000美元**。\n- 数字权益组织和科技巨头高管纷纷表示反对，Google首席科学家杰夫·迪恩（Jeff Dean）及Hugging Face CEO克莱姆·德朗格（Clem Delangue）等签署公开信，指出下载模型并非犯罪，此举侵犯了第一修正案。",
+  "批评人士认为，该法案实际上是在为OpenAI和Anthropic等美国大型商业AI实验室提供庇护，因为免费下载的开源模型严重冲击了它们的付费闭源产品。目前，虽然本届国会的相关立法已经到期，但随着提案议员连任，新一届国会预计将在今年卷土重来，科技界正组织力量展开新一轮游说和抗争。对于在美从事AI开发或喜欢折腾开源模型的华人技术人员来说，未来隐私空间可能会进一步收紧。"
+ ],
+ "tags": [
+  "人工智能",
+  "DeepSeek",
+  "开源AI",
+  "美国国会",
+  "科技政策",
+  "华人生活"
+ ],
+ "original_title": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI",
+ "lang": "en",
+ "published": "2026-12-28T03:45:00+00:00",
+ "created": "2026-12-28T06:22:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

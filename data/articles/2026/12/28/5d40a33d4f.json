@@ -1,0 +1,29 @@
+{
+ "key": "5d40a33d4f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
+ "title": "英伟达AI芯片又出事？新加坡公司涉嫌违规转运被起诉",
+ "summary": "新加坡科技公司Megaspeed因涉嫌违规转移含有英伟达AI芯片的服务器遭到起诉，该公司与英伟达CEO黄仁勋的亲密友人Alice Huang有关联。",
+ "body": [
+  "近日，新加坡当局对当地科技公司 Megaspeed 提起诉讼，指控其涉嫌串谋违规转移装有英伟达（Nvidia）AI芯片的服务器。",
+  "## 涉案公司背景敏感",
+  "根据《华尔街日报》报道，这家被起诉的 Megaspeed 公司，其负责人正是英伟达首席执行官黄仁勋（Jensen Huang）的亲密友人 Alice Huang。目前该公司面临串谋相关的指控，具体违规细节和涉案芯片数量仍在调查中。",
+  "## 对海外华人的影响",
+  "随着美国对华AI芯片出口管制不断收紧，转口贸易和供应链合规成为各方关注的焦点。对于在海外从事科技、贸易相关行业的华人来说，这再次敲响了警钟：在处理高端敏感硬件时，必须严格遵守当地法律法规与出口管制政策，稍有不慎就可能面临严重的法律风险。"
+ ],
+ "tags": [
+  "英伟达",
+  "AI芯片",
+  "新加坡",
+  "供应链合规",
+  "科技新闻"
+ ],
+ "original_title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+ "lang": "en",
+ "published": "2026-12-28T06:07:00+00:00",
+ "created": "2026-12-28T06:18:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

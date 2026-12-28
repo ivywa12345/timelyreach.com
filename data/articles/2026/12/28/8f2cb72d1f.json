@@ -1,0 +1,30 @@
+{
+ "key": "8f2cb72d1f",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/27/us-news/two-stabbed-in-random-act-of-violence-on-nj-transit-train/",
+ "title": "600人列车上突发无差别刺杀！男女乘客被捅，嫌犯已被抓",
+ "summary": "周日早晨，一列开往曼哈顿的NJ Transit列车上发生无差别持刀伤人事件，造成一男一女两名乘客受伤。嫌疑人已被警方控制，初步判断其当时精神失常或吸毒。",
+ "body": [
+  "周日（某日）上午，一列载有 **600名乘客**、正开往曼哈顿的新泽西捷运（NJ Transit）列车上惊现恐怖一幕，两名乘客在列车停靠普林斯顿枢纽站（Princeton Junction Station）时遭到持刀袭击。近年来大纽约地区的公共交通治安问题再次引发关注。",
+  "这起事件发生在上午9点30分左右。新泽西捷运局表示，当时车上一片混乱，一名男子和一名女子不幸被砍伤。袭击者本人也在事件中受伤，目前已被新泽西捷运警察局（New Jersey Transit Police Department）的警员控制，并被送往当地医院羁押治疗。",
+  "新泽西捷运局总裁兼首席执行官克里斯·科鲁里（Kris Kolluri）向媒体表示，这是一起“无差别的暴力行为”。",
+  "> “袭击者当时看起来像是受到了非法毒品的影响，或者正在经历精神健康危机。”——新泽西捷运局总裁兼首席执行官克里斯·科鲁里（Kris Kolluri）",
+  "救援人员迅速赶到现场，将伤势严重的男乘客送往当地医院抢救，其伤情具有生命危险；受伤的女乘客也被送医，具体伤情尚未公布。",
+  "新泽西铁路系统接连发生暴力事件，这也让人联想起近期纽约地铁面临的治安严峻考验。此前，勤劳的厨师杰基·梁（Jacky Liang）在布鲁克林地铁站遇害，曾在全美范围内引发了巨大的愤怒与对公共交通安全的深度担忧。对于经常搭乘公共交通通勤的在美华人来说，出门在外的人身安全和警惕性再次被敲响了警钟。"
+ ],
+ "tags": [
+  "纽约交通安全",
+  "持刀伤人",
+  "NJ Transit",
+  "突发新闻",
+  "海外安全"
+ ],
+ "original_title": "2 passengers stabbed in ‘random act of violence’ on NJ Transit train",
+ "lang": "en",
+ "published": "2026-12-28T04:15:35+00:00",
+ "created": "2026-12-28T06:19:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

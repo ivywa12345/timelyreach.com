@@ -1,0 +1,26 @@
+{
+ "key": "2ce7d36716",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+ "title": "美国又要对芯片动手？亚洲股市今早全线下跌",
+ "summary": "受美国可能进一步限制对华芯片出口的消息影响，亚洲股市在周一早盘普遍出现下跌。",
+ "body": [
+  "周一早盘，受美国可能再度收紧对华芯片出口限制的消息影响，亚洲股市集体走低。",
+  "市场近期对科技供应链的担忧再度升温，投资者的情绪明显受到压制，多只半导体及相关板块股票出现回落。",
+  "对于关注全球科技股走势和国际贸易局势的海外华人来说，芯片政策的每一次风吹草动，都可能对相关科技企业的股价和行业生态产生连锁反应。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "芯片出口",
+  "美国制裁",
+  "科技股"
+ ],
+ "original_title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+ "lang": "en",
+ "published": "2026-12-28T05:12:00+00:00",
+ "created": "2026-12-28T06:19:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
