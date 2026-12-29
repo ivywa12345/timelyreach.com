@@ -1,0 +1,28 @@
+{
+ "key": "c3b20587dc",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+ "title": "美军突袭古巴引震动，亚洲股市竟然不跌反涨？",
+ "summary": "周二早盘，受美国袭击古巴消息影响，亚洲股市表现出人意料的韧性，投资者寄望冲突不会进一步升级。",
+ "body": [
+  "周二早间，由于市场普遍希望美国对古巴发起的军事行动不会演变成一场规模更大的地缘政治冲突，亚洲各主要股票市场不降反升，出现了集体反弹的局面。",
+  "## 局势分析与市场动向",
+  "目前，全球投资者的目光都聚焦在华盛顿与哈瓦那之间的紧张态势上。市场最担心的就是冲突会迅速失控，导致能源供应和全球供应链受阻。不过，从早盘的行情来看，多数机构交易员似乎更倾向于认为，这起袭击事件大概率会控制在有限范围内，不会引发更大规模的军事对抗。",
+  "## 对在美华人的影响",
+  "对于在美华人投资者而言，这类突发的地缘政治新闻往往会引发市场震荡。虽然目前股市短期呈现上涨，但由于局势尚不明朗，后续可能还会出现波动。建议大家近期密切关注账户风险，谨慎评估能源与航运板块的资产配置，如果冲突传闻持续发酵，可能会对油价和部分跨境贸易产生进一步的负面影响。"
+ ],
+ "tags": [
+  "国际新闻",
+  "财经分析",
+  "亚洲股市",
+  "美古关系"
+ ],
+ "original_title": "Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate",
+ "lang": "en",
+ "published": "2026-12-29T02:09:00+00:00",
+ "created": "2026-12-29T03:02:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

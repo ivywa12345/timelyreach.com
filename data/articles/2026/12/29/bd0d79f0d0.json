@@ -1,0 +1,29 @@
+{
+ "key": "bd0d79f0d0",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/28/us-news/palmdale-woman-charged-with-threatening-us-judge-and-gavin-newsom/",
+ "title": "南加州女子发疯威胁川普和纽森，扬言索赔29亿！",
+ "summary": "南加州一名55岁女子因不满自己的诉讼被驳回，疯狂向多名美国政要和联邦法官发送死亡威胁邮件与语音，目前已被捕并面临最高25年监禁。",
+ "body": [
+  "南加州一名55岁女子因涉嫌在几个月内疯狂威胁包括美国总统川普、加州州长纽森（Gavin Newsom）在内的多名政要和联邦法官，于本周一出庭并对指控做无罪抗辩。",
+  "来自加州帕姆代尔（Palmdale）的吉姆伯利·克利斯比（Kimberly Clisbee）此前因起诉联邦政府和加州政府索赔遭驳回，心怀不满。从7月到11月间，她通过电子邮件和电话疯狂轰炸联邦官员，其中包括：\n- 留下约117条语音留言\n- 发送10封充满暴力威胁的电子邮件\n- 扬言要前往华盛顿杀死审理她案件的联邦法官",
+  "> “我这周要去华盛顿，我要杀了你……你死定了。”",
+  "调查显示，克利斯比的威胁对象还包括联邦调查局（FBI）局长卡什·帕特尔（Kash Patel）等人。她在社交媒体上频繁散布阴谋论，甚至声称自己能收到“银河联邦”的信息，要求政府赔偿她 **29亿美元** 加上三倍欺诈赔偿金。",
+  "目前，克利斯比被关押且不得保释，如果罪名成立，她将面临最高 **25年** 的监禁，案件预计将于2月9日开庭审理。这起事件也再次折射出网络极端言论和心理健康问题在美国社会引发的安全隐患。"
+ ],
+ "tags": [
+  "美国新闻",
+  "南加州",
+  "川普",
+  "纽森",
+  "治安"
+ ],
+ "original_title": "SoCal woman charged over flurry of menacing threats against Gavin Newsom, President Trump",
+ "lang": "en",
+ "published": "2026-12-29T02:14:19+00:00",
+ "created": "2026-12-29T03:00:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

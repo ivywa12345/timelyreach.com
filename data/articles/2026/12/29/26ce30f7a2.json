@@ -1,0 +1,27 @@
+{
+ "key": "26ce30f7a2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+ "title": "还没到时候？印度股市预计将横盘震荡至三月",
+ "summary": "根据Emkay Global的最新研报，印度Nifty指数在今年三月前恐难有大行情，主要受货币贬值压力拖累。",
+ "body": [
+  "如果你最近关注印度股市（Nifty），可能会发现涨势有点疲软。根据金融机构Emkay Global的分析，印度股市在接下来的一段时间内大概率会维持‘横盘震荡’的走势，至少要等到今年三月，行情才有可能出现明显的转机。",
+  "## 印度卢比成关键变量",
+  "这次行情受阻的主要原因之一是印度卢比（Rupee）近期表现疲软。分析指出，如果本国货币继续贬值，市场将面临更大的抛压，这直接限制了指数的上涨空间。",
+  "对于在海外投资新兴市场的华人朋友来说，这意味着在短期内，印度市场可能不再是那个‘闭眼买’的增长标的，**防御性策略**或许比追高更稳妥。在汇率波动较大的背景下，大家在调仓时务必多看一眼当地货币表现，避免出现‘赢了指数、输了汇率’的尴尬情况。"
+ ],
+ "tags": [
+  "印度股市",
+  "投资理财",
+  "全球市场",
+  "Nifty"
+ ],
+ "original_title": "Nifty Likely to be Sideways Till March, Emkay Says",
+ "lang": "en",
+ "published": "2026-12-29T02:32:37+00:00",
+ "created": "2026-12-29T03:01:32+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

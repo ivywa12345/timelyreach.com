@@ -1,0 +1,26 @@
+{
+ "key": "d4f30d5bc1",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+ "title": "铝价突然崩了！伦敦市场节后大跌，美国对古巴动武吓坏投资者",
+ "summary": "伦敦金属交易所圣诞节后恢复交易，铝价与其他工业金属一同下挫。美国对古巴的军事打击行动加剧了市场的谨慎情绪，导致投资者纷纷抛售。",
+ "body": [
+  "圣诞节假期刚过，伦敦金属市场的日子可不太平。由于美国对古巴（Cuba）采取了军事打击行动，市场的避险情绪瞬间被点燃，包括铝在内的多种工业金属价格在交易重启后遭遇重挫。",
+  "这次金属市场的集体跳水，主要背景是节后投资者对地缘政治风险的担忧加剧。彭博社（Bloomberg）记者 Jessica Zhou 指出，军事冲突的爆发往往会引发大宗商品市场的剧烈波动，资金在不确定性面前迅速撤离，直接导致铝价等工业原料下行。",
+  "对于远在大洋彼岸的海外华人来说，大宗商品价格的剧烈波动虽然不直接等于去超市买菜的账单，但它往往是全球经济风向的晴雨表。如果工业金属持续走弱，可能会对全球供应链和相关制造业成本产生连锁反应，值得关注经济走势的朋友们持续留意。"
+ ],
+ "tags": [
+  "铝价下跌",
+  "伦敦金属交易所",
+  "美国古巴",
+  "海外财经"
+ ],
+ "original_title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+ "lang": "en",
+ "published": "2026-12-29T02:46:48+00:00",
+ "created": "2026-12-29T02:58:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

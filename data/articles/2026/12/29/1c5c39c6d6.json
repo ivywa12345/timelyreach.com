@@ -1,0 +1,30 @@
+{
+ "key": "1c5c39c6d6",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?mod=rss_Technology",
+ "title": "俄亥俄州大豪赌：全面拥抱“AI第一”，师生全懵了？",
+ "summary": "美国高校正争相拥抱人工智能以保持竞争力，但俄亥俄州立大学的“AI优先”战略让师生们在学习和教学中陷入了迷茫。",
+ "body": [
+  "各大高校都在高喊必须拥抱人工智能（AI）来保持竞争力，但对于身处其中的学生和老师来说，这到底意味着什么，大家其实都还在摸着石头过河。",
+  "## 激进的AI转型",
+  "据《华尔街日报》报道，俄亥俄州立大学（Ohio State University）近期做出了一项充满风险的尝试，全面推行“AI优先”（AI-First）的教育模式。校方认为，为了不被时代抛弃，大学教育必须把AI放在核心位置。",
+  "## 师生的迷茫与挣扎",
+  "然而，理想很丰满，现实很骨感。当学校大刀阔斧地推进这一战略时，学生和教职员工却在实际操作中遇到了巨大阻碍，大家都在苦苦摸索这种变化到底会如何改变真正的学习过程。",
+  "对关注海外留学生教育和发展的家长与学生来说，传统大学课堂正在发生剧烈变革，如何适应这种“AI先行”的新环境，将是未来求学路上不得不面对的新课题。"
+ ],
+ "tags": [
+  "美国高校",
+  "人工智能",
+  "教育变革",
+  "俄亥俄州立大学",
+  "海外留学"
+ ],
+ "original_title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
+ "lang": "en",
+ "published": "2026-12-29T02:00:00+00:00",
+ "created": "2026-12-29T02:57:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

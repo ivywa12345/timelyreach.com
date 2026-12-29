@@ -1,0 +1,26 @@
+{
+ "key": "c67d1d14d3",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?mod=rss_lifestyle",
+ "title": "加拿大医疗安乐死失控？每20个死亡里就有1个",
+ "summary": "根据《华尔街日报》专栏文章指出，加拿大目前的医疗援助安乐死（MAID）比例惊人，超过全美总死亡人数的5%，引发社会广泛关注与伦理争议。",
+ "body": [
+  "如果你有关心加拿大的社会新闻，可能会被下面这个数据吓一跳：在加拿大，超过 **1/20** 的死亡是由医疗专业人员执行的医疗援助安乐死（MAID）导致的。",
+  "根据《华尔街日报》专栏作家威廉·麦格恩（William McGurn）发表的评论文章指出，这个曾经被视为保障患者尊严的医疗措施，如今在加拿大的普及率和增长速度都远远超出最初预期，引发了各界对生命价值和医疗伦理的巨大争议。",
+  "反对者认为，当安乐死变得如此普遍时，可能会对社会上的弱势群体、残疾人或慢性病患者产生无形的压力，让他们觉得自己的存在成为了社会的负担。这项政策的边界究竟在哪里，也成为了北美社会热议的焦点。"
+ ],
+ "tags": [
+  "加拿大",
+  "安乐死",
+  "医疗政策",
+  "社会热点"
+ ],
+ "original_title": "Opinion | Canada’s Death Wish Comes True",
+ "lang": "en",
+ "published": "2026-12-28T22:29:00+00:00",
+ "created": "2026-12-29T02:57:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

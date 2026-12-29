@@ -1,0 +1,30 @@
+{
+ "key": "06b72770a2",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+ "title": "AI掀学术造假大地震！哈佛数据库和《自然》网站突然瘫痪，NIH局长发声",
+ "summary": "社交媒体用户利用AI技术对数十年来的学术研究进行地毯式筛查，在哈佛数据库和《自然》杂志上发现了大量涉嫌学术欺诈和数据异常的证据，引发全网热议。美国国立卫生研究院（NIH）局长杰伊·巴塔查亚（Jay Bhattacharya）对此作出回应，称将严肃处理浪费纳税人钱财的行为。与此同时，哈佛和《自然》的部分网站一度陷入瘫痪，引发外界对掩盖真相的质疑。2025年美国联邦资助的研发支出高达674亿美元，这场由AI驱动的学术打假风暴正动摇着美国高等教育界的根基。",
+ "body": [
+  "近日，一场由人工智能（AI）和社交媒体X平台网友掀起的“学术打假”风暴正在美国学术界疯狂蔓延。大批网友利用聊天机器人和AI工具，对哈佛大学数据库（Harvard Dataverse）和顶级科学期刊《自然》（Nature.com）上数十年来的公开研究成果进行筛查，揪出了大量涉嫌学术欺诈、统计数据异常和问题数据的情况。",
+  "随着事件持续发酵，美国国立卫生研究院（NIH）局长杰伊·巴塔查亚（Jay Bhattacharya）在X平台上公开表态，承认科学界正面临“海量的新证据”，指向已发表科学研究中的欺诈、违规和错误数据。这一风暴让学术界长期存在的“可重复性危机”再次暴露在聚光灯下。",
+  "> Thanks to SI, we're now getting an avalanche of new evidence about possible cases of fraud, misconduct, and faulty data in published scientific research. This is great news for everyone who has been beating the drum for years about the replication crisis in science.\n> — Jay Bhattacharya, NIH局长",
+  "## 网站离奇瘫痪与巨额资金流向",
+  "值得注意的是，在X平台网友疯狂曝光问题研究期间，哈佛数据库和《自然》杂志的网站曾一度出现“服务不可用”的离奇瘫痪状态。虽然哈佛数据库随后恢复访问，但《自然》网站部分页面仍显示不可用，引发了外界关于“实时掩盖真相”的性质猜疑。帕兰提尔（Palantir）联合创始人乔·朗斯代尔（Joe Lonsdale）等知名人士也公开呼吁，必须对参与作假的个人和机构采取严厉的惩罚和撤资措施。",
+  "对于在美华人及广大纳税人而言，这场学术地震直接关系到血汗钱的去向。根据美国国家科学基金会（National Science Foundation）的最新数据，美国高等教育复合体仅在**2025年**一年就在联邦资助的研发上烧掉了高达**67.4亿美元**，如果加上州和地方政府的税款贡献，这一数字更是飙升至超过**74亿美元**。AI的介入让普通人也能监督这些由纳税人真金白银供养的学术殿堂，未来是否会有更多天价经费背后的注水研究浮出水面，值得全社会持续关注。"
+ ],
+ "tags": [
+  "人工智能",
+  "学术造假",
+  "NIH",
+  "哈佛大学",
+  "自然杂志"
+ ],
+ "original_title": "NIH Head Warns Of \"Avalanche\" Of Potential Research Fraud As AI Combs Harvard Dataverse & Nature",
+ "lang": "en",
+ "published": "2026-12-29T01:10:00+00:00",
+ "created": "2026-12-29T02:58:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

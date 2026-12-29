@@ -1,0 +1,32 @@
+{
+ "key": "a3612ce6c3",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/personal-finance/social-security-numbers-and-phone-numbers-what-former-cibc-employee-allegedly",
+ "title": "社安号和电话号码全泄露！CIBC银行前员工惹出大麻烦",
+ "summary": "芝加哥CIBC银行美国分行因前员工泄露敏感数据遭客户集体诉讼，涉及社安号和电话号码等隐私信息。银行已提供两年信用监控，但仍面临法律指控。",
+ "body": [
+  "伊利诺伊州一名男子近日将总部位于芝加哥的美国CIBC银行（CIBC Bank USA）告上法庭，起因是该行发生了一起严重的客户数据泄露事件，而幕后黑手竟然是一名离职的前员工。",
+  "根据诉讼文件，CIBC银行在今年10月9日就发现包含原告埃里希·比尔迈尔（Erich Bihlmayer）等客户个人信息的敏感文件，被上传到了外部在线存储网站。然而，银行直到**12月8日**才开始通知受影响的客户，延迟了整整60天。泄露的信息可能包括客户姓名、**社安号（Social Security Numbers）**以及电话号码，这让受害者面临极大的身份盗窃风险。",
+  "## 银行回应与赔偿措施",
+  "CIBC银行承认，泄露事件是一名因工作职责接触到这些数据的“前员工”所为，目前该员工已经离职。银行在发现后随即展开调查并删除了相关文件，同时强调目前尚未发现账户出现异常活动。",
+  "为了平息风波，银行向受影响的客户采取了以下补偿和防范措施：\n- 提供为期两年的信用监控服务\n- 建议客户密切关注账户账单和免费信用报告\n- 提醒如发现未授权交易应立即向金融机构报告",
+  "## 面临法律指控与行业现状",
+  "原告在诉讼中指控银行存在疏忽、违约以及违反联邦贸易委员会法等行为，要求获得陪审团裁定的损害赔偿及其他金钱救济。截至发稿时，CIBC银行尚未对此作出公开回应。近期美国金融业并不平静，除了CIBC银行外，俄亥俄州的亨廷顿银行（Huntington Bancshares Inc.）和德州的国际银行控股公司（International Bancshares Corp.）近期也相继披露了遭遇黑客或云端数据遭到未授权访问的安全事件。",
+  "对于在美华人来说，这类银行数据泄露事件频繁发生，意味着我们在日常生活中必须更加谨慎。如果你的银行或金融机构发出了数据安全提醒，千万不要大意，务必第一时间开通免费的信用冻结或监控服务，定期检查自己的银行账单和信用报告，防止自己的社安号被不法分子盗用去申请贷款或信用卡。"
+ ],
+ "tags": [
+  "CIBC银行",
+  "数据泄露",
+  "社安号泄露",
+  "集体诉讼",
+  "华人生活"
+ ],
+ "original_title": "Social Security Numbers And Phone Numbers: What A Former CIBC Employee Allegedly Leaked Online",
+ "lang": "en",
+ "published": "2026-12-29T01:05:00+00:00",
+ "created": "2026-12-29T03:00:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

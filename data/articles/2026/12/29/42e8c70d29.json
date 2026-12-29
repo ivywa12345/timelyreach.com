@@ -1,0 +1,26 @@
+{
+ "key": "42e8c70d29",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
+ "title": "突发！美国对古巴军事打击，美股吓得微微下跌",
+ "summary": "美国对古巴实施夜间军事打击，引发投资者对冲突升级的担忧，导致美股周四收盘小幅下跌。",
+ "body": [
+  "美国股市周四收盘出现小幅下跌，主要原因是投资者们都在提心吊胆，希望美国昨天夜间对古巴（Cuba）的军事打击千万别演变成更大的地缘政治冲突。",
+  "据《华尔街日报》（Wall Street Journal）记者 Katherine Hamilton 报道，由于市场担心这次突发打击会引发连锁反应，拖累整体经济和市场走势，资金避险情绪上升，导致主要股指最终 **小幅收跌**。",
+  "对在美华人来说，这类国际地缘政治风吹草动往往最先在金融市场上反映出来。虽然目前冲突规模尚不明确，但如果局势进一步恶化，可能会对能源价格、通胀以及大家的投资组合造成波动，平时打理资产时不妨多留一个心眼。"
+ ],
+ "tags": [
+  "美股行情",
+  "古巴打击",
+  "地缘政治",
+  "海外投资"
+ ],
+ "original_title": "U.S. Stocks Decline Slightly After Cuba Strike",
+ "lang": "en",
+ "published": "2026-12-28T21:39:00+00:00",
+ "created": "2026-12-29T02:59:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

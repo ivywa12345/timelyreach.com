@@ -1,0 +1,27 @@
+{
+ "key": "b477be4a29",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?mod=rss_Technology",
+ "title": "数学界变天了？AI 竟然破解了几十年的悬案！",
+ "summary": "AI 在数学领域取得重大突破，不仅通过了高难度考验，甚至解决了一些人类数学家困扰几十年的难题，宣告了数学研究新时代的到来。",
+ "body": [
+  "今年，数学界发生了一场前所未有的“地震”。过去我们总觉得 AI 只能写写文章、画画图，没想到现在的 AI 已经进化到了数学领域，甚至能直接破解那些困扰人类数学家几十年的顶级难题。这不仅仅是技术升级，更是数学研究范式的彻底改变。",
+  "## AI 究竟厉害在哪？",
+  "这次的突破标志着人工智能在逻辑推理和复杂问题解决能力上的质变。AI 不再只是简单的计算机器，它能通过海量数据的学习和深度的逻辑推导，在人类科学家束手无策的地方找到切入点。简而言之，AI 正在成为数学家们最强大的“超级大脑”。",
+  "对于我们普通人来说，这听起来离生活很远，但其实 AI 在科研上的这种爆发，预示着未来在加密通讯、金融建模甚至个人投资算法上，可能会有 **颠覆性的技术变革**。以前需要团队算几个月的模型，未来或许只需 AI 分钟级搞定。这不仅是学术圈的狂欢，更可能是人类智慧效率的一次全方位跃升。"
+ ],
+ "tags": [
+  "人工智能",
+  "数学",
+  "科技前沿",
+  "AI突破"
+ ],
+ "original_title": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades",
+ "lang": "en",
+ "published": "2026-12-29T02:00:00+00:00",
+ "created": "2026-12-29T03:00:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
