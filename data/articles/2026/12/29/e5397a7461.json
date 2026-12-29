@@ -1,0 +1,26 @@
+{
+ "key": "e5397a7461",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?mod=rss_opinion",
+ "title": "加拿大医疗安乐死失控？每20个死亡中就有1人",
+ "summary": "华尔街日报专栏文章指出，加拿大有超过二十分之一的死亡是由医疗专业人员执行的，引发对安乐死政策的广泛关注与讨论。",
+ "body": [
+  "近日，《华尔街日报》（The Wall Street Journal）刊发专栏文章，直指加拿大的医疗安乐死系统已经走向极端。根据数据显示，在加拿大，**超过五分之一的死亡**并不是自然衰老或疾病导致，而是直接死于医护人员之手。",
+  "这篇由威廉·麦格恩（William McGurn）撰写的评论指出，随着相关法律法规的放宽，安乐死在加拿大的普及速度令人咋舌。当医疗系统本应全力救治生命时，通过医疗手段结束生命却成了如此高比例的选择，这在国际社会上引发了巨大的争议和伦理反思。",
+  "对于关注海外医疗政策的华人来说，加拿大这一触目惊心的数据不仅折射出当地医疗资源的困境与生死观念的转变，也再次引发了关于生命权与医疗伦理的热烈讨论。"
+ ],
+ "tags": [
+  "加拿大",
+  "安乐死",
+  "医疗伦理",
+  "海外新闻"
+ ],
+ "original_title": "Canada’s Death Wish Comes True",
+ "lang": "en",
+ "published": "2026-12-28T22:29:00+00:00",
+ "created": "2026-12-29T12:30:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

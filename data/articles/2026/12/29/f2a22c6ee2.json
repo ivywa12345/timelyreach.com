@@ -1,0 +1,27 @@
+{
+ "key": "f2a22c6ee2",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_worldnews",
+ "title": "特朗普对古巴发出的“警告”是怎么出炉的？",
+ "summary": "《华尔街日报》主编 Emma Tucker 介绍了特朗普政府近期针对古巴政策的决策内幕，同时华尔街正迎来更激进的资本浪潮，俄亥俄州立大学也在押注“AI优先”教育。",
+ "body": [
+  "近日，知名财经媒体《华尔街日报》主编 Emma Tucker 披露了特朗普政府针对古巴政策的幕后决策过程，这被外界视为一次明显的“警告”。",
+  "- 特朗普政府针对古巴出台了新的政策信号\n- 华尔街的资本狂潮正变得更加激烈\n- 俄亥俄州立大学（Ohio State University）正在教育领域进行高风险的“AI优先”转型",
+  "对于关注国际局势和美国高等教育发展的海外华人来说，这些动向不仅关乎地缘政治的变化，也折射出美国高校在人工智能浪潮下的激进变革。我们将持续关注相关政策的进一步落地及其后续影响。"
+ ],
+ "tags": [
+  "特朗普",
+  "古巴",
+  "华尔街",
+  "人工智能",
+  "美国教育"
+ ],
+ "original_title": "How Trump Landed on a Warning Shot for Cuba",
+ "lang": "en",
+ "published": "2026-12-29T11:02:00+00:00",
+ "created": "2026-12-29T12:27:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

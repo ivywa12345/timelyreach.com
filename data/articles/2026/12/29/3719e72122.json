@@ -1,0 +1,26 @@
+{
+ "key": "3719e72122",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/teamsters-nlrb-amazon-crystal-carey-3f00a769?mod=rss_opinion",
+ "title": "平时罚别人，这次轮到自己了？美国最大工会面临违宪指控",
+ "summary": "美国知名工会Teamsters因内部争议面临全国劳工关系委员会（NLRB）的指控，而这一控诉恰恰利用了他们过去常用来对付企业的法律逻辑。",
+ "body": [
+  "近日，美国知名工会Teamsters（国际卡车司机兄弟会）遇到了大麻烦，他们可能要尝尝平时用来惩罚企业的法律手段是什么滋味了。",
+  "根据《华尔街日报》（The Wall Street Journal）编辑委员会的报道，美国全国劳工关系委员会（NLRB）目前正在对该工会进行指控，指其在内部处理某些事务时违反了相关劳工法规。",
+  "值得一提的是，这次NLRB针对工会的法律逻辑，与他们过去几年在拜登政府支持下频繁用来整顿私营企业的手段如出一辙。这可以说是风水轮流转，也让外界看了一场大戏。对于在美华人打工人或企业主来说，劳工法规的公平执行一直是大家关注的焦点，这起案件也再次证明了美国劳工法律监管的复杂性。"
+ ],
+ "tags": [
+  "工会",
+  "NLRB",
+  "美国法律",
+  "劳工权益"
+ ],
+ "original_title": "The Teamsters Face Their Own Music",
+ "lang": "en",
+ "published": "2026-12-28T22:58:00+00:00",
+ "created": "2026-12-29T12:28:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

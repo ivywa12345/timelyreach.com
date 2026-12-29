@@ -1,0 +1,31 @@
+{
+ "key": "58e865c09d",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/29/us-news/texas-murder-suspect-is-an-illegal-immigrant-with-lengthy-criminal-history-dhs/",
+ "title": "身负驱逐令竟还在逍遥？19岁非法移民在德州枪杀女性被捕",
+ "summary": "一名19岁的洪都拉斯籍非法移民在德州因涉嫌谋杀女性被捕。此人不仅有长期犯罪记录，且早在去年就被法官下达了驱逐令，却至今仍滞留美国境内。",
+ "body": [
+  "近日，德州理查森市（Richardson）发生一起令人震惊的枪杀案。一名19岁的洪都拉斯籍男子梅诺·贝坦库斯-博尼利亚（Maynor Neptaly Betancourth-Bonilla）因涉嫌开枪杀害一名女性被捕，目前正面临一级谋杀指控。",
+  "根据美国国土安全部（DHS）披露的消息，这名嫌犯的背景极其恶劣：",
+  "- 2016年非法进入美国，当时他是一名未成年人；",
+  "- 犯罪记录包括**过失杀人、偷窃枪支、持有毒品**等；",
+  "- 早在2024年5月29日，移民法官就已对他下达了最终驱逐令，但他却在被要求离境后继续留在美国境内。",
+  "案发经过令人唏嘘，12月20日凌晨，嫌犯与一名目击者将一名中弹的女性送往医院，该女子最终伤重不治。警方介入调查后发现，事发时三人都在车内，嫌犯随后供认自己向该女子开枪。目前，嫌犯已被拒绝保释并关押在达拉斯县监狱，ICE（美国移民及海关执法局）已向当地递交了拘留请求，要求在案件审理结束后将其驱逐出境。",
+  "这起案件再度引发了对于非法移民管理的激烈讨论。对于当地华人来说，此类涉及惯犯且未能执行驱逐令的案件，不仅引发了对治安环境的忧虑，也再次凸显了当前边境管控与司法执行环节中存在的巨大隐患。"
+ ],
+ "tags": [
+  "德州",
+  "非法移民",
+  "谋杀案",
+  "治安",
+  "美国新闻"
+ ],
+ "original_title": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order: DHS",
+ "lang": "en",
+ "published": "2026-12-29T09:22:35+00:00",
+ "created": "2026-12-29T12:32:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

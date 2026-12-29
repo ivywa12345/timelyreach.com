@@ -1,0 +1,25 @@
+{
+ "key": "58ce2f03f9",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a?mod=rss_worldnews",
+ "title": "美国刚动手，古巴国内就开始大抓捕了？",
+ "summary": "根据华尔街日报报道，在遭到美国打击后仅几个小时，古巴异见人士就表示，新一波镇压浪潮已经开始，当地正通过逮捕、监控和密报等手段打击反对声音。",
+ "body": [
+  "就在美国对古巴发动攻击仅仅几个小时后，当地的维权人士就透露，新一波的打压行动已经迅速展开，古巴政府正通过逮捕、严密监控以及发动密报等多种手段来对付异见人士。",
+  "根据《华尔街日报》报道，长期关注古巴局势的人士指出，这次预料中的镇压浪潮来得非常快，显示出当地紧张局势正在急剧升级。"
+ ],
+ "tags": [
+  "古巴",
+  "美国",
+  "国际新闻",
+  "异见人士"
+ ],
+ "original_title": "Cuba Targets Dissent With Arrests, Surveillance and Snitching",
+ "lang": "en",
+ "published": "2026-12-28T21:11:00+00:00",
+ "created": "2026-12-29T12:29:42+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

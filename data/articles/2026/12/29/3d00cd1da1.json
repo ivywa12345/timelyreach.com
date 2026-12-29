@@ -1,0 +1,25 @@
+{
+ "key": "3d00cd1da1",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+ "title": "大厂垄断AI？这位业内元老说：黑马在民间！",
+ "summary": "人工通用智能（AGI）概念的推广者Ben Goertzel认为，下一个重大的AI突破可能来自科技巨头之外。",
+ "body": [
+  "提到人工智能的最新突破，大家想到的往往都是硅谷的大厂，但行业元老Ben Goertzel最近表示，这场打造自我进化AI的竞赛中，可能会杀出一个不走寻常路的“局外人”。",
+  "Ben Goertzel曾大力推动了**人工通用智能（AGI）**这一概念的普及。他坚信，未来颠覆性的AI技术未必诞生于科技巨头的实验室里，而是可能来自更意想不到的民间力量。"
+ ],
+ "tags": [
+  "人工智能",
+  "AGI",
+  "科技创新",
+  "硅谷"
+ ],
+ "original_title": "The race to build self-improving AI has an unconventional contender",
+ "lang": "en",
+ "published": "2026-12-29T12:00:00+00:00",
+ "created": "2026-12-29T12:29:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

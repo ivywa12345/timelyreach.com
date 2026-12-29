@@ -1,0 +1,26 @@
+{
+ "key": "4d434954fd",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+ "title": "美军空袭古巴引发通胀担忧，金价吐出盘中涨幅",
+ "summary": "由于美国对古巴发动空袭引发市场对美国财政前景和通胀的担忧，美债收益率上升，黄金价格随后抹去了早盘的涨幅。",
+ "body": [
+  "美军对古巴发动空袭的消息传出后，市场对美国财政前景和通货膨胀的担忧随之加剧，导致美债收益率攀升，黄金价格也因此吐出了早盘的全部涨幅。",
+  "彭博社（Bloomberg）记者 Jack Ryan 和 Yihui Xie 指出，在地缘政治冲突升级的背景下，投资者对财政赤字扩大的担忧推高了美债收益率，进而对无息资产黄金形成了压制，导致金价走势出现反转。"
+ ],
+ "tags": [
+  "黄金",
+  "美债收益率",
+  "古巴",
+  "通胀",
+  "财经新闻"
+ ],
+ "original_title": "Gold Gives Up Gains as Treasury Yields Climb Over Cuba Attack",
+ "lang": "en",
+ "published": "2026-12-29T00:07:45+00:00",
+ "created": "2026-12-29T12:28:21+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

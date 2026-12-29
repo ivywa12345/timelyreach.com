@@ -1,0 +1,27 @@
+{
+ "key": "c27381a917",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+ "title": "华尔街又要被新资产淹了？AI狂欢背后的资本大考来了",
+ "summary": "受益于AI热潮，华尔街此前已经消化了数万亿美元的股票、公司债券和国债，而新一轮的资产发行潮即将对市场极限发起新测试。",
+ "body": [
+  "受AI热潮强劲驱动，华尔街在过去一段时间里迎来了资本狂欢，成功消化了数万亿美元的股票、公司债券和美国国债。然而，这种繁荣并未停歇的迹象，新一轮规模庞大的资产发行即将卷土重来，这也将彻底考验市场的真实承载极限。",
+  "在这场轰轰烈烈的资本盛宴中，各类资产的发行规模屡创新高。无论是科技巨头为人工智能基础设施筹集资金，还是政府与企业持续的融资需求，都让全球金融市场处于高位运转状态。不过，如此密集的资金吸纳能力究竟能持续多久，已经成为业内人士关注的焦点。",
+  "对于关注宏观经济和海外资产配置的华人朋友来说，资本市场的这种超常规波动可能会直接影响到投资回报、借贷成本以及整体经济走向。如果新一轮的资产洪峰引发市场动荡，投资者的钱包和资产组合或许需要提前做好应对准备。"
+ ],
+ "tags": [
+  "华尔街",
+  "AI热潮",
+  "资本市场",
+  "美股",
+  "债券"
+ ],
+ "original_title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+ "lang": "en",
+ "published": "2026-12-29T10:30:00+00:00",
+ "created": "2026-12-29T12:29:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

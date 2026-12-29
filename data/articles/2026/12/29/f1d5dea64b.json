@@ -1,0 +1,28 @@
+{
+ "key": "f1d5dea64b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
+ "title": "美债收益率突然大涨！纳斯达克期货走低，AI概念股还撑得住吗？",
+ "summary": "受高借贷成本压力和对AI板块前景的不确定性影响，美债收益率跳升，纳斯达克股指期货下跌。",
+ "body": [
+  "今天的金融市场又开始动荡了。受高借贷成本以及市场对人工智能（AI）热潮能持续多久的疑虑影响，美债收益率出现跳升，纳斯达克期货也随之走低。",
+  "## 市场承压的背后原因",
+  "这次市场波动主要归结于两个核心因素：一是居高不下的借贷成本继续给投资者带来压力，二是资金对风头正劲的 AI 相关板块开始产生动摇，不确定性正在增加。",
+  "对于关注美股和投资理财的海外华人来说，美债收益率上升通常意味着房贷、车贷等各类贷款利率将继续保持高位，这也直接对科技股为主的纳斯达克市场形成了压制。"
+ ],
+ "tags": [
+  "美股",
+  "美债收益率",
+  "纳斯达克",
+  "AI概念股",
+  "华尔街"
+ ],
+ "original_title": "Stock Market Today: Treasury Yields Jump, Stock Futures Slip",
+ "lang": "en",
+ "published": "2026-12-29T09:59:19+00:00",
+ "created": "2026-12-29T12:27:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
