@@ -1,0 +1,27 @@
+{
+ "key": "e94e2af9cd",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+ "title": "美联储更新银行资产门槛：快看看你的银行变大还是变小了？",
+ "summary": "美联储与联邦存款保险公司根据通胀数据，公布了2027年社区再投资法案（CRA）下中小银行的最新资产规模门槛。",
+ "body": [
+  "美联储（Federal Reserve Board）和联邦存款保险公司（Federal Deposit Insurance Corporation，简称FDIC）在2026年12月29日宣布了2027年社区再投资法案（CRA）中“小银行”和“中等小银行”的最新资产规模门槛。",
+  "这项法规主要用来评估金融机构满足整个社区（包括中低收入社区）信贷需求的表现。监管部门会根据银行的资产规模大小，采用不同的标准来给它们进行考试。因为要跟通胀挂钩，所以这些标准每年都会根据城市工薪阶层和文职人员消费价格指数（CPI-W）的平均变化来调整。",
+  "由于2026年11月结束的统计期内CPI-W上涨了 **3.49%**，相关的资产门槛也随之水涨船高，并在2027年1月1日至12月31日期间正式生效：\n- 小银行标准：在过去两年中，任意一年的12月31日资产规模低于 **1.707亿美元** 的机构。\n- 中等小银行标准：在过去两年中，每年12月31日的资产规模都达到或超过4.26亿美元，且任意一年资产低于 **1.707亿美元** 的机构。",
+  "对于在美华人来说，虽然这属于监管层面的年度例行调整，但它直接决定了你身边的社区银行适用哪套考核标准。如果银行规模跨越了门槛，它们在贷款和社区服务上的侧重点可能也会发生微妙变化。"
+ ],
+ "tags": [
+  "美联储",
+  "银行资产",
+  "社区再投资法案",
+  "华人财经"
+ ],
+ "original_title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+ "lang": "en",
+ "published": "2026-12-29T19:00:00+00:00",
+ "created": "2026-12-29T21:15:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

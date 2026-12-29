@@ -1,0 +1,26 @@
+{
+ "key": "5943c10080",
+ "board": "hot",
+ "source_id": "wsj-lifestyle",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/readers-and-the-marketplace-of-ideas-d283e17f?mod=rss_lifestyle",
+ "title": "读者留言藏大智慧？华尔街日报专栏作家这样看",
+ "summary": "华尔街日报发表评论文章指出，虽然个人评论往往只是零星的观点，但汇聚在一起却能反映出巨大的信息量和市场趋势。",
+ "body": [
+  "近日，《华尔街日报》(Wall Street Journal)刊登了知名学者罗兰·弗莱尔(Roland Fryer)的署名评论文章，探讨了网络时代读者评论与思想市场的关系。",
+  "罗兰·弗莱尔(Roland Fryer)在文章中指出，虽然单个网友留下的评论大多只是零星的碎片信息，但当这些声音汇聚到一起时，往往能够折射出远超个体局限的宏大趋势与深刻洞察。",
+  "对于关注美国社会舆论和思想走向的海外华人来说，无论是浏览主流媒体还是社交论坛，大众留言往往是观察社情民意的一个重要窗口。通过这些零散的声音，我们能更直观地感受到美国社会在经济、文化等热门议题上的真实脉搏。"
+ ],
+ "tags": [
+  "华尔街日报",
+  "读者评论",
+  "思想市场",
+  "舆论观察"
+ ],
+ "original_title": "Opinion | Readers and the Marketplace of Ideas",
+ "lang": "en",
+ "published": "2026-12-29T20:44:00+00:00",
+ "created": "2026-12-29T21:12:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

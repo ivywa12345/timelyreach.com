@@ -1,0 +1,27 @@
+{
+ "key": "2cfed58b1f",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90?mod=rss_Technology",
+ "title": "美国国会坐不住了！民主党议员集体向马斯克、扎克伯格等AI巨头“逼问”风险",
+ "summary": "美国国会民主党议员正加大对各大AI公司高管的施压，要求他们直面人工智能技术带来的潜在风险。",
+ "body": [
+  "美国国会议员们坐不住了，最近正联手向科技界的大佬们持续施压，要求他们亲自出面，好好解释一下人工智能（AI）到底藏着多大的安全隐患。",
+  "根据《华尔街日报》报道，这波被民主党议员“盯上”的科技领袖名单分量极重，其中包括了特斯拉（Tesla）CEO埃隆·马斯克（Elon Musk）、Meta掌门人马克·扎克伯格（Mark Zuckerberg）以及OpenAI的萨姆·奥尔特曼（Sam Altman）等人。国会希望听听这些顶尖大厂的掌舵人，究竟打算如何应对AI技术可能引发的各种风险。",
+  "近年来，随着ChatGPT等生成式AI技术的爆发式增长，华盛顿对科技行业的监管焦虑也与日俱增。议员们担心，缺乏约束的AI技术可能会在虚假信息、数据隐私、就业冲击以及国家安全等方面带来无法估量的后果，因此迫切希望科技巨头们给出说法。"
+ ],
+ "tags": [
+  "美国国会",
+  "人工智能",
+  "马斯克",
+  "扎克伯格",
+  "科技监管"
+ ],
+ "original_title": "Democrats Turn Up Heat on AI’s Top Executives",
+ "lang": "en",
+ "published": "2026-12-29T19:00:00+00:00",
+ "created": "2026-12-29T21:12:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

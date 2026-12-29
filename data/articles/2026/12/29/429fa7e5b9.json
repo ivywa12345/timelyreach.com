@@ -1,0 +1,26 @@
+{
+ "key": "429fa7e5b9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+ "title": "霍尔木兹海峡袭击不断，油价怎么反倒跌破90美元了？",
+ "summary": "尽管霍尔木兹海峡频频发生针对船只的袭击，但由于能源运输依然强劲，国际油价不升反降，跌破了每桶90美元。",
+ "body": [
+  "根据彭博社（Bloomberg）最新报道，近期国际原油市场出现波动，油价意外**跌破每桶90美元**的关口。",
+  "这一价格变动发生在霍尔木兹海峡（Strait of Hormuz）持续遭到袭击的背景下。不过据分析，尽管该关键水域并不平静，但目前的能源实际流量依然保持稳健，并没有对全球原油供应造成实质性中断。",
+  "对于海外华人来说，国际油价的回落意味着短期内开车出行和日常生活的能源开支有望稍微松一口气，但地缘政治风险仍存，油价后续走向依然值得关注。"
+ ],
+ "tags": [
+  "油价",
+  "国际能源",
+  "霍尔木兹海峡",
+  "海外生活"
+ ],
+ "original_title": "Latest Oil Market News and Analysis for Dec. 29",
+ "lang": "en",
+ "published": "2026-12-28T23:08:52+00:00",
+ "created": "2026-12-29T21:16:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

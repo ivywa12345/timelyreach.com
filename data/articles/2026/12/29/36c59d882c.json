@@ -1,0 +1,29 @@
+{
+ "key": "36c59d882c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+ "title": "美股周二怎么了？古巴局势与AI芯片惹祸，标普500惊现“死叉”",
+ "summary": "周二美股收盘走低，主要受美军对古巴空袭引发的担忧以及中国可能对美国芯片法案采取报复行动的影响，同时标普500指数技术面上出现了“死叉”。",
+ "body": [
+  "周二的美股市场可以说是“屋漏偏逢连夜雨”，由于地缘政治紧张局势升温和科技股走弱，主要股指集体收跌，标普500指数甚至在技术面上走出了被称为不祥之兆的**“死叉”**形态。",
+  "## 悬在头上的双重担忧",
+  "这次下跌背后的导火索主要有两个：",
+  "- 投资者对美军近期对古巴军事打击的后续影响感到忧心忡忡\n- 市场担心美国限制购买高性能AI芯片的新法案会招致中国的强力报复，科技板块首当其冲受到拖累",
+  "对于咱们在海外生活的华人来说，股市震荡直接关乎到401(k)退休账户和个人的投资理财钱包。虽然市场波动属于常态，但在地缘政治和科技限制双重夹击下，近期配置资产时或许需要更加谨慎，多留意大盘的技术走势和相关政策动向。"
+ ],
+ "tags": [
+  "美股",
+  "标普500",
+  "人工智能",
+  "地缘政治",
+  "华人理财"
+ ],
+ "original_title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
+ "lang": "en",
+ "published": "2026-12-29T13:41:04+00:00",
+ "created": "2026-12-29T21:13:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

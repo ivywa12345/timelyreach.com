@@ -1,0 +1,27 @@
+{
+ "key": "bdd0125eab",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
+ "title": "中国买盘发力！美豆价格悄悄回升，2500万吨目标近了？",
+ "summary": "根据彭博社报道，由于中国买家近期趁着价格回落大举采购美国大豆，推动大豆价格小幅上涨，这也让中国距离兑现今年采购2500万吨美国大豆的承诺更近了一步。",
+ "body": [
+  "近期国际大豆市场迎来一波新行情，由于最大买家中国在周一价格回落时出手扫货，美国大豆价格应声走高。",
+  "## 兑现采购承诺",
+  "这波采购热潮让中国在履行贸易承诺的道路上迈出了坚实的一步。根据此前的规划，中国正逐步推进采购 **2500万吨** 美国大豆的目标，而最新的这批订单无疑为达成这一总量提供了有力支撑。",
+  "对于关注国际贸易局势和农产品行情的在美华人来说，大豆等大宗商品的出口走势不仅关乎中美经贸关系，也往往会传导至国内的饲料、肉类等相关民生消费价格。"
+ ],
+ "tags": [
+  "大豆",
+  "中美经贸",
+  "农业出口",
+  "彭博社"
+ ],
+ "original_title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+ "lang": "en",
+ "published": "2026-12-29T17:26:00+00:00",
+ "created": "2026-12-29T21:18:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

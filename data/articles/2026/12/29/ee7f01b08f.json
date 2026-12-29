@@ -1,0 +1,27 @@
+{
+ "key": "ee7f01b08f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+ "title": "中东局势再生变？国际油价为啥就是涨不起来",
+ "summary": "由于市场对中东局势的反应平淡，国际原油期货价格继续下跌。此前伊朗拒绝了美国关于直接对话的提议，除非美国同意解除制裁和港口封锁。",
+ "body": [
+  "国际原油期货价格近日延续跌势，市场对中东地缘政治风险的敏感度似乎正在降低。",
+  "事件的起因是伊朗方面拒绝了美国提出的直接对话提议。伊朗开出的条件是，美国必须先解除相关制裁并解除对伊朗港口的封锁，否则免谈。不过，面对这一外交僵局，原油市场并没有出现过激反应，油价反而收盘走低。",
+  "对海外华人来说，国际油价的走低短期内可能会在加油时减轻一点钱包的负担，但中东局势的持续动荡也意味着全球能源市场依然充满不确定性。"
+ ],
+ "tags": [
+  "国际油价",
+  "中东局势",
+  "伊朗",
+  "美国制裁",
+  "能源市场"
+ ],
+ "original_title": "Oil Futures Extend Decline With Market Focus on Middle East",
+ "lang": "en",
+ "published": "2026-12-29T21:01:00+00:00",
+ "created": "2026-12-29T21:17:09+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

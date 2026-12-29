@@ -1,0 +1,27 @@
+{
+ "key": "dfe7da27f3",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+ "title": "电网大爆发！全球南方正在复制还是超越西方？",
+ "summary": "根据《经济学人》报道，全球南方国家的电力投资正在飙升，其电力系统的发展路径与发达国家大不相同，正在深刻改变当地的生活。",
+ "body": [
+  "最近几年，全球南方国家迎来了电力投资的大爆发，它们的电力系统正在以与富裕国家完全不同的方式迅速发展，这也彻底改变了当地人的日常生活。",
+  "## 发展路径大不同",
+  "回顾历史，西方发达国家的电力系统通常经历了漫长且遵循特定规律的发展过程。然而，现在的全球南方国家正处于技术变革与能源需求激增的交汇点，其电网建设和电力投资的逻辑已经打破了传统的西方模式。",
+  "随着巨额资金涌入电力基础设施建设，这些地区的能源格局正在被重塑，未来有望在全球能源转型中扮演截然不同的关键角色。"
+ ],
+ "tags": [
+  "全球南方",
+  "电力投资",
+  "能源转型",
+  "经济学人"
+ ],
+ "original_title": "Surging electricity investment is transforming life in the global south",
+ "lang": "en",
+ "published": "2026-12-29T20:14:35+00:00",
+ "created": "2026-12-29T21:12:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

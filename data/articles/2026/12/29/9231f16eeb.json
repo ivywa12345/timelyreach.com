@@ -1,0 +1,26 @@
+{
+ "key": "9231f16eeb",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/cuba-and-the-imperial-presidency-11a3be2d?mod=rss_worldnews",
+ "title": "美国总统对古巴动手，这事儿真的合宪吗？",
+ "summary": "知名评论员威廉·加尔斯顿（William A. Galston）在《华尔街日报》发文指出，美国总统对古巴采取军事或行政打击在宪法中找不到依据，而国会的态度将成为关键。",
+ "body": [
+  "最近美国对古巴的突然动作引发了法律界和政坛的关注。知名评论员威廉·加尔斯顿（William A. Galston）在《华尔街日报》发表评论文章指出，从美国宪法的角度来看，这种打击行动根本找不到任何法律依据。",
+  "长期以来，美国总统权力不断扩张，被外界戏称为“帝王般的总统制（Imperial Presidency）”。这次针对古巴的行动再次引发了权力边界的争论，核心问题在于：当行政长官绕过国会采取重大外部行动时，立法机构究竟会作何反应？",
+  "对于关注美洲局势和国际关系的海外华人来说，美国政府在外交和军事决策上的越权风险，往往也会对地区稳定乃至移民政策产生蝴蝶效应。国会接下来如何监督和限制行政权力，值得我们持续关注。"
+ ],
+ "tags": [
+  "美国政治",
+  "古巴",
+  "宪法权力",
+  "华尔街日报"
+ ],
+ "original_title": "Opinion | Cuba and the Imperial Presidency",
+ "lang": "en",
+ "published": "2026-12-29T20:44:00+00:00",
+ "created": "2026-12-29T21:12:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

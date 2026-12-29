@@ -1,0 +1,27 @@
+{
+ "key": "820c4400f8",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-finds-uneven-support-for-cuba-strike-among-his-own-allies",
+ "title": "特朗普想对古巴动武，盟友们却慌了？这事儿真不好办！",
+ "summary": "美国前总统特朗普虽然在打击拉美贩毒集团上得到了盟友的支持，但对于他提出的对古巴进行军事打击的计划，拉丁美洲的盟友们却反应冷淡，支持度极不均衡。",
+ "body": [
+  "唐纳德·特朗普（Donald Trump）在拉美地区的盟友们虽然很欢迎他出手帮忙打击贩毒集团，但要是说到对古巴动用军事打击，这事儿可就完全谈不拢了。",
+  "## 盟友态度两极分化",
+  "- 拉美多国对特朗普打击贩毒集团的强硬姿态表示欢迎\n- 相比之下，各方对军事打击古巴的方案普遍持保留态度\n- 盟友内部对该计划的支持呈现出明显的**极不均衡**状态",
+  "对于在海外关心国际局势的华人来说，美国对拉美政策的每一次变动，不仅关乎地区安全，也牵动着整个美洲的经济与政治稳定。"
+ ],
+ "tags": [
+  "特朗普",
+  "古巴",
+  "拉美政治",
+  "美国外交"
+ ],
+ "original_title": "Trump Finds Uneven Support for Cuba Strike Among His Own Allies",
+ "lang": "en",
+ "published": "2026-12-29T20:13:27+00:00",
+ "created": "2026-12-29T21:16:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "6870b855b9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-after-big-drop-6cf3d1c0?mod=rss_markets_main",
+ "title": "美国天然气价格过山车！1月合约到期迎来多空厮杀",
+ "summary": "随着近期取暖需求增加，美国近月天然气期货价格从前一天的暴跌中有所回升，但市场对1月的天气预期依然偏向悲观。",
+ "body": [
+  "美国近月天然气期货价格在1月合约到期之际走势错综复杂，部分收复了前一个交易日的惨重跌幅。",
+  "## 气温成行情最大操盘手",
+  "这次价格波动的背后，主要受到近期取暖需求回升的短期支撑。不过，气象预测显示1月整体天气展望依然偏向暖冬（bearish），这也让多头不敢掉以轻心，导致市场多空交织，期货价格表现反复。",
+  "对于关注能源价格和冬季取暖账单的海外华人来说，天然气行情的剧烈震荡意味着后续的家庭或商业能源开支依然充满变数，值得持续留意。"
+ ],
+ "tags": [
+  "美国天然气",
+  "期货市场",
+  "取暖需求",
+  "能源价格"
+ ],
+ "original_title": "U.S. Natural Gas Futures Mixed as January Contract Expires",
+ "lang": "en",
+ "published": "2026-12-29T20:54:00+00:00",
+ "created": "2026-12-29T21:17:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

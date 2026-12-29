@@ -1,0 +1,27 @@
+{
+ "key": "f6fb693530",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/cuba-and-the-imperial-presidency-11a3be2d?mod=rss_opinion",
+ "title": "古巴政策再起风波，国会这次能管住总统吗？",
+ "summary": "《华尔街日报》评论员文章指出，总统近期对古巴采取的强硬行动在宪法中找不到依据，但这引发了一个老问题：面对不断扩大的总统权力，国会究竟会作何反应？",
+ "body": [
+  "近日，《华尔街日报》专栏作家威廉·加尔斯顿（William A. Galston）撰文指出，美国总统近期针对古巴（Cuba）采取的攻击行动在宪法中根本找不到法律依据，这也再次让外界将目光聚焦在国会身上：面对不断膨胀的“帝王式总统制”（Imperial Presidency），立法机构到底还能不能发挥制衡作用？",
+  "作者在文章中抛出了一个尖锐的疑问：尽管总统的越权行为在法律上站不住脚，但面对既成事实，国会究竟会采取什么实际行动来应对？这种行政权力的持续扩张，不仅关乎远在加勒比海岛国的政策走向，更直接触及美国三权分立的宪政根本。",
+  "对于关注美国政治生态的海外华人来说，总统与国会在外交和行政权力上的博弈不仅是茶余饭后的谈资，也可能对整体政治局势、美对外交往政策产生深远影响。"
+ ],
+ "tags": [
+  "美国政治",
+  "古巴",
+  "三权分立",
+  "国会",
+  "华尔街日报"
+ ],
+ "original_title": "Cuba and the Imperial Presidency",
+ "lang": "en",
+ "published": "2026-12-29T20:44:00+00:00",
+ "created": "2026-12-29T21:16:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

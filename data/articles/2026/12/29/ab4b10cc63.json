@@ -1,0 +1,26 @@
+{
+ "key": "ab4b10cc63",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/how-trump-landed-on-a-warning-shot-for-cuba-after-12-month-pressure-campaign-c1d1a95c?mod=rss_worldnews",
+ "title": "特朗普如何决定对古巴动手？一场筹划了一年的施压局",
+ "summary": "特朗普在佛罗里达州高尔夫俱乐部吃完节日晚宴后不久，美国就下令对哈瓦那进行了打击，此前已进行了长达12个月的施压。",
+ "body": [
+  "当特朗普（Donald Trump）坐在他位于佛罗里达州的高尔夫俱乐部享用节日晚宴时，他其实已经暗下决心。仅仅几个小时之后，美方便对古巴首都哈瓦那（Havana）采取了军事打击行动。",
+  "据《华尔街日报》记者维拉·贝根格鲁恩（Vera Bergengruen）报道，这次闪电般的行动并不是临时起意，而是华盛顿方面经过了整整一年对古巴持续施压后的终极摊牌。",
+  "长期以来，古巴政策一直是美国外交和国内政治的敏感话题。对于身在海外的华人来说，美洲地缘政治的动荡往往也会波及地区的经济稳定乃至能源市场的波动。"
+ ],
+ "tags": [
+  "特朗普",
+  "古巴",
+  "美国外交",
+  "地缘政治"
+ ],
+ "original_title": "How Trump Landed on Cuba Warning Shot After 12-Month Pressure Campaign",
+ "lang": "en",
+ "published": "2026-12-29T01:28:00+00:00",
+ "created": "2026-12-29T21:17:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

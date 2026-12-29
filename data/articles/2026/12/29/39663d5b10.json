@@ -1,0 +1,29 @@
+{
+ "key": "39663d5b10",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+ "title": "美股大盘要亮红灯？道指和标普500正逼近“死亡交叉”",
+ "summary": "美股市场释放危险信号，道指和标普500指数正步入自2025年4月以来的首次“死亡交叉”，分析师提醒投资者虽然这属于滞后指标，但依然值得密切关注。",
+ "body": [
+  "美股投资者最近可能要盯紧盘面了，据MarketWatch报道，道琼斯工业平均指数和标普500指数目前正在走向上一个被称为“死亡交叉”的技术形态，这也是它们自2025年4月以来的首次遭遇该形态。",
+  "## 什么是死亡交叉",
+  "在技术分析中，“死亡交叉”通常指的是短期均线（如50日移动平均线）下穿长期均线（如200日移动平均线）。",
+  "虽然市场分析人士指出，“死亡交叉”在大多数情况下其实是一个**滞后指标**，往往在行情已经发生变化后才出现，但它在华尔街依然备受关注，常常被视为衡量市场中长期走势的重要参考信号。",
+  "对于关注退休账户和投资组合的海外华人来说，虽然技术指标不代表世界末日，但在波动加剧的市场环境下，做好资产配置、控制好风险永远是上策。"
+ ],
+ "tags": [
+  "美股",
+  "死亡交叉",
+  "道指",
+  "标普500",
+  "投资理财"
+ ],
+ "original_title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+ "lang": "en",
+ "published": "2026-12-29T19:41:00+00:00",
+ "created": "2026-12-29T21:15:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
