@@ -1,0 +1,29 @@
+{
+ "key": "4e8ecc7d3f",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "IPO Newsroom",
+ "source_url": "https://x.com/IPONewsroom_/status/2137967726219927985",
+ "title": "史上两大IPO同年登场SpaceX与Anthropic",
+ "summary": "史上两大IPO都在今年发生：SpaceX 6月募资863亿美元，Anthropic 11月募资935亿美元，周一收盘两股价格几乎相同。",
+ "body": [
+  "史上最大的两宗IPO都发生在今年。",
+  "SpaceX率先登场。6月，投资者以每股135美元买入了863亿美元的SpaceX股票。此前的纪录是沙特阿美（Saudi Aramco）2019年的294亿美元，因此SpaceX几乎是其三倍。",
+  "这一纪录保持了五个月。11月，投资者以每股83美元买入了935亿美元的Anthropic股票；Anthropic是AI模型Claude背后的公司，其SEC文件显示了这一点。",
+  "到周一收盘时，两者价格几乎相同：SpaceX为154.47美元，Anthropic为154.16美元。对以IPO价格买入的人来说，这意味着：",
+  "• SpaceX上涨14%",
+  "• Anthropic上涨86%",
+  "ChatGPT的开发商OpenAI可能是下一个。它在6月提交了首批文件，目前目标是在2027年上半年上市，《金融时报》本月报道称。"
+ ],
+ "tags": [
+  "IPO",
+  "SpaceX",
+  "Anthropic"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-29T17:43:22+00:00",
+ "created": "2026-12-29T19:50:40+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

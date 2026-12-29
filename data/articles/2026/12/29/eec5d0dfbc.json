@@ -1,0 +1,26 @@
+{
+ "key": "eec5d0dfbc",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2137963147730514087",
+ "title": "大摩称AI可使游戏开发成本近乎减半",
+ "summary": "摩根士丹利估计，AI可将游戏开发成本削减近50%，每年为游戏厂商带来约220亿美元额外利润，SperidLabs的开源模型Mundus正瞄准这一转变。",
+ "body": [
+  "制作电子游戏的成本很快可能减半。",
+  "摩根士丹利（Morgan Stanley）估计，AI可将开发成本削减近50%，相当于每年为游戏厂商带来约220亿美元的额外利润。",
+  "SperidLabs正为这一转变做准备。它的新开源AI模型Mundus，能把一句话变成一个完整的3D世界。",
+  "这些世界可以导出到Unity和Unreal，并能在一块游戏GPU上运行。"
+ ],
+ "tags": [
+  "AI",
+  "游戏",
+  "摩根士丹利"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-29T17:25:10+00:00",
+ "created": "2026-12-29T19:50:40+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
