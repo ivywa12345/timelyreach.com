@@ -1,0 +1,29 @@
+{
+ "key": "c2caa9f88f",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
+ "title": "芯片担忧暂时缓解！科技股带飞新兴市场股市",
+ "summary": "由于对美国针对古巴的打击行动以及芯片出口管制的担忧有所缓解，新兴市场股市周二强势反弹，收复了周一的失地，科技股成为领涨主力。",
+ "body": [
+  "周二，新兴市场股市迎来强势反弹，成功收复了周一的跌幅。彭博社（Bloomberg）报道指出，这波反弹主要由科技股领头，背后的原因是市场此前对美国相关地缘政治行动和半导体限制的焦虑情绪有所降温。",
+  "## 市场情绪因何回暖",
+  "在经历周一的普遍下跌后，投资者紧绷的神经在周二得到放松。根据彭博社的报道，市场对美国针对古巴的军事打击行动（US strike on Cuba）以及芯片出口管制（chip-export controls）的担忧开始缓解，直接推动了资金重新回流科技板块，带动整个新兴市场股市回暖。",
+  "## 对海外华人的影响",
+  "虽然这是一则关于新兴市场和科技股的宏观金融消息，但对于关注全球资产配置和科技股走势的海外华人来说，半导体供应链的每一次风吹草动，都可能直接影响到大家的投资组合与相关科技行业的行情。"
+ ],
+ "tags": [
+  "新兴市场",
+  "科技股",
+  "芯片出口管制",
+  "股市反弹",
+  "彭博社"
+ ],
+ "original_title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+ "lang": "en",
+ "published": "2026-12-29T10:31:20+00:00",
+ "created": "2026-12-29T18:23:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

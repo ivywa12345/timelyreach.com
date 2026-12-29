@@ -1,0 +1,27 @@
+{
+ "key": "0d60d18baa",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+ "title": "AI界要变天？谷歌遭审查引发美股下挫",
+ "summary": "受美国政府可能对AI模型开发者采取更严厉监管措施以及网络安全风险的担忧影响，标普500指数下跌，同时债券收益率上升。",
+ "body": [
+  "由于市场担忧美国政府将以网络安全风险为由，对人工智能模型开发者采取更激进的监管态度，美股标普500指数近日出现下跌，同时债券收益率也随之走高。",
+  "这次市场波动主要由谷歌（Google）相关安全漏洞引发。投资者担心，日益收紧的监管政策和安全隐患可能会给正处于风口浪尖的AI产业带来变数，导致相关科技股承压，资金避险情绪升温。",
+  "对于关注科技股投资的在美华人来说，政策风向的转变和网络安全事件可能会直接影响相关板块的波动。建议大家近期密切关注AI行业的监管动态，及时调整资产配置，防范市场震荡带来的风险。"
+ ],
+ "tags": [
+  "美股",
+  "人工智能",
+  "谷歌",
+  "股市动态",
+  "在美投资"
+ ],
+ "original_title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-28T22:17:00+00:00",
+ "created": "2026-12-29T18:24:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

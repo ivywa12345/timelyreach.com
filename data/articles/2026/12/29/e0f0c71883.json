@@ -1,0 +1,27 @@
+{
+ "key": "e0f0c71883",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+ "title": "美债市场突然火了！大资金疯狂押注利率下跌",
+ "summary": "本周美国国债市场出现大规模看涨期权交易，投资者似乎正急于布局利率反弹，单笔押注金额高达940万美元。",
+ "body": [
+  "美债市场近期出现了一些不寻常的大动作，华尔街的资金大佬们似乎正在集体押注：接下来美债价格要涨！根据彭博社的报道，本周有大量资金涌入10年期国债期货的看涨期权，这些期权的到期日定在明年1月。",
+  "最引人注目的操作发生在周二，有人豪掷约 **940万美元** 买入了相关看涨期权。这种大额单边交易在市场上非常抢眼，显示出大资金对于短期内美债市场的走势抱有极强的信心，预期未来利率可能会出现下行，从而推高债价。",
+  "对于咱们在美华人来说，这其实是个值得关注的信号。如果美债收益率真的像这些大资金预测的那样走低，往往意味着市场预期通胀缓解或经济降温，这对于房贷利率等借贷成本的走势有着直接的影响。虽然金融市场风云变幻，但这种级别的“大手笔”入场，通常预示着机构们正在为明年初的行情提前卡位。"
+ ],
+ "tags": [
+  "美国国债",
+  "美联储",
+  "投资理财",
+  "华尔街",
+  "房贷利率"
+ ],
+ "original_title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+ "lang": "en",
+ "published": "2026-12-29T17:42:24+00:00",
+ "created": "2026-12-29T18:21:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

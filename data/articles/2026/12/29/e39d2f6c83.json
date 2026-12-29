@@ -1,0 +1,33 @@
+{
+ "key": "e39d2f6c83",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+ "title": "谷歌出大事了！黑客窃取Gemini AI核心代码，AI安全防线崩了？",
+ "summary": "谷歌在圣诞期间遭遇网络入侵，黑客利用员工凭据窃取了部分Gemini AI模型代码，引发对AI安全的担忧。",
+ "body": [
+  "谷歌（Google）母公司Alphabet周二披露了一个让人心惊的消息：就在去年圣诞节前后，有黑客通过员工凭据入侵了云测试环境，顺手带走了两款Gemini模型（Gemini 4 Hydrogen和Gemini 4 Carbon）的部分代码。",
+  "好在根据谷歌的说法，这次攻击仅限于测试环境，并没有影响到公司核心业务或用户数据。官方强调：\"没有迹象表明模型本身被篡改，也没有内部员工参与，更没有用户隐私数据泄露。\"",
+  "## AI安全成了重灾区？",
+  "随着AI技术竞争进入白热化，各大厂像OpenAI、Anthropic和谷歌都在疯狂追赶，但这背后的安全防线却显得有点吃力。这次事件再次给科技界敲响了警钟，连谷歌这样的互联网巨头都防不住黑客的针对性攻击，可见现在的AI资产有多\"抢手\"。",
+  "除了谷歌，Anthropic最近也被曝出数据处理问题引发了隐私争议。对于咱们普通用户来说，虽然这次泄露的是开发代码而非个人聊天记录，但如果黑客掌握了模型核心逻辑，未来可能出现更多针对AI的钓鱼或诈骗手段。大家在日常使用AI工具时，还是要注意保护好个人隐私，不要把敏感信息直接喂给这些模型。",
+  "> Google正在与执法部门合作调查此事，并致力于揪出这名攻击者。",
+  "- 本次被窃取的主要是Gemini 4 Hydrogen和Gemini 4 Carbon两款模型的测试版代码。",
+  "- 攻击发生于12月24日至25日，黑客利用了单一员工凭据。",
+  "- 截至周二收盘，Alphabet股价应声**下跌约1.6%**，而CrowdStrike和Palo Alto Networks等网络安全公司股价则因\"需求预期\"而上涨了2%。"
+ ],
+ "tags": [
+  "谷歌",
+  "Gemini",
+  "网络安全",
+  "人工智能",
+  "科技新闻"
+ ],
+ "original_title": "Google says attacker stole code of Gemini AI models in cyber breach",
+ "lang": "en",
+ "published": "2026-12-29T16:11:44+00:00",
+ "created": "2026-12-29T18:22:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "36bb55155a",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
+ "title": "欧洲股市集体高开，油价大涨成最大推手",
+ "summary": "受国际油价上涨带动，欧洲股市周三开盘集体走高，能源板块表现亮眼。",
+ "body": [
+  "周三欧洲股市集体迎来高开，其中能源板块表现最为抢眼，成为了推动大盘上涨的主力军。",
+  "此次股市上扬主要受到国际油价走高的直接带动，市场买盘情绪较为积极。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "能源板块",
+  "油价上涨",
+  "海外财经"
+ ],
+ "original_title": "European Stock Markets Open Higher on Energy Sector Boost",
+ "lang": "en",
+ "published": "2026-12-29T08:38:00+00:00",
+ "created": "2026-12-29T18:24:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

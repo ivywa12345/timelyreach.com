@@ -1,0 +1,27 @@
+{
+ "key": "5f90de0ab7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+ "title": "美股永续合约被紧急叫停！华尔街这次是真的慌了？",
+ "summary": "纽约联邦法官临时叫停了Kalshi、Coinbase和Bitnomial平台上的单股永续期货交易，引发市场关注。",
+ "body": [
+  "纽约联邦法官近日紧急出手，**临时叫停**了多家热门交易平台上的单股“永续”期货（perpetual futures）交易，受影响的包括预测市场平台Kalshi Inc.、加密货币巨头Coinbase Global Inc.（Coinbase）以及由Kraken拥有的Bitnomial。",
+  "这次被叫停的单股永续合约是一种高风险衍生品，允许投资者对单只股票进行高杠杆的永续押注。由于这类产品游离于传统监管之外，且可能给散户投资者带来巨大的财务风险，监管机构和司法部门迅速介入，按下了暂停键。",
+  "对于在美华人投资者来说，炒股和加密货币投资的边界正在受到更严格的审视。虽然这几家平台主打创新，但合规风险依然是头顶的达摩克利斯之剑。大家在参与新兴衍生品交易时，务必看紧自己的钱包，注意防范政策和平台倒闭的双重风险。"
+ ],
+ "tags": [
+  "华尔街",
+  "加密货币",
+  "Coinbase",
+  "Kalshi",
+  "美股交易"
+ ],
+ "original_title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+ "lang": "en",
+ "published": "2026-12-29T17:58:09+00:00",
+ "created": "2026-12-29T18:20:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

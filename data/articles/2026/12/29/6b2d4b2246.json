@@ -1,0 +1,25 @@
+{
+ "key": "6b2d4b2246",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_opinion",
+ "title": "信用卡利息该设上限吗？读者吵翻了！",
+ "summary": "华尔街日报近日探讨了是否应该由政府对信用卡利率设定上限，引发读者热烈讨论，大家对解决消费者债务问题各持己见。",
+ "body": [
+  "最近美国社会对消费者债务的讨论越来越热烈，焦点集中在政府是否应该出手，给高高在上的信用卡利率设定一个上限。",
+  "支持与反对的读者们在各个平台上展开了激烈的交锋，这也直接关系到广大普通消费者和华人群体的钱包厚度。"
+ ],
+ "tags": [
+  "信用卡",
+  "美国经济",
+  "消费债务",
+  "华人理财"
+ ],
+ "original_title": "Should Credit-Card Interest Rates Be Capped?",
+ "lang": "en",
+ "published": "2026-12-29T16:07:00+00:00",
+ "created": "2026-12-29T18:19:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "c8f828cf13",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main",
+ "title": "全球局势动荡：美债欧债收益率双双飙升，钱袋子又要受波及？",
+ "summary": "受中东局势升级及美国对古巴采取军事行动等消息影响，美债与欧债收益率近日双双上扬，市场避险情绪显著升温。",
+ "body": [
+  "最近国际局势又不太平了，随着中东地区战火重燃，加上美国在古巴的一系列军事行动引发关注，全球金融市场再次紧绷。受此地缘政治动荡影响，美债和欧洲债券的收益率出现明显攀升，这对于正在观望投资或有房贷压力的在美华人来说，无疑是个需要关注的信号。",
+  "## 市场动向与未来预期",
+  "这次收益率的跳升主要是因为投资者对未来局势感到不安，纷纷抛售债券寻求避险。收益率上升通常意味着债券价格下跌，在当前的宏观背景下，这意味着借贷成本可能会继续维持在**高位水平**。",
+  "- 美国财政部（U.S. Treasury）发行的国债收益率随全球避险需求增加而走高。\n- 欧洲多国债券市场也出现了同步上涨趋势。\n- 市场分析认为，地缘政治风险溢价已开始在资产价格中有所体现。",
+  "对咱们华人来说，这不仅仅是国际新闻。如果长期国债收益率保持高位，意味着抵押贷款利率（Mortgage Rates）很难在短期内下降，想要买房或重贷的朋友压力依然不小。此外，这种不确定性也会加剧股市的波动，大家在做资产配置时，最好还是稳字当头，多关注现金流。"
+ ],
+ "tags": [
+  "美债",
+  "地缘政治",
+  "投资理财",
+  "金融市场",
+  "华尔街日报"
+ ],
+ "original_title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
+ "lang": "en",
+ "published": "2026-12-29T13:07:00+00:00",
+ "created": "2026-12-29T18:21:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

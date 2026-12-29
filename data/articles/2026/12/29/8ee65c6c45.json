@@ -1,0 +1,26 @@
+{
+ "key": "8ee65c6c45",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+ "title": "安波福今年跌太惨，直接被踢出标普500",
+ "summary": "汽车零部件巨头安波福因今年股价大跌，遭标普500指数剔除，将降级至标普小盘股600指数，但华尔街分析师仍看好其反弹。",
+ "body": [
+  "今年股价跌得惨兮兮的汽车零部件大厂安波福（Aptiv），近日迎来了又一个坏消息：它不仅被标普500指数除名，还要一路降级到标普小盘股600指数（S&P SmallCap 600）。",
+  "作为汽车零部件和自动驾驶技术领域的知名企业，安波福近期的市场表现可谓遭遇滑铁卢。今年以来的持续抛售潮，直接导致其市值缩水，最终触发了指数调整的门槛，黯然告别大盘指数。",
+  "不过，有意思的是，尽管遭遇降级打击，华尔街分析师们依然对这家公司的长期前景抱有信心，认为其未来股价依然有“起飞”的潜力。对于关注美股和汽车产业链的投资者来说，这次降级或许是一个充满风险但也伴随机遇的转折点。"
+ ],
+ "tags": [
+  "美股",
+  "安波福",
+  "标普500",
+  "股票投资"
+ ],
+ "original_title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+ "lang": "en",
+ "published": "2026-12-29T17:26:00+00:00",
+ "created": "2026-12-29T18:23:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

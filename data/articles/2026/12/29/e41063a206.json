@@ -1,0 +1,34 @@
+{
+ "key": "e41063a206",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/energy/fervo-triples-cape-station-geothermal-generating-capacity-nine-days-early",
+ "title": "工期砍半、提前完工！这家地热能公司凭什么让谷歌成了大金主？",
+ "summary": "地热能初创公司 Fervo Energy 在犹他州的电厂项目不仅提前投产，还大幅缩短了工期，这种模块化设计让能源圈眼前一亮。",
+ "body": [
+  "地热能领域最近传出捷报！地热能开发公司 Fervo Energy 近日宣布，其位于犹他州的 Cape Station 电厂项目中的 GeoBlocks 2 和 3 机组，比预定合同日期提前了 9 天投入商用，且调试时间比以往缩短了一半。",
+  "## 模块化设计带来的效率飞跃",
+  "Fervo Energy 首席执行官 Tim Latimer 表示，能有如此表现，全靠公司采用了类似工厂组装的“切块式”（cookie-cutter）设计。通过这种方式，施工团队能将第一阶段积累的经验直接套用到后续建设中，效率提升非常明显。",
+  "目前，该项目的亮点数据包括：\n- Cape Station 项目总装机容量已达到约 100 MW（兆瓦）。\n- 每一阶段的建设工期目标从之前的 23 个月缩短至 18 个月。\n- 后续的 GeoBlocks 4-11 号机组已经在建设中，单体容量将提升至 50 MW。",
+  "## 谷歌撑腰，能源布局大洗牌",
+  "随着电力需求激增，科技巨头们纷纷寻找稳定的清洁能源，谷歌（Google）已与 Fervo 签下长达 15 年的供电大单。值得注意的是，谷歌在犹他州的新数据中心项目还获得了高达 61 亿美元的税收激励，而该中心的部分能源将采用“表后”（behind-the-meter）模式——即直接连接电厂，绕过拥堵的公共电网，这被业内视为未来数据中心应对电力瓶颈的关键策略。",
+  "> 我们的目标是将单个电厂的建设周期压缩到 18 个月以内。 —— Fervo Energy 首席执行官 Tim Latimer",
+  "## 身份与投资的潜在影响",
+  "尽管行业前景大好，但地热开发长期受困于美国土地管理局（BLM）极其缓慢的审批流程，有时仅仅走完 lease（租赁）流程就需要两年多，这直接限制了清洁能源的落地速度。随着近期《BAAJA》法案的落地，环境审查诉讼期限大幅压缩，这或许能带动行业进一步提速。",
+  "对于在美华人投资者而言，Fervo Energy (FRVO) 近期股价反弹强劲，七周内涨幅超过 120%，并在美国能源部（DOE）的支持下获得了高达 **48 亿美元** 的贷款承诺。在地缘政治与电力需求双重驱动下，清洁能源供应链及配套基础设施领域可能会是未来几年不可忽视的投资热点。"
+ ],
+ "tags": [
+  "能源",
+  "地热能",
+  "谷歌",
+  "美股",
+  "清洁能源"
+ ],
+ "original_title": "\"Cut Commissioning Time By Half\": Fervo Triples Cape Station Geothermal Generating Capacity Nine Days Early",
+ "lang": "en",
+ "published": "2026-12-29T16:40:00+00:00",
+ "created": "2026-12-29T18:22:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

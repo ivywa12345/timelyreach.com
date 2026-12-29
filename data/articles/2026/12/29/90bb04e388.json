@@ -1,0 +1,24 @@
+{
+ "key": "90bb04e388",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
+ "title": "油市风平浪静？美军空袭古巴与伊朗拒绝直接对话，油价稳住没动",
+ "summary": "由于市场正在消化美军空袭古巴军事设施以及伊朗拒绝与美国直接对话的消息，国际原油期货价格近期变动不大。",
+ "body": [
+  "美军近期对古巴的一处军事设施实施了打击，与此同时，伊朗方面也明确拒绝了与美国就结束中东冲突展开直接对话。在这些地缘政治消息的影响下，国际油市并没有出现太大波澜，原油期货价格保持平稳，变动微乎其微。"
+ ],
+ "tags": [
+  "原油期货",
+  "国际油价",
+  "美伊关系",
+  "古巴局势"
+ ],
+ "original_title": "Oil Futures Little Changed As Market Weighs Iran, Cuba Events",
+ "lang": "en",
+ "published": "2026-12-29T14:17:00+00:00",
+ "created": "2026-12-29T18:24:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

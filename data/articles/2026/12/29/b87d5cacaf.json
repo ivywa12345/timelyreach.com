@@ -1,0 +1,27 @@
+{
+ "key": "b87d5cacaf",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?mod=rss_Technology",
+ "title": "谷歌双子星被偷家？黑客顺走两个Gemini大模型代码！",
+ "summary": "谷歌证实其先进的Gemini模型代码遭到黑客窃取，目前正联合FBI展开调查。",
+ "body": [
+  "平时都是科技巨头保护咱们的数据，这回谷歌（Google）自己先栽了。根据《华尔街日报》报道，谷歌最近承认，有黑客成功窃取了他们旗下两个Gemini大模型的源代码。",
+  "目前，谷歌正在积极与美国联邦调查局（FBI）合作，试图把幕后黑客揪出来。虽然代码被偷听起来挺吓人，但大家最关心的还是自家用的AI服务会不会受到影响。不过截至目前，谷歌官方还没披露太多关于攻击细节以及数据泄露的具体范围。",
+  "近年来，大模型技术已经成了科技圈的兵家必争之地，各大公司的核心代码更是保密中的保密。这次Gemini代码外泄，不仅让谷歌捏了一把汗，也给整个AI行业的网络安全敲响了警钟。对于咱们经常使用AI工具的海外华人来说，这也让人不得不关注未来大厂在人工智能安全性上还会曝出什么漏洞。"
+ ],
+ "tags": [
+  "谷歌",
+  "Gemini",
+  "黑客攻击",
+  "FBI",
+  "网络安全"
+ ],
+ "original_title": "Google Says Hackers Stole Code From Two Gemini Models",
+ "lang": "en",
+ "published": "2026-12-29T18:11:00+00:00",
+ "created": "2026-12-29T18:19:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

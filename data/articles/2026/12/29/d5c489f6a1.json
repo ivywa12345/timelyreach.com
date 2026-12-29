@@ -1,0 +1,27 @@
+{
+ "key": "d5c489f6a1",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
+ "title": "华尔街又把科技巨头捧上神坛了？",
+ "summary": "根据华尔街日报的报道，华尔街的投资者们最近重新将大型科技股推回了市场之巅，相关分析和投资洞察备受关注。",
+ "body": [
+  "华尔街的风向转得比翻书还快，最近几天的市场分析显示，那些市值顶天的科技巨头们又重新回到了领头羊的位置。对于紧盯美股的投资者来说，这无疑是一个重磅信号。",
+  "根据《华尔街日报》（Wall Street Journal）的最新投资专栏分析，财富管理行业和专业投资者近期对大型科技股的信心明显回升，认为这些巨头依然是资金避风港和收益增长的主要引擎。",
+  "对咱们海外华人来说，华尔街重新抱团科技股，直接关乎大家的退休账户（401k）、股票基金和日常投资回报。如果你手里有纳斯达克相关的 ETF，这波行情或许能让你的钱包重新鼓起来，但也要警惕市场波动带来的风险。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "华尔街",
+  "投资理财",
+  "海外华人"
+ ],
+ "original_title": "Wall Street Puts Megacap Tech Stocks Back on Top",
+ "lang": "en",
+ "published": "2026-12-29T11:50:00+00:00",
+ "created": "2026-12-29T18:22:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
