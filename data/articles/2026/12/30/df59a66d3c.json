@@ -1,0 +1,24 @@
+{
+ "key": "df59a66d3c",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2138081132432507176",
+ "title": "纽时称黄仁勋被指助芯片输华通道",
+ "summary": "据《纽约时报》报道，英伟达首席执行官黄仁勋被指帮助其被指称的间谍情人把公司变成美国AI芯片输往中国的通道，涉及向阿里巴巴提供服务器及8.2亿美元交易。",
+ "body": [
+  "突发：据《纽约时报》（NYT）报道，英伟达（Nvidia，NVDA）首席执行官黄仁勋（Jensen Huang）帮助其被指称的间谍情人，把她的公司变成美国AI芯片输往中国的通道。",
+  "两人共进晚餐一周后，她的公司向阿里巴巴（Alibaba）提供了1,500台英伟达服务器。几周后，一笔8.2亿美元的交易随之达成。"
+ ],
+ "tags": [
+  "英伟达",
+  "芯片",
+  "中美经贸"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-30T01:14:00+00:00",
+ "created": "2026-12-30T16:53:43+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

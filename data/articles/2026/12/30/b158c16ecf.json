@@ -1,0 +1,30 @@
+{
+ "key": "b158c16ecf",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Moss",
+ "source_url": "https://x.com/mossyish/status/2138237289537196478",
+ "title": "帖子称Anthropic取消零数据保留保证",
+ "summary": "帖子称Anthropic取消Claude Opus 5.6零数据保留保证，企业客户已开始退出；说法来自作者，文中列举Palantir等公司的反应。",
+ "body": [
+  "这太离谱了，Anthropic。他们刚刚取消了Claude Opus 5.6的零数据保留保证，企业客户已经开始退出。",
+  "那些谈妥不存储数据的公司，现在会遇到400 API错误（在Google Cloud上还会遇到403拦截），除非开启30天日志记录；如果安全过滤器标记了一条提示，记录期会延长到2年。",
+  "现在，各公司正在把Opus 5.6挡在门外：",
+  "- Palantir的软件会拦截任何没有零数据保留的Anthropic模型，把Opus 5.6完全排除在外",
+  "- Day .ai与数百家企业客户签有不存储数据的合同，除非每家客户都向Anthropic申请例外，否则无法上线Opus 5.6",
+  "- Twin Sun的首席执行官称这是“信任的侵蚀”，并告诉客户不要依赖一家AI实验室",
+  "OpenAI已经开始介入挖走这些客户，推出连其自家员工都无法读取的加密Private Inference。",
+  "Palantir首席执行官亚历克斯·卡普（Alex Karp）几天前就警告各公司，不要把数据交给前沿实验室：“他们从你身上学习，你却无法从中学习。”事实证明他是对的。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "企业客户"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-30T11:34:31+00:00",
+ "created": "2026-12-30T16:53:43+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
