@@ -1,0 +1,28 @@
+{
+ "key": "a533ff95c8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+ "title": "2026年印度股市大洗牌：医药股成大赢家，科技股遭重创",
+ "summary": "根据彭博社报道，印度股市在2026年迎来板块大轮动，医药股领涨，而科技板块遭遇重挫。同时，印度首富穆克什·安巴尼（Mukesh Ambani）旗下的信实工业（Reliance Industries）股价表现惨淡，正走向2011年以来的最差年份。",
+ "body": [
+  "说到今年印度股市的走势，真可谓几家欢乐几家愁。根据彭博社的报道，医药板块在2026年强势领跑，成了市场里最亮眼的仔；而与此同时，传统的科技板块（IT）则遭到重创，表现低迷。",
+  "## 信实工业创15年来最惨纪录",
+  "在这轮市场调整中，印度商业巨头信实工业（Reliance Industries）的日子尤为不好过。这家巨无霸企业目前正走向自 **2011年** 以来表现最差的一个年份。",
+  "根据市场统计，信实工业今年的股价跌幅已经超过了 **20%**，市值大幅缩水，引发了投资者的广泛关注。"
+ ],
+ "tags": [
+  "印度股市",
+  "信实工业",
+  "医药股",
+  "科技股",
+  "海外财经"
+ ],
+ "original_title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+ "lang": "en",
+ "published": "2026-12-30T02:30:58+00:00",
+ "created": "2026-12-30T02:41:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

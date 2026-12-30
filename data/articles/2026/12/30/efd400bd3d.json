@@ -1,0 +1,25 @@
+{
+ "key": "efd400bd3d",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
+ "title": "预测市场Kalshi火了背后：悄悄给做市商开小灶？",
+ "summary": "预测市场初创公司Kalshi在业务飙升的同时，被曝出悄悄向做市商提供工具以避开精明赌客，并扩大了华尔街客户群体的定义。",
+ "body": [
+  "最近风头正劲的预测市场初创公司 Kalshi（Kalshi）在业务一路狂飙的同时，背后其实藏着一些没对外公开的操作。根据《华尔街日报》记者 Neil Mehta 的调查，这家公司悄悄给做市商提供了一些特殊工具，让他们能够避开那些眼光毒辣、下注极准的“老手”。",
+  "与此同时，Kalshi 还悄悄放宽了其所谓的“华尔街客户”的定义。这一系列操作不仅反映了这类新兴预测平台在运营上的权衡，也让外界得以一窥其光鲜亮丽的增长数据背后，更加复杂的市场博弈。"
+ ],
+ "tags": [
+  "Kalshi",
+  "预测市场",
+  "华尔街日报",
+  "做市商"
+ ],
+ "original_title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+ "lang": "en",
+ "published": "2026-12-30T02:00:00+00:00",
+ "created": "2026-12-30T02:40:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

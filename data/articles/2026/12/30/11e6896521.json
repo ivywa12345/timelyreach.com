@@ -1,0 +1,28 @@
+{
+ "key": "11e6896521",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology",
+ "title": "Meta为了搞AI，竟然把主意打到了书本头上？",
+ "summary": "根据最新法庭文件披露，为了在激烈的AI竞争中不落下风，Meta曾大规模获取并扫描各类书籍来训练人工智能模型。",
+ "body": [
+  "最近曝光的法庭文件显示，社交巨头Meta为了跟上AI竞争对手的步伐，曾展开了一项价值数十亿美元的“吞书”计划，其中涉及广泛的获取和扫描实体书活动。",
+  "## 疯狂扫书背后的焦虑",
+  "这起事件揭示了科技公司在训练人工智能大模型时，对于海量高质量版权数据的巨大渴望。为了让AI变得更聪明，各大厂商都在想方设法收集训练素材，这也引发了关于版权和盗版行为的广泛争议和法律诉讼。",
+  "## 对海外华人的影响",
+  "对于身处海外、关注科技行业或从事知识产权相关工作的华人来说，这类事件再次凸显了AI时代版权保护的灰色地带。随着各国法律对AI训练数据的监管收紧，未来科技巨头在使用版权内容时可能会面临更高的合规成本，甚至影响相关AI工具的功能和普及速度。"
+ ],
+ "tags": [
+  "Meta",
+  "人工智能",
+  "版权",
+  "科技新闻"
+ ],
+ "original_title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books",
+ "lang": "en",
+ "published": "2026-12-30T01:00:00+00:00",
+ "created": "2026-12-30T02:41:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

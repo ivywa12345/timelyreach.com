@@ -1,0 +1,27 @@
+{
+ "key": "d965373c88",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_Technology",
+ "title": "民主党调整国会议程，谷歌AI遭黑客攻击",
+ "summary": "华尔街日报报道民主党在古巴袭击事件后重组国会议程，同时谷歌称其Gemini AI模型上周被黑，乌克兰则转向使用机器人保护士兵。",
+ "body": [
+  "近日多条重磅消息引发关注，民主党在古巴袭击事件发生后正在重新调整国会议程，与此同时科技界和国际局势也接连传出大新闻。",
+  "## 科技与国际动态",
+  "- 谷歌（Google）表示其 Gemini AI 模型在上周遭到黑客攻击\n- 乌克兰正转向使用机器人来保护前线士兵的生命安全",
+  "这些事件不仅牵动着国际政治的神经，也再次给网络安全敲响了警钟。对于海外华人来说，无论是AI技术的安全性还是国际地缘政治的变化，都可能在无形中影响到我们所处的宏观环境与日常生活。"
+ ],
+ "tags": [
+  "民主党",
+  "谷歌",
+  "人工智能",
+  "乌克兰"
+ ],
+ "original_title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+ "lang": "en",
+ "published": "2026-12-29T22:49:00+00:00",
+ "created": "2026-12-30T02:42:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

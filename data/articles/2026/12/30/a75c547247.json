@@ -1,0 +1,25 @@
+{
+ "key": "a75c547247",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+ "title": "美联储会议纪要公布在即，周三亚洲股市表现分化",
+ "summary": "周三亚洲股市在假期清淡的交易中表现分化，投资者正密切等待美联储最新会议纪要，以寻找下一步货币政策走向的线索。",
+ "body": [
+  "周三早盘，亚洲股市呈现涨跌互现的分化走势。由于正值假期交投清淡，市场整体观望情绪浓厚，大家的目光都聚焦在即将出炉的美联储（Federal Reserve）会议纪要上，希望从中捕捉到降息或利率调整的最新信号。",
+  "作为全球金融市场的风向标，美联储的每一次货币政策动向都牵动着投资者的神经。在此次纪要公布前，市场交投意愿减弱，亚洲各主要市场的表现也随之受到影响，资金多选择保持谨慎，等待更明确的政策指引。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "美联储",
+  "财经资讯",
+  "全球市场"
+ ],
+ "original_title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+ "lang": "en",
+ "published": "2026-12-30T02:12:00+00:00",
+ "created": "2026-12-30T02:44:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

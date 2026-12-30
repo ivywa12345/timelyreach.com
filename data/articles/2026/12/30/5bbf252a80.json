@@ -1,0 +1,25 @@
+{
+ "key": "5bbf252a80",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/pentagon-says-china-s-military-skills-advance-amid-taiwan-fears",
+ "title": "五角大楼最新报告：中国军队跨海作战能力明显提升",
+ "summary": "根据五角大楼发布的最新年度中国军力评估报告，中国军队在去年展示了更强的海陆空联合行动能力，这正是跨海攻台所需的关键技能。",
+ "body": [
+  "美国国防部（Pentagon）近日发布了针对中国武装力量的最新年度评估报告。报告指出，中国军队在过去一年里，展现出了更成熟的开展海陆空联合行动的实力，而这种综合军事能力正是实施跨海攻台所必不可少的。",
+  "这项由彭博社（Bloomberg）记者Tony Capaccio报道的评估，再次引发了外界对台湾海峡局势的关注。近年来，美军持续密切监控中国在台海周边的军事动态与技术演进，并将相关评估结果定期呈报国会与公众。"
+ ],
+ "tags": [
+  "五角大楼",
+  "中国军队",
+  "台海局势",
+  "军事动态"
+ ],
+ "original_title": "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears",
+ "lang": "en",
+ "published": "2026-12-30T01:16:11+00:00",
+ "created": "2026-12-30T02:43:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

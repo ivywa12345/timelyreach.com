@@ -1,0 +1,25 @@
+{
+ "key": "4b51ee8e75",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+ "title": "日经指数早盘微跌0.2%，芯片股拖了后腿",
+ "summary": "日经指数在早盘交易中下跌0.2%，主要受到芯片相关股票下跌的影响，抵消了汽车股上涨带来的涨幅。",
+ "body": [
+  "日本股市早盘出现小幅波动，截至发稿时，日经平均指数（Nikkei Stock Average）微跌了 **0.2%**。",
+  "从盘面来看，导致指数下滑的主要原因是芯片相关股票表现疲软。不过与此同时，汽车股迎来了一波上涨，对冲掉了一部分大盘的下跌压力。"
+ ],
+ "tags": [
+  "日本股市",
+  "日经指数",
+  "芯片股",
+  "汽车股"
+ ],
+ "original_title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
+ "lang": "en",
+ "published": "2026-12-30T01:07:00+00:00",
+ "created": "2026-12-30T02:44:48+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "345fbfb1d6",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/29/us-news/5-frontier-passengers-being-questioned-after-bogus-reports-of-5-or-6-bombs-aboard-flight-headed-for-nyc-airport/",
+ "title": "飞纽约航班惊现“诈”弹？虚惊一场后5名乘客被带走盘问",
+ "summary": "一架飞往纽约拉瓜迪亚机场的边境航空（Frontier Airlines）航班因虚假的炸弹威胁引发恐慌，所幸飞机安全降落，无人受伤，5名乘客正在接受警方盘问。",
+ "body": [
+  "周二下午，一架从底特律飞往纽约拉瓜迪亚机场（LaGuardia Airport）的边境航空（Frontier Airlines）2652号航班遭遇虚惊一场，机组人员在飞行途中接到关于机上有“5到6枚炸弹”的恐怖报告。",
+  "> “机上可能有5或6枚炸弹，调度中心打电话询问是否有人掌握情况。” —— 航空交通管制音频记录",
+  "虽然机组人员当时就觉得这个威胁不太靠谱，但出于安全考虑，飞行员还是在下午3点半左右安全降落在了拉瓜迪亚机场。美国联邦航空管理局（FAA）证实，飞机落地后被引导停在机场的偏远区域，大批应急人员迅速赶到现场。",
+  "消防部门（FDNY）表示，经过警方仔细搜查，**机上并未发现任何爆炸物**，也没有人员受伤。到下午5点20分左右，行李已被卸下，大部分乘客安全离机。目前当局正在对5名乘客进行盘问，暂未实施逮捕，案件仍在进一步调查中。"
+ ],
+ "tags": [
+  "纽约",
+  "突发新闻",
+  "航空安全",
+  "拉瓜迪亚机场",
+  "虚假炸弹威胁"
+ ],
+ "original_title": "5 Frontier passengers being questioned after bogus reports of ‘5 or 6 bombs’ aboard flight headed for NYC airport",
+ "lang": "en",
+ "published": "2026-12-30T00:08:36+00:00",
+ "created": "2026-12-30T02:45:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

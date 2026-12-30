@@ -1,0 +1,27 @@
+{
+ "key": "349674d785",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+ "title": "AI大佬要接受国会拷问？安全新规反成了科技巨头的护城河？",
+ "summary": "AI领域的顶级CEO们即将迎来新一届民主党领导国会的质询，专家指出这些听证会可能只是政治秀，而新的AI安全法规反而可能通过增加竞争对手的成本来帮助科技巨头。",
+ "body": [
+  "AI行业的顶尖CEO们即将迎来新一届民主党领导的国会听证会，面对可能到来的全新AI安全监管，业内专家的看法两极分化。",
+  "一些专家认为这些听证会不过是“政治秀（political theater）”，但另一些人则指出，更严格的AI安全规定实际上可能会对大公司有利，因为合规成本的提高会直接压制它们的竞争对手。",
+  "> 一些专家认为这只是政治秀，而另一些人则指出新规可能会通过抬高竞争对手的成本来让大公司受益。",
+  "对于关注人工智能发展的海外华人来说，大厂对合规成本的垄断可能会进一步巩固巨头地位，未来的AI生态和相关创业机会也将受到政策风向的深远影响。"
+ ],
+ "tags": [
+  "人工智能",
+  "美国国会",
+  "科技监管",
+  "科技巨头"
+ ],
+ "original_title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+ "lang": "en",
+ "published": "2026-12-29T23:11:00+00:00",
+ "created": "2026-12-30T02:42:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

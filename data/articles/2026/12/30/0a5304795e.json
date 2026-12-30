@@ -1,0 +1,27 @@
+{
+ "key": "0a5304795e",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews",
+ "title": "一个人左右俄乌局势？马斯克成“超级大国”",
+ "summary": "SpaceX创始人马斯克凭借其垄断地位的卫星互联网，在俄乌冲突中展现出巨大影响力，不仅面临俄罗斯威胁，还曾抗衡五角大楼，让各国领导人争相拉拢。",
+ "body": [
+  "特斯拉(Tesla)和SpaceX创始人埃隆·马斯克(Elon Musk)在俄乌冲突中展现出了惊人的个人影响力，甚至被形容为“一个人的超级大国”。凭借其在卫星互联网领域的绝对主导地位，他的一举一动都直接牵动着战局。",
+  "在这场冲突中，这位科技大亨的势力范围已经超越了商业公司边界。他不仅面临来自俄罗斯的直接威胁，还曾公开与美国国防部（五角大楼）的意愿产生分歧，引发全球政坛的广泛关注。",
+  "目前，世界各国的领导人都在极力争取这位科技巨头的青睐。这场由卫星互联网引发的博弈，也让外界重新审视私人资本在现代地缘政治和战争中扮演的角色。"
+ ],
+ "tags": [
+  "埃隆·马斯克",
+  "俄乌冲突",
+  "SpaceX",
+  "卫星互联网",
+  "五角大楼"
+ ],
+ "original_title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
+ "lang": "en",
+ "published": "2026-12-30T02:00:00+00:00",
+ "created": "2026-12-30T02:40:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "f4f36ccff2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+ "title": "科技股回调资金去哪了？亚洲股市靠它们稳住阵脚",
+ "summary": "亚洲股市周三收复部分失地，由于投资者从科技股中撤出并转入防御型股票，市场跌幅有所收窄，美国国债市场也保持稳定。",
+ "body": [
+  "亚洲股市在经历科技股下跌的拖累后，盘中跌幅逐渐收窄。由于投资者将资金从科技板块分流，买盘随即涌入防御型股票，成功抵消了部分科技股带来的下行压力。",
+  "与此同时，作为全球市场风向标之一的美国国债市场在近期波动后也趋于平稳，显示出投资者的恐慌情绪有所降温。",
+  "对海外华人来说，全球资本在科技股与防御型股票之间的频繁切换，往往会直接影响到大家的投资组合与401(k)养老金表现。近期市场板块轮动较快，配置资产时不妨多留心风险分散。"
+ ],
+ "tags": [
+  "全球股市",
+  "科技股",
+  "投资理财",
+  "财经快讯"
+ ],
+ "original_title": "Stocks Pare Losses as Investors Rotate Out of Tech: Markets Wrap",
+ "lang": "en",
+ "published": "2026-12-29T22:20:55+00:00",
+ "created": "2026-12-30T02:42:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

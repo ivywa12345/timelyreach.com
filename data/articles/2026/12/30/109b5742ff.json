@@ -1,0 +1,24 @@
+{
+ "key": "109b5742ff",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
+ "title": "大选刚过不久，莫迪2027年又要迎来关键政治大考？",
+ "summary": "印度总理莫迪在经历几个月前的政治低谷后迎来复苏，他即将在2027年面临关键的选举考验。",
+ "body": [
+  "印度总理纳伦德拉·莫迪（Narendra Modi）正带着几个月前还看似不太可能的政治复苏势头，步入2027年，而他即将迎来一场关键的选举考验。",
+  "此前，莫迪的政治回归之路曾面临诸多质疑，但目前的政治势头出现了戏剧性的变化。不过，2027年的这场选举将是对其执政基础和政治声望的又一次重大检验。"
+ ],
+ "tags": [
+  "印度政治",
+  "莫迪",
+  "国际新闻"
+ ],
+ "original_title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
+ "lang": "en",
+ "published": "2026-12-30T01:00:00+00:00",
+ "created": "2026-12-30T02:45:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

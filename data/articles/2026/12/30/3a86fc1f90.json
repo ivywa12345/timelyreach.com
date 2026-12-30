@@ -1,0 +1,26 @@
+{
+ "key": "3a86fc1f90",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_opinion",
+ "title": "2027年会变成啥样？这群学生的大胆预测亮了",
+ "summary": "华尔街日报邀请学生们对2027年的世界做出预测，内容涵盖AI奇点、中东和平等重大议题。",
+ "body": [
+  "最近，华尔街日报让一向脑洞大开的学生们来当回“预言家”，预测一下几年后的2027年世界会变成什么样。虽然未来充满未知，但年轻人关注的焦点可一点都不含糊。",
+  "从科技突破到国际局势，这些未来的弄潮儿们给出了一系列让人意想不到的答案。无论是科技圈热议的奇点降临，还是牵动全球神经的中东局势，都成了他们讨论的热门话题。",
+  "对于身处海外、格外关注科技发展和国际局势的华人来说，年轻一代的这些视角也许能让我们提前嗅到未来几年的时代风向，无论是对职场规划还是日常生活，都挺有启发。"
+ ],
+ "tags": [
+  "未来预测",
+  "人工智能",
+  "学生眼光",
+  "国际局势"
+ ],
+ "original_title": "What Will 2027 Bring? Students Make Their Predictions",
+ "lang": "en",
+ "published": "2026-12-29T22:53:00+00:00",
+ "created": "2026-12-30T02:41:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

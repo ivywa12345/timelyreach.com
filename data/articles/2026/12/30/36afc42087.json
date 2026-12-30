@@ -1,0 +1,26 @@
+{
+ "key": "36afc42087",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+ "title": "年末行情有点冷！美债收益率飙升，美股节前集体回调",
+ "summary": "在年末最后一个交易周，由于美债收益率走高且市场交易清淡，美国股市出现下跌。",
+ "body": [
+  "年底想偷个懒过个好节，结果美股先泼了一盆冷水。在年底的最后关头，由于美债收益率的走高，加上大家都忙着过节导致市场交易非常冷清，美国股市在这一周迎来了下跌。",
+  "根据《华尔街日报》记者 Katherine Hamilton 的报道，由于目前正处于年终岁尾的假期，华尔街的交易量本来就处于较低水平。在这种交投清淡的背景下，美国国债收益率的上升直接给股市带来了压力，导致主要股指纷纷下挫。",
+  "对于咱们海外华人来说，年末金融市场的这种波动提醒大家，即使在假期期间，资产配置也需要保持警惕。尤其是关注退休账户或股票投资的朋友，随时留意利率变化对投资组合的影响，才能让自己的钱袋子更安心过年。"
+ ],
+ "tags": [
+  "美股",
+  "美债收益率",
+  "华尔街",
+  "海外理财"
+ ],
+ "original_title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+ "lang": "en",
+ "published": "2026-12-29T21:35:00+00:00",
+ "created": "2026-12-30T02:42:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
