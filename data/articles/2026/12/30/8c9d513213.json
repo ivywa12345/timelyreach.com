@@ -1,0 +1,32 @@
+{
+ "key": "8c9d513213",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/technology/spacex-accused-training-grok-claude-self-policing-report",
+ "title": "被指偷师竞争对手！马斯克怒骂《纽约时报》：地球上最烂的破纸巾",
+ "summary": "埃隆·马斯克（Elon Musk）在社交媒体上公开痛骂《纽约时报》，此前该媒体报道称SpaceX曾偷偷使用竞争对手Anthropic的Claude模型来训练自己的Grok，并引发股价一度下跌。双方实则存在高达千亿美元级别的租约合作，关系十分微妙。",
+ "body": [
+  "近日，《纽约时报》（The New York Times）爆料称，埃隆·马斯克旗下的SpaceX曾暗中利用人工智能公司Anthropic的Claude模型来训练其Grok聊天机器人。面对这篇匿名消息源的报道，马斯克在X平台上大发雷霆，直接炮轰其为“地球上有史以来最烂的破纸受气包”，并称其完全“负面信誉”。",
+  "## 纠缠一年与百亿租约",
+  "根据《纽约时报》的报道以及两家公司过去一年的“猫鼠游戏”记录，双方的关系在合作与竞争间摇摆：",
+  "- 1月：Anthropic切断了SpaceX的AI部门权限，工程师随后通过个人账号和第三方服务继续访问Claude。\n- 4月：SpaceX同意向Anthropic租赁计算能力，工程师重新获得Claude访问权限。\n- 11月：在Anthropic高层发现疑似“蒸馏”（distillation）行为并交涉后，SpaceX主动切断了员工权限，特斯拉则在几天后恢复访问。\n- 12月：SpaceX禁止大多数员工使用OpenAI的模型，并警告违规者将面临纪律处分。",
+  "值得注意的是，这两家公司不仅在AI技术上有摩擦，在商业上还是巨额房东与租客的关系。根据Anthropic的IPO文件显示，待所有计算能力交付后，SpaceX的数据中心租赁费用约为 **每月31亿美元**，到2029年的合同承诺金额高达 **1205亿美元**。",
+  "> “纽约时报是地球上有史以来最烂的破纸受气包，它只配得上负面信誉。” —— 埃隆·马斯克（Elon Musk）",
+  "## 媒体乌龙与后续影响",
+  "在这篇报道发布后仅几分钟，彭博终端（Bloomberg Terminal）曾发出快讯称“Anthropic上个月切断了SpaceX和特斯拉的访问”，导致SpaceX盘中股价一度下跌2%。随后证实，其实是SpaceX主动自查并切断了员工权限。目前，双方这份千亿级租赁合同的命运仍然扑朔迷离，而《纽约时报》也在三周前刚起诉了SpaceX的AI部门，要求销毁相关Grok模型。"
+ ],
+ "tags": [
+  "埃隆马斯克",
+  "SpaceX",
+  "Anthropic",
+  "纽约时报",
+  "人工智能"
+ ],
+ "original_title": "'Worst Piece Of Sh*t Rag Ever': Musk Rages After NYT Hit-Piece On SpaceX",
+ "lang": "en",
+ "published": "2026-12-30T17:44:18+00:00",
+ "created": "2026-12-30T18:08:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "38cdb87433",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+ "title": "国会变天！民主党准备对华尔街重拳出击了？",
+ "summary": "民主党即将在国会掌权，正计划针对信用卡、私募股权和住房等领域采取一系列监管行动。",
+ "body": [
+  "随着民主党即将掌控国会，他们正摩拳擦掌准备对华尔街采取一系列监管动作，重点盯上了信用卡、私募股权和住房等领域。",
+  "据《华尔街日报》报道，这些即将出台的政策可能会对金融市场和相关行业产生深远影响。民主党议员们认为，有必要通过立法和行政手段来限制这些行业的一些做法，以保护普通民众的利益。",
+  "对于身在海外的华人来说，华尔街的政策变动往往会直接或间接地影响到大家的钱包、投资以及整体经济环境。我们将持续关注这些监管措施的后续进展，看看它们最终会如何落地。"
+ ],
+ "tags": [
+  "华尔街",
+  "民主党",
+  "美国国会",
+  "金融监管",
+  "经济动态"
+ ],
+ "original_title": "How the Democrats Plan to Level Their Sights on Wall Street",
+ "lang": "en",
+ "published": "2026-12-30T16:29:00+00:00",
+ "created": "2026-12-30T18:04:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

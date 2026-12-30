@@ -1,0 +1,25 @@
+{
+ "key": "4ce299d75c",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
+ "title": "南非兰特撑不住了！兑美元汇率跌至16个月来最低",
+ "summary": "受美联储可能继续加息推动，美元持续走强，南非兰特兑美元汇率跌破18关口，创下16个月来的新低。",
+ "body": [
+  "受美元走强影响，南非货币兰特近日遭遇重挫，兑美元汇率跌破 **18兰特兑1美元** 的大关，这也是该汇率在过去一年多的时间里首次跌破这一水平。",
+  "这次兰特贬值的直接背景是美国货币政策的走向。由于市场普遍押注美国联邦储备委员会（Federal Reserve，简称美联储）未来将进一步加息，美元指数近期不断走高，进而对包括南非兰特在内的多国货币造成了明显的下行压力。"
+ ],
+ "tags": [
+  "南非兰特",
+  "美元汇率",
+  "美联储加息",
+  "外汇市场"
+ ],
+ "original_title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+ "lang": "en",
+ "published": "2026-12-30T16:51:28+00:00",
+ "created": "2026-12-30T18:11:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

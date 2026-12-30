@@ -1,0 +1,27 @@
+{
+ "key": "6bd489b2a8",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+ "title": "金价撑不住了？美元创21个月新高，大家都在等美联储放风",
+ "summary": "由于美元指数强势走高并触及21个月新高，黄金期货价格近期出现回落，市场正密切关注美联储即将公布的12月会议纪要以寻找降息线索。",
+ "body": [
+  "如果你最近在关注投资，可能会发现黄金价格有点疲软。由于美元汇率一路走强，创下了**21个月新高**，导致以美元计价的黄金期货价格失去了上涨动力，近期盘中录得下跌。",
+  "目前整个贵金属市场都在屏息凝神，等待美联储（Federal Reserve）公布12月份的货币政策会议纪要。大家最关心的就是里面的字里行间能透露出未来利率走向的蛛丝马迹，从而判断接下来是降息还是继续高息。",
+  "对于咱们海外华人来说，美元走强虽然出国旅游换汇可能更划算点，但放在高利率和汇率波动的背景下，无论是房贷利率还是手头闲钱的理财配置，都还得继续绷紧神经，看紧自己的钱包。"
+ ],
+ "tags": [
+  "黄金价格",
+  "美元汇率",
+  "美联储",
+  "投资理财",
+  "海外华人"
+ ],
+ "original_title": "Gold Futures Lose Ground As U.S. Dollar Gains",
+ "lang": "en",
+ "published": "2026-12-30T16:58:00+00:00",
+ "created": "2026-12-30T18:11:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

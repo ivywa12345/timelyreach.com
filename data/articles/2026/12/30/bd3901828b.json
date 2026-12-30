@@ -1,0 +1,25 @@
+{
+ "key": "bd3901828b",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/what-would-we-do-without-weapons-experts-390bf8b6?mod=rss_opinion",
+ "title": "军火商也来凑热闹？聊聊古巴军火库那点事儿",
+ "summary": "华尔街日报专栏文章关注了一家军火商如何参与到媒体对古巴军火库的讨论中。",
+ "body": [
+  "最近媒体对古巴军火库的讨论越来越热闹，连军火制造商都忍不住下场参与了。这让人不禁思考，如果没有这些武器专家，我们面对复杂的国际军情时到底该怎么分析？",
+  "华尔街日报（Wall Street Journal）专栏作家詹姆斯·弗里マン（James Freeman）近期撰文指出，随着相关话题持续发酵，外界对古巴军事装备的关注度不断升温，军火商的视角也为这场媒体讨论提供了新的切入点。"
+ ],
+ "tags": [
+  "古巴",
+  "军火商",
+  "国际军事",
+  "媒体讨论"
+ ],
+ "original_title": "What Would We Do Without Weapons Experts?",
+ "lang": "en",
+ "published": "2026-12-30T16:54:00+00:00",
+ "created": "2026-12-30T18:04:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

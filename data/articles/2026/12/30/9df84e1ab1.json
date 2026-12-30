@@ -1,0 +1,29 @@
+{
+ "key": "9df84e1ab1",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology",
+ "title": "Meta AI一把手“翻车”：竟然公开嘲讽人类？",
+ "summary": "Meta的AI首席科学家因其关于人类的负面言论引发争议，本人随后紧急道歉。",
+ "body": [
+  "Meta公司负责AI业务的高管最近摊上事了。据《华尔街日报》（The Wall Street Journal）报道，Meta的AI首席科学家Alexandr Wang因为此前发表的一番针对人类的贬低性言论，在社交媒体和业内遭到了猛烈抨击。",
+  "面对舆论的压力，Alexandr Wang迅速作出回应，承认自己当时的言论“非常愚蠢且完全错误”。目前，Meta官方一直在公开场合反复强调，他们研发AI的初衷是赋予个人和企业更强的生产力，而不是取代或贬低人类。",
+  "## 争议背后的技术冷思考",
+  "- 此次事件引发了外界对于AI领军人物价值观的广泛讨论。\n- 尽管Meta公司一直试图展现AI的正面社会价值，但高管的不当言论显然给这种品牌形象抹了黑。\n- 这次风波再次提醒在美华人：在AI技术突飞猛进的时代，技术伦理和开发者立场同样值得关注。",
+  "> Alexandr Wang表示：“我所使用的语言完全是愚蠢且错误的。”"
+ ],
+ "tags": [
+  "Meta",
+  "人工智能",
+  "AI伦理",
+  "Alexandr Wang",
+  "科技新闻"
+ ],
+ "original_title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
+ "lang": "en",
+ "published": "2026-12-30T16:44:00+00:00",
+ "created": "2026-12-30T18:07:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

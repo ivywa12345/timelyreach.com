@@ -1,0 +1,29 @@
+{
+ "key": "7329d8eb06",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/how-ukraine-became-a-testing-ground-for-ai-therapists-560e1764?mod=rss_Technology",
+ "title": "战火下的心理自救：乌克兰人为什么迷上AI心理医生？",
+ "summary": "乌克兰人正利用人工智能聊天机器人来应对战争带来的心理创伤，将其作为一种新的心理疏导工具。",
+ "body": [
+  "面对战争带来的巨大心理压力，不少乌克兰人开始通过人工智能聊天机器人来寻求心理疏导，缓解战时创伤。",
+  "## 战争催生的新需求",
+  "长期的战乱给当地民众的心理健康造成了沉重负担，传统的心理医疗资源往往难以满足庞大的需求，这促使人们转向使用AI工具来应对精神压力。",
+  "## 科技如何帮人疗伤",
+  "虽然AI无法完全替代专业的心理医生，但这种随时随地的陪伴和对话方式，为许多身处焦虑和痛苦中的乌克兰人提供了一个便捷的倾诉出口。",
+  "对于海外华人读者来说，这也反映出AI技术在应对突发危机和心理健康支持方面，正展现出越来越实际的应用价值。"
+ ],
+ "tags": [
+  "乌克兰战争",
+  "人工智能",
+  "心理健康",
+  "海外视角"
+ ],
+ "original_title": "How Ukraine Became a Testing Ground for AI Therapists",
+ "lang": "en",
+ "published": "2026-12-30T17:08:00+00:00",
+ "created": "2026-12-30T18:04:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

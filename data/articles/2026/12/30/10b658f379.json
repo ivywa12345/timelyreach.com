@@ -1,0 +1,25 @@
+{
+ "key": "10b658f379",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/malaysia-s-umno-delays-decision-on-future-in-anwar-government",
+ "title": "马来西亚政坛要变天？安华政府盟友突然推迟去留决定",
+ "summary": "马来西亚总理安华的关键执政盟友巫统将去留决定推迟至明年1月，令该国政治局势继续充满变数。",
+ "body": [
+  "马来西亚总理安华（Anwar Ibrahim）的执政地位迎来新变数，其关键联合阵营中的重要成员——马来民族统一机构（巫统，UMNO）宣布，将就是否继续留在现政府的决定**推迟到明年1月**再做讨论，这也让该国的政治不确定性进一步延长。",
+  "作为安华政府的重要联盟伙伴，巫统原本需要对未来的政治走向给出明确态度。然而此次延期意味着，政坛的观望情绪还将持续几个月，各方势力的博弈也将继续发酵。"
+ ],
+ "tags": [
+  "马来西亚政治",
+  "安华政府",
+  "巫统",
+  "东南亚政局"
+ ],
+ "original_title": "Malaysia’s UMNO Delays Decision on Future in Anwar Government",
+ "lang": "en",
+ "published": "2026-12-30T16:35:43+00:00",
+ "created": "2026-12-30T18:08:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

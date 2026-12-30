@@ -1,0 +1,25 @@
+{
+ "key": "b11bd587cf",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews",
+ "title": "阿联酋官方爆猛料：迪拜航空袭击案副驾驶拍了效忠基地组织视频",
+ "summary": "阿联酋检察官表示，在迪拜航空袭击未遂事件前，涉案副驾驶曾拍摄视频宣称对袭击负责并赞美基地组织。",
+ "body": [
+  "阿联酋官方近日披露了一起令人震惊的航空安全案件细节，根据检察官的描述，涉嫌参与袭击的迪拜航空（FlyDubai）副驾驶在企图劫机前曾拍摄视频，公开赞美基地组织并宣称对袭击负责。",
+  "这起事件引发了国际社会对航空安全的广泛关注。目前，相关部门正在对这起未遂袭击事件的背景、嫌疑人的极端化过程以及是否还有同谋展开深入调查。"
+ ],
+ "tags": [
+  "迪拜航空",
+  "阿联酋",
+  "航空安全",
+  "基地组织"
+ ],
+ "original_title": "U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda",
+ "lang": "en",
+ "published": "2026-12-30T13:31:00+00:00",
+ "created": "2026-12-30T18:04:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

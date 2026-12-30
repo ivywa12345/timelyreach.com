@@ -1,0 +1,27 @@
+{
+ "key": "4d8045d868",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-touts-new-round-of-peace-talks-with-kyiv-after-trump-call",
+ "title": "特朗普电话刚打完，俄乌就要在阿布扎比重启和谈？",
+ "summary": "俄罗斯总统普京的一名助手周三透露，俄乌双方可能于1月在阿布扎比举行新一轮和平谈判。与此同时，双方正交换更多战俘并准备迎接短暂的新年停火。",
+ "body": [
+  "普京的一名助手本周三表示，俄罗斯与乌克兰的新一轮和平谈判最快可能于**明年1月**在阿布扎比（Abu Dhabi）举行。",
+  "这一消息是在俄乌双方刚刚进行了新一轮战俘交换，并准备实施短暂的新年停火背景下释放出来的。此前，双方刚刚与美国当选总统特朗普（Donald Trump）通了电话。",
+  "这场持续的冲突牵动着无数海外华人的心，无论是能源价格、通货膨胀还是地缘政治走向，都与我们的日常生活息息相关。如果和谈能取得实质性进展，对全球经济无疑是一个积极的信号。我们将持续关注后续发展。"
+ ],
+ "tags": [
+  "俄乌冲突",
+  "和平谈判",
+  "特朗普",
+  "俄罗斯",
+  "乌克兰"
+ ],
+ "original_title": "Russia Touts New Round of Peace Talks With Kyiv After Trump Call",
+ "lang": "en",
+ "published": "2026-12-30T16:54:36+00:00",
+ "created": "2026-12-30T18:05:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

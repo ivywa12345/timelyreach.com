@@ -1,0 +1,25 @@
+{
+ "key": "68fe26bb41",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
+ "title": "德州独立牛肉厂项目停工，独立养殖户为何宁愿投奔泰森？",
+ "summary": "德州一家在建的独立牛肉厂宣布暂停，养殖户们转而将有限的牛只送往泰森食品，这凸显了特朗普政府在挑战美国肉类巨头时面临的重重困难。",
+ "body": [
+  "彭博社（Bloomberg）报道称，德克萨斯州一家正在建设中的独立牛肉加工厂项目目前已被迫搁置。由于当地养殖户将有限的牛只转向了现有的泰森食品公司（Tyson Foods Inc.）设施，该独立项目难以为继，这也反映出新一届政府在打破肉类巨头垄断地位时面临的巨大挑战。"
+ ],
+ "tags": [
+  "德州牛肉厂",
+  "泰森食品",
+  "美国农业",
+  "供应链",
+  "通货膨胀"
+ ],
+ "original_title": "Independent Texas Beef Plant on Hold as Ranchers Turn to Tyson",
+ "lang": "en",
+ "published": "2026-12-30T17:37:02+00:00",
+ "created": "2026-12-30T18:05:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

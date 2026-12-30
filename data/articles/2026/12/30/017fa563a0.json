@@ -1,0 +1,25 @@
+{
+ "key": "017fa563a0",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/30/why-frances-choice-matters-for-all-of-europe",
+ "title": "法国大选这步棋，为什么全欧洲都在捏把汗？",
+ "summary": "法国政坛的中间派面临严峻抉择，如果无法团结选出单一候选人，恐怕会在接下来的选举中全盘皆输，这也将对整个欧洲的政局产生深远影响。",
+ "body": [
+  "最近《经济学人》（The Economist）分析了法国目前的政治局势，指出拥挤的政治中间派必须选出一个单一候选人，否则所有人都会面临失败的结局。",
+  "从目前的形势来看，法国政坛的中间派力量显得十分分散。如果不改变这种内耗的状态，不仅中间派自身的政治前途堪忧，还将直接影响到法国乃至整个欧洲的稳定与走向。这也给所有关注欧洲政局的人敲响了警钟，政客们的妥协和团结往往决定着政局的最终走向。"
+ ],
+ "tags": [
+  "法国政治",
+  "欧洲局势",
+  "经济学人",
+  "大选风向"
+ ],
+ "original_title": "Why France’s choice matters for all of Europe",
+ "lang": "en",
+ "published": "2026-12-30T13:58:07+00:00",
+ "created": "2026-12-30T18:07:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

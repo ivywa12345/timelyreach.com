@@ -1,0 +1,26 @@
+{
+ "key": "f14b369aa2",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/30/poor-countries-are-no-longer-starved-of-energy",
+ "title": "穷国缺电成历史？靠的竟然是便宜绿能和自由企业",
+ "summary": "根据《经济学人》报道，得益于廉价的可再生能源和自由企业的发展，穷国长期缺电的困境正在迎来转机。",
+ "body": [
+  "长期以来饱受缺电困扰的穷国，如今迎来了能源供应的重大转机，这背后的核心推动力正是越来越便宜的可再生能源以及自由企业的蓬勃发展。",
+  "过去，许多发展中国家由于资金短缺和基础设施落后，难以建立庞大的传统电网来满足国民需求。而近年来，随着太阳能等绿色能源成本的大幅下降，加上市场化企业的灵活运作，让偏远和贫困地区有了绕过传统电网、直接用上电的可能。",
+  "这一变化不仅改善了当地居民的基本生活条件，也为当地的小微企业和经济发展注入了新的活力，让更多人能够接入现代能源网络。"
+ ],
+ "tags": [
+  "海外观察",
+  "新能源",
+  "全球经济",
+  "经济学人"
+ ],
+ "original_title": "Poor countries are no longer starved of energy",
+ "lang": "en",
+ "published": "2026-12-30T13:58:07+00:00",
+ "created": "2026-12-30T18:05:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "55fcf97920",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+ "title": "美股又跌了！科技股遭血洗，AI泡沫要破？",
+ "summary": "周三美国股市继续下跌，受英伟达、Meta等科技巨头拖累，市场对AI相关投资的回报产生担忧。不过油价因供应增加而下跌，未来有望缓解通胀压力。",
+ "body": [
+  "周三美国股市延续跌势，主要是被英伟达（Nvidia Corp.）和Meta平台（Meta Platforms Inc.）等科技巨头拉低，且在假期缩短的交易周里，市场交易量整体偏淡。",
+  "## AI担忧情绪升温",
+  "近期市场对人工智能（AI）相关投入的担忧情绪正在加剧，直接导致多只重磅科技股下挫，拖累大盘表现。",
+  "## 油价下跌带来好消息",
+  "- 国际油价出现下滑\n- 主要由于石油供应量上升\n- **有望为未来缓解通胀压力**释放积极信号",
+  "> 市场分析指出，科技股的回调反映了投资者对高估值和AI变现能力的重新审视。"
+ ],
+ "tags": [
+  "美股",
+  "科技股",
+  "英伟达",
+  "AI泡沫",
+  "通胀"
+ ],
+ "original_title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
+ "lang": "en",
+ "published": "2026-12-30T12:48:36+00:00",
+ "created": "2026-12-30T18:08:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

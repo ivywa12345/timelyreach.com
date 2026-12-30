@@ -1,0 +1,26 @@
+{
+ "key": "a5c5e45674",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
+ "title": "美国原油库存意外暴增！油价又要坐过山车了？",
+ "summary": "美国能源信息署（EIA）数据显示，上周美国商业原油库存大幅增加500万桶，与分析师预期的下降形成巨大反差。",
+ "body": [
+  "根据《华尔街日报》专栏作家 Anthony Harrup 的报道，美国能源信息署（EIA）最新公布的数据显示，上周美国商业原油库存大幅增加了 **500万桶**。",
+  "在此之前，华尔街分析师们原本预测原油库存会减少90万桶。这次数据不仅没有下降，反而逆势大增，数据表现与市场预期背道而驰，引发了市场的广泛关注。",
+  "对于关注油价走向的海外华人来说，原油库存的大幅攀升往往会直接传导至加油站的油价。近期准备加油或者关注出行成本的朋友，可以多留意一下当地油价的波动情况。"
+ ],
+ "tags": [
+  "美国经济",
+  "原油库存",
+  "能源市场",
+  "油价动态"
+ ],
+ "original_title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+ "lang": "en",
+ "published": "2026-12-30T16:11:00+00:00",
+ "created": "2026-12-30T18:12:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
