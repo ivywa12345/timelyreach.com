@@ -1,0 +1,27 @@
+{
+ "key": "8aa1c3a524",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
+ "title": "天天喊着向富人征税，华尔街是怎么帮有钱人护住钱包的？",
+ "summary": "从纽约市政厅到国会山，“向富人征税”的呼声越来越高，而华尔街已经迅速催生出一个专门帮富人避税的新产业。",
+ "body": [
+  "在美国的“蓝潮”地区，从地方政府到联邦层面，政客们对富人的征税力度正在不断加大。不过，就在“向富人征税”的政治氛围日益浓厚的同时，华尔街也迅速崛起了一个全新的行业，专门帮助富裕投资者保护他们的资产。",
+  "根据彭博社报道，随着增税呼声的高涨，这类金融服务和资产保护方案的需求正在呈现爆发式增长。华尔街的金融机构和专业顾问们已经准备好了各种工具，帮助高净值人群应对潜在的税收冲击，保住自己的财富。",
+  "对于关注美国税务走向的华人来说，税收政策的变化往往直接关系到个人资产的规划与配置。随着各地政府对高收入群体的盯着越来越紧，如何合法合规地进行财富管理，已经成了许多富裕家庭不得不面对的现实问题。"
+ ],
+ "tags": [
+  "华尔街",
+  "富人税",
+  "财富管理",
+  "美国经济",
+  "税务规划"
+ ],
+ "original_title": "How Wealthy Investors Protect Their Money From Calls to Tax the Rich",
+ "lang": "en",
+ "published": "2026-12-30T11:00:28+00:00",
+ "created": "2026-12-30T11:54:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

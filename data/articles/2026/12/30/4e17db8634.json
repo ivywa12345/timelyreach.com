@@ -1,0 +1,25 @@
+{
+ "key": "4e17db8634",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+ "title": "金价连跌两天后稳住了！全市场都在等美联储的底牌",
+ "summary": "在经历了两连跌之后，国际金价暂时企稳，投资者都在屏息等待美联储会议纪要的发布，以寻找未来利率走向的线索。",
+ "body": [
+  "在经历了连续两天的下跌之后，国际黄金价格终于在周二暂时稳住了阵脚。目前，整个金融市场都处于谨慎观望状态，大家都在等待美国联邦储备委员会（US Federal Reserve）最新公布的会议纪要，希望能从中摸清未来利率政策的底牌。",
+  "这次的会议纪要至关重要，它很可能会直接左右市场对接下来降息或加息的预期，从而引发资产价格的大幅波动。对于咱们海外华人来说，美联储的利率决策直接牵动着大家的钱包，不仅影响房贷、车贷利息，也关系到投资理财的收益。我们会持续关注会议纪要落地后的市场反应。"
+ ],
+ "tags": [
+  "黄金",
+  "美联储",
+  "利率",
+  "财经新闻"
+ ],
+ "original_title": "Gold Steadies as Traders Look to Fed Minutes for Clues on Rates",
+ "lang": "en",
+ "published": "2026-12-29T23:32:32+00:00",
+ "created": "2026-12-30T11:52:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

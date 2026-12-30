@@ -1,0 +1,31 @@
+{
+ "key": "e3fba8dc62",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+ "title": "主打安全的Anthropic翻车了？私自收集电脑数据引发信任危机",
+ "summary": "AI新星Anthropic近期被曝在未提前通知的情况下，通过桌面端软件偷偷收集用户设备数据，引发了广大用户和业内专家的强烈不满。虽然官方解释这是为了打击倒卖账号的黄牛，且已停止测试并承诺销毁数据，但这波“偷跑”操作无疑让其一直标榜的安全形象大打折扣。",
+ "body": [
+  "AI大厂Anthropic最近遇上了麻烦。根据CNBC等媒体报道，该公司旗下的桌面应用Claude Desktop在12月中旬曾进行了一项未公开的测试，偷偷收集了部分用户的设备数据。消息一出，许多忠实用户直呼要“脱粉”，甚至有人表示正在考虑换掉常用的AI工具。",
+  "## 偷跑测试为哪般",
+  "这次惹众怒的测试从去年12月15日一直持续到27日，覆盖了不到10%的免费版和付费版Claude Desktop用户。Anthropic对此解释称，此举是为了打击批量注册假账号并倒卖访问权限的黄牛。测试收集的信息包括设备硬盘是否加密、是否使用VPN等，官方强调并没有读取用户的聊天记录或文档。",
+  "但用户们并不买账。文化经纪公司CultureAgent创始人凯尔·马克（Kyle Mack）直言自己考虑更换主力AI提供商。知名网络安全公司CrowdStrike首席执行官乔治·库尔茨（George Kurtz）也在社交媒体X上发文吐槽：“**信任，积累起来论滴，失去却按桶算。**”就连竞争对手OpenAI的产品负责人蒂博·索蒂（Thibault Sottiaux）也忍不住发文调侃，称自家还没想过要发“间谍软件”。",
+  "> “事后才告诉我你没收集什么，这根本无法解释为什么你一开始就有能力收集这些数据。”\n> ——企业AI治理平台ExecLayer CEO 詹姆斯·贝顿（James Benton）",
+  "## 信任危机动摇根基",
+  "对于一直靠“注重安全”在企业和政府市场上安身立命的Anthropic来说，这次风波算是一次不小的公关危机。这并非他们第一次被抓包，此前其代码就被安全研究人员发现曾悄悄监控中国用户。专家指出，虽然大厂有理由打击账号滥用，但这种不打招呼的“暗中操作”极易透支用户信任。对海外华人朋友和打工人来说，随着越来越多AI工具被授权访问本地文件和敏感数据，如何确保隐私不被过度采集、保护好自己的数字资产，已经成了不能忽视的安全隐患。"
+ ],
+ "tags": [
+  "Anthropic",
+  "Claude",
+  "AI隐私",
+  "数据安全",
+  "海外科技"
+ ],
+ "original_title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+ "lang": "en",
+ "published": "2026-12-30T10:31:09+00:00",
+ "created": "2026-12-30T11:55:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

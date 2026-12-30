@@ -1,0 +1,27 @@
+{
+ "key": "65dfd9ae17",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/pope-leo-urges-us-cuba-talks-to-spare-island-s-population",
+ "title": "教皇发话了！呼吁美古赶紧坐下来谈",
+ "summary": "教皇利奥十四世（Pope Leo XIV）公开呼吁美国与古巴展开对话，以避免给岛上民众带来更多苦难，这也是美国发动空袭后他首次就该问题表态。",
+ "body": [
+  "在美古紧张局势持续升级之际，宗教界领袖坐不住了。教皇利奥十四世（Pope Leo XIV）近日公开呼吁华盛顿和哈瓦那（Havana）进行对话，核心目的就是为了保护古巴普通民众，让他们免受更多艰难困苦的折磨。",
+  "这也是自从美国采取空袭行动以来，教皇首次就美古关系公开发声。此前，两国的冲突已经引发了国际社会的广泛担忧，尤其是当地民众的生活因制裁和军事行动受到严重冲击。",
+  "对于远在海外的华人来说，美洲地缘政治的动荡虽然看似遥远，但往往会牵动地区安全、移民政策以及能源市场的神经。我们将持续关注事态发展，看看双方后续是否会响应教皇的呼吁。"
+ ],
+ "tags": [
+  "教皇",
+  "美国",
+  "古巴",
+  "地缘政治",
+  "国际新闻"
+ ],
+ "original_title": "Pope Leo Urges US-Cuba Talks to Spare Island’s Population",
+ "lang": "en",
+ "published": "2026-12-30T10:57:21+00:00",
+ "created": "2026-12-30T11:53:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

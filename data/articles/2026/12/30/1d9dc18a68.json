@@ -1,0 +1,27 @@
+{
+ "key": "1d9dc18a68",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
+ "title": "华尔街又要迎来数万亿美元的新发债券狂潮？",
+ "summary": "华尔街再次面临数万亿美元的新债券发行压力，相关投资与财富管理分析备受关注。",
+ "body": [
+  "华尔街正面临着一项巨大的挑战，未来将有数万亿美元的新证券和债券投入市场，这对整个金融圈和投资界来说都不是小事。",
+  "根据《华尔街日报》的报道，这波新发债券和资产规模极其庞大，直接关系到市场的资金流向以及各大机构的财富管理策略。",
+  "对于关注理财和资产配置的海外华人来说，市场的大规模变动往往会影响利率走势和投资回报，值得我们在做资产规划时密切留意。"
+ ],
+ "tags": [
+  "华尔街",
+  "金融市场",
+  "债券发行",
+  "财富管理",
+  "投资理财"
+ ],
+ "original_title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
+ "lang": "en",
+ "published": "2026-12-30T11:31:00+00:00",
+ "created": "2026-12-30T11:55:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "a1a893517a",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/leaders/2026/12/30/change-in-cuba-requires-patience-donald-trump-has-none",
+ "title": "特朗普对古巴完全没耐心？外媒：接下来的两年悬了！",
+ "summary": "经济学人分析指出，古巴的改变需要极大的耐心，但特朗普显然缺乏耐心，其采取的强硬手段给未来两年的局势发出了令人担忧的信号。",
+ "body": [
+  "近日，《经济学人》发表了一篇关于古巴局势与美国政策的评论文章，指出古巴的变革本就需要时间与耐心，但美国当选总统唐纳德·特朗普（Donald Trump）显然没有这个耐性。",
+  "文章提到，特朗普近期针对古巴采取的过激行动，向外界释放了一个令人担忧的信号，让人不得不为主政接下来的两年捏一把冷汗，美古关系可能再度迎来寒冬。"
+ ],
+ "tags": [
+  "古巴",
+  "特朗普",
+  "美国政治",
+  "国际新闻"
+ ],
+ "original_title": "Change in Cuba requires patience. Donald Trump has none",
+ "lang": "en",
+ "published": "2026-12-30T09:06:20+00:00",
+ "created": "2026-12-30T11:53:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

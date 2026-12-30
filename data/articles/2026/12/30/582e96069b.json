@@ -1,0 +1,26 @@
+{
+ "key": "582e96069b",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+ "title": "大手笔！日本三井住友砸57亿美元拿下印度银行控股权",
+ "summary": "日本三井住友金融集团（SMFG）同意以5.7亿美元收购印度 Yes Bank 的控股权，这是该日本金融巨头在印度的重大扩张，也是印度金融史上最大规模的外资投资。",
+ "body": [
+  "日本金融巨头三井住友金融集团（Sumitomo Mitsui Financial Group Inc.，简称 SMFG）近日达成了一项重磅交易，同意收购印度 Yes Bank 公司的控股权，交易规模高达 **57亿美元**。",
+  "这不仅是三井住友在印度市场的一次大规模扩张，同时也创下了印度金融行业历史上**最大规模的外资投资**纪录。",
+  "近年来，印度经济展现出强劲的增长势头，吸引了大量国际资本的目光。此次日本大型金融机构重金入局，显示出海外资本对印度银行业未来发展潜力的强烈信心。"
+ ],
+ "tags": [
+  "日本经济",
+  "印度市场",
+  "金融并购",
+  "三井住友"
+ ],
+ "original_title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+ "lang": "en",
+ "published": "2026-12-30T10:00:32+00:00",
+ "created": "2026-12-30T11:53:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

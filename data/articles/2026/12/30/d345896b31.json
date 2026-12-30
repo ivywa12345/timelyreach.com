@@ -1,0 +1,27 @@
+{
+ "key": "d345896b31",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+ "title": "卡了多年隐形战机买卖，土耳其这次终于把俄制导弹运走了？",
+ "summary": "土耳其决定运走曾导致其被F-35项目除名的俄制S-400防空导弹系统，这一举动有望缓解华盛顿与安卡拉之间多年的紧张关系。",
+ "body": [
+  "因为买了俄罗斯的防空系统而被美国踢出F-35战斗机项目的土耳其，最近有了新动作。据华尔街日报报道，土耳其已经开始运出这款曾引发巨大争议的俄制S-400导弹系统。",
+  "## 跨大西洋的多年僵局",
+  "这背后的核心矛盾已经持续了多年。华盛顿和安卡拉一直因为土耳其拥有这套俄制S-400导弹系统而摩擦不断。美国认为这会对F-35隐形战机造成安全威胁，因此直接对土耳其实施了制裁并取消了其战机买家资格。这次的最新决定，标志着双方在解决这一棘手问题上迈出了实质性的一步。"
+ ],
+ "tags": [
+  "土耳其",
+  "俄罗斯",
+  "美国",
+  "F-35",
+  "军事外交"
+ ],
+ "original_title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+ "lang": "en",
+ "published": "2026-12-30T10:56:00+00:00",
+ "created": "2026-12-30T11:50:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

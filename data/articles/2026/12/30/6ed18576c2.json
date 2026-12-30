@@ -1,0 +1,25 @@
+{
+ "key": "6ed18576c2",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/states-population-census-reapportionment-ff0b3bd5?mod=rss_opinion",
+ "title": "人口大挪移！美国这几个州要丢国会席位了",
+ "summary": "根据最新人口普查趋势，民主党主导的州将净失8个众议院席位。",
+ "body": [
+  "根据《华尔街日报》（Wall Street Journal）编辑委员会的最新分析，基于美国人口普查（Census）的最新趋势，民主党执政的州未来将面临政治版图缩水，净失 **8个** 众议院席位。",
+  "这不仅关乎各州的纸面实力，更将直接影响未来的美国总统大选走向以及国会山的力量对比，对于关注美国政治走向的海外华人来说，这也是观察税收、政策风向的重要风向标。"
+ ],
+ "tags": [
+  "美国政治",
+  "人口普查",
+  "国会席位",
+  "民主党"
+ ],
+ "original_title": "U.S. Migration and Its Electoral Consequences",
+ "lang": "en",
+ "published": "2026-12-29T22:40:00+00:00",
+ "created": "2026-12-30T11:53:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

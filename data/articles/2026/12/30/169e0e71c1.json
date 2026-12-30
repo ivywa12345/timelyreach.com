@@ -1,0 +1,26 @@
+{
+ "key": "169e0e71c1",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-launches-massive-air-strike-on-ukraine-ahead-of-new-year-truce",
+ "title": "新年停火前夕，俄罗斯对乌克兰发动大规模空袭",
+ "summary": "俄罗斯在新年短暂停火协议生效前数小时，向乌克兰发射了包括“匕首”高超音速导弹在内的大规模空袭。",
+ "body": [
+  "就在新年短暂停火即将开始的前几个小时，俄罗斯对乌克兰发动了一场大规模空袭，其中甚至动用了空射的“匕首”（Kinzhal）弹道导弹。",
+  "据彭博社报道（作者：Aliaksandr Kudrytski），这次密集空袭发生在双方原本商定的短暂新年停火生效之前，令局势再度紧张。"
+ ],
+ "tags": [
+  "俄罗斯",
+  "乌克兰",
+  "空袭",
+  "停火",
+  "国际新闻"
+ ],
+ "original_title": "Russia Launches Massive Air Strike on Ukraine Ahead of New Year Truce",
+ "lang": "en",
+ "published": "2026-12-30T10:19:58+00:00",
+ "created": "2026-12-30T11:52:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

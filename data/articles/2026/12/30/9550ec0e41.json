@@ -1,0 +1,28 @@
+{
+ "key": "9550ec0e41",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/public-schools-lawsuit-treasury-school-choice-program-6a2e9c11?mod=rss_opinion",
+ "title": "公立学校急了！联手起诉阻挠联邦奖学金计划",
+ "summary": "美国公立学校提起诉讼，试图阻止一项联邦税收抵免计划的推行，这可能给该项目的落地带来变数。",
+ "body": [
+  "近日，华尔街日报发表社论指出，一场新的法律战正在打响，公立学校系统正式提起诉讼，试图拦下即将推行的联邦税收抵免奖学金计划。",
+  "## 诉讼引发的连锁反应",
+  "这项备受关注的联邦税收抵免项目本来正准备在全国范围内铺开，但随着公立学校的集体抵制，其未来的推进进程被蒙上了阴影。支持者和反对者围绕教育资源的分配和政策合法性展开了新一轮的博弈。",
+  "对于关注子女教育的海外华人家庭来说，这项奖学金计划原本可能为私立学校或多元化教育路径提供更多经济支持。如果该诉讼导致项目延期甚至夭折，不仅会影响相关资金的发放，也再次凸显了美国公立与私立教育系统之间激烈的资源争夺。"
+ ],
+ "tags": [
+  "美国教育",
+  "公立学校",
+  "奖学金计划",
+  "法律诉讼",
+  "子女教育"
+ ],
+ "original_title": "Public Schools Sue to Stop Scholarships",
+ "lang": "en",
+ "published": "2026-12-29T22:46:00+00:00",
+ "created": "2026-12-30T11:51:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "b3d54063f3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
+ "title": "曾经的比特币，怎么也“中年危机”了？",
+ "summary": "即将迎来18岁生日的比特币似乎失去了往日的魔力，陷入了中年危机。",
+ "body": [
+  "作为最大、最古老的加密货币，比特币马上就要迎来18岁成年了，但它却提前陷入了类似人类的“中年危机”，往日的魔力和冲劲似乎大不如前。",
+  "> “比特币正在经历中年危机。”",
+  "华尔街日报（Wall Street Journal）记者 Vicky Ge Huang 在近期的一篇报道中指出，这个曾经风光无限的数字资产，如今正在面临市场情绪和发展势头上的全新考验。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "华尔街日报",
+  "金融投资"
+ ],
+ "original_title": "How Bitcoin Lost Its Mojo",
+ "lang": "en",
+ "published": "2026-12-30T10:30:00+00:00",
+ "created": "2026-12-30T11:53:18+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

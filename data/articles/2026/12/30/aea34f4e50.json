@@ -1,0 +1,27 @@
+{
+ "key": "aea34f4e50",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+ "title": "美联储会议纪要来袭，股市在观望啥？",
+ "summary": "投资者正等待美联储最新会议纪要公布，以寻找明年利率走势的线索，纳斯达克期货盘前微涨。",
+ "body": [
+  "美股投资者目前都在屏息以待。在美联储公布最新货币政策会议纪要之前，纳斯达克期货盘前出现微幅上涨，市场气氛显得十分谨慎。",
+  "这次大家最关心的核心问题，就是明年美联储到底还会不会继续降息，或者降息的节奏会是怎么样的。在此之前，市场一直在密切寻找关于美国利率轨迹的蛛丝马迹。",
+  "对咱们海外华人来说，美联储的利率走向直接关系到房贷利率、车贷利率以及咱们手里的投资收益。如果明年降息预期发生变化，不仅是股市会有波动，大家的钱包和日常生活成本也都会受到影响，近期不妨多关注一下利率决定的最新动态。"
+ ],
+ "tags": [
+  "美联储",
+  "股市动态",
+  "利率走势",
+  "纳斯达克",
+  "海外理财"
+ ],
+ "original_title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
+ "lang": "en",
+ "published": "2026-12-30T10:08:56+00:00",
+ "created": "2026-12-30T11:51:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

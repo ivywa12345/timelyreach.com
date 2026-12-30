@@ -1,0 +1,27 @@
+{
+ "key": "b8d3234cbd",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
+ "title": "金正恩痛骂美国打古巴，却对特朗普隔空示好？",
+ "summary": "朝鲜最高领导人金正恩近日公开批评美国对古巴的打击行动，但同时对美国总统特朗普表达了赞赏，并为未来的美朝会晤留下了可能性，不过他也为重返谈判设置了较高的门槛。",
+ "body": [
+  "朝鲜领导人金正恩最近在一次公开表态中，对美国针对古巴的军事或政治打击进行了谴责，但令人意外的是，他话锋一转，对美国总统特朗普（Donald Trump）表达了赞赏之情。",
+  "根据《华尔街日报》（The Wall Street Journal）报道，金正恩虽然在地区局势上对美方立场强硬，但他同时也为未来与特朗普的再次会晤敞开了大门，只是美朝双方若想重新坐下来谈，目前来看门槛依然相当高。",
+  "对于关注半岛局势和中美关系走向的海外华人来说，朝美关系的任何风吹草动都可能牵动地区安全神经，后续进展值得持续关注。"
+ ],
+ "tags": [
+  "朝鲜",
+  "特朗普",
+  "金正恩",
+  "美国外交",
+  "国际局势"
+ ],
+ "original_title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+ "lang": "en",
+ "published": "2026-12-30T08:46:00+00:00",
+ "created": "2026-12-30T11:53:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
