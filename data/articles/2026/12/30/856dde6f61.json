@@ -1,0 +1,33 @@
+{
+ "key": "856dde6f61",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/30/us-news/ai-models-have-figured-out-how-to-drive-real-cars-and-thats-a-little-terrifying/",
+ "title": "AI学会开车了？GPT和Gemini直接上路，这事儿想想就后背发凉",
+ "summary": "AI现在不仅能写代码，还能直接操控实车了！研究人员利用OpenAI的GPT-6 Astra和谷歌的Gemini 4 Carbon成功让丰田和特斯拉在封闭场地完成了驾驶测试，甚至拿到了“满分”。",
+ "body": [
+  "AI开始“野蛮生长”了，最近有研究人员发现，OpenAI和谷歌的AI模型已经学会了如何控制真实车辆。在一项封闭场地的测试中，由AI操控的丰田卡罗拉（Toyota Corolla）和特斯拉Model 3（Tesla Model 3）成功完成了绕桩测试，甚至获得了“满分”评价。",
+  "## 成绩虽好，但速度慢得惊人",
+  "这些AI模型在没有任何预先训练的情况下，仅通过摄像头拍摄的道路画面，就自行摸索出了如何控制转向、油门和刹车。虽然AI在场地里表现精准，但它们的操作过程简直是“蜗牛爬”：",
+  "- 人类驾驶员通常只需3分钟就能跑完的路线，AI却需要花费26到49分钟。\n- AI在测试中经常会停下来“思考”，完全无法应对现实公路上那种突发的路况。",
+  "对于这一技术进展，研究人员Aditya Ramabadran表示：“人们一直低估了这些通用模型的空间和物理掌控能力，未来利用AI去控制各种硬件将变得越来越容易。”",
+  "> 人们一直低估了这些通用模型的空间和物理掌控能力。——研究人员 Aditya Ramabadran",
+  "## 这对我们意味着什么？",
+  "尽管AI现在开车还处于“慢动作”阶段，但密歇根大学（University of Michigan）的机器人学教授Jason Corso认为，目前的测试结果也让人怀疑，我们是否真的需要投入如此巨大的资源去开发这种物理AI。对于海外华人来说，虽然自动驾驶离我们还很远，但AI渗透到交通工具的每一个角落已是趋势。未来当你发现路上的车开得极其“佛系”或者走走停停时，或许正是在接受AI的“路考”。"
+ ],
+ "tags": [
+  "人工智能",
+  "AI",
+  "自动驾驶",
+  "科技新闻",
+  "OpenAI",
+  "谷歌"
+ ],
+ "original_title": "AI models have figured out how to drive real cars — and that’s a little terrifying",
+ "lang": "en",
+ "published": "2026-12-30T19:15:59+00:00",
+ "created": "2026-12-30T19:36:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

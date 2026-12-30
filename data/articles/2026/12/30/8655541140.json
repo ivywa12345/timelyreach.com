@@ -1,0 +1,26 @@
+{
+ "key": "8655541140",
+ "board": "finance",
+ "source_id": "fed",
+ "source_name": "美联储",
+ "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+ "title": "美联储最新会议纪要出炉，2026年尾的风向标长这样",
+ "summary": "美联储正式公布了2026年12月8日至9日联邦公开市场委员会（FOMC）的会议纪要，披露了当时对经济与金融形势的政策评估。",
+ "body": [
+  "美联储（Federal Reserve）正式发布了2026年12月8日至9日那次FOMC会议的详细纪要。这份文件记录了在去年年末时，美联储官员们对于当时美国经济和金融环境的判断，也是市场观察未来货币政策动向的重要参考窗口。",
+  "按照惯例，这些会议纪要会在政策决议日的三周后对外公开。这份纪要中所涵盖的所有经济分析和数据评估，均基于当时美联储掌握的实时信息。",
+  "对于咱们在美华人来说，这类纪要不仅是看宏观经济的“晴雨表”，更直接关系到未来房贷利率、储蓄收益以及就业市场的波动。建议近期关注金融动态的朋友，可以直接前往美联储官网查看这份详细文件的全文，以便评估其对个人财务规划的潜在影响。"
+ ],
+ "tags": [
+  "美联储",
+  "FOMC",
+  "货币政策",
+  "经济资讯"
+ ],
+ "original_title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+ "lang": "en",
+ "published": "2026-12-30T19:00:00+00:00",
+ "created": "2026-12-30T19:31:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "fd0e251122",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/us-bombing-run-hit-cuban-army-enterprise-facility-envoy-says",
+ "title": "美国空袭古巴军事设施，古巴高级外交官：我们没能力还手",
+ "summary": "古巴一名高级外交官承认，美国本周对哈瓦那实施的定向轰炸击中了古巴军队的一个设施，但他坚称古巴共产党政府没有能力进行回击。",
+ "body": [
+  "本周美国对古巴首都哈瓦那（Havana）实施了定向轰炸，古巴外交官日前承认，美军这次行动确实击中了古巴军队的一个“企业设施”（enterprise facility）。",
+  "古巴高级外交官吉姆·威斯（Jim Wyss）表示，尽管遭到美方打击，但古巴政府目前并不具备任何对等还手或回击的能力。",
+  "近年来古巴面临严重的经济和能源危机，这次军事打击无疑让该国的处境雪上加霜。对于身在海外的华人来说，加勒比海地区的局势动荡也引发了对区域安全和美古关系走向的持续关注。"
+ ],
+ "tags": [
+  "古巴",
+  "美国军事行动",
+  "国际新闻",
+  "哈瓦那"
+ ],
+ "original_title": "US Strike Hit Cuban Army ‘Enterprise Facility,’ Envoy Says",
+ "lang": "en",
+ "published": "2026-12-30T17:59:29+00:00",
+ "created": "2026-12-30T19:33:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

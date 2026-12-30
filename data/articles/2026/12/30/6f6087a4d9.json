@@ -1,0 +1,26 @@
+{
+ "key": "6f6087a4d9",
+ "board": "finance",
+ "source_id": "economist-finance",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
+ "title": "新年寄语：AI的未来到底会怎么走？看看CEO怎么说",
+ "summary": "经济学人（The Economist）刊登了首席执行官Stew Pidd关于人工智能未来的思考，探讨了技术变革对社会的影响。",
+ "body": [
+  "人工智能（AI）这把火烧了一整年，很多人还在问：明年到底会变成什么样？最近，《经济学人》（The Economist）发布了一封来自首席执行官 Stew Pidd 的新年寄语，专门聊了聊他对 AI 发展的深度看法。",
+  "Pidd 并没有一味吹捧技术，而是冷静地剖析了 AI 在未来如何重塑我们的工作和生活。他指出，虽然 AI 展现出了惊人的生产力，但企业和个人都需要在“拥抱变革”与“保持理性”之间找到平衡点。",
+  "对于咱们在海外打拼的华人来说，AI 带来的不仅仅是工具更新，更是职场赛道的重新洗牌。无论你是从事科技行业，还是在为子女的教育规划发愁，了解这些技术趋势的背后逻辑，或许能帮你更好地避开焦虑，在这一波技术浪潮中稳住阵脚。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技趋势",
+  "职场",
+  "经济学人"
+ ],
+ "original_title": "A New Year message from the CEO",
+ "lang": "en",
+ "published": "2026-12-30T13:58:07+00:00",
+ "created": "2026-12-30T19:31:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

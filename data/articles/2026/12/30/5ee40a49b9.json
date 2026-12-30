@@ -1,0 +1,26 @@
+{
+ "key": "5ee40a49b9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+ "title": "想摆脱中国稀土？这家公司在智利和美国的项目双双延期！",
+ "summary": "Aclara Resources宣布推迟其在智利和美国稀土项目的投产时间，主要原因是为了落实资金和具有约束力的供应协议。",
+ "body": [
+  "总部位于加拿大的稀土开发商 Aclara Resources Inc. 近日宣布，由于资金筹措和敲定约束性供应协议尚需时日，该公司不得不**推迟**在智利和美国原定的稀土生产计划时间表。",
+  "作为旨在打破中国稀土主导地位的替代方案之一，该公司一直在积极推进美洲地区的稀土开采业务。但现实的资金与市场落地问题，让原本的投产计划不得不踩下刹车。",
+  "对海外华人和关注全球供应链的人来说，稀土作为高科技和新能源产业的核心资源，其开发进度的迟滞意味着摆脱现有供应链格局的进程比预期更加复杂，未来相关电子产品和新能源车的成本仍存在不确定性。"
+ ],
+ "tags": [
+  "稀土",
+  "供应链",
+  "美国经济",
+  "新能源"
+ ],
+ "original_title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+ "lang": "en",
+ "published": "2026-12-30T18:24:16+00:00",
+ "created": "2026-12-30T19:34:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

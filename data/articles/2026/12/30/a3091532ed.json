@@ -1,0 +1,24 @@
+{
+ "key": "a3091532ed",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/all-i-want-for-christmas-is-a-discounted-gift-f378c40e?mod=rss_opinion",
+ "title": "圣诞礼物买打折货，算不算太抠门？",
+ "summary": "华尔街日报探讨了一个节日难题：是该赶在圣诞节前原价买礼物，还是等节后买折扣货？这种做法究竟算不算抠门。",
+ "body": [
+  "每到年底节日季，不少人都会面临一个灵魂拷问：到底该不该等到圣诞节后再去买打折的礼物？这不仅关系到钱包，还常常让人纠结会不会显得太小气。",
+  "许多消费者为了追求性价比，宁愿顶着“抠门”的标签去挑选促销商品。但也有人认为，节前送礼才显得有诚意。这种纠结在通胀压力下变得更加普遍，大家都想精打细算过个好节。"
+ ],
+ "tags": [
+  "节日消费",
+  "打折促销",
+  "省钱秘籍"
+ ],
+ "original_title": "All I Want for Christmas Is a Discounted Gift",
+ "lang": "en",
+ "published": "2026-12-30T15:56:00+00:00",
+ "created": "2026-12-30T19:32:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

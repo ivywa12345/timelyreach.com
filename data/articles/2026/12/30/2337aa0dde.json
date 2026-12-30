@@ -1,0 +1,26 @@
+{
+ "key": "2337aa0dde",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/united-states/2026/12/30/the-fight-over-maga-staffers",
+ "title": "MAGA圈内讧了？共和党内部正在争夺关键职位",
+ "summary": "共和党内部正在为争夺MAGA阵营的工作人员展开激烈争夺，这也反映出了该党底层的身份认同危机。",
+ "body": [
+  "近期，共和党内部围绕着MAGA阵营的工作人员（MAGA staffers）展开了一场争夺战，这也标志着共和党基层的身份认同危机已经蔓延到了最底层。",
+  "根据《经济学人》（The Economist）的报道，这场关于党内人事和路线的争斗正在持续发酵，各方势力都在争夺对基层组织和关键职位的控制权。",
+  "对于关注美国政治走向的海外华人来说，共和党内部的路线之争不仅关乎未来的选举格局，也可能在税收、移民和治安等政策上产生连锁反应，值得持续关注。"
+ ],
+ "tags": [
+  "美国政治",
+  "共和党",
+  "MAGA",
+  "经济学人"
+ ],
+ "original_title": "The fight over MAGA staffers",
+ "lang": "en",
+ "published": "2026-12-30T13:58:07+00:00",
+ "created": "2026-12-30T19:34:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

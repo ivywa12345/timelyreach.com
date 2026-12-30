@@ -1,0 +1,26 @@
+{
+ "key": "1e461ed53b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
+ "title": "新年气温偏高？美国天然气价格暂时稳住了",
+ "summary": "由于最新天气预报显示新年伊始的气温将比往常温和，2月交割的美国天然气期货合约成为主力合约后走势保持平稳。",
+ "body": [
+  "美国天然气期货市场近期保持平稳运行，随着2月合约正式接棒成为主力合约，市场的整体波动并不大。",
+  "这次天然气价格企稳的背后，主要是因为气象预报显示，新的一年刚开始时的天气可能会比往常更加温和，这在一定程度上缓解了市场对取暖需求激增的担忧。",
+  "对于关心能源账单的海外华人来说，天然气价格保持平稳是个好消息，这意味着短期内家庭的冬季取暖开销有望保持相对稳定，没有出现暴涨的压力。"
+ ],
+ "tags": [
+  "美国经济",
+  "天然气",
+  "能源价格",
+  "海外生活"
+ ],
+ "original_title": "U.S. Natural Gas Futures Steady With February As Front Month",
+ "lang": "en",
+ "published": "2026-12-30T14:30:00+00:00",
+ "created": "2026-12-30T19:34:14+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

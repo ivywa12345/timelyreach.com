@@ -1,0 +1,26 @@
+{
+ "key": "c25bd2c2e9",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+ "title": "油价又变了！美国库存大增，这次能省点油钱吗？",
+ "summary": "受美国原油库存意外激增消息影响，国际油价出现回落，暂时抵消了中东局势紧张带来的上涨压力。",
+ "body": [
+  "如果你最近正为油价发愁，那有个消息或许能让你稍微松口气。受美国原油库存大幅增加的影响，国际油价在经历了一段时间的波动后出现回落。虽然中东地区的航运风险依旧让市场紧绷神经，但这次库存报告带来的压力明显占了上风。",
+  "根据行业最新公布的数据，美国原油库存出现了显著增长。对于原油市场来说，库存增加通常被视为需求疲软或供应过剩的信号，这直接导致了期货价格的应声下跌。这种供需关系的短期逆转，暂时缓解了因地缘政治危机引发的供应中断焦虑。",
+  "对于在美华人来说，油价走势直接关系到每个月的加油开支。虽然库存变动往往是短期影响，但如果这一趋势能够持续，或许能为近期高企的燃油成本提供一点**喘息空间**。不过，考虑到中东局势依然复杂多变，未来油价是否会持续走低，还需要密切关注后续能源市场的动态。"
+ ],
+ "tags": [
+  "国际油价",
+  "美国经济",
+  "生活成本",
+  "能源市场"
+ ],
+ "original_title": "Oil Futures Fall on Reported Build in U.S. Inventories",
+ "lang": "en",
+ "published": "2026-12-30T14:47:00+00:00",
+ "created": "2026-12-30T19:32:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
