@@ -1,0 +1,32 @@
+{
+ "key": "9aedcbf370",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Choblin",
+ "source_url": "https://x.com/choblin29/status/2138295729500103042",
+ "title": "帖子称Anthropic挤压OpenAI未证实消息",
+ "summary": "一篇帖子引述多家媒体的泄漏消息称，Anthropic在OpenAI 2027年IPO前对其形成挤压，相关说法未经证实。",
+ "body": [
+  "突发：一篇帖子称，Anthropic正在OpenAI 2027年首次公开募股（IPO）前将其挤压出局，一些投资者甚至在谈论更换萨姆·奥特曼（Sam Altman）。以下为该帖子引述的未经证实消息。",
+  "帖子称，挤压严重到《金融时报》报道OpenAI正考虑把自家由博通（Broadcom）制造的Jalapeño AI芯片卖给外部公司，直接与英伟达（Nvidia）竞争。芯片全面量产预计要到2028年之前。光是考虑这一点，就显示他们多么需要新的收入来源。",
+  "帖子称，来自The Information、《华尔街日报》、路透社和《金融时报》的泄漏消息勾勒出了损害程度：",
+  "OpenAI自己的内部销售核查发现，一半的企业潜在客户计划只使用Anthropic，而其余客户中只有16%同意开一次会。100家中有92家甚至不愿听推介。",
+  "企业产品收入比OpenAI第四季度目标低42%，而企业销售在11月仅增长1%。",
+  "GitHub、Jane Street和OpenRouter在GPT-6.2 Astra推出头两周就将其支出削减95%（与上一代模型相比），迫使OpenAI在不到一个月后匆忙推出GPT-6.3。",
+  "OpenAI把目标估值从1.4万亿美元下调至1.25万亿美元，一轮200亿美元融资只募得110亿美元，并看到银行在扩大52亿美元信贷额度上犹豫。",
+  "一位风险投资人告诉《金融时报》“萨姆不被信任”，并指向总裁格雷格·布罗克曼（Greg Brockman）作为替代人选，不过公司尚未作出任何决定。",
+  "OpenAI在第三季度末仍持有约1300亿美元现金，所以不会明天就崩溃。即便如此，据称它在100亿美元收入下录得135亿美元的第三季度运营亏损（包括股票薪酬）。Anthropic的收入约为170亿美元，运营亏损为5.67亿美元。",
+  "OpenAI单单一个季度的亏损，就超过了Anthropic自2021年创立以来的全部亏损。"
+ ],
+ "tags": [
+  "Anthropic",
+  "OpenAI",
+  "IPO"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-30T15:26:44+00:00",
+ "created": "2026-12-30T19:27:12+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}

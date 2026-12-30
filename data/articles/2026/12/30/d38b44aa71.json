@@ -1,0 +1,24 @@
+{
+ "key": "d38b44aa71",
+ "board": "finance",
+ "source_id": "inbox",
+ "source_name": "Unusual Whales",
+ "source_url": "https://x.com/unusual_whales/status/2138323479330009410",
+ "title": "后量子加密升级全球银行或耗250亿美元",
+ "summary": "AI研究人员发现保护互联网的部分密码技术存在新弱点，BCG估计全球银行仓促切换加密最高需250亿美元。",
+ "body": [
+  "AI研究人员发现，保护互联网的部分密码技术存在新的弱点，各国政府正敦促加快转向后量子加密。",
+  "波士顿咨询公司（BCG）估计，相关成本为一年IT预算的2.5%至5%。对全球银行而言，仓促切换的成本可能高达250亿美元。"
+ ],
+ "tags": [
+  "银行",
+  "网络安全",
+  "量子加密"
+ ],
+ "original_title": "",
+ "lang": "zh",
+ "published": "2026-12-30T17:17:00+00:00",
+ "created": "2026-12-30T19:27:12+00:00",
+ "rewriter": "inbox",
+ "show_link": true
+}
