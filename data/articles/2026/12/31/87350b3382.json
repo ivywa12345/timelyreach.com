@@ -1,0 +1,33 @@
+{
+ "key": "87350b3382",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+ "title": "美国联邦航空局这回开窍了？砸AI技术想帮大家出行少晚点",
+ "summary": "美国联邦航空局（FAA）与人工智能公司Air Space Intelligence达成一项创新协议，通过零前期成本的合作引入AI技术，旨在改善空中交通、减少航班延误，FAA未来还享有收购该公司高达10%股份的选择权。",
+ "body": [
+  "美国联邦航空局（Federal Aviation Administration，简称FAA）于周四宣布，已与人工智能公司空气空间智能（Air Space Intelligence，简称ASI）达成一项重磅合作协议，计划利用AI技术升级航空基础设施，让大家的航班少晚点。",
+  "根据协议，这笔交易对美国纳税人来说**零前期成本**，但允许FAA在特定购买窗口期内，收购ASI公司**高达10%的股份**。FAA发言人向CNBC确认，该机构没有必须行使这一购买权的义务，目前这10%股权的具体估值也尚未明确。",
+  "## 引入AI能带来哪些改变",
+  "此次合作的核心是ASI公司的“智能空域、航线与轨迹管理”（Strategic Management of Airspace, Routes, and Trajectories，简称SMART）技术。该系统利用人工智能生成更好的飞行计划，帮助FAA提前预判问题、缓解拥堵，从而减少旅客的航班延误和取消。",
+  "FAA局长布莱恩·贝德福德（Bryan Bedford）在一份声明中表示：“我们正在建立一个能够在问题扰乱旅行之前就进行预测的航空交通系统，帮助减少旅客的延误和取消，并更好利用我们国家负担过重的空域。”",
+  "> “SMART已经开始帮助我们预测限制因素并在拥堵蔓延至整个系统之前对其进行管理。” —— FAA局长布莱恩·贝德福德（Bryan Bedford）",
+  "## 升级计划与未来影响",
+  "这笔合同还扩展了ASI的流量管理数据与服务（Flow Management Data and Services，简称FMDS），该平台旨在取代FAA现有的飞行和交通管理系统。FAA预计，这套全新的现代化系统将在**2027年底前**投入使用。",
+  "对于经常出行的在美华人来说，全美空域现代化升级如果能顺利落地，意味着未来坐飞机出行时遭遇大面积航班延误和取消的概率有望降低，长远来看将提升出行效率。"
+ ],
+ "tags": [
+  "FAA",
+  "人工智能",
+  "航班延误",
+  "美国航空",
+  "科技创新"
+ ],
+ "original_title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+ "lang": "en",
+ "published": "2026-12-31T21:18:13+00:00",
+ "created": "2026-12-31T23:34:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

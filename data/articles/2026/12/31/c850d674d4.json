@@ -1,0 +1,26 @@
+{
+ "key": "c850d674d4",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+ "title": "全球市场惊心动魄这一年：油价暴涨近半，纳指高位回落",
+ "summary": "华尔街迎来了充满动荡与不确定性的一年收官，全球原油基准价格全年累计飙升48%，而纳斯达克指数则从10月份的高点回落超过11%。",
+ "body": [
+  "刚刚过去的这一年对全球金融市场来说绝对是坐了一趟过山车。华尔街日报（Wall Street Journal）报道指出，市场在充满各种不确定性的氛围中结束了惊心动魄的一年，各类资产价格在年尾经历了新一轮的剧烈波动。",
+  "从具体的市场表现来看，大宗商品与科技股冰火两重天：- 全球原油基准价格在这一年里表现强势，**累计涨幅高达48%**\n- 科技股云集的纳斯达克指数在经历了10月份的高光时刻后持续回调，收盘时比高点**下跌超过11%**",
+  "对于咱们海外华人来说，能源价格的剧烈波动直接关系到日常加油和生活成本的支出，而科技板块的回调也牵动着不少人的投资神经。在充满变数的新一年里，看紧钱袋子、做好资产配置显得格外重要。"
+ ],
+ "tags": [
+  "华尔街",
+  "股市",
+  "油价",
+  "海外理财"
+ ],
+ "original_title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+ "lang": "en",
+ "published": "2026-12-31T22:04:00+00:00",
+ "created": "2026-12-31T23:33:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

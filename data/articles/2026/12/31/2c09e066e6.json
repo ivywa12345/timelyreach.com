@@ -1,0 +1,27 @@
+{
+ "key": "2c09e066e6",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+ "title": "对加拿大汽车下手？特朗普放风要征收35%关税",
+ "summary": "美国总统特朗普计划对加拿大生产的汽车及零部件征收35%的关税，这将进一步升级美加贸易摩擦，并彻底打乱北美汽车行业的供应链。",
+ "body": [
+  "美国总统特朗普（Donald Trump）近日宣布，他计划将加拿大产汽车及汽车零部件的关税提高到 **35%**。这一举动标志着这两个传统盟友之间的贸易战进一步升级，并将对北美最核心的工业之一——汽车供应链造成巨大冲击。",
+  "作为北美自由贸易体系的重要部分，美加两国在汽车制造领域的供应链长期高度融合，零部件经常跨越边境组装。一旦35%的高额关税落地，不仅加拿大的汽车制造业将面临严峻考验，美国消费者买车时也可能要面对更高的价格。",
+  "对于身处北美的华人朋友来说，汽车供应链的剧烈动荡很可能直接反映在未来的购车和维修成本上。我们将持续关注这一政策的后续进展，看看它是否会最终转化为实际的行政命令。"
+ ],
+ "tags": [
+  "特朗普",
+  "加拿大",
+  "汽车关税",
+  "北美贸易",
+  "供应链"
+ ],
+ "original_title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+ "lang": "en",
+ "published": "2026-12-31T21:42:29+00:00",
+ "created": "2026-12-31T23:33:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

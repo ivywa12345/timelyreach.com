@@ -1,0 +1,27 @@
+{
+ "key": "b38cb95eda",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+ "title": "加拿大政府建议存点现金防黑客，结果民众直接冲向银行买爆！",
+ "summary": "加拿大金融机构近期收到建议，需防范人工智能辅助的网络攻击并备好应急现金。消息传出后，引发了民众的罕见抢现热潮，流通中的纸币数量创下纪录。",
+ "body": [
+  "加拿大政府最近的一则安全建议，意外在民间引发了一场“现金抢夺战”。起因是官方提醒金融机构要防范人工智能（AI）辅助的网络攻击，并建议民众适度在家中存留一些应急现金。没想到，这个本意是防患于未然的提醒，直接引发了当地储户对银行的挤兑和现金囤积潮，导致流通中的美元和加元纸币数量直线上升。",
+  "虽然有关部门和银行系统一再强调加拿大的金融网络安全等级极高，日常存款绝对安全，但“AI黑客威胁”和“备好现金”这两个关键词组合在一起，还是迅速触动了公众的神经。许多人出于谨慎心理，选择把钱从银行账户里取出来，塞进家里的保险箱或床垫底下，导致多地的取现需求出现了罕见的井喷。",
+  "这件事也给海外华人提了个醒：虽然现代数字支付极其方便，但在面对日益复杂的网络安全和潜在的技术中断风险时，家里适量准备一点应急现金，确实能在关键时刻做到心里不慌。毕竟，安全第一永远是老百姓过日子的硬道理。"
+ ],
+ "tags": [
+  "加拿大新闻",
+  "网络安全",
+  "应急现金",
+  "AI黑客",
+  "海外生活"
+ ],
+ "original_title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+ "lang": "en",
+ "published": "2026-12-31T22:14:00+00:00",
+ "created": "2026-12-31T23:32:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

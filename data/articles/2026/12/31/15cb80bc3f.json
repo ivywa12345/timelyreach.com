@@ -1,0 +1,29 @@
+{
+ "key": "15cb80bc3f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews",
+ "title": "塔利班禁令失效？阿富汗鸦片生意死灰复燃，还蔓延到周边国家！",
+ "summary": "尽管塔利班努力实施禁毒，但阿富汗的鸦片种植不仅卷土重来，还扩散到了邻近的伊朗和巴基斯坦。",
+ "body": [
+  "根据《华尔街日报》报道，尽管阿富汗塔利班此前颁布了严厉的罂粟种植禁令，但当地的鸦片生意非但没有绝迹，反而死灰复燃，甚至开始向伊朗和巴基斯坦等邻国蔓延。",
+  "## 禁毒令遭遇现实挑战",
+  "阿富汗曾是全球最大的鸦片供应国。虽然塔利班近年来试图通过取缔罂粟种植来打击毒品贸易，但在巨大的经济利益和农户生存压力面前，禁令的效果大打折扣，种植区反而呈现跨国扩散的趋势。",
+  "> \"尽管塔利班努力实施禁毒，但农民正在将这种农作物传播到邻国的伊朗和巴基斯坦。\" —— 《华尔街日报》",
+  "对于关注国际安全和走私问题的海外华人来说，中亚和中东地区的毒品泛滥可能进一步加剧边境安全隐患，并对区域稳定产生长期影响。"
+ ],
+ "tags": [
+  "阿富汗",
+  "鸦片",
+  "塔利班",
+  "毒品走私",
+  "国际新闻"
+ ],
+ "original_title": "Afghanistan’s Opium Business Is Back and Spreading Beyond Its Borders",
+ "lang": "en",
+ "published": "2026-12-31T19:25:00+00:00",
+ "created": "2026-12-31T23:33:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

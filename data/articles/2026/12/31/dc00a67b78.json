@@ -1,0 +1,27 @@
+{
+ "key": "dc00a67b78",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+ "title": "分散投资又双叒输给大盘了？今年这行情太难搞",
+ "summary": "彭博社报道指出，在今年动荡的市场环境中，“分散投资熊市”的魔咒仍在继续，把鸡蛋放在不同篮子里的策略再次跑输了大盘。",
+ "body": [
+  "今年的美股市场让奉行“分散投资”的投资者再次大跌眼镜，事实证明，把资金分散到各种不同资产上的传统策略，今年又一次跑输了直接买大盘股的收益。",
+  "## 分散投资为啥不灵了",
+  "在今年这种波动剧烈的年份里，各类资产走势分化加剧。虽然传统的财富管理理论一直强调不要把鸡蛋放在同一个篮子里，但在实际操作中，这种广撒网的“分散风险”做法反而拖累了整体回报，让不少老老实实做资产配置的投资者直呼扎心。",
+  "对咱们海外华人来说，无论是做退休账户的长期规划，还是日常的家庭理财，面对这种大盘独大的行情，到底该死守分散投资的纪律，还是跟着热门板块走，确实成了个让人头疼的选择题。"
+ ],
+ "tags": [
+  "理财",
+  "美股",
+  "投资策略",
+  "资产配置"
+ ],
+ "original_title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+ "lang": "en",
+ "published": "2026-12-31T21:44:04+00:00",
+ "created": "2026-12-31T23:32:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

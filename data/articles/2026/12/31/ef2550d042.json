@@ -1,0 +1,26 @@
+{
+ "key": "ef2550d042",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=rss_Technology",
+ "title": "美国FAA破天荒入股AI初创公司，这是要革空中交通的命？",
+ "summary": "美国联邦航空管理局（FAA）近日与AI技术承包商Air Space Intelligence达成协议，美政府最高可持有该公司10%的股份。",
+ "body": [
+  "美国联邦航空管理局（FAA）最近干了一件新鲜事：他们跟一家人工智能初创公司Air Space Intelligence签了协议，美政府将直接获得这家公司的股权，持股比例最高可达 **10%**。",
+  "这家名为Air Space Intelligence的初创公司来头不小，主要提供先进的空中交通管理工具。长期以来，FAA的空管系统在外界看来一直有些老化，急需技术升级。通过这次罕见的股权合作，美国政府不仅是买软件，更是直接把AI技术深度绑定到了国家空管系统的升级改造中。",
+  "近年来AI在各个传统行业加速渗透，这次连负责天上飞的FAA都坐不住了，直接开启了“国家队入股”模式。如果这项AI空管技术真能顺利落地，未来美国的天空不仅可能更安全，飞机准点率说不定也能跟着沾光，对经常出差和回国的华人朋友来说，或许能少经历几次航班延误的烦恼。"
+ ],
+ "tags": [
+  "美国FAA",
+  "人工智能",
+  "航空交通",
+  "科技创新"
+ ],
+ "original_title": "FAA Inks Deal for Stake in AI Technology Contractor",
+ "lang": "en",
+ "published": "2026-12-31T19:00:00+00:00",
+ "created": "2026-12-31T23:32:17+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

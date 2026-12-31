@@ -1,0 +1,26 @@
+{
+ "key": "7b5fe7ebdc",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+ "title": "10年期美债收益率收盘冲破5%，创24年来新高！",
+ "summary": "受中东地缘政治紧张局势影响，美国10年期国债收益率近期大幅飙升，自2001年以来首次在年底收于5%上方。",
+ "body": [
+  "如果你最近有关心投资和理财，一定注意到美国的国债收益率又搞了个大新闻。由于市场传出美国总统特朗普（President Trump）正在考虑对伊朗采取新一轮打击行动的消息，美国国债收益率应声跳涨。这直接把大盘关键指标——10年期美债收益率（10-Year Treasury Yield）推到了 **5%以上** 的高位，这也是该指标自2001年以来首次在年末收在这个关口之上。",
+  "## 收益率飙升意味着什么",
+  "国债收益率的走高，往往会在金融市场上引发一系列连锁反应。对咱们普通老百姓和海外华人来说，最直接的影响就是各种贷款利率居高不下，无论是买房的房贷还是车贷、信用卡利率，短期内恐怕都很难看到明显的松动。这也意味着，把资金放在稳健的固定收益产品里，能拿到近年来少见的高回报，但对于有大笔借贷需求的家庭来说，钱包的压力着实不小。"
+ ],
+ "tags": [
+  "美债收益率",
+  "华尔街",
+  "金融市场",
+  "海外理财"
+ ],
+ "original_title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+ "lang": "en",
+ "published": "2026-12-31T20:19:00+00:00",
+ "created": "2026-12-31T23:34:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,29 @@
+{
+ "key": "205535be48",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
+ "title": "美股年末大跌！中东局势骤紧，油价飙升吓坏投资者",
+ "summary": "美股在全年最后一个交易日遭遇下跌，因中东地缘政治紧张局势加剧推高油价，市场对未来加息的担忧也随之升温。",
+ "body": [
+  "美股在 2023 年的最后一个交易日未能迎来完美收官，受到中东潜在冲突消息的拖累，三大指数集体下滑。",
+  "## 局势紧张引发油市震荡",
+  "此次股市下跌的直接导火索，是关于对伊朗可能实施新打击的消息传出。这一地缘政治风险瞬间推高了国际油价，也让原本就紧绷的金融市场再次神经紧绷。投资者普遍担忧，能源价格的上涨可能会重新点燃通胀，从而迫使美联储在未来采取更多的加息举措。",
+  "## 对华人群众的潜在影响",
+  "对于海外华人来说，年末金融市场的动荡不仅影响着我们的养老金和投资账户，油价的上涨更会直接体现在日常生活的开销中。如果通胀因为油价反弹而再次抬头，我们在贷款买房、日常出行以及子女教育等方面的财务压力可能会进一步增加。在新的一年里，关注宏观经济走向和资产配置显得尤为重要。"
+ ],
+ "tags": [
+  "美股",
+  "中东局势",
+  "油价",
+  "加息",
+  "海外华人"
+ ],
+ "original_title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+ "lang": "en",
+ "published": "2026-12-31T21:26:00+00:00",
+ "created": "2026-12-31T23:35:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
