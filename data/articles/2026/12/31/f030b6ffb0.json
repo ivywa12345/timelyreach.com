@@ -1,0 +1,27 @@
+{
+ "key": "f030b6ffb0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+ "title": "日产汽车快撑不住了？面临30多亿美元债务，正考虑卖股票筹钱",
+ "summary": "由于面临一年内到期的巨额债务压力且银行态度谨慎，陷入困境的日产汽车正在考虑通过出售股票来筹集资金。",
+ "body": [
+  "陷入经营困境的日产汽车（Nissan Motor Co.）最近日子不好过，据彭博社报道，由于银行对其财务状况审查趋严，这家车企正在考虑通过增发股票来筹集资金，以应对迫在眉睫的债务危机。",
+  "## 巨额债务压顶",
+  "这家老牌车企目前正面临巨大的还款压力，**超过30亿美元**的债券将在不到一年的时间内陆续到期。与此同时，各大银行业开始重新评估与这家陷入挣扎的汽车制造商的合作关系，这让日产的资金链更加捉襟见肘。",
+  "对在海外特别是关注汽车行业和供应链的华人来说，传统车企在电动化和市场竞争转型期的阵痛正在加剧，后续其全球供应链和终端优惠可能会受到一定影响。"
+ ],
+ "tags": [
+  "日产汽车",
+  "海外财经",
+  "车企债务",
+  "股票增发"
+ ],
+ "original_title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
+ "lang": "en",
+ "published": "2026-12-31T08:30:23+00:00",
+ "created": "2026-12-31T09:23:05+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

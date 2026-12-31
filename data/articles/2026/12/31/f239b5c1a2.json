@@ -1,0 +1,25 @@
+{
+ "key": "f239b5c1a2",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
+ "title": "今年最后一天，欧洲股市开盘没能收个好尾？",
+ "summary": "欧洲股市在今年最后一个交易日表现平淡，受油价大涨影响，多个行业开盘走低。",
+ "body": [
+  "今年最后一天，欧洲股市迎来了“混合开盘”，并没有出现大家期待的完美收官。受油价突如其来的大幅上涨拖累，不少能源消耗型企业的股价承压，大部分板块开盘即告下跌。",
+  "对于咱们在海外的投资者来说，欧洲股市的这个走势提醒大家：能源价格的波动对欧洲经济体影响巨大。虽然不少人都在盯着美股走势，但跨大西洋的能源市场波动，往往也是影响全球资产配置的重要信号，在年底调整仓位时，还是得谨慎行事。"
+ ],
+ "tags": [
+  "欧洲股市",
+  "全球金融",
+  "投资理财",
+  "股市快讯"
+ ],
+ "original_title": "European Stock Indexes Mixed at Open",
+ "lang": "en",
+ "published": "2026-12-31T08:32:00+00:00",
+ "created": "2026-12-31T09:26:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

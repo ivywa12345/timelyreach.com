@@ -1,0 +1,24 @@
+{
+ "key": "7ea1ce87f3",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b?mod=rss_Technology",
+ "title": "美国核设施开始测试激光武器，防范无人机威胁！",
+ "summary": "美国国家核安全局正在核武器测试场和运输车队中配备新型激光防御系统，以应对不断增加的空中无人机威胁。",
+ "body": [
+  "近日有消息称，美国国家核安全局（National Nuclear Security Administration, 简称NNSA）正在升级其安防系统，开始在核武器测试场和运送核物资的卡车车队中测试激光武器，用来应对日益严重的无人机威胁。"
+ ],
+ "tags": [
+  "美国核设施",
+  "激光武器",
+  "无人机防御",
+  "科技前沿"
+ ],
+ "original_title": "America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
+ "lang": "en",
+ "published": "2026-12-31T01:00:00+00:00",
+ "created": "2026-12-31T09:22:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

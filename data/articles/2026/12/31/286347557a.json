@@ -1,0 +1,27 @@
+{
+ "key": "286347557a",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/taiwan-s-lai-urges-military-to-better-prepare-to-counter-china",
+ "title": "台湾当局喊话：面对持续压力，台军必须加紧备战",
+ "summary": "台湾地区领导人赖清德近日公开向台军发出指令，要求提升应对大陆压力和军事恫吓的准备能力，进一步加强防务力量。",
+ "body": [
+  "台湾地区领导人赖清德（Lai Ching-te）近日对台湾军方提出明确要求，强调在面对来自大陆日益增长的军事威胁与压力时，台军必须进一步加强战备，以更有效的手段提升整体防卫韧性。",
+  "此次表态是赖清德上任后强化台湾防务的一系列动作之一。他明确表示，台湾当前的防务策略核心在于通过实质的备战能力，形成有效的威慑，以维持台海地区的稳定与现状。",
+  "目前台海局势持续紧张，这类高层的强硬表态往往会引发国际资本市场的关注，对于在美华人而言，台海局势的波动不仅直接影响两岸贸易环境，也可能间接牵动中美关系的微妙平衡，是大家平时在关注地缘政治风险时不可忽视的重要风向标。"
+ ],
+ "tags": [
+  "赖清德",
+  "台海局势",
+  "防务",
+  "军事",
+  "两岸关系"
+ ],
+ "original_title": "Taiwan’s Lai Urges Military to Better Prepare to Deter China",
+ "lang": "en",
+ "published": "2026-12-31T02:19:04+00:00",
+ "created": "2026-12-31T09:24:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

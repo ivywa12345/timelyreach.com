@@ -1,0 +1,25 @@
+{
+ "key": "9f0228f434",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/2026-was-better-than-it-sounded-9b6e2d24?mod=rss_opinion",
+ "title": "2026年没那么糟？华尔街日报：其实经济和民主都挺扛造",
+ "summary": "华尔街日报社论指出，拨开2026年的悲观舆论迷雾后会发现，背后的繁荣仍在扩大，民主制度也展现出了韧性。",
+ "body": [
+  "刚过去的2026年听上去可能让人捏了一把汗，但华尔街日报（Wall Street Journal）编辑委员会发表社论指出，如果抛开铺天盖地的悲观头条，实际情况并没有那么糟糕。",
+  "繁荣的范围实际上在扩大，而民主制度也经受住了考验，表现出了出乎意料的韧性。这也提醒大家，媒体上的唱衰之声往往放大了焦虑，却忽略了社会底层的真实恢复力。"
+ ],
+ "tags": [
+  "经济",
+  "民主",
+  "社会趋势",
+  "华尔街日报"
+ ],
+ "original_title": "2026 Was Better Than It Sounded",
+ "lang": "en",
+ "published": "2026-12-30T22:30:00+00:00",
+ "created": "2026-12-31T09:22:55+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

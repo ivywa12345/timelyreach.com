@@ -1,0 +1,26 @@
+{
+ "key": "1d158fcc3a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/european-gas-to-end-turbulent-year-with-war-risks-still-dominant",
+ "title": "欧洲天然气价格要“起飞”？地缘局势一动，钱包又要遭殃",
+ "summary": "受地缘政治风险影响，欧洲天然气价格年底价格翻倍，市场持续震荡。",
+ "body": [
+  "今年欧洲天然气市场可真是不省心，转眼到了年底，价格居然比去年同期涨了整整一倍多。这背后的“推手”不仅是供需问题，更多是被各种突如其来的地缘冲突牵着鼻子走。",
+  "最新的导火索是有关美国正在权衡对伊朗采取新行动的传闻，这让本就脆弱的能源市场立刻紧绷起来。市场观察人士普遍认为，这种对战争风险的极度敏感，说明欧洲能源供应依然处于“高度戒备”状态。",
+  "对咱们在海外生活的朋友来说，这并不是什么好消息。能源价格上涨往往会传导到生活成本的方方面面，包括取暖费、电费以及各种消费品的物价。随着地缘局势的不确定性增加，未来一段时间的家庭预算恐怕还得留出更多余地，应对可能出现的能源开支暴涨。"
+ ],
+ "tags": [
+  "能源市场",
+  "欧洲经济",
+  "天然气价格",
+  "地缘政治"
+ ],
+ "original_title": "European Gas to End Turbulent Year With War Risks Still Dominant",
+ "lang": "en",
+ "published": "2026-12-31T08:40:18+00:00",
+ "created": "2026-12-31T09:27:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

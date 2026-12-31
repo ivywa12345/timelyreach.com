@@ -1,0 +1,26 @@
+{
+ "key": "c6880865d2",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+ "title": "油价突然飙升！美债收益率假期大涨说明啥？",
+ "summary": "受油价上涨推高通胀预期的影响，在假期交投清淡的交易日中，美国国债和英国国债收益率均出现显著上涨。",
+ "body": [
+  "刚刚过去的这个假期交易日不太平，美国国债和英国国债的收益率双双 **大幅跳涨**。金融市场本来就因为假期原因交易量清淡，这波行情可以说是被油价的突然走高给直接点燃了。",
+  "这次债市变动的核心导火索是原油价格的上涨。市场普遍担心，油价往上走会重新加剧通货膨胀的压力，这让投资者对未来的利率走向不得不重新盘算。",
+  "对于咱们海外华人来说，国债收益率往上走，最直接的体现在于房贷利率、车贷利率以及各类消费贷款的成本可能继续高位徘徊。如果你正准备买房或者有大笔贷款要扛，最近可得盯紧这波市场风向了。"
+ ],
+ "tags": [
+  "美债收益率",
+  "通货膨胀",
+  "油价",
+  "海外理财"
+ ],
+ "original_title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
+ "lang": "en",
+ "published": "2026-12-31T08:39:00+00:00",
+ "created": "2026-12-31T09:25:38+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

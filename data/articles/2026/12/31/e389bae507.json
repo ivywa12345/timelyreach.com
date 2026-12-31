@@ -1,0 +1,27 @@
+{
+ "key": "e389bae507",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
+ "title": "彻底绝缘！特朗普签署法案，全面封杀中国汽车进美国",
+ "summary": "美国总统特朗普签署了一项禁止中国汽车进入美国市场的法案，这给中美两国刚刚延长6个月的贸易休战期带来了新的经济压力。",
+ "body": [
+  "美国总统特朗普（Donald Trump）正式签署了一项备受关注的法案，**彻底禁止中国汽车进入美国市场**。这一举动给中美两国的经济关系带来了新的风险，就在不久前，这两个超级大国才刚刚同意将贸易休战期延长6个月。",
+  "## 贸易休战下的新变数",
+  "这次签署禁令的时机十分微妙。尽管中美双方才刚达成协议，将双方的贸易休战期再延长半年，但这项针对中国汽车的法律直接落地，显示出美国在关键产业对华遏制的态度依然强硬。长期以来，中国新能源汽车在全球市场极具竞争力，而美国此举直接将中国车企挡在了大门之外。",
+  "对在美华人来说，汽车作为大宗消费品，这项禁令意味着未来在美国市场上将彻底无缘极具性价比的中国汽车品牌，购车选择将进一步受限，同时也为两国未来更广泛的经贸走向蒙上了一层阴影。"
+ ],
+ "tags": [
+  "特朗普",
+  "中国汽车",
+  "中美贸易",
+  "美国经济"
+ ],
+ "original_title": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
+ "lang": "en",
+ "published": "2026-12-31T04:01:50+00:00",
+ "created": "2026-12-31T09:23:11+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

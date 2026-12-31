@@ -1,0 +1,26 @@
+{
+ "key": "48faf0d2cb",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+ "title": "闹粮荒了？马拉维豪掷9千万美元买玉米救急",
+ "summary": "马拉维计划从赞比亚进口23万吨玉米，总耗资9000万美元，以应对国内严重的粮食短缺问题。",
+ "body": [
+  "受粮食短缺困扰，非洲国家马拉维（Malawi）近日出手阔绰，计划从邻国赞比亚（Zambia）进口大批粮食。马拉维国家食品储备局（National Food Reserve Agency）首席执行官布鲁斯·穆塔里（Bruce Munthali）证实，这笔订单涉及23万吨玉米，总金额高达9000万美元。",
+  "这次大规模进口是马拉维为了保障国内粮食供应而采取的紧急措施。在全球气候变暖及极端天气影响下，不少非洲国家面临农业减产风险，确保基础主粮供给成了政府的头等大事。对于当地民众而言，这批粮食入库后，有望暂时缓解市场上的缺粮焦虑和物价上涨压力。",
+  "- 采购品种：玉米\n- 采购总量：23万吨\n- 耗资总额：9000万美元"
+ ],
+ "tags": [
+  "马拉维",
+  "粮食安全",
+  "国际新闻",
+  "物价"
+ ],
+ "original_title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+ "lang": "en",
+ "published": "2026-12-31T08:45:51+00:00",
+ "created": "2026-12-31T09:26:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
