@@ -1,0 +1,28 @@
+{
+ "key": "d7cc66e438",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+ "title": "2026年收官日亚洲股市表现不一，油价因中东局势飙升",
+ "summary": "亚洲股市在2026年最后一个交易日涨跌互现，同时由于传出美国考虑对伊朗采取进一步打击的消息，国际油价显著上涨。",
+ "body": [
+  "2026年最后一个交易日，亚洲股市迎来了分化的结局。与此同时，国际油市却并不平静，由于地缘政治局势紧张，油价在盘中出现了明显的跳涨。",
+  "## 油价因伊朗局势走高",
+  "根据《华尔街日报》报道，由于有消息称美国正在考虑对伊朗（Iran）实施进一步的军事打击，国际油价在这一交易日迎来了显著上涨。地缘政治的不确定性再次成为牵动全球市场神经的核心因素。",
+  "## 亚洲市场收官表现",
+  "在跨年休市前的最后一个交易日里，亚洲主要权益类资产（Asian equities）整体表现混合，投资者在假期前夕的操作显得更为谨慎，市场情绪在多空交织中平稳过渡到新年假期。"
+ ],
+ "tags": [
+  "亚洲股市",
+  "国际油价",
+  "伊朗局势",
+  "财经新闻"
+ ],
+ "original_title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
+ "lang": "en",
+ "published": "2026-12-31T06:47:00+00:00",
+ "created": "2026-12-31T18:13:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

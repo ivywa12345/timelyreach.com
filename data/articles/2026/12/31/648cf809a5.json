@@ -1,0 +1,26 @@
+{
+ "key": "648cf809a5",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
+ "title": "埃克森美孚换帅！石油老将接掌天然气交易",
+ "summary": "据知情人士透露，埃克森美孚计划任命资深石油交易员Matt Tucker为全球天然气和电力交易负责人，旨在提振业务营收并解决人员流失问题。",
+ "body": [
+  "知情人士透露，能源巨头埃克森美孚（ExxonMobil）准备任命资深石油交易员马特·塔克（Matt Tucker）担任全球天然气和电力交易负责人。",
+  "目前，埃克森美孚正试图在该领域**提升营收**，并着手解决长期以来困扰团队的高人员流失率问题。",
+  "作为能源行业的老兵，马特·塔克（Matt Tucker）的上任能否带领埃克森美孚在天然气和电力交易市场上杀出重围，外界正拭目以待。"
+ ],
+ "tags": [
+  "埃克森美孚",
+  "能源交易",
+  "人事变动",
+  "天然气"
+ ],
+ "original_title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+ "lang": "en",
+ "published": "2026-12-31T17:43:14+00:00",
+ "created": "2026-12-31T18:14:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

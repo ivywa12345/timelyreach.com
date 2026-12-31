@@ -1,0 +1,29 @@
+{
+ "key": "aab2185aae",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+ "title": "美股又跌了！铜价油价齐飞，通胀警报再次拉响",
+ "summary": "受美国新关税推高铜价、特朗普考虑对伊朗进行军事打击导致油价飙升等因素影响，美股在周四继续下跌，国债收益率的走高也给股市带来了进一步压力。",
+ "body": [
+  "周四美股延续跌势，投资者正在密切评估最新出现的一系列通胀触发因素。",
+  "## 铜价油价双双暴涨",
+  "这次引发市场担忧的主要推手来自大宗商品市场：",
+  "- 铜价因美国实施的新关税政策而大幅飙升\n- 油价则因为有报道称美国总统特朗普（Donald Trump）正在考虑对伊朗采取新的军事打击行动而跳涨",
+  "与此同时，不断攀升的国债收益率也给股市估值带来了沉重的下行压力，让本就紧张的投资者更加谨慎。"
+ ],
+ "tags": [
+  "美股",
+  "通胀",
+  "油价",
+  "铜价",
+  "财经"
+ ],
+ "original_title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
+ "lang": "en",
+ "published": "2026-12-31T12:44:18+00:00",
+ "created": "2026-12-31T18:15:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

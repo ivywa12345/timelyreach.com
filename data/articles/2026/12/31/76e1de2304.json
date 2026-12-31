@@ -1,0 +1,26 @@
+{
+ "key": "76e1de2304",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8?mod=rss_worldnews",
+ "title": "加息也没拦住！11月欧元区企业贷款突然猛增",
+ "summary": "尽管欧洲央行为了对抗通胀不断加息，导致借贷成本上升，但11月欧元区对企业的银行业贷款却出现了大幅增长。",
+ "body": [
+  "华尔街日报（Wall Street Journal）记者Paul Hannon报道称，尽管欧洲央行（European Central Bank）为了遏制通胀一直在上调关键利率，导致企业借钱的成本越来越高，但今年11月欧元区企业的新增银行贷款依然出现了显著增长。",
+  "欧洲央行此前为了给经济降温、把通胀压下去，连续采取了加息举措。按理说借钱成本贵了，企业应该捂紧钱包减少贷款才对，但11月的最新数据却打破了这个常规，显示出企业端依然有强烈的资金需求。",
+  "虽然这条简讯没有披露具体的行业细节，但持续的信贷增长表明，欧洲企业的资金链和运营韧性可能超出了市场预期。对于关注全球经济走势和汇率变化的海外华人来说，欧洲经济在加息周期中表现出的这种“抗压能力”，也为观察全球宏观经济提供了一个有趣的视角。"
+ ],
+ "tags": [
+  "欧洲央行",
+  "企业贷款",
+  "加息",
+  "欧元区经济"
+ ],
+ "original_title": "New Bank Lending to Eurozone Businesses Jumped in November",
+ "lang": "en",
+ "published": "2026-12-30T10:06:00+00:00",
+ "created": "2026-12-31T18:15:15+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "3bcedbbdf3",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
+ "title": "美国天然气库存降幅不及预期，暖冬让取暖需求凉了一截",
+ "summary": "由于天气较往年温和，美国上周天然气库存降幅小于市场预期，导致天然气期货价格下跌。",
+ "body": [
+  "根据美国能源信息署（EIA）最新公布的数据，上周美国天然气库存的下降幅度没有达到分析师之前的预期。受这一消息以及未来温和天气预报的双重影响，美国天然气期货价格出现下跌。",
+  "由于今年气温比往常更暖和，市场上对取暖用气的需求明显受到压制，这也直接导致天然气库存消耗变慢，让原本期待供暖季能拉动气价的投资者捏了一把汗。"
+ ],
+ "tags": [
+  "天然气",
+  "美国经济",
+  "能源市场",
+  "EIA"
+ ],
+ "original_title": "U.S. Natural Gas Inventories Fall Less Than Expected",
+ "lang": "en",
+ "published": "2026-12-31T16:05:00+00:00",
+ "created": "2026-12-31T18:16:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

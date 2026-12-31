@@ -1,0 +1,28 @@
+{
+ "key": "d354953c80",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
+ "title": "私立学校太拼了！为了抢生源，借巨债装高尔夫模拟器",
+ "summary": "美国私立学校在2026年迎来了借贷热潮，借款金额接近创纪录的6.2亿美元，用于升级校园设施以吸引富裕家庭的学生。",
+ "body": [
+  "美国私立学校最近为了招生花样百出，甚至开启了疯狂的“借钱模式”来升级校园。根据彭博社（Bloomberg）报道，2026年美国私立学校的借款规模已经直逼历史最高纪录，达到了 **6.2亿美元**。",
+  "## 豪掷千金建各种高大上设施",
+  "面对富裕生源池逐渐缩小的压力，各大私校纷纷砸钱提升硬件条件，希望能在竞争中胜出。这些学校借来的钱主要用于打造各种豪华和前沿的校园设施，具体包括：\n- 创新实验室\n- 时尚与设计专业教室\n- 高尔夫模拟器",
+  "对在美国关注子女教育的华人家长来说，私校这波“军备竞赛”虽然能带来更好的硬件体验，但背后不断飙升的运营成本，最终很可能会转嫁到学费上，直接加重家长的钱包负担。"
+ ],
+ "tags": [
+  "美国教育",
+  "私立学校",
+  "华人家长",
+  "校园建设",
+  "留学生活"
+ ],
+ "original_title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
+ "lang": "en",
+ "published": "2026-12-31T15:09:46+00:00",
+ "created": "2026-12-31T18:17:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

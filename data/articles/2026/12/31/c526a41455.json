@@ -1,0 +1,27 @@
+{
+ "key": "c526a41455",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack",
+ "title": "AI黑客太猖狂？法国身份证网站遭攻击被迫紧急关停！",
+ "summary": "法国身份证件管理机构的官方网站周四遭遇人工智能助长的网络攻击，法国内政部已下令紧急暂停该网站服务。",
+ "body": [
+  "法国身份证件管理机构的官网周四遭遇了一场网络攻击，法国内政部（French Interior Ministry）在事发后迅速出手，果断暂停了该网站的所有在线服务。",
+  "## AI成黑客帮凶",
+  "这次攻击并不是孤立事件，而是近期席卷法国的**新一波网络攻击浪潮**中的最新一起。根据相关部门的信息，这次黑客行动借助了人工智能（AI）技术，使得攻击手段更加隐蔽和高效，给公共服务网络的安全带来了巨大挑战。",
+  "目前，法国相关部门正在对此次事件进行紧急处理和调查，以确保公民的身份信息安全不被泄露，并尽快恢复网站的正常运行。"
+ ],
+ "tags": [
+  "法国新闻",
+  "网络安全",
+  "人工智能",
+  "海外快讯"
+ ],
+ "original_title": "France’s ID Card Agency Suspends Site After Cyberattack",
+ "lang": "en",
+ "published": "2026-12-31T15:20:54+00:00",
+ "created": "2026-12-31T18:14:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "170e85ea3d",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/what-do-we-do-when-cuba-is-free-036631c5?mod=rss_opinion",
+ "title": "古巴如果变天了，咱们该怎么帮？",
+ "summary": "华尔街日报探讨了未来古巴和平过渡到民主政权时，可以从马歇尔计划等历史经验中吸取哪些教训。",
+ "body": [
+  "如果有一天古巴实现了民主转型，我们该如何应对？最近《华尔街日报》发表了一篇评论文章，探讨了当古巴迎来自由时，国际社会应当如何提供援助并吸取历史经验。",
+  "## 借鉴历史经验",
+  "文章指出，历史上的马歇尔计划（Marshall Plan）以及其他类似的国际援助行动，为未来如何帮助一个国家实现和平、稳定的民主过渡提供了宝贵的借鉴意义。",
+  "## 筹划未来转型",
+  "虽然古巴的未来走向仍然充满不确定性，但提前思考和研究过渡时期的经济重建、社会治理等问题，对于避免出现权力真空和动荡至关重要。"
+ ],
+ "tags": [
+  "古巴",
+  "民主转型",
+  "国际援助",
+  "马歇尔计划"
+ ],
+ "original_title": "What Do We Do When Cuba Is Free?",
+ "lang": "en",
+ "published": "2026-12-30T22:25:00+00:00",
+ "created": "2026-12-31T18:15:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

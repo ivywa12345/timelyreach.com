@@ -1,0 +1,26 @@
+{
+ "key": "7b8e845cd5",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs",
+ "title": "智利坐不住了！要找美国交涉特朗普的铜关税",
+ "summary": "智利政府表示将就特朗普对精炼铜征收新关税一事向美国当局表达关切，全力捍卫其关键出口市场。",
+ "body": [
+  "智利政府坐不住了，准备为了国家的“摇钱树”跟美国人交涉一番。",
+  "彭博社报道称，针对美国当选总统特朗普计划对精炼铜加征新关税的举动，智利总统何塞·安东尼奥·卡斯特（José Antonio Kast）的政府明确表态，将向美国当局提出关切，全力守住这个关键的出口市场。精炼铜是智利的核心出口产品，这波关税政策如果落地，势必会对智利的经济命脉造成冲击，后续双方如何博弈还有待观察。"
+ ],
+ "tags": [
+  "智利",
+  "特朗普",
+  "关税",
+  "精炼铜",
+  "美国经济"
+ ],
+ "original_title": "Chile Vows to Raise Concerns Over Trump’s Copper Tariffs",
+ "lang": "en",
+ "published": "2026-12-31T14:08:00+00:00",
+ "created": "2026-12-31T18:15:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

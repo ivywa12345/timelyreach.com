@@ -1,0 +1,29 @@
+{
+ "key": "1dac7e9ffe",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+ "title": "顶着全美最严环保压力！BP和康菲重回美国西部石油游说圈",
+ "summary": "英国石油公司（BP）和康菲石油公司（ConocoPhillips）将重新加入美国西部的一个大型石油游说团，抱团应对当地严格的反化石燃料政策。",
+ "body": [
+  "面对全美最严厉的环保和反化石燃料政策，两大石油巨头决定抱团取暖。据彭博社报道，英国石油公司（BP Plc）和康菲石油公司（ConocoPhillips）正计划重新加入美国西部的一个主要石油游说组织，以增强行业在当地的发声与应对能力。",
+  "## 西部环保压力山大",
+  "近年来，美国西部地区出台了一系列对化石能源极为严苛的政策与法规，让当地的传统能源企业面临巨大的合规与生存压力。BP和康菲石油选择在这个时候重返游说集团，显然是为了集中资源，在政策制定过程中争取更多对油气行业有利的空间。目前，这两家公司尚未透露重返该组织的具体细节和未来行动计划。",
+  "## 对能源行业的影响",
+  "作为国际能源巨头，BP和康菲石油的这次重新联手，标志着传统能源企业在面对日益收紧的环保监管时，正试图通过更紧密的行业联盟来维护自身利益。对于关注当地能源走势和经济发展的人士来说，两大巨头的动向无疑是行业政策风向的重要信号。"
+ ],
+ "tags": [
+  "英国石油",
+  "康菲石油",
+  "美国能源",
+  "石油游说",
+  "环保政策"
+ ],
+ "original_title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+ "lang": "en",
+ "published": "2026-12-31T15:28:03+00:00",
+ "created": "2026-12-31T18:17:00+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

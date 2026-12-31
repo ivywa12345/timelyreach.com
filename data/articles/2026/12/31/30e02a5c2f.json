@@ -1,0 +1,24 @@
+{
+ "key": "30e02a5c2f",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/cubans-volunteer-to-handle-the-nation-building-4cb8afeb?mod=rss_opinion",
+ "title": "古巴民主派：我们准备好接管国家了！",
+ "summary": "古巴民主倡导者表示，他们已经准备好在古巴发生政权更迭后，接手并参与国家的重建工作。",
+ "body": [
+  "据《华尔街日报》报道，面对古巴现政权的统治，当地的民主倡导者们发声表示，他们已经做好了准备，随时准备在未来取代现有的专制体制，并着手进行国家的重建工作。"
+ ],
+ "tags": [
+  "古巴",
+  "民主",
+  "政权更迭",
+  "国际新闻"
+ ],
+ "original_title": "Cubans Volunteer to Handle the Nation-Building",
+ "lang": "en",
+ "published": "2026-12-31T18:02:00+00:00",
+ "created": "2026-12-31T18:14:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

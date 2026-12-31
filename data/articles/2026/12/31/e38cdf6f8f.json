@@ -1,0 +1,27 @@
+{
+ "key": "e38cdf6f8f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+ "title": "特朗普考虑对伊朗动手？国际油价瞬间反弹！",
+ "summary": "受特朗普考虑对伊朗重新发动打击的报道影响，国际油价收复了本周大部分失地。",
+ "body": [
+  "由于有报道称美国总统特朗普（President Trump）正在考虑是否对伊朗重新发动军事打击，本周一路下跌的国际原油期货价格迎来明显反弹，收复了大部分失地。",
+  "对于关注油价走向的海外华人来说，中东局势的任何风吹草动都可能直接影响到大家的日常生活成本。国际油价的回升通常会迅速传导至加油站，导致油费上涨，从而对日常通勤和家庭开支产生连锁反应。",
+  "目前各方正密切关注该消息的后续进展，地缘政治风险再次成为牵动全球市场神经的关键因素。"
+ ],
+ "tags": [
+  "国际油价",
+  "特朗普",
+  "伊朗",
+  "中东局势",
+  "海外生活"
+ ],
+ "original_title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
+ "lang": "en",
+ "published": "2026-12-31T14:22:00+00:00",
+ "created": "2026-12-31T18:17:35+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

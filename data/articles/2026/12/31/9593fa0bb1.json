@@ -1,0 +1,27 @@
+{
+ "key": "9593fa0bb1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/politics/national-security/trumps-rationale-that-cuba-posed-drone-threat-to-u-s-draws-scrutiny-613109b1?mod=rss_worldnews",
+ "title": "特朗普说古巴无人机威胁美国？官员：根本没这情报！",
+ "summary": "现任和前任官员指出，没有明确情报显示古巴曾计划或具备对美国发动无人机袭击的能力，特朗普的相关说法引发外界质疑。",
+ "body": [
+  "特朗普此前声称古巴对美国构成了无人机威胁，然而这一说法近期遭到了现任和前任官员的质疑，他们表示并没有清晰的情报支持这一论断。",
+  "## 缺乏实质证据",
+  "根据知情官员透露，美方并没有掌握任何关于哈瓦那方面计划发动袭击，或者有能力执行此类无人机袭击的明确情报。",
+  "这起事件再次引发了公众对于官方在涉外安全表态中，情报准确性与决策透明度的讨论。"
+ ],
+ "tags": [
+  "特朗普",
+  "古巴",
+  "无人机威胁",
+  "美国情报"
+ ],
+ "original_title": "Trump’s Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny",
+ "lang": "en",
+ "published": "2026-12-28T19:49:00+00:00",
+ "created": "2026-12-31T18:16:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

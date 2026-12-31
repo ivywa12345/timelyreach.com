@@ -1,0 +1,33 @@
+{
+ "key": "0708637364",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/political/death-bets-act-tens-millions-wagered-fate-irans-supreme-leader-now-trump-has-banned-bets",
+ "title": "拿战争和暗杀开盘下注？特朗普正式出手封杀“死亡赌局”",
+ "summary": "美国总统特朗普于12月30日签署了《DEATH BETS法案》，正式禁止预测市场开设涉及战争、恐怖主义、死亡等悲剧事件的赌盘。此前，曾有数千万美元在预测平台上押注伊朗最高领袖的命运。该法案旨在打击利用机密信息牟利的内幕博彩，但海外未注册市场和部分博彩行业协会对该法案持不同意见。",
+ "body": [
+  "日前，美国总统特朗普签署了一项名为《阻止利用事件交易系统进行剥削性暗杀、悲剧和伤害博彩法》（简称《DEATH BETS法案》），通过修改《商品交易法》，全面禁止预测市场推出与战争、恐怖主义、死亡及其他暴力行为相关的合约。",
+  "## 为什么要封杀死亡赌盘",
+  "此前，诸如Kalshi等预测市场上出现了大量令人匪夷所思的盘口。法案发起人透露，仅关于**伊朗最高领袖命运**的押注就高达**数千万美元**。此外，被拿来开盘下注的事件还包括美国在伊朗和委内瑞拉的军事行动、乌克兰战争，甚至是美国国家航空航天局（NASA）阿尔忒弥斯2号任务中宇航员的生死存亡。",
+  "参议员亚当·希夫（Adam Schiff）指出，拿战争和死亡下注不仅危害国家安全，还让知情人士利用特权或机密信息大发横财。参议员约翰·库尔蒂斯（John Curtis）也强调，金融市场和拿人类苦难赌博有着本质区别，国会必须划清道德底线。",
+  "> “任何人都不应该拿恐怖主义、战争或另一个人的死亡来进行赌博。” —— 参议员约翰·库尔蒂斯",
+  "## 影响与后续监管风暴",
+  "虽然该法案以国会全票支持通过，明确禁止商品期货交易委员会（CFTC）注册的实体发行此类合约，但它**无法管辖海外及未注册的预测市场**。与此同时，参议员理查德·布卢门塔尔（Richard Blumenthal）已致信知名预测市场Polymarket的创始人兼CEO沙恩·科普兰（Shayne Coplan），要求其在2027年1月15日前就涉嫌内幕博彩和国家安全相关调查做出答复，暗示未来国会将进一步彻查。",
+  "另一方面，美国游戏协会（American Gaming Association）等行业组织虽然支持禁止与战争和死亡相关的合约，但也对法案可能引发的未来诉讼表示担忧，并认为现有的监管权限本已足够应对风险。对于在美华人而言，此类利用地缘政治冲突和敏感事件进行金钱投机的灰色渠道将被进一步收紧。"
+ ],
+ "tags": [
+  "特朗普",
+  "预测市场",
+  "Kalshi",
+  "Polymarket",
+  "地缘政治",
+  "美国监管"
+ ],
+ "original_title": "'DEATH BETS' Act: Tens Of Millions Wagered On Fate Of Iran's Supreme Leader, Now Trump Has Banned Bets Like It",
+ "lang": "en",
+ "published": "2026-12-31T15:00:00+00:00",
+ "created": "2026-12-31T18:17:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
