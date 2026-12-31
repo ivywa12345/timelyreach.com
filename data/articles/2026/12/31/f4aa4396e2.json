@@ -1,0 +1,26 @@
+{
+ "key": "f4aa4396e2",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/30/testing-the-next-generation-of-space-tech-while-plummeting-towards-earth",
+ "title": "在“呕吐彗星”上测空间技术，到底是一种什么体验？",
+ "summary": "科学家们搭乘被称为“呕吐彗星”的特种飞机，在急剧下坠的失重状态下测试下一代太空新技术。",
+ "body": [
+  "最近，科学家们正在一种被称为“呕吐彗星”的特殊飞机上，对下一代太空技术进行密集测试。这种测试方式不仅能模拟极端环境，还为未来的太空探索打下了基础。",
+  "在这项名为《在坠向地球的同时测试下一代太空技术》（Testing the next generation of space tech while plummeting towards Earth）的科学任务中，研究人员借助模拟失重环境的飞行器，在急速下坠的过程中开展了各种科学实验（Science aboard the vomit comet）。",
+  "虽然这类实验的场景听起来有些惊险，但它却是验证新型航天设备是否能在太空中可靠运行的关键一步，也让我们离未来的太空时代更近了一小步。"
+ ],
+ "tags": [
+  "太空科技",
+  "科学实验",
+  "航空航天",
+  "海外趣闻"
+ ],
+ "original_title": "Testing the next generation of space tech while plummeting towards Earth",
+ "lang": "en",
+ "published": "2026-12-30T12:22:42+00:00",
+ "created": "2026-12-31T01:06:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

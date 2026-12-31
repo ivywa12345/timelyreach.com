@@ -1,0 +1,28 @@
+{
+ "key": "8ffc5d6e07",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main",
+ "title": "黑客太猖獗！2027年企业网络安全险保费要大涨？",
+ "summary": "由于网络攻击不断增加以及再保险市场收紧，企业在2027年将面临更高的网络安全保险价格。",
+ "body": [
+  "最近打算给公司买网络安全险的老板们可能要头疼了，根据《华尔街日报》报道，由于黑客攻击此起彼伏导致理赔激增，再加上再保险市场收紧，保险公司目前正面临巨大的财务压力，2027年企业保费恐怕要继续往上涨。",
+  "## 为什么保费压不住",
+  "这几年各种网络攻击和勒索软件层出不穷，保险公司接到的理赔申请接到手软。与此同时，作为保险公司“靠山”的再保险市场也在收紧，双重压力之下，保险公司只能通过提高保费来转嫁风险。",
+  "## 对在美华人的影响",
+  "如果你是在美华人企业主，或者从事IT、企业管理等相关工作，这件事直接关系到公司的运营成本。随着网络安全险保费水涨船高，企业在网络安全防护和保险方面的预算需要提前规划，避免给公司财务带来意外冲击。"
+ ],
+ "tags": [
+  "网络安全",
+  "保险费用",
+  "企业经营",
+  "海外华人"
+ ],
+ "original_title": "Businesses Face Rising Prices for Cyber Insurance in 2027",
+ "lang": "en",
+ "published": "2026-12-29T10:30:00+00:00",
+ "created": "2026-12-31T01:02:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "5cdc83649f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+ "title": "美股遭遇血洗！年终反弹希望破灭，全是因为这本“会议纪要”？",
+ "summary": "美股因美联储最新会议纪要确认新年将继续加息而大幅下跌，年终反弹希望泡汤。",
+ "body": [
+  "美联储（Federal Reserve）最新公布的会议纪要让投资者们的“年终涨一波”美梦彻底碎了，美股近期遭遇了非常明显的跌幅。",
+  "根据华尔街日报（Wall Street Journal）记者 Katherine Hamilton 的报道，美联储的最新会议纪要再次确认了市场最担心的事情：新年里不仅还要继续加息，而且高利率可能还会持续一段时间。消息一出，原本期待年底行情的市场情绪瞬间冷却，抛售潮随之而来。",
+  "对于咱们在海外打拼的华人来说，美股这一跌，最直观的影响就是401(k)退休账户和个人投资组合又缩水了。再加上持续的加息周期，房贷利率、车贷成本短期内恐怕很难明显回落，大家的钱包还是得继续勒紧过日子。"
+ ],
+ "tags": [
+  "美股",
+  "美联储",
+  "加息",
+  "华尔街日报",
+  "海外华人"
+ ],
+ "original_title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+ "lang": "en",
+ "published": "2026-12-30T22:01:00+00:00",
+ "created": "2026-12-31T01:04:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

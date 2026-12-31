@@ -1,0 +1,25 @@
+{
+ "key": "5de321a8e0",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-urged-to-ease-fiscal-rules-and-back-ai-with-15-billion-build",
+ "title": "英国智库呼吁放宽借贷限制，砸190亿美元大力押注AI！",
+ "summary": "英国智库IPPR建议政府放宽财政借贷规则，解锁150亿英镑（约合190亿美元）资金用于人工智能投资。",
+ "body": [
+  "英国知名智库公共政策研究研究所（Institute for Public Policy Research，简称IPPR）近日向英国政府喊话，建议当局修改并放宽现行的财政借贷规则，以腾出更多资金来扶持本土的人工智能产业发展。",
+  "按照该智库的设想，一旦放宽限制，将能释放出高达 **150亿英镑（约合190亿美元）** 的公共投资，专项用于推动英国的人工智能基础设施建设和技术升级，以确保英国在未来的全球科技竞争中不掉队。"
+ ],
+ "tags": [
+  "英国",
+  "人工智能",
+  "科技投资",
+  "财经新闻"
+ ],
+ "original_title": "UK Urged to Ease Fiscal Rules and Back AI With $19 Billion Build",
+ "lang": "en",
+ "published": "2026-12-31T00:01:00+00:00",
+ "created": "2026-12-31T01:05:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "03e74b2ca6",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+ "title": "活久见！美国国债收益率将创25年新高",
+ "summary": "受通胀担忧和高利率推动，美国国债基准收益率预计将在今年底收于5%以上，这是自2001年以来的首次。",
+ "body": [
+  "彭博社（Bloomberg）报道称，美国国债市场的基准收益率今年底将稳稳停在 **5%以上**，这也是自2001年以来首次出现这种情况，为这一年因通胀焦虑和利率飙升而动荡的债市画上句号。"
+ ],
+ "tags": [
+  "美国国债",
+  "收益率",
+  "通胀",
+  "美联储利率",
+  "财经新闻"
+ ],
+ "original_title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+ "lang": "en",
+ "published": "2026-12-31T00:23:28+00:00",
+ "created": "2026-12-31T01:02:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

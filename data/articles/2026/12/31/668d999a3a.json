@@ -1,0 +1,32 @@
+{
+ "key": "668d999a3a",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+ "title": "金价暴跌连累华尔街大佬？印度千亿“黄金贷”悬了",
+ "summary": "由于金价迎来2013年以来最惨淡的年度跌幅，印度规模达224多亿美元的黄金抵押贷款市场面临巨大压力。贝恩资本（Bain Capital）、黑石（Blackstone）和日本三菱日联金融集团（MUFG）等全球巨头此前投资的印度非银行金融机构正遭遇催收和资产缩水危机。",
+ "body": [
+  "随着金价创下2013年以来的最大年度跌幅，印度规模高达 **224亿美元**（约21万亿卢比）的黄金抵押贷款市场正面临严峻考验，贝恩资本（Bain Capital）、黑石（Blackstone）和日本三菱日联金融集团（MUFG）等国际巨头此前押注该领域的投资也亮起红灯。",
+  "作为印度仅次于房贷的第二大零售信贷板块，黄金贷款在过去几年里借助金价飙升迎来野蛮生长。然而，抵押品价值的缩水导致部分贷款机构开始要求借款人提前还款或补足保证金，甚至出现了大量的拍卖通知。",
+  "## 巨头踩雷与监管警告",
+  "今年以来，多只印度黄金贷款龙头股遭遇重挫：\n- 穆图特金融公司（Muthoot Finance）股价下跌 **35%**\n- 贝恩资本支持的马纳普拉姆金融公司（Manappuram Finance）下跌19%\n- 黑石支持的IIFL金融公司（IIFL Finance）下跌20%",
+  "印度财政部长尼尔马拉·西塔拉曼（Nirmala Sitharaman）上周敦促放贷机构，在拍卖抵押黄金之前，应给予借款人“合理时间”进行偿还。穆迪评级（Moody's Ratings）副总裁A.M.卡尔蒂克（A.M. Karthik）指出，金价上涨曾推动信贷激增，但在短时间内导致借款人过度杠杆化。",
+  "> “许多人依靠黄金贷款来满足紧急开支或短期过桥及营运资金需求。”——穆迪评级副总裁 A.M. Karthik",
+  "## 短期风险可控但隐患仍在",
+  "行业专家表示，虽然多数银行持有的黄金贷款质量依然稳健，但部分激进扩张的非银行金融机构（NBFC）在未充分评估借款人还款能力的情况下发放贷款，目前正承受较大压力。如果压力长期持续并蔓延，可能会导致信贷收紧和消费增长放缓。"
+ ],
+ "tags": [
+  "印度经济",
+  "黄金贷款",
+  "贝恩资本",
+  "黑石集团",
+  "金融风险"
+ ],
+ "original_title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+ "lang": "en",
+ "published": "2026-12-31T00:24:13+00:00",
+ "created": "2026-12-31T01:05:30+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "10931e7d72",
+ "board": "news",
+ "source_id": "economist-world",
+ "source_name": "经济学人",
+ "source_url": "https://www.economist.com/science-and-technology/2026/12/30/the-appendix-is-a-surprisingly-useful-organ",
+ "title": "阑尾不是“废物”？数据说它其实挺有用！",
+ "summary": "一项最新数据表明，阑尾并不是无用的退化器官，未来或许应该减少不必要的阑尾切除手术。",
+ "body": [
+  "长期以来，很多人觉得阑尾是个可有可无的累赘，发炎了就得一刀切。但根据《经济学人》（The Economist）报道的最新数据，这个看似没用的小器官其实挺有用，医学界或许应该重新考虑减少阑尾切除的频率。",
+  "在医学传统观念中，阑尾常被视为人类进化遗留的冗余器官。然而，越来越多的研究和数据表明，阑尾在人体的免疫系统和肠道菌群维护中扮演着重要角色，盲目切除可能并不是最优解。",
+  "对于经常关注健康资讯的海外华人来说，这项研究提醒我们，在面对身体小毛病时，现代医学对许多器官的功能认知仍在不断更新。以后如果遇到阑尾炎相关的问题，或许可以和医生更深入地探讨保守治疗的可能性，而不是直接选择手术切除。"
+ ],
+ "tags": [
+  "健康资讯",
+  "医学研究",
+  "阑尾",
+  "海外生活"
+ ],
+ "original_title": "The appendix is a surprisingly useful organ",
+ "lang": "en",
+ "published": "2026-12-30T12:23:10+00:00",
+ "created": "2026-12-31T01:04:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

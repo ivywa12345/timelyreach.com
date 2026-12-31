@@ -1,0 +1,27 @@
+{
+ "key": "3ccb753880",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-doj-fast-tracks-death-penalty-in-texas-mississippi",
+ "title": "突发！司法部加速推进得州与密州死刑复审",
+ "summary": "美国司法部正式批准得克萨斯州和密西西比州加快死刑犯联邦复审程序的申请，引发关注。",
+ "body": [
+  "美国司法部（Department of Justice）近日批准了得克萨斯州（Texas）和密西西比州（Mississippi）的申请，允许这两个州在执行死刑前，**加快联邦复审程序**的审批流程。",
+  "根据司法部的认证，这两州在为死刑犯指派法律辩护律师的方式上，已经达到了相关标准，因此获得了快速通道的资格。长期以来，死刑案件的联邦复审往往需要经历漫长的法律程序，这一新动向将大幅缩短死刑执行前的等待时间。",
+  "对于关注美国刑事司法走向的海外华人来说，各州的死刑政策变化不仅体现了地方司法效率的调整，也再次将死刑存废与人权保障的辩论推向风口浪尖。"
+ ],
+ "tags": [
+  "美国司法部",
+  "死刑",
+  "得克萨斯州",
+  "密西西比州",
+  "法律新闻"
+ ],
+ "original_title": "Trump DOJ Fast-Tracks Death Penalty in Texas, Mississippi",
+ "lang": "en",
+ "published": "2026-12-30T21:20:47+00:00",
+ "created": "2026-12-31T01:03:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

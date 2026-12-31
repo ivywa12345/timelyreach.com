@@ -1,0 +1,26 @@
+{
+ "key": "15d4fa8931",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+ "title": "新加坡重罚联昌国际银行，洗钱合规出漏洞",
+ "summary": "新加坡金融管理局因联昌国际银行违反反洗钱规定，对其处以170万美元罚款。",
+ "body": [
+  "近期，新加坡金融管理局（MAS）向马来西亚联昌国际银行（CIMB Bank Bhd）的当地分行开出了一张巨额罚单。因未能遵守“反洗钱和反恐融资”的相关法规，该分行被处以220万新加坡元，折合约**170万美元**的行政罚款。",
+  "## 合规红线不能踩",
+  "作为全球金融中心，新加坡对银行的合规要求向来极为严苛。监管部门表示，此次处罚是针对该行在内部控制和风险管理方面的疏忽。对于在新加坡有金融往来或持有银行账户的华人朋友来说，这也再次提醒大家：在当地金融机构进行资金操作时，务必确保合规合规，切勿触碰反洗钱红线，以免导致资金冻结或不必要的法律麻烦。"
+ ],
+ "tags": [
+  "新加坡",
+  "反洗钱",
+  "联昌国际银行",
+  "金融监管"
+ ],
+ "original_title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+ "lang": "en",
+ "published": "2026-12-31T00:01:17+00:00",
+ "created": "2026-12-31T01:07:29+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

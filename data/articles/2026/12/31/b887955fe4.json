@@ -1,0 +1,28 @@
+{
+ "key": "b887955fe4",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+ "title": "金价创2013年以来最惨一年，今年到底经历了啥？",
+ "summary": "彭博社报道称，由于受到美伊冲突、人工智能投资降温以及全球货币政策收紧的多重打击，黄金正走向2013年以来的最大年度跌幅，贵族金属遭遇了一场不同寻常的大逆转。",
+ "body": [
+  "受美伊冲突、人工智能投资热潮的破灭，以及全球央行收紧货币政策的轮番轰炸，金价正迎来自 2013 年以来表现最糟糕的一年，贵金属市场在这一年经历了过山车般的剧烈震荡。",
+  "## 黄金遭遇滑铁卢",
+  "彭博社（Bloomberg）记者 Yvonne Yue Li 指出，今年贵金属市场的大逆转极为罕见。回顾这一年，从地缘政治的动荡到全球金融环境的急剧收紧，各种不利因素叠加在一起，彻底击碎了此前支撑金价走高的预期。",
+  "对海外华人来说，大宗商品市场的这种剧烈波动往往会传导到宏观经济和汇率上。虽然黄金常常被视为避险资产，但在高利率和全球政策收紧的背景下，连黄金也难逃重挫，这也提醒大家在资产配置时需要更加留意抗风险能力。"
+ ],
+ "tags": [
+  "黄金",
+  "金价下跌",
+  "美联储",
+  "投资理财",
+  "宏观经济"
+ ],
+ "original_title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+ "lang": "en",
+ "published": "2026-12-31T00:22:11+00:00",
+ "created": "2026-12-31T01:05:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "83b2933196",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
+ "title": "美古航班暂停、断交危机？迈阿密华侨的“救命钱”悬了",
+ "summary": "受美国打击威胁影响，美古之间的航班面临暂停，古巴哈瓦那也誓言切断关系，这让从迈阿密流向古巴的现金、药品和旅游等重要生命线陷入危机。",
+ "body": [
+  "近日，随着美国发起的打击威胁不断升级，美古两国的紧张局势再度加剧，这也直接危及了连接美国与古巴的脆弱生命线。",
+  "## 资金与物资面临中断",
+  "长期以来，迈阿密是美古之间人员往来、资金汇兑和医疗物资输送的重要枢纽。然而，随着航班暂停以及哈瓦那（Havana）方面誓言切断相关联系，这些至关重要的输血通道正面临全面中断的风险。",
+  "## 在美华人的担忧",
+  "对于关注美洲局势的海外华人来说，这类地缘政治的急剧变化往往牵一发而动全身，不仅影响区域安全，也可能对跨境物流和资金流动产生连锁反应。"
+ ],
+ "tags": [
+  "美国",
+  "古巴",
+  "迈阿密",
+  "国际新闻"
+ ],
+ "original_title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+ "lang": "en",
+ "published": "2026-12-30T23:00:00+00:00",
+ "created": "2026-12-31T01:04:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
