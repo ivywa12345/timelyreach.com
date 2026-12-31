@@ -1,0 +1,28 @@
+{
+ "key": "10b3a3faf2",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+ "title": "连涨四年！新兴市场股市要迎来新变局？",
+ "summary": "彭博社报道称，随着2026年接近尾声，新兴市场股市即将迎来连续第四年上涨，但油价的飙升也预示着前方出现新的风险。",
+ "body": [
+  "临近年底，海外投资者迎来了一个好消息：新兴市场股市正朝着连续第四年上涨的目标稳步迈进，展现出了相当强的韧性。不过，这也并非全是顺风顺水，近期不断飙升的国际油价开始给市场敲响警钟，让不少人嗅到了潜在的风险气息。",
+  "## 连涨背后的隐忧",
+  "根据彭博社（Bloomberg）的报道，这波持续四年的涨势让许多押注新兴市场的投资者赚得盆满钵满。但在2026年即将收官之际，能源市场的波动成为了最大的不确定性。油价的快速上涨不仅可能重新点燃全球通胀预期，还可能进一步扰乱各国的货币政策节奏，让未来的经济走势变得扑朔迷离。",
+  "对于关注全球宏观经济和海外资产配置的华人朋友来说，大宗商品的剧烈波动往往会传导至日常生活和投资组合中。虽然新兴市场整体表现亮眼，但在油价高企和地缘政治风险交织的背景下，接下来的资产配置可能需要更加谨慎，密切关注通胀和能源成本的变化。"
+ ],
+ "tags": [
+  "新兴市场",
+  "股市行情",
+  "油价波动",
+  "海外投资",
+  "通胀风险"
+ ],
+ "original_title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+ "lang": "en",
+ "published": "2026-12-31T10:42:28+00:00",
+ "created": "2026-12-31T17:55:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

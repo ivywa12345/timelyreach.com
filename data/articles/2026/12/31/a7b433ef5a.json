@@ -1,0 +1,32 @@
+{
+ "key": "a7b433ef5a",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2026/12/31/us-news/us-seizes-475m-of-irans-crypto-and-is-sending-it-straight-to-american-victims-of-terror-state/",
+ "title": "美军没收伊朗4.75亿加密币！全发给恐怖袭击受害者",
+ "summary": "美国政府今年查获了约4.75亿美元的伊朗加密货币，这笔资金将被直接赔偿给在诉讼中获胜的美国恐怖主义受害者家属。与此同时，美方正通过经济制裁和海上封锁对伊朗持续施压。",
+ "body": [
+  "美国中央司令部（US Central Command）周四宣布，特朗普政府今年已查获约**4.75亿美元**的伊朗加密货币，这笔巨款将被直接分发给在针对德黑兰的集体诉讼中获得赔偿的美国受害者家属。",
+  "## 资金流向与背景",
+  "这笔资金将发放给在去年10月被曼哈顿联邦法官判决获得105亿美元赔偿的原告。首要原告弗雷德里克·本森（Frederick Benson）是美国海军海豹突击队员达里克·本森（Darrik Benson）的父亲，其子于2011年在阿富汗因直升机被击落而不幸牺牲，该行动背后有伊朗支持的哈卡尼网络（Haqqani network）影子。",
+  "中央司令部司令布拉德·库珀（Adm. Brad Cooper）海军上将表示：“通过没收该政权的金融资产，我们剥夺了伊朗资助恐怖主义的资源，并将这些资金重新定向给受影响的美国英雄和家庭。”",
+  "## 多管齐下的极限施压",
+  "除了查获加密货币，美方还采取了一系列组合拳来打击伊朗经济：\n- 美国财政部长斯科特·贝森特（Scott Bessent）开展了“经济弃儿行动”（Operation Economic Outcast），旨在没收银行资产并切断商业联系。\n- 美军对伊朗港口的持续封锁，预计每月令该国损失近**40亿美元**的石油收入。\n- 尽管伊朗通过悄悄大量进口黄金勉强维持 solvency，但其经济已在重压下摇摇欲坠。",
+  "> “我们的强大武装力量已经蓄势待发。任何侵略都将得到迅速而果断的回应。”——伊朗外交部长阿巴斯·阿拉格奇（Abbas Araghchi）",
+  "尽管美方施压不断，伊朗外长阿拉格奇周四仍发表声明进行强硬回击。与此同时，随着美国国内政治格局的变化，特朗普政府正面临国会民主党人对军事选项的掣肘，美伊双方未来走向仍充满变数。"
+ ],
+ "tags": [
+  "美国新闻",
+  "伊朗制裁",
+  "加密货币",
+  "恐怖袭击受害者",
+  "特朗普政府"
+ ],
+ "original_title": "US seizes $475M of Iran’s crypto— and is sending it straight to American victims of terror state",
+ "lang": "en",
+ "published": "2026-12-31T17:41:27+00:00",
+ "created": "2026-12-31T17:58:16+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

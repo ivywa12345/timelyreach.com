@@ -1,0 +1,25 @@
+{
+ "key": "c7c4d7576c",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-order-to-prohibit-money-transfers-to-somalia",
+ "title": "特朗普签署行政令：全面禁止向索马里汇款",
+ "summary": "美国总统特朗普于周三签署了一项行政令，正式禁止向索马里进行资金转账，这是该行政当局针对索马里移民采取的最新举措。",
+ "body": [
+  "美国总统特朗普（Donald Trump）在周三签署了一项行政令，**全面禁止向索马里（Somalia）进行资金转账**。这是该届政府针对来自该国的移民所采取的又一最新监管举措。",
+  "由于缺乏更多公开细节，目前该行政令对在美索马里裔群体日常汇款的具体影响尚在评估中，但预计将对当地移民的跨境资金支持造成直接冲击。"
+ ],
+ "tags": [
+  "特朗普",
+  "索马里",
+  "汇款禁令",
+  "移民政策"
+ ],
+ "original_title": "Trump Signs Order to Prohibit Money Transfers to Somalia",
+ "lang": "en",
+ "published": "2026-12-31T03:54:14+00:00",
+ "created": "2026-12-31T17:55:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

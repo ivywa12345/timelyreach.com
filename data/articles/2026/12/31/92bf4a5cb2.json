@@ -1,0 +1,28 @@
+{
+ "key": "92bf4a5cb2",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+ "title": "年底突发！美股回调油价飙升，全是因为中东局势？",
+ "summary": "由于传出可能对伊朗发动袭击的消息，油价与美债收益率双双跳涨，同时铜价因关税公告而大涨，导致美股在年末最后一个交易日收跌。",
+ "body": [
+  "在刚刚过去的年度最后一个交易日里，华尔街迎来了不平静的收官。受中东局势可能升级的影响，市场避险情绪升温，美股最终集体回落。",
+  "## 市场剧烈波动",
+  "- 原油价格与美国国债收益率在袭击传闻下大幅跳涨\n- 铜价因最新的关税公告出现明显上涨\n- 美股在年度最后一个交易日（final session of year）承压回落",
+  "对于关注宏观经济和资产配置的海外华人来说，年底油价和美债收益率的突然跳涨，不仅可能直接推高日常出行成本，也给新一年的投资布局敲响了警钟，需密切关注地缘政治对通胀和利率的潜在影响。"
+ ],
+ "tags": [
+  "美股",
+  "油价",
+  "中东局势",
+  "财经快讯",
+  "海外华人"
+ ],
+ "original_title": "Stock Market Today: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+ "lang": "en",
+ "published": "2026-12-31T10:06:36+00:00",
+ "created": "2026-12-31T17:52:54+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

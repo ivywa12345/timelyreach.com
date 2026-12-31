@@ -1,0 +1,27 @@
+{
+ "key": "18c71687c7",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird",
+ "title": "AI的故事越来越魔幻了？华尔街大佬：新风险正在逼近！",
+ "summary": "彭博社专栏作家发文指出，当前的AI发展正在走向一条令人看不懂的“魔幻”道路，并带来了全新的风险。",
+ "body": [
+  "最近科技圈和华尔街都在狂热追捧人工智能（AI），但彭博社（Bloomberg）的资深编辑乔·维森塔尔（Joe Weisenthal）和特雷西·阿洛威（Tracy Alloway）在最新专栏中直言：这个AI的故事，正变得越来越诡异了。",
+  "## 狂热背后的隐忧",
+  "虽然各大科技公司砸钱的速度没有放缓，市场上到处都是关于颠覆传统行业的宏大叙事，但随着技术不断深入落地，一波前所未有的新风险也浮出了水面，让人不得不开始重新审视这股狂潮。",
+  "对于咱们海外华人来说，AI不仅是茶余饭后的谈资，更直接关系到职场饭碗和投资钱包。这波“越来越魔幻”的AI浪潮究竟会带来颠覆性的机会，还是会吹起更大的泡沫？大家在拥抱新技术的同时，还得捂紧钱包多留个心眼。"
+ ],
+ "tags": [
+  "人工智能",
+  "科技泡沫",
+  "华尔街",
+  "海外生活"
+ ],
+ "original_title": "The AI Story Is Getting Weird",
+ "lang": "en",
+ "published": "2026-12-31T15:54:05+00:00",
+ "created": "2026-12-31T17:59:02+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

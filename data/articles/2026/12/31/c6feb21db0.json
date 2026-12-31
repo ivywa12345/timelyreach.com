@@ -1,0 +1,26 @@
+{
+ "key": "c6feb21db0",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+ "title": "美股年末行情要变天？标普500逼近关键期权关口！",
+ "summary": "周四标普500指数下挫，正逼近月底到期的大规模期权头寸，这可能给年底本就清淡的市场交易带来更多波动。",
+ "body": [
+  "周四股市的下跌让标普 500 指数步步逼近一个关键位置——大批将在盘末到期的期权头寸（options position）。",
+  "随着年末假期临近，市场交易量本就相对清淡，而这笔大规模期权的到期，很有可能会进一步加剧盘面的波动。",
+  "对于关注美股走势的华人投资者来说，年底这段时间的市场情绪往往比较敏感，操作时需要格外留意盘中波动的风险，避免受到突发震荡的影响。"
+ ],
+ "tags": [
+  "美股",
+  "标普500",
+  "期权到期",
+  "金融市场"
+ ],
+ "original_title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+ "lang": "en",
+ "published": "2026-12-31T15:57:01+00:00",
+ "created": "2026-12-31T17:57:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

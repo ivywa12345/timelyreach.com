@@ -1,0 +1,25 @@
+{
+ "key": "5fa2288b1b",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+ "title": "比特币今年被打回原形？美媒：承诺的全都没兑现",
+ "summary": "华尔街日报指出，比特币在经历艰难的一年后，依然未能兑现其当初的种种承诺。",
+ "body": [
+  "比特币今年可以说是水逆连连，不仅经历了一个艰难的年份，还再次证明了它离最初的承诺还有十万八千里。",
+  "华尔街日报（The Wall Street Journal）记者塞巴斯蒂安·佩莱杰罗（Sebastian Pellejero）撰文指出，加密货币在过去的一年里遭遇了重重考验，但结果却是“考试全部不及格”，这也彻底暴露了它至今未能实现众多宏伟愿景的现实。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "华尔街日报",
+  "金融市场"
+ ],
+ "original_title": "Bitcoin Has Flunked Every Test",
+ "lang": "en",
+ "published": "2026-12-31T10:30:00+00:00",
+ "created": "2026-12-31T17:54:33+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

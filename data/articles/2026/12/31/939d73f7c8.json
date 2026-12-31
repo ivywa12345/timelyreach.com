@@ -1,0 +1,27 @@
+{
+ "key": "939d73f7c8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+ "title": "油价年底大跳动！美军可能再打伊朗？",
+ "summary": "2026年收官之际，国际油价在最后一个交易日突然拉升，起因是有报道称美国可能恢复对伊朗的打击，这让市场在担忧明年供应过剩的同时，不得不提前应对更多地缘政治风波。",
+ "body": [
+  "在2026年的最后一个交易日，国际油市迎来了一波不小的震动。由于传出美国可能恢复对伊朗攻击的消息，油价在收官之日被强行拉高，给原本预测明年会供过于求的市场添了不少变数。",
+  "彭博社（Bloomberg）记者Alex Longley、Mia Gindis和Yongchang Chin报道指出，虽然各大机构此前普遍预测新的一年里石油市场将面临供应过剩的压力，但突如其来的地缘政治紧张局势再次打乱了市场的平静，让交易员们不得不重新评估未来的价格风险。",
+  "对于海外华人来说，国际油价的剧烈波动直接关乎日常生活的方方面面。油价上涨不仅意味着开车出行的油费开支增加，还会推高物流和商品的整体运输成本，从而对家里的“钱包”产生直接影响。"
+ ],
+ "tags": [
+  "油价",
+  "国际新闻",
+  "能源市场",
+  "地缘政治",
+  "海外华人生活"
+ ],
+ "original_title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+ "lang": "en",
+ "published": "2026-12-30T23:01:59+00:00",
+ "created": "2026-12-31T17:53:37+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

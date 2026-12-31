@@ -1,0 +1,27 @@
+{
+ "key": "fdfb5a6c69",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384?mod=rss_worldnews",
+ "title": "朝鲜黑客栽了！靠远程诈骗美国人，卷走18亿美金开豪车",
+ "summary": "一名25岁的朝鲜男子因涉嫌参与价值超过18亿美元的非法交易在美国盟友或相关地区落网，警方在其身上搜出了假护照和豪华面包车。",
+ "body": [
+  "近日发生了一起罕见的跨国抓捕行动，一名25岁的朝鲜男子因为涉嫌主导针对美国人的大规模诈骗和非法交易，目前已经被执法部门抓获。",
+  "## 涉案金额惊人",
+  "- 涉案总金额超过了 **18亿美元**\n- 这名嫌疑人年仅 25 岁\n- 被捕时身上带有假护照和一辆豪华面包车",
+  "这类跨国网络诈骗和非法资金链往往涉及复杂的加密货币洗钱和远程IT外包伪装，近年来一直是各国执法部门打击的重点。对于在海外的华人来说，这也提醒大家在日常生活中要高度警惕各类网络投资和远程兼职陷阱，保护好自己的钱包和个人信息。"
+ ],
+ "tags": [
+  "朝鲜黑客",
+  "网络诈骗",
+  "海外安全",
+  "华尔街日报"
+ ],
+ "original_title": "North Korean Accused of Scamming Americans Is Arrested",
+ "lang": "en",
+ "published": "2026-12-31T09:29:00+00:00",
+ "created": "2026-12-31T17:58:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

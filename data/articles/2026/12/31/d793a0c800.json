@@ -1,0 +1,27 @@
+{
+ "key": "d793a0c800",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2026-12-31/israel-convenes-security-cabinet-amid-risk-of-fresh-iran-strikes",
+ "title": "中东火药桶又要炸？美军传酝酿新打击，伊以双方剑拔弩张",
+ "summary": "由于传出美国正考虑对伊朗实施新打击，中东地区再度面临战火重燃的风险。目前以色列已紧急召集高级安全官员开会，德黑兰则誓言将对任何新袭击进行报复。",
+ "body": [
+  "中东局势再次拉响警报，由于有消息称美国正在权衡对伊朗实施新的军事打击，地区冲突风险急剧攀升。",
+  "面对骤然紧张的局势，以色列已经紧急召集了顶级安全官员开会商讨对策。而伊朗方面态度强硬，公开表示如果遭到任何新的袭击，德黑兰必将采取坚决的报复行动。",
+  "对于远在海外的华人来说，中东局势的恶化往往会通过全球能源市场和经济传导产生影响。近期需要密切关注国际油价波动，如果局势进一步升级，可能会对日常出行和生活成本带来连锁反应。"
+ ],
+ "tags": [
+  "中东局势",
+  "美国军事打击",
+  "伊朗",
+  "以色列",
+  "海外华人"
+ ],
+ "original_title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+ "lang": "en",
+ "published": "2026-12-31T09:21:00+00:00",
+ "created": "2026-12-31T17:53:40+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

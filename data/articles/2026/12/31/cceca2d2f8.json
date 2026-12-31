@@ -1,0 +1,27 @@
+{
+ "key": "cceca2d2f8",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+ "title": "特朗普一句话，大宗商品坐上过山车！",
+ "summary": "美国股市在年终最后一天小幅下跌，但市场的真正焦点全在大宗商品上，总统特朗普的言论正在引发油价和铜价的剧烈波动。",
+ "body": [
+  "美股在去年的最后一天迎来了小幅回调，不过华尔街的目光全被大宗商品市场吸引了过去。根据《华尔街日报》报道，美国总统特朗普（Donald Trump）的一系列动向正在强力驱动原油和铜等关键资源价格的大幅飙升，成为年底金融市场上最受关注的大戏。",
+  "虽然大盘走势低迷，但油市和铜市却表现得极为亢奋。华尔街分析人士指出，总统对于能源和矿产政策的表态直接改变了投资者的预期，导致相关期货品种价格出现了显著的跳涨，资金正疯狂涌入这些传统资源板块。",
+  "对于关注宏观经济和投资的海外华人来说，大宗商品价格的剧烈波动往往是通胀走势的风向标。油价和铜价的走高不仅可能推高日常生活成本，也会直接影响到能源股和矿业股的表现，进而牵动大家的钱包和资产配置。"
+ ],
+ "tags": [
+  "特朗普",
+  "大宗商品",
+  "美股",
+  "油价",
+  "铜价"
+ ],
+ "original_title": "Trump Drives Markets With Oil and Copper Jump",
+ "lang": "en",
+ "published": "2026-12-31T15:01:00+00:00",
+ "created": "2026-12-31T17:58:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

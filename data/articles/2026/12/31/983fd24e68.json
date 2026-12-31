@@ -1,0 +1,26 @@
+{
+ "key": "983fd24e68",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+ "title": "六十多岁还追求双位数回报？这顾问靠谱吗",
+ "summary": "一位六十多岁的投资人疑惑自己的理财顾问是否设定了过高的回报目标。理财顾问按资产规模收取0.75%至1%的年费。",
+ "body": [
+  "理财这事儿向来让人操心，最近有个六旬老人遇到了烦心事：他的理财顾问（Financial Adviser）竟然信誓旦旦地保证，要在他的60多岁年龄段实现**双位数的投资回报率**。这让老人家直犯嘀咕：这靠谱吗？会不会是在画大饼？",
+  "根据公开的收费标准，这位理财顾问会根据客户投资组合的规模大小，收取 **0.75% 到 1%** 的资产管理费。对于已经进入退休年龄或者即将退休的人来说，追求高回报往往意味着要承担更高的风险，这与多数人求稳的理财初衷背道而驰。",
+  "对于咱们海外华人来说，把辛苦攒下的血汗钱交出去打理时，千万别只看顾问承诺的收益有多诱人。记住了，高收益必然伴随着高风险，尤其是到了退休年龄，资产配置的稳健性远比盲目追求翻倍增长来得重要，看紧自己的钱包才是第一位的。"
+ ],
+ "tags": [
+  "理财顾问",
+  "退休规划",
+  "投资回报",
+  "海外理财"
+ ],
+ "original_title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+ "lang": "en",
+ "published": "2026-12-31T16:56:00+00:00",
+ "created": "2026-12-31T17:54:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

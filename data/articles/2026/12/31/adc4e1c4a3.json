@@ -1,0 +1,27 @@
+{
+ "key": "adc4e1c4a3",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
+ "title": "今年大热的“故意亏损”理财策略，到底是个什么操作？",
+ "summary": "华尔街财富顾问正忙着帮客户操作一种能“故意实现亏损”的创新金融产品，通过这种策略来增强税务亏损收割（tax-loss harvesting）的效果。",
+ "body": [
+  "最近华尔街的财富顾问们都在忙着一件事：把客户的资金塞进一种能“故意亏损”的新型金融产品里。简单来说，这个火爆的理财新产品把传统的“税损收割”（tax-loss harvesting）策略给直接升级加倍了。",
+  "## 什么是税损收割",
+  "所谓税损收割，就是趁着某些投资亏钱的时候把它们卖掉，以此来抵扣资本利得税，从而达到合法少交税的目的。而这次大热的新产品则是把这个过程进行了“超级加料”，让策略在帮客户省税时更加激进和高效。",
+  "对于咱们海外华人来说，炒股或者搞投资时如果能合理利用亏损来抵税，确实能实打实地护住自己的钱包。不过各类理财产品水深各异，在追求省税的同时，大家还是要多留个心眼，看清楚背后的手续费和潜在风险。"
+ ],
+ "tags": [
+  "理财",
+  "避税",
+  "投资策略",
+  "美股"
+ ],
+ "original_title": "Why wealth advisers scrambled to get clients into a strategy that books losses on purpose",
+ "lang": "en",
+ "published": "2026-12-31T16:47:00+00:00",
+ "created": "2026-12-31T17:58:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

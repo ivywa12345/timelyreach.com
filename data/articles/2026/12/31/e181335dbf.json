@@ -1,0 +1,27 @@
+{
+ "key": "e181335dbf",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
+ "title": "纽约肯尼迪机场砸190亿美元大翻新！私企出资到底建啥样？",
+ "summary": "华尔街日报独家探秘纽约肯尼迪国际机场（JFK International Airport）的190亿美元超级大改造，看看如何用私有资金新建1号和6号航站楼。",
+ "body": [
+  "如果你最近去过纽约肯尼迪国际机场（JFK International Airport），或者经常从这里回国，可能已经感受到它的拥挤和老旧了。作为全美最忙碌的国际枢纽，它正在迎来一场耗资巨大的超级大改造。",
+  "根据《华尔街日报》记者迈克尔·塔布（Michael Tabb）的独家探秘，这次改造总共砸下了 **190亿美元** 的巨资。最引人注目的是，这次大动作并没有完全依赖政府财政，而是大量引入了私有资金，重点用来建设全新的1号和6号航站楼，力求彻底改善旅客的出行体验。",
+  "对于经常往返中美两国的海外华人来说，机场硬件的升级不仅意味着更舒适的候机环境，也有望缓解长期以来的拥堵和航班延误问题。随着新航站楼的逐步推进，未来从纽约出发的国际航班体验将更加现代化，大家回国或出差也能更顺心一些。"
+ ],
+ "tags": [
+  "纽约肯尼迪机场",
+  "JFK",
+  "机场改造",
+  "海外出行",
+  "美国交通"
+ ],
+ "original_title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+ "lang": "en",
+ "published": "2026-12-31T15:02:00+00:00",
+ "created": "2026-12-31T17:57:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
