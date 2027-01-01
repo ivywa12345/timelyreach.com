@@ -1,0 +1,25 @@
+{
+ "key": "fe76bd8cf6",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-debate-over-medical-assistance-in-dying-3db2bf16?mod=rss_worldnews",
+ "title": "每天近50人安乐死？加拿大这事吵翻天了",
+ "summary": "加拿大安乐死合法化后数据惊人，平均每天有近50人通过该法律结束生命，引发了读者关于仁慈还是医疗失败的激烈争论。",
+ "body": [
+  "加拿大目前的安乐死（Medical Assistance in Dying）政策引发了广泛关注和热烈讨论，根据统计，现在平均每天有近50名加拿大人选择根据该法律结束自己的生命。",
+  "在这场引发社会热议的辩论中，读者和各方观点针锋相对，有人认为这是一种免除痛苦的慈悲之举，但也有人批评这暴现了医疗照顾体系的失败。"
+ ],
+ "tags": [
+  "加拿大",
+  "安乐死",
+  "医疗政策",
+  "社会热点"
+ ],
+ "original_title": "Opinion | The Debate Over Medical Assistance in Dying",
+ "lang": "en",
+ "published": "2027-01-01T16:58:00+00:00",
+ "created": "2027-01-01T18:33:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

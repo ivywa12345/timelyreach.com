@@ -1,0 +1,29 @@
+{
+ "key": "a292f78158",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2027/01/01/us-news/nyc-set-to-see-slushy-snow-showers-this-weekend/",
+ "title": "纽约周末要飘雨夹雪？气象局：只是提醒你还没出冬天",
+ "summary": "纽约市预计本周六早上将迎来短时雨夹雪天气，但不会有积雪，随后天气将转晴，气温回升至40华氏度左右。",
+ "body": [
+  "纽约客们注意啦，根据气象部门预测，纽约市（New York City）本周六（Saturday）清晨可能会迎来短暂的雨夹雪天气，不过气象专家表示，这点雪花完全不会在地上留存积聚。",
+  "AccuWeather 高级气象学家马特·本茨（Matt Benz）指出，周六破晓时分可能会有持续一两个小时的湿漉漉雪花飘落，随后天气就会转晴，周末白天的最高气温将维持在 **40华氏度出头**。",
+  "> “我们可能会看到一两个小时的雨夹雪，在上午晚些时候结束。这刚好足够提醒我们，现在还是冬天。” —— 马特·本茨（Matt Benz）",
+  "对于打算周末出门的纽约华人朋友来说，虽然城里不会积雪，但纽约市正北和正西的区域（包括哈德逊河谷 Hudson Valley 和新泽西州北部 northern New Jersey）可能会有 1 到 2 英寸的薄薄积雪。本茨提醒，清晨路面可能会有些湿滑，如果需要早起出门，最好稍微多预留一点时间，不过这次天气绝对不会造成任何交通瘫痪。",
+  "回顾这个冬天，大苹果城（Big Apple）至今还没见过什么像样的积雪，上周三（Wednesday）最大的降雪也仅仅是在羊头湾（Sheepshead Bay）录得 0.4 英寸，中央公园（Central Park）更是只有微量雪迹。AccuWeather 发言人基利·希尔（Kiley Hill）也表示，周六早上的降水不会带来任何积雪。",
+  "度过周六短暂的雨夹雪后，纽约周六和周日（Sunday）下午都将迎来晴朗好天气，最高气温在 41 到 40 华氏度左右。气象部门表示，这完全是初冬的一贯正常水平，而且下周气温还可能一路回暖，到下周五（Friday）甚至可能飙升至 **50多华氏度**，仿佛春天要提前报到。"
+ ],
+ "tags": [
+  "纽约天气",
+  "雨夹雪",
+  "周末气象",
+  "海外生活"
+ ],
+ "original_title": "NYC set to see ‘slushy snow showers’ this weekend: ‘Just enough to remind us it’s still winter’",
+ "lang": "en",
+ "published": "2027-01-01T17:24:52+00:00",
+ "created": "2027-01-01T18:35:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

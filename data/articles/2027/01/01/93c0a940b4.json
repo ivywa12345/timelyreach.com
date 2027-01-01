@@ -1,0 +1,32 @@
+{
+ "key": "93c0a940b4",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/ai/very-clearly-isnt-after-nyt-hit-piece-semianalysis-founder-shreds-claim-musks-grok-5-was-copied",
+ "title": "Grok 5是抄Claude的？AI专家拿硬数据打脸纽约时报",
+ "summary": "针对《纽约时报》关于马斯克的Grok 5部分训练数据抄袭Anthropic旗下Claude的报道，芯片与AI研究公司SemiAnalysis创始人公开驳斥，称硬核测试数据表明两者的失败模式和领域表现完全不同，根本不是抄袭。",
+ "body": [
+  "近日，《纽约时报》（New York Times）发文爆料称，SpaceX的工程师曾利用竞争对手Anthropic的AI模型Claude来训练和改进Grok，引发外界关于Grok 5涉嫌“蒸馏抄袭”的质疑。对此，知名芯片与AI研究机构SemiAnalysis创始人迪兰·帕特尔（Dylan Patel）站出来为马斯克（Elon Musk）撑腰，直言Grok 5“很明显不是”Claude的复制品。",
+  "## 专家晒出数据力挺",
+  "帕特尔指出，通过对模型错误模式的分析，可以发现“不同的智能在以非常不同的方式失败”。他的团队通过运行包含11个领域206个复杂工作任务的基准测试GDPx发现，Grok 5与Claude在各个领域的表现完全不在一个频道上。",
+  "- 在网络安全领域，Grok 5取得了**59.3%**的高分，而Anthropic的顶级模型Claude Opus 5.6仅为11.1%\n- 在金融领域，Grok 5同样以11.1%对5.6%的成绩领先\n- Grok 5的总得分达到了29.9%，是早期竞争对手模型的两倍多",
+  "## 马斯克怒喷媒体造谣",
+  "面对《纽约时报》的报道，马斯克在社交平台上大发雷霆，不仅怒斥该媒体是“有史以来最烂的垃圾报纸”，还澄清了所谓“被切断访问”的细节。马斯克表示，是他自己主动切断了SpaceX和特斯拉对Anthropic的访问权限，理由是这些数据是“受污染的数据”。",
+  "> “为了说清楚，并不是他们切断了我们，是我切断了他们。” —— 埃隆·马斯克（Elon Musk）",
+  "马斯克还强调，就算工程师收集了一些Claude的代码示例，其数量也少到微不足道。据透露，Grok的训练数据量高达约 **130万亿个token**，而爆料中提及的100,000个示例大约仅占 **0.04%**，根本对整体训练构不起实质影响。此外，Grok 5在12月12日才开始训练，时间点也在切断Claude访问之后，从技术和时间线上都完全对不上抄袭的说法。"
+ ],
+ "tags": [
+  "Elon Musk",
+  "Grok 5",
+  "Claude",
+  "人工智能",
+  "纽约时报"
+ ],
+ "original_title": "\"Very Clearly Isn't\": After NYT Hit Piece, SemiAnalysis Founder Shreds Claim Musk's Grok 5 Was Copied From Claude",
+ "lang": "en",
+ "published": "2027-01-01T16:40:00+00:00",
+ "created": "2027-01-01T18:35:22+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

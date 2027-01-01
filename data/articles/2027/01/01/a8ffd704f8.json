@@ -1,0 +1,26 @@
+{
+ "key": "a8ffd704f8",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-debate-over-medical-assistance-in-dying-3db2bf16?mod=rss_opinion",
+ "title": "加拿大每天近50人安乐死，这到底是仁慈还是放弃？",
+ "summary": "加拿大安乐死合法化后人数激增，目前每天约有50人通过该法结束生命，引发了读者关于仁慈与护理失败的热烈辩论。",
+ "body": [
+  "加拿大近年来关于医疗辅助死亡（Medical Assistance in Dying，简称MAID）的政策引发了广泛讨论。根据统计，目前平均每天有近 **50人** 在该法律框架下选择结束自己的生命，这一高居不下的数字让社会各界对这项政策展开了激烈的道德与现实反思。",
+  "赞成与反对的声音主要集中在两个极端。支持者认为，对于身患绝症、痛苦不堪的患者来说，安乐死是一种充满人道主义的仁慈解脱，能够让人有尊严地走完最后一程；然而，反对者和部分批评人士则担忧，这折射出社会对弱势群体和医疗护理支持的某种失职，部分人可能因为得不到足够的关怀和资源而被迫选择这条路。",
+  "对于身处海外的华人来说，医疗保障和生死抉择一直是备受关注的话题。随着西方国家在安乐死立法上的推进，这也引发了人们对自身及父母未来养老、临终医疗选择的深思。"
+ ],
+ "tags": [
+  "加拿大",
+  "安乐死",
+  "医疗政策",
+  "社会热点"
+ ],
+ "original_title": "The Debate Over Medical Assistance in Dying",
+ "lang": "en",
+ "published": "2027-01-01T16:58:00+00:00",
+ "created": "2027-01-01T18:33:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
