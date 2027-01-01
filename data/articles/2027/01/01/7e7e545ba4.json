@@ -1,0 +1,26 @@
+{
+ "key": "7e7e545ba4",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_opinion",
+ "title": "克林顿当年的军事行动，能给今天的美国政坛什么启示？",
+ "summary": "华尔街日报社论回顾了1998年克林顿对基地组织使用武力的案例，指出这能为今天民主党人、特朗普与战争权力的博弈提供历史镜鉴。",
+ "body": [
+  "《华尔街日报》发表社论指出，回顾1998年前总统克林顿（Bill Clinton）针对基地组织（al Qaeda）使用武力的决策及当时的各方反应，能为当下的美国政治带来重要启示。",
+  "文章指出，在处理总统战争权力和国会监督的关系上，历史上的行政与立法冲突总是不断重演。无论是民主党人还是特朗普（Trump），在面对涉及恐怖主义和国家安全的军事行动时，如何在宪法框架下行使权力一直是政坛的核心争议点。",
+  "对于在美华人而言，美国总统在外交和军事上的决策往往会直接影响全球局势、经济走向乃至国内的治安与移民政策。关注华盛顿权力平衡的动态，有助于更好地理解未来的政策风向。"
+ ],
+ "tags": [
+  "美国政治",
+  "战争权力",
+  "华尔街日报",
+  "白宫与国会"
+ ],
+ "original_title": "Democrats, Trump and War Powers",
+ "lang": "en",
+ "published": "2027-01-01T20:02:00+00:00",
+ "created": "2027-01-01T23:33:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

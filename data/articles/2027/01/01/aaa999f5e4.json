@@ -1,0 +1,26 @@
+{
+ "key": "aaa999f5e4",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+ "title": "美军突然对伊朗动手！特朗普：罕见的军事打击",
+ "summary": "美国总统特朗普周五宣布，美军对伊朗多个目标发动了导弹和无人机空袭，并称这是现代军事史上少见的打击行动，以色列也表示参与了此次空袭。",
+ "body": [
+  "美国总统唐纳德·特朗普（Donald Trump）于周五宣布，美军已经对伊朗境内的多处目标发动了导弹和无人机空袭。特朗普形容这次行动是“现代军事史上罕见”的猛烈打击，而以色列方面也证实参与了此次空袭行动。",
+  "目前相关军事行动的具体伤亡情况和战损细节仍在统计中，局势正在进一步发酵，引发国际社会的高度关注。"
+ ],
+ "tags": [
+  "美国",
+  "伊朗",
+  "军事冲突",
+  "特朗普",
+  "以色列"
+ ],
+ "original_title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
+ "lang": "en",
+ "published": "2027-01-01T22:49:36+00:00",
+ "created": "2027-01-01T23:33:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,28 @@
+{
+ "key": "882ff21052",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
+ "title": "特朗普再度空袭伊朗！伊方放狠话：引发前所未有全球经济危机",
+ "summary": "伊朗最高国家安全委员会秘书穆赫辛·雷扎伊警告美国，若再敢动武将面临“前所未有”的全球经济危机，并扬言展现前所未有的打击力量。随后美以对伊朗多地发动空袭。",
+ "body": [
+  "随着美国总统特朗普（Donald Trump）下令对伊朗重启空袭，伊朗方面周五发出强烈报复威胁，警告此举将引发一场“前所未有的全球经济危机”。",
+  "伊朗最高国家安全委员会（Supreme National Security Council）秘书穆赫辛·雷扎伊（Mohsen Rezaei）在社交媒体X上发文警告称，德黑兰将释放出一种“前所未有”的全新进攻力量。",
+  "> “敌人应当知道，对伊朗的任何新侵略，都将遭到伊朗伊斯兰共和国武装力量以从未体验过的新水平权力和进攻能力的回击。” —— 穆赫辛·雷扎ei（Mohsen Rezaei）",
+  "在这番狠话发出不久后，美以联军于当地时间周六清晨对伊朗全境展开了大规模空袭。据知情人士透露，伊朗最高领导人穆杰塔巴·哈梅内伊（Mojtaba Khamenei）也是此次打击的目标，德黑兰、马什哈德、库姆等多地均传出爆炸声。此前，伊朗外交部长阿巴斯·阿拉格齐（Abbas Araghchi）也曾于周四警告称，伊朗军队已经“箭在弦上”，将对任何新的侵略做出迅速且果断的回应。这场急剧升级的冲突正值民主党即将接管国会之际，这可能会对特朗普未来对伊朗动武的权力形成制约。"
+ ],
+ "tags": [
+  "伊朗",
+  "美国",
+  "特朗普",
+  "中东局势",
+  "军事冲突"
+ ],
+ "original_title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
+ "lang": "en",
+ "published": "2027-01-01T23:19:23+00:00",
+ "created": "2027-01-01T23:34:56+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

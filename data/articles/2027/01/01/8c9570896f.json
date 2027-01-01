@@ -1,0 +1,27 @@
+{
+ "key": "8c9570896f",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2027/01/01/us-news/preliminary-3-0-magnitude-earthquake-rattles-los-angeles/",
+ "title": "洛杉矶太难了！狂风暴雨还没完，3.0级地震又来凑热闹",
+ "summary": "洛杉矶在遭遇龙卷风和暴风雨袭击的同时，又发生了一起3.0级地震，这也是当地四天内发生的第四起3.0级或以上地震。",
+ "body": [
+  "洛杉矶的居民这几天实在不容易，正当大家忙着应对狂风暴雨和龙卷风时，地面竟然又晃动了起来。",
+  "根据南加州地震数据中心（Southern California Earthquake Data Center）的消息，这起初步震级为 **3.0级** 的地震发生在下午2点45分，震中位于海莫萨海滩（Hermosa Beach）以西西南约5英里处，震源深度约为6.1英里。",
+  "值得注意的是，这已经是南加州海岸在短短 **四天内** 迎来的第四起3.0级或以上地震。此前，海莫萨海滩和曼哈顿海滩（Manhattan Beach）附近在周二、周三以及元旦当天也分别发生过3.1级、3.2级和3.0级的地震。",
+  "这场地震无疑让南加州的新年开局雪上加霜。近期当地正遭受强降雨、狂风以及危险的突发性洪水侵袭，极端天气加上频繁的地震，让当地居民的生活和安全面临双重考验。"
+ ],
+ "tags": [
+  "洛杉矶",
+  "地震",
+  "极端天气",
+  "南加州"
+ ],
+ "original_title": "Preliminary 3.0-magnitude earthquake rattles Los Angeles as city battles mega storm",
+ "lang": "en",
+ "published": "2027-01-01T23:30:43+00:00",
+ "created": "2027-01-01T23:34:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,26 @@
+{
+ "key": "b4e403b5fe",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=rss_Technology",
+ "title": "说好的AI泡沫呢？各大律所反倒数钱数到手软！",
+ "summary": "华尔街日报报道称，原本备受担忧的AI泡沫并未让律所业务萎缩，反而带来了版权纠纷和数据中心建设等海量法律需求，被律师形容为“自助餐”。",
+ "body": [
+  "话说之前不少人担心AI技术会带来行业泡沫，结果各大律所不仅没受到冲击，反而迎来了业务大爆发，可以说是数钱数到手软了。",
+  "## 忙到飞起的法律界",
+  "从各种版权纠纷到新建数据中心的项目，人工智能相关的工作可以说是源源不断。有律师甚至把这波AI热潮形容为一个“**全凭你吃**（all-you-can-eat）”的豪华自助餐，虽然行业里依然存在一些需要警惕的警告信号，但目前的法律需求绝对是空前高涨。"
+ ],
+ "tags": [
+  "人工智能",
+  "律所业务",
+  "版权纠纷",
+  "华尔街日报"
+ ],
+ "original_title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+ "lang": "en",
+ "published": "2027-01-01T20:08:00+00:00",
+ "created": "2027-01-01T23:33:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

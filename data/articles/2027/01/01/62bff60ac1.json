@@ -1,0 +1,28 @@
+{
+ "key": "62bff60ac1",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews",
+ "title": "从克林顿当年打基地组织，看懂现在的总统战争权有多大？",
+ "summary": "华尔街日报社论回顾了1998年前美国总统克林顿对基地组织使用武力的历史，探讨了民主党人、特朗普与美国战争权力之间的微妙关系与现实启示。",
+ "body": [
+  "最近美国政坛关于总统战争权力的争论不断，华尔街日报社论指出，回顾1998年前总统比尔·克林顿（Bill Clinton）针对基地组织（al Qaeda）使用武力的往事以及当时的各方反应，能为今天带来不少现实启发。",
+  "## 历史的教训与现实争议",
+  "当年的事件不仅展现了美国行政部门在面对恐怖主义威胁时的决策逻辑，也引发了关于国会与白宫之间如何分配战争权力的长期辩论。如今在民主党人与特朗普（Trump）的政治博弈背景下，总统在海外动武的权限再次成为焦点。",
+  "对于关注美国政治走向和国家安全的海外华人来说，了解美军最高统帅的权力边界，不仅关乎美国国内的政治风向，也可能间接影响美国的对外政策和全球安全局势。"
+ ],
+ "tags": [
+  "美国政治",
+  "战争权力",
+  "克林顿",
+  "特朗普",
+  "白宫与国会"
+ ],
+ "original_title": "Opinion | Democrats, Trump and War Powers",
+ "lang": "en",
+ "published": "2027-01-01T20:02:00+00:00",
+ "created": "2027-01-01T23:34:23+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

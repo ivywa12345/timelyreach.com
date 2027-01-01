@@ -1,0 +1,25 @@
+{
+ "key": "7fa6b0b63c",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/how-obamacare-became-a-subsidy-for-the-wealthy-ec452ed0?mod=rss_opinion",
+ "title": "奥巴马医保成富人福利？民主党计划重振高收入补贴",
+ "summary": "华尔街日报评论指出，民主党人承诺重振增强版的奥巴马医保保费补贴，但这实际上变成了针对高收入家庭、且漏洞百出的财政补贴。",
+ "body": [
+  "民主党人近日承诺，将重振增强版的奥巴马医保（ObamaCare）保费补贴。然而，有评论指出这项政策实际上已经变成了一个漏洞百出、向高收入家庭倾斜的财政福利。",
+  "根据《华尔街日报》作者乔尔·津伯格（Joel Zinberg）的分析，原本旨在帮助中低收入人群的医保政策，在引入增强版补贴后，让原本收入更高的家庭也开始享受政府的资金支持，引发了外界对财政资源分配不公和欺诈漏洞的担忧。"
+ ],
+ "tags": [
+  "奥巴马医保",
+  "民主党",
+  "医疗补贴",
+  "美国经济"
+ ],
+ "original_title": "How ObamaCare Became a Subsidy for the Wealthy",
+ "lang": "en",
+ "published": "2027-01-01T19:56:00+00:00",
+ "created": "2027-01-01T23:34:36+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

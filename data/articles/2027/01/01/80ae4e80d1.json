@@ -1,0 +1,27 @@
+{
+ "key": "80ae4e80d1",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/us-intelligence-chiefs-cite-cuba-threat-in-letter-to-lawmakers",
+ "title": "美国情报头子给国会写信：古巴的无人机计划是个威胁！",
+ "summary": "美国情报部门负责人近日致信国会参众两院情报委员会的领导人，警告对方注意古巴的无人机项目所带来的潜在威胁。",
+ "body": [
+  "美国情报界的大佬们最近坐不住了，专门给国会山的高层们写了一封信。根据彭博社（Bloomberg）的报道，美国情报主管们在信中明确向国会参议院和小院情报委员会的顶级议员发出警告，重点提到了古巴的无人机项目（drone programs）。",
+  "虽然这封信的详细内容没有完全公开，但情报官员们特意挑出古巴的无人机项目进行通报，说明他们认为这可能对美国的国家安全构成了某种潜在风险。近年来，无人机在国际安全局势中的戏份越来越重，任何地缘政治对手发展这类技术，都会立刻拉响华盛顿的警报。",
+  "对于身在海外的我们来说，国家安全和地缘政治的博弈往往会产生连锁反应。虽然这封信暂时没有直接波及普通华人的钱包或身份，但它很可能会成为美国收紧对古巴政策、甚至影响加勒比海周边局势的导火索。我们会持续关注后续是否有更多解密细节流出。"
+ ],
+ "tags": [
+  "美国情报",
+  "古巴",
+  "无人机",
+  "国会",
+  "国家安全"
+ ],
+ "original_title": "US Intelligence Chiefs Cite Cuba Threat in Letter to Lawmakers",
+ "lang": "en",
+ "published": "2027-01-01T19:06:36+00:00",
+ "created": "2027-01-01T23:34:44+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

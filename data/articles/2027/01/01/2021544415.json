@@ -1,0 +1,27 @@
+{
+ "key": "2021544415",
+ "board": "news",
+ "source_id": "nypost",
+ "source_name": "纽约邮报",
+ "source_url": "https://nypost.com/2027/01/01/us-news/3-injured-in-jetblue-crash-at-fort-lauderdale-airport/",
+ "title": "太吓人！捷蓝航空飞机起落架塌陷冒烟，3人受伤",
+ "summary": "捷蓝航空一架载有145人的客机在佛罗里达州机场降落时，前起落架突然塌陷，导致机舱冒烟并引发小火，造成至少3人受伤送医。",
+ "body": [
+  "星期五下午，捷蓝航空（JetBlue）一架客机在佛罗里达州劳德代尔堡国际机场（Fort Lauderdale International Airport）降落时突发意外，飞机的**前起落架突然塌陷**，导致机头直接磕在跑道上，造成至少3人受伤。",
+  "这架航班号为1784的捷蓝航空客机事发时机上载有 **145人**。飞机落地后不久，机舱内迅速被浓烟灌满，机头下方也在伴随着刺耳的急刹声后窜出了明火。社交媒体上的视频显示，客机前端明显向下倾斜，场面十分惊险。",
+  "事故发生后，乘客们通过紧急滑梯撤离，有3人在撤离后因受伤需要接受医疗救治。受这起突发紧急事件影响，美国联邦航空管理局（FAA）下令该机场暂停所有航班起降，直到傍晚6点15分才恢复。目前相关部门仍在对事故原因进行调查。"
+ ],
+ "tags": [
+  "捷蓝航空",
+  "突发事故",
+  "佛罗里达",
+  "航空安全",
+  "海外出行"
+ ],
+ "original_title": "At least 3 injured after JetBlue flight’s landing gear collapses at Florida airport",
+ "lang": "en",
+ "published": "2027-01-01T22:55:27+00:00",
+ "created": "2027-01-01T23:36:04+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
