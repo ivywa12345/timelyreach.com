@@ -1,0 +1,26 @@
+{
+ "key": "6cee9963e0",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+ "title": "曾经人人眼红的行长，现在怎么没人当了？",
+ "summary": "美国各地的社区银行和地方银行正面临严重的接班人危机，过去备受追捧的行长职位如今吸引力大减，很难找到合适的下一任首席执行官。",
+ "body": [
+  "在美国，地方银行和社区银行的行长过去曾被视为社区里的“明星”人物，地位尊贵且令人艳羡。但据《华尔街日报》报道，这个曾经的香饽饽职位现在却面临严重的后继无人，越来越多的潜在候选人更愿意去金融行业的其他热门领域发展。",
+  "究其原因，主要是因为区域和社区银行不仅要面对越来越严格的监管压力和复杂的经营环境，其薪酬和吸引力也逐渐被华尔街或其他光鲜亮丽的金融分支超越，导致人才流失严重，银行董事会在物色新CEO时感到压力山大。",
+  "对于在美华人来说，社区银行往往是大家买房贷款、小企业主申请商业贷款的重要渠道。如果地方银行长期面临领导层断层和经营压力，可能会影响其放贷意愿和服务质量，进而对华人的日常生活和生意经营产生潜在影响。"
+ ],
+ "tags": [
+  "美国银行",
+  "职场动态",
+  "社区银行",
+  "海外华人"
+ ],
+ "original_title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+ "lang": "en",
+ "published": "2027-01-01T10:30:00+00:00",
+ "created": "2027-01-01T16:39:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "fcd3ba61a9",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+ "title": "大手笔！加纳砸30亿美元修建高速，中国企业中标",
+ "summary": "西非国家加纳将价值30亿美元的高速公路建设项目授予中铁五局，旨在通过加强基础设施投资来刺激经济增长。",
+ "body": [
+  "西非国家加纳（Ghana）最近有了大动作，他们把一项总投资高达 **30亿美元** 的重大基建项目交给了中国企业。根据彭博社的报道，加纳官方已经将连接其国内两大核心城市的高速公路建设项目，正式授予了中铁五局（China Railway No. 5 Engineering Group Co.）。",
+  "这次加纳政府可以说是下了血本。作为西非的重要国家，加纳此举的核心目的非常明确，就是希望通过大手笔升级国内交通等基础设施网络，来进一步刺激和带动整体经济的增长。这条新高速公路建成后，将直接连通该国最大的两座城市，大大改善当地的交通运输状况。"
+ ],
+ "tags": [
+  "加纳",
+  "中铁五局",
+  "海外基建",
+  "中国企业"
+ ],
+ "original_title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+ "lang": "en",
+ "published": "2027-01-01T13:44:10+00:00",
+ "created": "2027-01-01T16:41:13+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

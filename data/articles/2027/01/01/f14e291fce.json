@@ -1,0 +1,31 @@
+{
+ "key": "f14e291fce",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342?mod=rss_markets_main",
+ "title": "大学学费一年涨到10万美元，到底还值不值得读？",
+ "summary": "面对年均高达10万美元的大学学费，许多家长和学生开始权衡投资回报率，并在自主选择与经济压力之间艰难抉择。",
+ "body": [
+  "现在送孩子上大学的代价越来越高了，全美不少大学的年总费用已经逼近甚至达到了 **10万美元**。面对如此高昂的账单，家长和学生们开始算起了一笔经济账：这笔钱花出去，到底还能不能回本？",
+  "## 算清这笔经济账",
+  "现在的家长在为子女选校时，越来越看重投资回报率（ROI）。大家不再盲目迷信名校光环，而是开始认真琢磨：",
+  "- 毕业后的起薪能不能对得起学费\n- 专业是否好找工作\n- 读私立大校还是性价比更高的公立学校",
+  "## 把选择权交给孩子",
+  "不过，虽然家长们紧盯着钱包，但许多人最后还是选择把最终的决定权交到孩子手里。如何在未来的职业发展和高额债务之间找到平衡，成了每个美国家庭都要面对的难题。",
+  "对于咱们海外华人家庭来说，供孩子上大学向来是头等大事。面对动辄几十万美元的教育支出，大家不仅要考虑孩子的兴趣，更得精打细算未来的就业前景和财务安全。"
+ ],
+ "tags": [
+  "高等教育",
+  "大学学费",
+  "留学成本",
+  "美国大学",
+  "教育投资"
+ ],
+ "original_title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
+ "lang": "en",
+ "published": "2026-12-30T00:00:00+00:00",
+ "created": "2027-01-01T16:42:26+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

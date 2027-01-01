@@ -1,0 +1,25 @@
+{
+ "key": "523f52221d",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+ "title": "美元连涨三天！华尔街美元指数微升",
+ "summary": "华尔街美元指数连续三个交易日上涨，最新报收于100.87点。",
+ "body": [
+  "如果你最近在关注外汇市场，可能会注意到美元正在悄悄走强。根据《华尔街日报》美元指数（WSJ Dollar Index）最新数据，该指数近期微升了 0.08%，最终报收于 **100.87点**。",
+  "这也是该指数连续第三个交易日实现上涨，整体延续了近期的小幅回升势头。对于有换汇需求、海淘购物或者关注汇率变动的海外华人来说，美元的这一波连涨趋势值得稍微留意一下。"
+ ],
+ "tags": [
+  "美元汇率",
+  "华尔街日报",
+  "财经快讯",
+  "海外理财"
+ ],
+ "original_title": "WSJ Dollar Index Rises 0.08% to 100.87",
+ "lang": "en",
+ "published": "2026-12-30T22:28:00+00:00",
+ "created": "2027-01-01T16:40:59+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

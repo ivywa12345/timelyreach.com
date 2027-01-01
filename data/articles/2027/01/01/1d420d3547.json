@@ -1,0 +1,26 @@
+{
+ "key": "1d420d3547",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+ "title": "印度央行发力，国企狂揽339亿美元外债！",
+ "summary": "在印度央行特别掉期窗口的支持下，印度国企和银行在七个月内通过海外借款筹集了339亿美元，创下离岸债务销售的历史新高。",
+ "body": [
+  "如果你关注国际金融市场，最近南亚次大陆的消息绝对值得看一眼。根据彭博社（Bloomberg）报道，印度国企和银行在过去七个月里，通过印度储备银行（RBI）的一项特殊便利设施，疯狂筹集了 **339亿美元** 的资金。",
+  "这项特殊政策的核心，是有效降低了印度企业在海外借款时的对冲成本（Hedging Costs）。由于汇率风险一直让海外融资的印度企业头疼，央行这次出手可以说是给国企和各大银行吃了一颗定心丸，直接引爆了新一轮的离岸债务销售狂潮，创下了历史最高纪录。",
+  "对于在海外寻找投资机会的华人投资者来说，新兴市场特别是印度的政策变动和资金流向，往往能提供不少资本市场的风向标。印度央行此举不仅稳住了国内企业的海外融资盘，也让外界看到了其对稳定金融市场的强力干预。"
+ ],
+ "tags": [
+  "印度经济",
+  "海外债务",
+  "印度央行",
+  "金融市场"
+ ],
+ "original_title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+ "lang": "en",
+ "published": "2027-01-01T12:04:56+00:00",
+ "created": "2027-01-01T16:42:47+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

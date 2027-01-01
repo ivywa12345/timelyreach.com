@@ -1,0 +1,26 @@
+{
+ "key": "c95e1277cf",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/hezbollah-supporters-attack-security-forces-in-lebanon-s-capital",
+ "title": "黎巴嫩跨年夜出事！真主党支持者当街暴打安保人员",
+ "summary": "黎巴嫩首都贝鲁特在跨年夜爆发反政府抗议，真主党支持者袭击了军警，导致24名安保人员受伤。",
+ "body": [
+  "刚刚过去的跨年夜并不太平。据彭博社（Bloomberg）报道，在黎巴嫩首都贝鲁特（Beirut）举行的一场反政府抗议活动中，真主党（Hezbollah）的支持者突然发难，袭击了维持秩序的士兵和警察。",
+  "这场暴力冲突造成了人员受伤。根据官方通报，共有 **24名安保人员** 在混乱中受伤。",
+  "近年来黎巴嫩政局动荡、经济持续恶化，各类抗议活动不断，而此次跨年夜的冲突再次让当地的紧张局势升级。"
+ ],
+ "tags": [
+  "黎巴嫩",
+  "贝鲁特",
+  "真主党",
+  "跨年夜冲突"
+ ],
+ "original_title": "Hezbollah Supporters Attack Security Forces in Lebanon’s Capital",
+ "lang": "en",
+ "published": "2027-01-01T14:09:59+00:00",
+ "created": "2027-01-01T16:40:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,30 @@
+{
+ "key": "d8fd060af7",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b?mod=rss_Technology",
+ "title": "别盯着人形机器人了！真正改变世界的，是52吨的钢铁巨兽",
+ "summary": "面对劳动力老化和生产力停滞的困局，建筑行业迎来了真正的机器人革命——自动驾驶挖掘机正在成为工地上的主力军。",
+ "body": [
+  "面对工人老龄化、生产效率停滞不前以及史无前例的大型工程挑战，建筑行业正在迎来一场真正的变革。根据《华尔街日报》专栏作家克里斯托弗·米姆斯（Christopher Mims）的观察，那些重达52吨的自动驾驶挖掘机，才是真正改变行业格局的“机器人革命”。",
+  "建筑行业长期面临着独特的痛点：",
+  "- 行业生产力长期停滞不前，缺乏颠覆性提升",
+  "- 熟练建筑工人面临严重的劳动力老化和短缺问题",
+  "- 当前承接的基建项目规模达到了历史最大值",
+  "对于关注海外基建发展和工程投资的华人来说，传统建筑业的高成本和慢进度一直是行业痛点。这类重型自动化设备的普及，不仅有望缓解工程延期和用工荒，也将重塑整个建筑与相关供应链的经济效益。"
+ ],
+ "tags": [
+  "机器人革命",
+  "建筑科技",
+  "自动化",
+  "基建",
+  "海外观察"
+ ],
+ "original_title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+ "lang": "en",
+ "published": "2027-01-01T10:30:00+00:00",
+ "created": "2027-01-01T16:39:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
