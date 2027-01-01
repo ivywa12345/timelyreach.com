@@ -1,0 +1,25 @@
+{
+ "key": "47e4a13aa4",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+ "title": "今年暴涨5.5%！华尔街美元指数又连涨四天",
+ "summary": "华尔街美元指数近期连续四个交易日上涨，今年以来的累计涨幅已经达到了5.50%。",
+ "body": [
+  "近期外汇市场迎来新动向，华尔街美元指数（WSJ Dollar Index）再次呈现上扬态势。根据最新数据，该指数近期单日上涨了0.3%，并且已经实现了连续四个交易日收涨。",
+  "随着这一波连续上涨，**华尔街美元指数今年以来的累计涨幅已经扩大至5.50%**，最新的点位停留在101.20。对于关注汇率变动和跨国资产配置的海外华人来说，美元走势的持续走强值得密切留意，这可能会直接影响到大家的换汇成本和回国消费的购买力。"
+ ],
+ "tags": [
+  "美元汇率",
+  "华尔街美元指数",
+  "财经快讯",
+  "海外理财"
+ ],
+ "original_title": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
+ "lang": "en",
+ "published": "2027-01-01T00:05:00+00:00",
+ "created": "2027-01-01T06:49:49+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

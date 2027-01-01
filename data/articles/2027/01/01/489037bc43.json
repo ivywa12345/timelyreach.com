@@ -1,0 +1,28 @@
+{
+ "key": "489037bc43",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
+ "title": "历史最大石油冲击波来袭，全球经济怎么就没趴窝？",
+ "summary": "尽管面临历史上最大规模的石油供应冲击，但得益于过去几十年的能效提升，全球企业和消费者成功抗住了这波压力，经济并未崩溃。",
+ "body": [
+  "近期《华尔街日报》刊文指出，面对历史上最大规模的石油供应冲击，全球经济并没有像过去那样陷入瘫痪，而是展现出了极强的韧性。",
+  "## 能效提升成最大护城河",
+  "过去几十年来，全球各行各业不断推进能效改进，大幅降低了单位产值所需的石油消耗。这种长期的节能降耗积累了巨大成效，在此次面对历史级石油冲击时，成功为广大企业和普通消费者提供了强有力的缓冲，化解了最致命的冲击。",
+  "## 对海外华人的影响",
+  "对于远在海外的华人来说，虽然油价波动直接关系到大家的出行成本和日常生活开销，但全球宏观经济顶住了压力，意味着整体就业市场和商业环境没有发生崩盘式恶化。大家的钱包和工作暂时保住了相对的安全，算是不幸中的万幸。"
+ ],
+ "tags": [
+  "全球经济",
+  "石油冲击",
+  "能源效率",
+  "通货膨胀"
+ ],
+ "original_title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+ "lang": "en",
+ "published": "2027-01-01T02:00:00+00:00",
+ "created": "2027-01-01T06:47:07+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

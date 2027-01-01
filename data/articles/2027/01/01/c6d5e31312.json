@@ -1,0 +1,27 @@
+{
+ "key": "c6d5e31312",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/why-we-need-to-crack-cryptography-bc6c62c7?mod=rss_Technology",
+ "title": "黑客思维看安全：不主动“破防”，系统永远有漏洞？",
+ "summary": "华尔街日报发表评论文章指出，提高网络安全唯一有效的方法，就是主动暴露现有系统的脆弱性。",
+ "body": [
+  "近日，《华尔街日报》刊发了一篇由本杰明·墨菲（Benjamin Murphy）撰写的评论文章，核心观点非常直接：**提高网络安全的唯一有效方法**，就是主动去暴露现有系统的脆弱性。",
+  "在网络安全领域，防守往往处于被动地位。文章指出，只有通过不断测试、甚至主动去破解和暴露密码学系统（Cryptography）中存在的漏洞，才能真正倒逼技术升级，从而实现长治久安的安全防护。",
+  "对于海外华人来说，无论是日常使用的金融网银，还是处理身份和税务信息的各类在线平台，底层都离不开密码学的保护。理解这一逻辑意味着，网络安全不仅是筑起高墙，更需要通过“找漏洞”来检验防线是否真的牢固。"
+ ],
+ "tags": [
+  "网络安全",
+  "密码学",
+  "华尔街日报",
+  "华人群体",
+  "科技评论"
+ ],
+ "original_title": "Opinion | Why We Need to Crack Cryptography",
+ "lang": "en",
+ "published": "2026-12-30T19:34:00+00:00",
+ "created": "2027-01-01T06:48:41+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

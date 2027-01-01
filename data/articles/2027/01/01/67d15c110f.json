@@ -1,0 +1,25 @@
+{
+ "key": "67d15c110f",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+ "title": "比特币冲过5万美元又回落，年底这波行情怎么看？",
+ "summary": "比特币价格在午盘交易中小幅上涨0.6%至49,109美元，此前在隔夜至清晨的交易中曾一度冲高至51,000美元上方，随后有所回落。",
+ "body": [
+  "比特币（Bitcoin）在经历了一波年底的量子行情后，价格从高位有所回落。截至下午交易时段，这款加密货币龙头上涨了0.6%，报在 **49,109美元**。",
+  "根据《华尔街日报》（Wall Street Journal）记者Kirk Maltais的报道，这波行情的势头相当猛，在隔夜到清晨的交易中，比特币价格一度冲破了 **51,000美元** 的大关，但随后涨幅收窄，吐出了一部分战果。"
+ ],
+ "tags": [
+  "比特币",
+  "加密货币",
+  "财经快讯",
+  "华尔街日报"
+ ],
+ "original_title": "Bitcoin Pares Gains From Year-End Quantum Rally",
+ "lang": "en",
+ "published": "2026-12-31T19:17:00+00:00",
+ "created": "2027-01-01T06:50:27+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

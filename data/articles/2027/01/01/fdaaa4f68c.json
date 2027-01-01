@@ -1,0 +1,26 @@
+{
+ "key": "fdaaa4f68c",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_worldnews",
+ "title": "韩国芯片彻底爆发！2026年出口额创下历史新高",
+ "summary": "根据《华尔街日报》报道，得益于全球芯片市场的强劲繁荣，韩国2026年出口额创下历史新高。",
+ "body": [
+  "受全球芯片热潮的强劲推动，韩国2026年的出口表现亮眼，**整体出口额创下历史新高**。",
+  "近年来，全球对半导体和高科技产品的需求持续旺盛，作为全球重要的芯片制造和出口国，韩国抓住了这一波产业红利，推动经济实现显著增长。",
+  "对于关注全球供应链和科技股的海外华人来说，韩国芯片出口的爆发不仅反映了半导体行业的高景气度，也可能对全球电子产品价格和相关投资市场产生深远影响。"
+ ],
+ "tags": [
+  "韩国经济",
+  "芯片产业",
+  "出口创新高",
+  "全球贸易"
+ ],
+ "original_title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+ "lang": "en",
+ "published": "2027-01-01T01:55:00+00:00",
+ "created": "2027-01-01T06:50:20+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

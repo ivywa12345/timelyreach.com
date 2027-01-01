@@ -1,0 +1,27 @@
+{
+ "key": "992358dcf9",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8?mod=rss_worldnews",
+ "title": "乌克兰战场太惨烈：无人机和手机成了救命稻草",
+ "summary": "乌克兰战场的残酷现实彻底改变了战地医疗，前线士兵身边往往没有专业医生，只能靠无人机和手机远程指导来保命。",
+ "body": [
+  "在乌克兰漫长而残酷的战区，战场医疗正在发生翻天覆地的变化。由于前线交火过于激烈，很多士兵受伤后，身边的“军医”往往只是碰巧站在他旁边的战友。",
+  "## 科技手段紧急救援",
+  "面对危机四伏的死亡地带，前线医疗人员不得不另辟蹊径。根据《华尔街日报》报道，战地医疗人员现在经常利用高科技手段开展救援：\n- 使用无人机运送急救物资\n- 通过手机视频进行远程医疗指导\n- 在炮火下异地实时协助伤员处理伤口",
+  "这种全新的远程医疗模式虽然充满了无奈，但在战火纷飞的无人之境中，已经成为了许多前线士兵最后的生命线。"
+ ],
+ "tags": [
+  "乌克兰战争",
+  "战地医疗",
+  "无人机救援",
+  "军事科技"
+ ],
+ "original_title": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
+ "lang": "en",
+ "published": "2027-01-01T01:00:00+00:00",
+ "created": "2027-01-01T06:48:12+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

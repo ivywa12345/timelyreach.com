@@ -1,0 +1,27 @@
+{
+ "key": "edb6b5c48d",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+ "title": "华尔街预测2027年：别只看AI，这些“盲区”才是大风暴？",
+ "summary": "彭博社报道指出，除了华尔街常规的2027年市场预测之外，那些被忽略的潜在风险场景或许才最具杀伤力。",
+ "body": [
+  "华尔街各大机构最近都在对2027年的经济走向做出预测，但据彭博社（Bloomberg）分析，真正决定市场命运的，可能反而是那些大家压根没算进去的“盲区”。",
+  "从目前的情况来看，华尔街的目光主要集中在明面上的常规风险上。然而，历史经验表明，往往是意料之外的“黑天鹅”事件才会给投资者的钱包带来真正的重击。",
+  "对于关注海外资产配置和财务安全的华人朋友来说，这意味着在做长远规划时，不能只盯着主流机构的主流预测，还要对宏观经济中可能出现的极端波动保持警惕，做好风险防范。"
+ ],
+ "tags": [
+  "华尔街",
+  "2027预测",
+  "经济风险",
+  "海外投资",
+  "彭博社"
+ ],
+ "original_title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+ "lang": "en",
+ "published": "2027-01-01T06:15:00+00:00",
+ "created": "2027-01-01T06:47:34+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

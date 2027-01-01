@@ -1,0 +1,25 @@
+{
+ "key": "b80752aa2c",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/anwar-ibrahim-umno-zahid-hamidi-out-of-cabinet-other-ministers",
+ "title": "马来西亚内阁大洗牌！前副总理出局，巫统其他人官复原职",
+ "summary": "马来西亚总理安华宣布，前副总理阿末扎希将不再担任内阁成员，但巫统的其他部长将全部复职。",
+ "body": [
+  "马来西亚政坛迎来人事变动，马来西亚总理安华（Anwar Ibrahim）近日宣布，前副总理阿末扎希（Ahmad Zahid Hamidi）将不再留在政府内阁中，不过巫统（United Malays National Organisation）的其他部长将全部恢复职务。",
+  "这项人事调整涉及马来西亚执政联盟中的关键政党巫统。在此之前，阿末扎希的去留备受外界关注，而随着安华最新声明的出炉，这位前副总理最终无缘新内阁，但该党派的其他成员则顺利回归岗位，继续履行职责。"
+ ],
+ "tags": [
+  "马来西亚",
+  "安华",
+  "政坛变动",
+  "内阁改组"
+ ],
+ "original_title": "Anwar Says Zahid Out of Cabinet as Other UMNO Ministers Return",
+ "lang": "en",
+ "published": "2027-01-01T02:53:19+00:00",
+ "created": "2027-01-01T06:49:10+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

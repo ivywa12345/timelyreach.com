@@ -1,0 +1,26 @@
+{
+ "key": "bb59d05f24",
+ "board": "finance",
+ "source_id": "wsj-markets",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+ "title": "突发！美国对精炼铜加征15%关税，铜价直接飙了",
+ "summary": "美国突然宣布对进口精炼铜加征15%的关税，导致国际铜价大幅飙升，盘中涨幅创下历史纪录，市场对全球铜供应短缺的担忧再度升温。",
+ "body": [
+  "美国近日突然宣布了一项重磅贸易举措，对进口的精炼铜加征 **15%** 的关税。受此消息刺激，国际铜价应声大涨，盘中创下了历史性的最大涨幅，市场对全球供应链断裂和供应收紧的担忧情绪瞬间被点燃。",
+  "长期以来，全球铜资源供应本就偏紧，这次美国出台的突发关税政策，无疑给本就敏感的国际金属市场火上浇油。业内分析普遍认为，新关税将直接推高美国的铜进口成本，并对全球贸易流向产生深远影响。",
+  "对于关注大宗商品和通胀走势的海外华人来说，铜价作为工业血液，其大幅波动最终往往会传导至电子产品、汽车制造以及房屋装修等多个领域，进而可能对整体物价和相关行业的就业及投资产生潜在影响。"
+ ],
+ "tags": [
+  "美国关税",
+  "铜价飙升",
+  "通胀压力",
+  "大宗商品"
+ ],
+ "original_title": "Copper Jumps After U.S. Imposes New Tariff",
+ "lang": "en",
+ "published": "2026-12-31T20:02:00+00:00",
+ "created": "2027-01-01T06:48:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

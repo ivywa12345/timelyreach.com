@@ -1,0 +1,24 @@
+{
+ "key": "a139419a68",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+ "title": "曾经的地产巨头恒大，境内主要子公司正式宣告破产！",
+ "summary": "中国恒大集团的境内主要房地产子公司已被法院裁定破产，标志着这家昔日房产巨头的解体进程又向前迈进了一步。",
+ "body": [
+  "据彭博社（Bloomberg）报道，中国境内的一家法院正式宣告中国恒大集团（China Evergrande Group）的主要境内房地产子公司破产。这一司法裁定意味着这家曾经风光无限、一度是中国最大房地产开发商之一的企业，正在一步步走向彻底解体。",
+  "作为中国房地产业狂飙突进时期的代表，恒大的倒下牵动着无数购房者、供应商和投资者的心。此次境内主要子公司破产，不仅是该集团债务重组过程中的一个标志性事件，也再次引发了市场对中国房地产行业出清进程的广泛关注。"
+ ],
+ "tags": [
+  "中国恒大",
+  "房产破产",
+  "财经新闻"
+ ],
+ "original_title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+ "lang": "en",
+ "published": "2027-01-01T04:35:14+00:00",
+ "created": "2027-01-01T06:48:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
