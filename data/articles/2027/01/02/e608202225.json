@@ -1,0 +1,26 @@
+{
+ "key": "e608202225",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/how-big-is-texas-data-center-plan-well-show-you-f5163565?mod=rss_Technology",
+ "title": "德州这野心太大了！计划建的数据中心，耗电量竟然超过英国全国！",
+ "summary": "根据《华尔街日报》报道，德克萨斯州计划建设的数据中心总耗电容量将超过130吉瓦，这一惊人数字甚至超过了整个英国电网的发电能力。",
+ "body": [
+  "德克萨斯州最近抛出了一项极其宏大的数据中心建设计划，其用电需求大得惊人。根据《华尔街日报》记者 Will Parker 的报道，这些拟议中的数据中心未来吞噬的电力将超过 **130吉瓦**（Gigawatts）。",
+  "为了让大家对这个数字有直观的概念，130吉瓦是个什么概念呢？它的发电容量甚至已经超过了整个英国全国电网的总发电量。随着人工智能和云计算爆发式增长，对算力和能源的需求正在达到前所未见的疯狂地步，而德州正打算成为这场能源与科技狂欢的最前沿阵地。"
+ ],
+ "tags": [
+  "德州",
+  "数据中心",
+  "人工智能",
+  "能源危机",
+  "科技新闻"
+ ],
+ "original_title": "How Big Is Texas’ Data-Center Plan? We’ll Show You",
+ "lang": "en",
+ "published": "2026-12-30T19:33:00+00:00",
+ "created": "2027-01-02T13:39:06+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

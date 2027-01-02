@@ -1,0 +1,25 @@
+{
+ "key": "b9354bc6c8",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+ "title": "霍尔木兹海峡又双叒叕停运了？中东局势再度剑拔弩张！",
+ "summary": "由于美国和以色列对伊朗发动新一轮打击，中东能源咽喉霍尔木兹海峡的航运再度陷入停滞，多个关键港口暂停油气装载。",
+ "body": [
+  "受美以对伊朗新一轮打击的影响，中东地区的能源运输命脉再次告急。根据彭博社报道，霍尔木兹海峡（Strait of Hormuz）的航运活动似乎正在冻结，多个关键港口已经暂停了石油和天然气的装载工作。",
+  "这次突发事件让全球能源市场的神经再度紧绷。作为全球最重要的石油和天然气运输通道之一，该海峡的任何风吹草动都会直接牵动国际油价的敏感神经。对于海外华人来说，能源价格的波动往往会直接体现在日常生活的方方面面，特别是油价和随之而来的通胀压力，大家的钱包可能又要面临考验了。"
+ ],
+ "tags": [
+  "霍尔木兹海峡",
+  "中东局势",
+  "国际油价",
+  "能源安全"
+ ],
+ "original_title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+ "lang": "en",
+ "published": "2027-01-02T07:44:37+00:00",
+ "created": "2027-01-02T13:39:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

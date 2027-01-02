@@ -1,0 +1,29 @@
+{
+ "key": "e47527fadf",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+ "title": "AI引发的裁员一年飙升160%，但这还不是求职者最头疼的...",
+ "summary": "根据MarketWatch报道，2026年由AI驱动的裁员数量激增160%，而人工智能企业Anthropic更是预测，到2030年，一半的初级白领工作可能会被AI取代，这给2027年的求职者敲响了警钟。",
+ "body": [
+  "人工智能（AI）正在成为企业减少雇员的直接借口。根据市场观察（MarketWatch）的报道，2026年由AI驱动的裁员数量大幅飙升了 **160%**，让许多职场人感受到了前所未有的压力。",
+  "## 机器人抢饭碗加速",
+  "人工智能独角兽企业安斯拉比（Anthropic）发出警告，随着技术的不断演进，**到2030年，所有初级白领工作中有高达一半可能会被AI取代**。企业正在利用这些新技术来优化成本、精简人员结构，导致传统白领的入行门槛变得比以往任何时候都高。",
+  "## 2027求职前景堪忧",
+  "对于计划在2027年进入职场的求职者来说，更大的隐忧已经浮现。不仅是初级岗位在减少，整个就业市场的岗位性质也在发生根本性变化。对于在海外面临激烈竞争的华人来说，如何提升自身不可替代的技能，避免在这一轮技术浪潮中被边缘化，已经成了关乎钱包和职业发展的当务之急。"
+ ],
+ "tags": [
+  "AI裁员",
+  "职场生存",
+  "Anthropic",
+  "海外求职",
+  "2027趋势"
+ ],
+ "original_title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+ "lang": "en",
+ "published": "2027-01-02T13:00:00+00:00",
+ "created": "2027-01-02T13:38:51+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

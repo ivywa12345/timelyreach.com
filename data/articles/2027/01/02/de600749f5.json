@@ -1,0 +1,32 @@
+{
+ "key": "de600749f5",
+ "board": "finance",
+ "source_id": "zerohedge",
+ "source_name": "ZeroHedge",
+ "source_url": "https://www.zerohedge.com/technology/next-ai-supercycle-goes-orbital-starcloud-targets-88000-satellite-20gw-computing-power",
+ "title": "AI超级周期冲向太空！英伟达背书初创企业获批发射8.8万颗卫星",
+ "summary": "美国联邦通信委员会（FCC）近日正式批准初创公司Starcloud的申请，允许其在低地球轨道部署最多8.8万颗卫星或轨道计算模块，打造太空AI数据中心。这是继SpaceX之后第二家获此殊荣的企业，标志着太空算力商业化正加速到来。",
+ "body": [
+  "美国联邦通信委员会（FCC）主席布伦丹·卡尔（Brendan Carr）近日在社交平台宣布，已正式批准太空AI初创企业Starcloud的申请，允许其运营多达 **8.8万颗** 卫星或轨道计算模块，用于建设太空数据中心。这也是继SpaceX之后，第二家获得FCC批准在低地球轨道部署大规模数据中心星座的公司。",
+  "## 太空数据中心进展",
+  "作为一家获得英伟达（Nvidia）支持的企业，Starcloud其实在2025年11月就通过SpaceX的猎鹰9号火箭将全球首个英伟达H100 GPU送入太空，并在其实验卫星Starcloud-1上成功完成了AI模型的训练与推理测试。",
+  "根据Starcloud的发展路线图，未来的关键节点包括：\n- 2027年发射Starcloud-2卫星\n- 2028年发射单星计算能力达200千瓦的Starcloud-3卫星\n- **2040年** 最终建成由8.8万颗卫星组成的星座，总计算能力达到 **20吉瓦（20GW）**",
+  "> “通过授权第二组太空数据中心，我们今天采取行动，推进美国在太空和超级智能领域的领导地位。”\n> —— FCC主席 布伦丹·卡尔（Brendan Carr）",
+  "## 对未来科技的影响",
+  "过去太空数据中心最大的阻碍是将硬件运上太空的高昂成本。但随着SpaceX星舰（Starship）火箭实现两级回收，马斯克计划在2027年前实现每周发射，这有望彻底打破成本壁垒。分析认为，可复用火箭对AI革命的意义，就像19th世纪的铁路对美国工业革命一样深远。",
+  "对于在美华人及投资者而言，这场太空AI革命不仅将创造全新的投资机遇，也为AI基础设施摆脱地面能源限制、绕过地方政策监管开辟了新途径。随着太空算力时代的开启，相关航天与AI概念股或将迎来长期红利。"
+ ],
+ "tags": [
+  "人工智能",
+  "太空探索",
+  "SpaceX",
+  "英伟达",
+  "科技新闻"
+ ],
+ "original_title": "Next AI Supercycle Goes Orbital: Starcloud Targets 88,000 Satellites & 20GW Of Computing Power",
+ "lang": "en",
+ "published": "2027-01-02T11:15:00+00:00",
+ "created": "2027-01-02T13:40:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

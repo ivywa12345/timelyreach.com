@@ -1,0 +1,26 @@
+{
+ "key": "5febd8cc40",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/modi-calls-for-energy-security-measures-as-iran-war-flares-up",
+ "title": "中东打仗波及能源？莫迪急了，呼吁采取保供措施",
+ "summary": "印度总理莫迪因中东局势升级威胁全球燃料供应和海上贸易，紧急呼吁采取措施保障印度能源安全。",
+ "body": [
+  "随着中东地区战火重燃，全球能源供应和海上贸易面临巨大威胁，印度总理莫迪（Narendra Modi）坐不住了，公开呼吁采取切实措施，全力保障国家的能源安全。",
+  "由于中东冲突持续升级，国际能源市场和关键海上运输线正面临严峻扰动，这对于高度依赖能源进口的印度来说是个不小的隐患。",
+  "对咱们海外华人来说，中东局势动荡往往会直接传导到国际油价上，进而影响到日常出行和生活的方方面面。大家最近也可以多关注一下能源市场的波动，提前做好油价上涨的心理准备。"
+ ],
+ "tags": [
+  "印度",
+  "莫迪",
+  "中东局势",
+  "能源安全"
+ ],
+ "original_title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
+ "lang": "en",
+ "published": "2027-01-02T10:35:15+00:00",
+ "created": "2027-01-02T13:40:08+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

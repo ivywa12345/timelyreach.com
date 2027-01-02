@@ -1,0 +1,27 @@
+{
+ "key": "48ee4aafba",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/the-k-12-education-menu-goes-a-la-carte-23a9fc89?mod=rss_opinion",
+ "title": "美国公立学校变了！越来越多的家庭开始“混搭”送娃上学",
+ "summary": "华尔街日报报道指出，越来越多的美国公立学校学生家里，出现了兄弟姐妹分别上特许学校、私立学校或在家上学的情况，这种教育“点菜”模式正在流行。",
+ "body": [
+  "在美国，越来越多的普通公立学校学生家里出现了一种新现象：同一个屋檐下的几个孩子，可能一个在公立学校（Public School），一个在特许学校（Charter School）或者私立学校（Private School），甚至还有人在家上学（Home School）。",
+  "这种现象打破了过去“全家送往同一所学校”的传统。随着美国教育选择的增多，家长们不再一刀切，而是根据每个孩子的具体特点和需求，像在餐厅“点菜”一样，为不同的孩子挑选最适合他们的教育方式。",
+  "对海外华人来说，随着各州教育储蓄账户（ESA）和学券政策的推进，这种“混搭”上学的门槛正在降低。如何根据不同孩子的性格和特长灵活配置教育资源，成了许多华人家长的新课题。这也直接关系到家庭的教育预算和时间精力分配。"
+ ],
+ "tags": [
+  "美国教育",
+  "公立学校",
+  "私立学校",
+  "华人家庭",
+  "子女教育"
+ ],
+ "original_title": "The K-12 Education Menu Goes à la Carte",
+ "lang": "en",
+ "published": "2027-01-01T19:33:00+00:00",
+ "created": "2027-01-02T13:38:03+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

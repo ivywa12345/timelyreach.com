@@ -1,0 +1,26 @@
+{
+ "key": "64456201f3",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_worldnews",
+ "title": "特朗普这次怎么看伊朗？华尔街日报社论：别再谈和平了，直接赢下对伊战争",
+ "summary": "华尔街日报编辑委员会发表评论文章，称特朗普已经得出结论，认为伊朗伊斯兰政权根本没有诚意谈和平，并主张这一次必须在与伊朗的对抗中取得彻底胜利。",
+ "body": [
+  "近日，《华尔街日报》（Wall Street Journal）发表了一篇题为《这次，赢下对伊战争》（Win the Iran War）的编辑委员会（The Editorial Board）署名评论文章，直指美国对伊策略的底层逻辑已经发生了变化。",
+  "文章指出，经过评估，美国当选总统特朗普（Donald Trump）已经明确得出结论：目前的伊朗伊斯兰政权根本不是真心实意想要追求和平，过去那一套外交辞令已经行不通了。基于这一判断，文章主张美国在面对伊朗时的战略目标应当非常纯粹，那就是在这一轮较量中争取彻底的胜利，而不是像过去那样陷入无休止的拉锯战。"
+ ],
+ "tags": [
+  "特朗普",
+  "伊朗",
+  "华尔街日报",
+  "美国外交",
+  "中东局势"
+ ],
+ "original_title": "Opinion | This Time, Win the Iran War",
+ "lang": "en",
+ "published": "2027-01-02T03:11:00+00:00",
+ "created": "2027-01-02T13:39:01+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

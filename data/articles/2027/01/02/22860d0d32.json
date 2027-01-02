@@ -1,0 +1,31 @@
+{
+ "key": "22860d0d32",
+ "board": "finance",
+ "source_id": "cnbc",
+ "source_name": "CNBC",
+ "source_url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+ "title": "中东局势突变！美以重启空袭，多国航班大面积停飞改道",
+ "summary": "美国和以色列恢复对伊朗打击后，中东多国 airspace（领空）受到影响，阿联酋、卡塔尔等多家航空公司宣布停飞或调整航班，美国驻阿联酋使馆已将旅行警告升至最高级。",
+ "body": [
+  "周六早上，随着美国和以色列恢复对伊朗的空袭，伊朗随后展开反击，导致中东多国航空交通大乱，大量航班遭遇延误、取消或改道。",
+  "## 航司停飞与机场受阻",
+  "- 阿联酋航空（Emirates）暂停了迪拜出发航班的登机手续，部分航班被迫改降阿曼马斯喀特。\n- 沙特阿拉伯航空公司（Saudia）宣布暂停至周日早8点的多条航线。\n- 卡塔尔航空（Qatar Airways）取消了飞往伊拉克、科威特等多地的航班，并削减了部分洲际航线。",
+  "迪拜国际机场（Dubai International Airport）作为中东最繁忙的航空枢纽，部分航班因阿联酋领空早前的临时部分关闭而受到延误或取消。阿布扎比和沙迦的机场也提醒旅客出发前务必核实航班动态。",
+  "## 安全警告与出行影响",
+  "受冲突影响，美国驻阿联酋大使馆已将针对阿联酋的旅游安全指引提升至“**Level 4 - 请勿旅行**”最高级别。法航（Air France）等国际航司也宣布暂停飞往迪拜、特拉维夫和贝鲁特的航班。",
+  "对于近期有计划前往中东探亲、旅游或转机的华人朋友，务必密切关注各大航司的最新动态，提前确认航班状态，以免行程被严重耽误。"
+ ],
+ "tags": [
+  "中东局势",
+  "航班取消",
+  "迪拜机场",
+  "海外出行",
+  "突发新闻"
+ ],
+ "original_title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+ "lang": "en",
+ "published": "2027-01-02T10:42:00+00:00",
+ "created": "2027-01-02T13:38:31+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

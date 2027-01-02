@@ -1,0 +1,31 @@
+{
+ "key": "0d97ff2b50",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+ "title": "中东打起来了！加密平台原油期货疯狂飙升，明天传统市场危险了？",
+ "summary": "美以对伊朗发动新打击后，加密衍生品平台 Hyperliquid 上的原油相关合约在周六出现暴涨，这为传统能源市场周一开盘后的走势提供了一个极早的预警。",
+ "body": [
+  "随着美国和以色列对伊朗发动最新一轮打击，中东局势再次紧张。在传统金融市场周末休市的空档，加密衍生品平台 Hyperliquid 上的石油关联合约在周六出现了极为猛烈的暴涨，这也提前释放了投资者对未来能源供应的担忧。",
+  "根据彭博社（Bloomberg）记者 Sidhartha Shukla 报道，这类在加密平台上交易的永续期货合约，往往能够反映出突发地缘政治事件发生后，市场情绪的第一反应。由于传统原油期货在周末处于关闭状态，这成为了目前全球投资者押注油价走向的唯一窗口。",
+  "对远在海外的我们来说，油价一旦在传统市场周一开盘后真正暴涨，最直接的冲击就是加油站的油价又要涨了，进而推高日常生活的通胀压力。无论是开车通勤还是日常消费，大家的钱包可能都要面临新一轮的考验。",
+  "油价波动",
+  "加密市场",
+  "中东局势",
+  "海外华人"
+ ],
+ "tags": [
+  "原油期货",
+  "中东局势",
+  "加密货币",
+  "通胀压力",
+  "海外生活"
+ ],
+ "original_title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+ "lang": "en",
+ "published": "2027-01-02T09:28:11+00:00",
+ "created": "2027-01-02T13:40:53+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

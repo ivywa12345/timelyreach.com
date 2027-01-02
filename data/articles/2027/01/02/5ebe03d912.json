@@ -1,0 +1,27 @@
+{
+ "key": "5ebe03d912",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/u-s-israeli-strikes-on-iran-trigger-mideast-wide-retaliation-01440435?mod=rss_worldnews",
+ "title": "美以空袭引发中东大混战？国际局势持续动荡",
+ "summary": "美以对伊朗发动空袭引发中东全面报复，同时美国正准备对古巴进行第二轮打击，一架捷蓝航空飞机在劳德代尔堡冲出跑道。",
+ "body": [
+  "近日国际上发生多起突发事件，其中美以对伊朗的军事行动引发了连锁反应，导致中东地区面临全面的报复威胁。与此同时，美国在拉美和本土的交通安全方面也接连应对新状况，引发各界关注。",
+  "根据《华尔街日报》报道，近期主要动态包括：",
+  "- 美国与以色列对伊朗发动联合空袭，直接引发了中东范围内的报复行动\n- 美国正积极筹备对古巴可能进行的**第二轮打击**\n- 一架捷蓝航空（JetBlue）客机在劳德代尔堡机场滑行时发生事故，机头着地停下",
+  "对于身处海外的华人来说，中东局势升级和国际供应链的动荡往往会传导至能源价格和整体经济环境。建议大家近期密切关注局势发展，做好应对潜在通胀或出行安全变化的准备。"
+ ],
+ "tags": [
+  "中东局势",
+  "美伊冲突",
+  "国际新闻",
+  "海外快讯"
+ ],
+ "original_title": "U.S.-Israeli Strikes on Iran Trigger Mideast-Wide Retaliation",
+ "lang": "en",
+ "published": "2027-01-02T12:02:00+00:00",
+ "created": "2027-01-02T13:37:46+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
