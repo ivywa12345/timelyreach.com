@@ -1,0 +1,27 @@
+{
+ "key": "e30523b51a",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+ "title": "中东打起来，印度两家大航空公司飞国际线直接抓瞎！",
+ "summary": "受中东局势再度紧张影响，印度最大的两家航空公司 IndiGo 和印度航空公司（Air India Ltd.）周六表示，领空限制已经打乱了他们的一些国际航班运营。",
+ "body": [
+  "如果你最近计划经中东转机或者关注国际航班，可能得注意了。随着中东冲突再度爆发，领空限制已经开始波及民航，印度最大的两家航空公司 IndiGo 和印度航空公司（Air India Ltd.）在周六公开承认，他们的部分国际航班运营已经被迫打乱。",
+  "## 局势影响出行",
+  "这次受到影响的是印度国内排名前两位的航空巨头。由于中东地区的最新冲突导致相关空域收紧或关闭，航空公司不得不调整航线以避开高风险区域，这直接导致了国际航班的延误或改道。",
+  "对于经常需要往返亚洲、中东和欧美的海外华人来说，中东一直是重要的航空枢纽。近期如果您的行程需要经过该地区，建议密切关注航班动态，提前和航空公司确认，避免行程被突发空域管制耽误。"
+ ],
+ "tags": [
+  "中东局势",
+  "印度航空",
+  "国际航班",
+  "航空出行"
+ ],
+ "original_title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+ "lang": "en",
+ "published": "2027-01-02T03:45:19+00:00",
+ "created": "2027-01-02T06:03:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

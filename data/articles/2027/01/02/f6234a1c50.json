@@ -1,0 +1,26 @@
+{
+ "key": "f6234a1c50",
+ "board": "news",
+ "source_id": "bloomberg-politics",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran",
+ "title": "民主党放狠话：周日掌权国会后，第一件事就是限制特朗普对伊朗动武！",
+ "summary": "彭博社报道，在特朗普对伊朗发动新一轮空袭后，即将于周日接管国会的民主党人迅速表态，誓言要限制白宫单方面开战的权力，并对特朗普发起袭击的理由提出质疑。",
+ "body": [
+  "美国总统特朗普对伊朗发动了新一轮空袭，引发政坛震动。就在打击发生的几分钟后，即将于本周日（Sunday）正式接管国会的民主党人公开表态，誓言要采取行动，狠狠勒住白宫单方面发起战争的缰绳。",
+  "民主党议员们不仅承诺通过立法限制总统的战争权力，还公开对特朗普发动这次袭击的真实动机和依据表示强烈怀疑，认为白宫的说法站不住脚。这场最新冲突也让外界对美伊局势的进一步升级捏了一把汗。"
+ ],
+ "tags": [
+  "特朗普",
+  "民主党",
+  "伊朗",
+  "美国国会",
+  "军事冲突"
+ ],
+ "original_title": "Democrats Say They’ll Try to Curb Trump’s Escalation in Iran",
+ "lang": "en",
+ "published": "2027-01-02T00:38:57+00:00",
+ "created": "2027-01-02T06:02:58+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,27 @@
+{
+ "key": "01a8d71ace",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_opinion",
+ "title": "川普这次看透了？美媒：伊朗根本不是真心求和",
+ "summary": "华尔街日报编辑委员会发表评论指出，美国当选总统川普已经得出结论，认为伊朗伊斯兰政权并不是真心想要实现和平。",
+ "body": [
+  "美国当选总统川普（Donald Trump）最近对伊核局势做出了新判断，他认为伊朗伊斯兰政权根本不是真心实意地想要谈和平。",
+  "长期以来，外界一直在关注美国对中东政策的走向。这次川普团队的最新表态，释放出对伊朗强硬态度并未改变的信号，认为所谓的和平谈判只是对方的缓兵之计。",
+  "对于关注中东局势以及国际油价走势的海外华人来说，美国对伊政策的任何风吹草动，都可能牵动全球经济神经，进而影响到大家的日常生活和投资钱包。"
+ ],
+ "tags": [
+  "川普",
+  "伊朗",
+  "中东局势",
+  "华尔街日报",
+  "美国外交"
+ ],
+ "original_title": "This Time, Win the Iran War",
+ "lang": "en",
+ "published": "2027-01-02T03:11:00+00:00",
+ "created": "2027-01-02T06:02:45+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

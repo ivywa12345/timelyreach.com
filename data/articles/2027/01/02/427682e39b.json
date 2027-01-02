@@ -1,0 +1,25 @@
+{
+ "key": "427682e39b",
+ "board": "hot",
+ "source_id": "wsj-opinion",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_opinion",
+ "title": "外媒：以色列现在绝对不能从叙利亚撤军！",
+ "summary": "华尔街日报评论指出，用联合国维和部队取代以色列国防军是个危险的想法，会重蹈加沙的覆辙。",
+ "body": [
+  "近日有观点认为以色列应该从叙利亚撤军并由联合国维和部队接替，但《华尔街日报》撰稿人奥伦·所罗门（Oren Solomon）发文警告称，以色列**绝对承受不起**从叙利亚撤军的代价。",
+  "文章指出，如果用联合国维和人员来替代以色列国防军（IDF），无异于复活当年在加沙地带付出惨痛代价的“虚假和平”幻觉。历史证明，这类外部维和力量往往无法有效遏制真正的安全威胁，最终只会让局势再次滑向失控的边缘。"
+ ],
+ "tags": [
+  "以色列",
+  "叙利亚",
+  "中东局势",
+  "联合国维和部队"
+ ],
+ "original_title": "Israel Can’t Afford to Withdraw From Syria",
+ "lang": "en",
+ "published": "2027-01-01T19:35:00+00:00",
+ "created": "2027-01-02T06:03:50+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

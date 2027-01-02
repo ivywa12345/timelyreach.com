@@ -1,0 +1,25 @@
+{
+ "key": "5178acfc95",
+ "board": "finance",
+ "source_id": "marketwatch",
+ "source_name": "MarketWatch",
+ "source_url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+ "title": "美以对伊朗新空袭！油价盘中狂飙，比特币大跌",
+ "summary": "新年假期期间，美国与以色列对伊朗发动新一轮空袭，导致国际原油价格在离岸市场应声跳涨，而比特币则遭遇下跌。",
+ "body": [
+  "虽然周三正值元旦（New Year’s Day）假期、美国金融市场处于休市状态，但中东局势的突然升级立刻在离岸市场掀起了波澜。据MarketWatch报道，美国与以色列对伊朗发动了新一轮空袭，消息一出，原油价格在Hyperliquid等离岸平台上瞬间飙升，而加密货币比特币（Bitcoin）则出现了明显的下滑。",
+  "对于关心钱包和生活成本的海外华人来说，中东地缘政治的紧张往往会直接传导至能源市场，未来一段时间的油价走向可能会给日常出行和通胀带来新的压力。"
+ ],
+ "tags": [
+  "中东局势",
+  "油价",
+  "比特币",
+  "财经快讯"
+ ],
+ "original_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+ "lang": "en",
+ "published": "2027-01-02T02:26:00+00:00",
+ "created": "2027-01-02T06:03:24+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

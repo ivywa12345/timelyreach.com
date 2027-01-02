@@ -1,0 +1,29 @@
+{
+ "key": "8c16662357",
+ "board": "finance",
+ "source_id": "bloomberg-markets",
+ "source_name": "彭博社",
+ "source_url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+ "title": "美以空袭伊朗，周一亚洲股市要悬了？",
+ "summary": "受美以对伊朗最新军事打击影响，分析师预计周一开盘后亚洲股市将面临抛售压力，美元可能走强，油市表现将决定市场震荡的持续时间和强度。",
+ "body": [
+  "据彭博社报道，在美以联军对伊朗发动最新打击后，分析师普遍预计，周一亚洲股市开盘后将遭遇一波抛售潮，同时美元有望走强。",
+  "## 油市走向是关键",
+  "市场分析认为，这场冲突对全球石油市场的后续影响，将直接决定亚洲股市这波回调的持续时间和严重程度。",
+  "- 亚洲股市周一开盘预计面临抛售压力\n- 美元有望在此次地缘冲突中走强\n- 油市波动将决定市场震荡的强度和久暂",
+  "对于在美华人来说，地缘政治引发的市场震荡往往会直接传导至全球金融市场和能源价格。如果油价大涨，大家的日常出行和生活成本可能会再次受到波及，建议近期密切关注投资组合的风险控制。"
+ ],
+ "tags": [
+  "美伊冲突",
+  "亚洲股市",
+  "美元走势",
+  "油市影响",
+  "海外财经"
+ ],
+ "original_title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+ "lang": "en",
+ "published": "2027-01-02T04:07:10+00:00",
+ "created": "2027-01-02T06:02:52+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

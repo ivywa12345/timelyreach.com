@@ -1,0 +1,28 @@
+{
+ "key": "164c730970",
+ "board": "finance",
+ "source_id": "wsj-tech",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=rss_Technology",
+ "title": "AI公司乱拿用户数据，开发者坐不住了！",
+ "summary": "Anthropic和OpenAI等AI巨头因处理用户数据不当引发隐私争议，导致部分开发者开始重新评估云端AI工具收集和共享用户数据的方式。",
+ "body": [
+  "最近，AI巨头们因为用户隐私问题摊上事了。根据《华尔街日报》报道，Anthropic和OpenAI在处理用户数据时频频失误，这让不少靠他们吃饭的开发者开始捏一把汗，重新审视这些云端AI工具到底是怎么收集和共享大家的数据的。",
+  "长期以来，很多开发者和企业把核心业务数据直接丢给第三方云端AI模型。但接连曝光的隐私漏洞让人意识到，把数据交出去可能等于把底牌交给了别人。对于注重商业机密和个人隐私的用户来说，这种“盲目信任”正在瓦解。",
+  "> “隐私 failures at Anthropic and OpenAI are prompting some developers to re-examine how cloud-based AI tools collect and share user data.” —— 华尔街日报",
+  "这件事也给海外华人和留学生敲了个警钟。我们在用各种AI工具处理工作邮件、个人财务甚至公司合同时，千万别把敏感信息一股脑儿全喂给AI。毕竟在数据安全上，防范于未然总是没错的。"
+ ],
+ "tags": [
+  "人工智能",
+  "数据隐私",
+  "OpenAI",
+  "Anthropic",
+  "科技新闻"
+ ],
+ "original_title": "AI Companies Face Backlash Over Mishandling of User Data",
+ "lang": "en",
+ "published": "2027-01-02T04:22:00+00:00",
+ "created": "2027-01-02T06:02:39+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

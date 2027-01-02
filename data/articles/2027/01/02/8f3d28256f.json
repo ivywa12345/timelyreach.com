@@ -1,0 +1,25 @@
+{
+ "key": "8f3d28256f",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
+ "title": "古巴也搞无人机了？原来是这么想的……",
+ "summary": "根据《华尔街日报》报道，古巴官员和军事专家透露，无人机项目是该国应对入侵的不对称作战新 doctrine 的一部分，折射出其统治者的游击战思维。",
+ "body": [
+  "古巴最近搞起了无人机项目，据古巴官员和军事专家表示，这些无人武器其实是他们应对外部入侵的“不对称作战”策略的一部分，充分体现了当地统治者一脉相承的游击战思维。",
+  "长期以来，古巴面对强大的外部压力，一直奉行以弱胜强的非对称作战理念。随着科技的发展，无人机等现代化装备也被纳入了这一传统的防御体系中，成为他们保卫本土的新手段。"
+ ],
+ "tags": [
+  "古巴",
+  "无人机",
+  "军事防务",
+  "游击战思维"
+ ],
+ "original_title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+ "lang": "en",
+ "published": "2027-01-02T02:00:00+00:00",
+ "created": "2027-01-02T06:04:57+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}

@@ -1,0 +1,25 @@
+{
+ "key": "6107627e56",
+ "board": "news",
+ "source_id": "wsj-world",
+ "source_name": "华尔街日报",
+ "source_url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews",
+ "title": "法国大选玩起“胆小鬼游戏”：候选人肯不肯退选成关键？",
+ "summary": "法国大选正在上演一场激烈的政治博弈，传统建制派候选人若能达成默契、集体退选，将有机会赢得总统宝座。",
+ "body": [
+  "法国政坛近日正在上演一场政治版的“胆小鬼游戏”。据《华尔街日报》报道，政治建制派的候选人们其实并非没有胜算入主总统府，但前提是他们之中必须有足够多的人选择顾全大局、主动退选。",
+  "这场选举的核心悬念在于各方势力的妥协与博弈。如果主流候选人拒绝让步、分散选票，最终的结果可能会让非主流派别渔翁得利。目前的关键就在于这些政客能否在选前达成利益分配或战略合作。"
+ ],
+ "tags": [
+  "法国大选",
+  "政治博弈",
+  "欧洲政坛",
+  "建制派"
+ ],
+ "original_title": "The Game of Chicken at the Center of France’s Election",
+ "lang": "en",
+ "published": "2027-01-02T03:00:00+00:00",
+ "created": "2027-01-02T06:02:19+00:00",
+ "rewriter": "openai-compatible",
+ "show_link": true
+}
